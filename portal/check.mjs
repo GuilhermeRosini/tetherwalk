@@ -13,24 +13,24 @@ import { existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer } from '../server/server.mjs';
-import { DEFAULT_ROM, findGodot } from '../harness/lib/platform.mjs';
+import { DEFAULT_ROM, findGodot, portalExtensionProblem } from '../harness/lib/platform.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PROJECT = join(ROOT, 'portal', 'project');
 const ROM = process.env.COOP_ROM ?? DEFAULT_ROM;
 const GODOT = findGodot();
 const OUT = join(ROOT, '.local', 'portal-check');
-const DLL = join(PROJECT, 'bin', { win32: 'libmgba_godot.windows.template_release.x86_64.dll',
-  darwin: `libmgba_godot.macos.template_release.${process.arch === 'arm64' ? 'arm64' : 'x86_64'}.dylib` }[process.platform] ?? 'libmgba_godot.linux.template_release.x86_64.so');
 
 process.env.COOP_PORTAL_LANG = 'en'; // the checks find controls by their English text; the UI checks switch language themselves for the per-language pass
 const UI_ONLY = process.argv[2] === 'ui'; // node portal/check.mjs ui: only the UI logic check, no ROM, no emulation, no lock
 // node portal/check.mjs pages draws under a virtual screen: without xvfb-run it is skipped before anything else is asked for
 const PAGES = process.argv[2] === 'pages';
 if (PAGES && rawSpawnSync('which', ['xvfb-run'], { windowsHide: true }).status !== 0) { console.log('SKIP  settings pages audit (needs xvfb-run)'); process.exit(0); }
-for (const [what, p, fix] of [['Godot', GODOT, 'set GODOT'], ...(UI_ONLY ? [] : [['ROM', ROM, 'set COOP_ROM'], ['extension', DLL, 'run sh portal/build.sh']])]) {
+for (const [what, p, fix] of [['Godot', GODOT, 'set GODOT'], ...(UI_ONLY ? [] : [['ROM', ROM, 'set COOP_ROM']])]) {
   if (!existsSync(p)) { console.error(`missing ${what}: ${p} (${fix})`); process.exit(2); }
 }
+const noExtension = !UI_ONLY && portalExtensionProblem(PROJECT);
+if (noExtension) { console.error(noExtension); process.exit(2); }
 mkdirSync(OUT, { recursive: true });
 const save = join(OUT, 'game.sav');
 rmSync(save, { force: true }); // a blank flash every run
