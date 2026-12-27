@@ -124,6 +124,7 @@ function Coop:_new_life()
   self:_bpk_loaded() -- the trio's card of who fights: its script is not running in this game
   self.ko, self.ko_since = nil, nil -- a fainted party of the previous life: its money and its heal are not this game's
   self.flags_held = {} -- held during a scene of the previous life (a reset): not this game's
+  self.dex_in = nil -- nor the partner's Pokédex "seen" not added yet: it tells it again once it sees this life's "hi" (Coop:_on_hi)
   self.gamerules:reset() -- the held items seen before a load are not this game's
   self.challenge:reset() -- the fallen, the areas and the partner's lists of the previous life
   -- the portal's settings again: a save from before the cheats were turned on has no cheat mark, and they only count in a marked one
@@ -144,6 +145,8 @@ function Coop:_on_hi(h)
   if not l then return end
   -- its story still waiting here (this game at the title, or in a battle) was of the game it left: the one it loads tells its own
   if not self.cp_expect and self:_hi_left(self.peer_hi, h, self.seen) then self.pending_state = nil; self:_partner_game_left() end
+  -- the game it loaded may lack species this game told the one it left: our Pokédex "seen" again, as "cl" does (peer_life)
+  if l ~= self.cp_peer_life then self.dex_sent = nil end
   self.cp_peer_life = l
   self.challenge:peer_life(nil, l)
   local x = self.cp_expect -- both games are loading a checkpoint: the partner's new game is not a return to a joint save

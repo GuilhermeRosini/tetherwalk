@@ -490,10 +490,7 @@ function Coop:_x_tick()
   if x.o.rg and self.frame % M.RG_EVERY == 0 then self:_x_guide() end
   if ok ~= x.was_ok then -- the partner came or went: what they wanted and sent is theirs of that time
     x.was_ok = ok
-    if not ok then
-      x.pw, x.want_sent, x.px_sent, x.peer, x.pws, x.seats = {}, "", nil, {}, {}, {}
-      x.rev, x.dirty = x.rev + 1, true
-    end
+    if not ok then self:_x_partner_reset() end
   end
   if self.trio and self.peers then self:_x_partner() end
   if x.dirty and self.cp and self.frame >= x.flush_at then
@@ -573,6 +570,13 @@ function Coop:_x_partner()
   if p then
     if p ~= x.peer then x.peer, x.peer_s, x.rev = p, s, x.rev + 1 end
   elseif next(x.peer) then x.peer, x.peer_s, x.rev = {}, nil, x.rev + 1 end
+end
+
+--- The partner went, or came back: what they wanted and sent is theirs of that time, and this game's wish goes to them again.
+function Coop:_x_partner_reset()
+  local x = self.x
+  x.pw, x.want_sent, x.px_sent, x.peer, x.pws, x.seats = {}, "", nil, {}, {}, {}
+  x.rev, x.dirty = x.rev + 1, true
 end
 
 --- Seat `s` came or left: what it asked for and told is gone, and this game's own wish is told again.

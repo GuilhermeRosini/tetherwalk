@@ -550,6 +550,7 @@ return function(Coop, D)
     local l = type(h.l) == "string" and h.l
     if not l then return end
     local p = self.peers[f]
+    if l ~= p.cp_life then self.dex_sent = nil end -- its new game may lack what was told the one it left (Coop:_on_hi)
     p.cp_life = l
     self.challenge:peer_life(f, l)
     if f == peers.HOST_SEAT then self.cp_peer_life = l end -- a guest's checkpoint hello names the host's game (Coop:_cp_hello)

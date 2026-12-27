@@ -463,12 +463,16 @@ H.ac = function(self, msg)
 end
 
 -- the partner's fallen areas and owned species (Soul Link; lib/challenge.lua)
-H.cl = function(self, msg)
+H.cl = function(self, msg, from)
+  -- as H.flags: what a game its player is sent back from tells never happened. A fall there would bury this game's linked
+  -- Pokémon for good; the loaded game's new life tells its own again (lib/challenge.lua peer_life)
+  if self:_peer_goes_back(from) then return end
   self.challenge:on_message(msg)
 end
 
 -- the partner's Pokédex "seen" (rule seen "shared"): kept until the next sync tick adds it here
-H.dx = function(self, msg)
+H.dx = function(self, msg, from)
+  if self:_peer_goes_back(from) then return end -- as H.flags: a species seen in a game that is thrown away was never seen
   if type(msg.s) == "string" and #msg.s == save.DEX_BYTES * 2 and not msg.s:find("[^%x]") then
     local s, old = pair.unhex(msg.s), self.dex_in
     if old then s = s:gsub("()(.)", function(i, c) return string.char(c:byte() | old:byte(i)) end) end
@@ -603,6 +607,10 @@ H.peer_joined = function(self, msg)
     self:_pp_reset()
     self:_away_drop(0)
     self.x.peer_ff = nil -- it tells its own again; an older build never does
+    -- A seat taken back over a dead connection comes as peer_left and peer_joined at once, between two extras ticks: the tick
+    -- never sees the partner gone, so this game would never tell its wish again while the partner, which was out of the room,
+    -- forgot it (and its data would stay frozen on the portal)
+    self:_x_partner_reset()
     self.last_peer = self.frame
     self:notify(say("note.partner_joined"))
     self.last_sent = nil

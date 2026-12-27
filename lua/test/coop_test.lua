@@ -2675,6 +2675,64 @@ function T.the_story_of_a_game_sent_back_does_not_enter_the_loaded_one()
   end
 end
 
+-- As its story, what the game sent back tells of its Pokédex ("dx") and its fallen ("cl") never happened: a species seen there
+-- would stay seen in A's loaded game, and a fall there would bury A's linked Pokémon for good. What B tells once it has loaded counts.
+function T.the_pokedex_and_the_fallen_of_a_game_sent_back_do_not_enter_the_loaded_one()
+  local w = linked(3)
+  w.a.pair.rules = { seen = "shared" }
+  local seen = 0x02024000 + require("data.symbols").const.SB2_DEX_SEEN -- the fake game's SaveBlock2
+  w.frames(Coop.SYNC_EVERY + 2)
+  reset(w.envA); w.frames(5)
+  continue(w.envA)
+  w.envB.mem.write8(seen, 0x10) -- a species B sees before it learns of the load
+  w.frames(70)
+  assert(w.b.must_reload and w.a:_peer_goes_back(), "B is sent back")
+  w.a:_handle({ t = "cl", ty = 1024 })
+  assert(w.a.challenge.peer_t == nil, "B's lost game tells nothing of its fallen")
+  reset(w.envB); w.envB.mem.write8(seen, 0); w.frames(5); continue(w.envB)
+  w.frames(150)
+  assert(w.envA.mem.read8(seen) == 0, "B's lost species is not in A: " .. w.envA.mem.read8(seen))
+  w.a:_handle({ t = "cl", ty = 1024 })
+  assert(w.a.challenge.peer_t == 1024, "what B's loaded game tells counts")
+  w.envB.mem.write8(seen, 0x20) -- a species of the game both are in now
+  w.frames(Coop.SYNC_EVERY * 3)
+  assert(w.envA.mem.read8(seen) == 0x20, "arrives: " .. w.envA.mem.read8(seen))
+end
+
+-- With no joint save the partner keeps its game: a reset to an older save that lacks a species the partner told gets it again
+function T.a_reset_gets_the_partners_pokedex_seen_again()
+  local w = linked()
+  w.a.pair.rules = { seen = "shared" }
+  local seen = 0x02024000 + require("data.symbols").const.SB2_DEX_SEEN
+  w.frames(Coop.SYNC_EVERY + 2)
+  w.envB.mem.write8(seen, 0x10)
+  w.frames(Coop.SYNC_EVERY * 3)
+  assert(w.envA.mem.read8(seen) == 0x10, "A has B's species")
+  reset(w.envA); w.frames(5)
+  w.envA.mem.write8(seen, 0) -- the save A loads, from before it
+  continue(w.envA); w.frames(90 + Coop.SYNC_EVERY * 3)
+  assert(not w.b.must_reload and w.envA.mem.read8(seen) == 0x10, "B tells it again: " .. w.envA.mem.read8(seen))
+end
+
+-- The relay gives a seat back to its new connection (a dead Wi-Fi link) with peer_left and peer_joined at once, between two
+-- extras ticks: the partner, out of the room meanwhile, forgot this game's wish, so the wish goes again or its data stays frozen
+function T.a_partner_back_at_once_is_told_the_extras_wish_again()
+  local w = setup({ 0, 9, 10, 10, 1, 0 }, { 0, 9, 14, 10, 2, 1 })
+  w.connect()
+  local m = w.envB.mem
+  m.write8(A.gPlayerPartyCount, 1)
+  m.write32(A.gPlayerParty, 11); m.write8(A.gPlayerParty + 19, 2); m.write16(A.gPlayerParty + 86, 30); m.write16(A.gPlayerParty + 88, 40)
+  w.a:set_extras({ hp = true })
+  w.frames(60)
+  assert(w.a:x_view().peer.hp[1] == 30, "B's HP: " .. tostring(w.a:x_view().peer.hp[1]))
+  w.a:_handle({ t = "peer_left" }); w.a:_handle({ t = "peer_joined" })
+  w.b:_x_partner_reset() -- as B's own tick did while it was out of the room
+  m.write16(A.gPlayerParty + 86, 7)
+  w.frames(60)
+  local hp = w.a:x_view().peer.hp
+  assert(hp and hp[1] == 7, "B's HP now: " .. tostring(hp and hp[1]))
+end
+
 -- With no joint save the partner keeps its game: what it wrote while this one was loading arrives once the loaded game is in
 function T.the_story_written_while_a_game_loads_arrives_after_it()
   local w = linked()

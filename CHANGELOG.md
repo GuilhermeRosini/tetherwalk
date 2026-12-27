@@ -6,6 +6,16 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
+### Fixed
+
+- **Soul Link after a reset to the joint save**: a Pokémon that fell in your partner's game after the save, a game they are sent back
+  from, no longer buries your linked Pokémon. Likewise a species they saw there no longer stays seen in your Pokédex with the shared
+  "seen" rule.
+- **Shared Pokédex "seen" after a reset**: when your game loads an older save, your partner's seen species are sent again, instead of
+  only once they see a new one.
+- **Partner HP and progress on the portal**: they no longer stay frozen when the partner's connection drops and comes back within a
+  moment (for example Wi-Fi to mobile data).
+
 ## [0.1.0-alpha.4] - 2026-12-27
 
 - **Pair battles are much quicker**: a page of text stays under a second in every game (FireRed, LeafGreen and Radical Red kept it for two),
