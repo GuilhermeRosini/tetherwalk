@@ -20,7 +20,10 @@ function trainersOf(dir) {
 
 const own = readdirSync(data).filter((d) => ['pairs.lua', 'onetime.lua'].every((f) => existsSync(join(data, d, f))));
 for (const [id, dir] of [['bpee', data], ...own.map((d) => [d, join(data, d)])]) {
-  test(`one-time rows: no trainer class is missing in ${id}`, () => {
+  // the trainer names are comments the exported tree leaves out of pairs.lua: with none there is no class to check
+  const named = readFileSync(join(dir, 'pairs.lua'), 'utf8').includes('-- TRAINER_');
+  const skip = named ? false : 'the trainer names are not in this tree\'s pairs.lua (generated comments, not exported)';
+  test(`one-time rows: no trainer class is missing in ${id}`, { skip }, () => {
     const by = new Map();
     for (const t of trainersOf(dir)) {
       const c = by.get(t.cls) ?? { n: 0, covered: 0 };

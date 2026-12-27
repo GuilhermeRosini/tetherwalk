@@ -136,7 +136,9 @@ function T.packed_hidden_items_and_the_map_name_list()
   local m = env.mem
   m.write16(BGS + 10, 0x8305) -- offset 5, quantity 3, underfoot
   local names = 0x08F16000
-  local saved = { guide.PACKED, guide.MAP_NAMES, guide.NAMES_FIRST, guide.NAMES_N, guide.HIDDEN_START }
+  -- table.pack keeps the count: MAP_NAMES is nil on Emerald, and table.unpack of a table with a hole may stop at it, leaving the
+  -- fields after it nil for every later test (Lua 5.5 does)
+  local saved = table.pack(guide.PACKED, guide.MAP_NAMES, guide.NAMES_FIRST, guide.NAMES_N, guide.HIDDEN_START)
   guide.PACKED, guide.MAP_NAMES, guide.NAMES_FIRST, guide.NAMES_N, guide.HIDDEN_START = true, names, 0x58, 109, 1000
   local ok, err = pcall(function()
     m.write8(ROUTE101 + 0x14, 0x60)
@@ -147,7 +149,7 @@ function T.packed_hidden_items_and_the_map_name_list()
     F.set_flag(env, 1005)
     assert(guide.new(m, s):view(0, 16).it[2].c == 1, "flag 1000 + 5")
   end)
-  guide.PACKED, guide.MAP_NAMES, guide.NAMES_FIRST, guide.NAMES_N, guide.HIDDEN_START = table.unpack(saved)
+  guide.PACKED, guide.MAP_NAMES, guide.NAMES_FIRST, guide.NAMES_N, guide.HIDDEN_START = table.unpack(saved, 1, saved.n)
   assert(ok, err)
 end
 
