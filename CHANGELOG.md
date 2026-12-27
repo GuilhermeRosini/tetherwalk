@@ -6,6 +6,9 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
+- **The portal can be built from source on a Mac**, experimental and with no download: by [emzinnia](https://github.com/emzinnia) and
+  [HarrysCTB](https://github.com/HarrysCTB). Nobody here has a Mac, so it is kept with the community's help.
+
 ## [0.1.0-alpha.4] - 2026-12-27
 
 - **Pair battles are much quicker**: a page of text stays under a second in every game (FireRed, LeafGreen and Radical Red kept it for two),

@@ -18,6 +18,7 @@ lib() {
     *) echo "native-stamp: unknown target $1" >&2; exit 2 ;;
   esac
 }
+command -v sha256sum >/dev/null 2>&1 || sha256sum() { shasum -a 256 "$@"; } # macOS has shasum instead
 SOURCES=$(cd "$P" && find src CMakeLists.txt build.sh -type f | LC_ALL=C sort | while IFS= read -r f; do sha256sum "$f"; done | sha256sum | cut -d' ' -f1)
 case ${1:-} in
   --write) L=$(lib "${2:-}"); printf '%s %s\n' "$SOURCES" "$(sha256sum "$BIN/$L" | cut -d' ' -f1)" >"$BIN/$L.stamp" ;;

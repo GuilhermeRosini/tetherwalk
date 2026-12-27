@@ -98,8 +98,8 @@ if [ "$TARGET" = linux ]; then
   CROSS="-DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_POSITION_INDEPENDENT_CODE=ON"
 elif [ "$TARGET" = macos ]; then
   [ "$(uname -s)" = Darwin ] || { echo "the macos build needs a Mac" >&2; exit 1; }
-  for t in clang clang++ ar cmake ninja python3 curl sha256sum; do
-    command -v "$t" >/dev/null 2>&1 || { echo "missing tool: $t (xcode-select --install; brew install cmake ninja python3 coreutils)" >&2; exit 1; }
+  for t in clang clang++ ar cmake ninja python3 curl; do
+    command -v "$t" >/dev/null 2>&1 || { echo "missing tool: $t (xcode-select --install; brew install cmake ninja python3)" >&2; exit 1; }
   done
   export MACOSX_DEPLOYMENT_TARGET=11.0
   LUA_CC=clang
@@ -205,6 +205,7 @@ done
 if [ -d "$BUILD/lua" ] && [ ! -f "$BUILD/lua/.pathmap" ]; then rm -rf "$BUILD/lua"; fi
 
 # ---- sources -------------------------------------------------------------------------------------------------------
+command -v sha256sum >/dev/null 2>&1 || sha256sum() { shasum -a 256 "$@"; } # macOS has shasum instead
 fetch() { # url sha256 file dir
   f="$DEPS/$3"
   if [ ! -f "$f" ] || ! echo "$2  $f" | sha256sum -c - >/dev/null 2>&1; then
