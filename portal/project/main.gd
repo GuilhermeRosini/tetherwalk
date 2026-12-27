@@ -384,6 +384,8 @@ func _ready() -> void:
 	if OS.get_environment("COOP_PORTAL_SELFTEST") != "": # export smoke test (portal/export.sh): no emulation, no window
 		var lua := Portal.lua_main()
 		print("SELFTEST extension=%s lua=%s path=%s" % [ClassDB.class_exists("MgbaCore"), FileAccess.file_exists(lua), lua])
+		process_mode = Node.PROCESS_MODE_DISABLED # quit() waits for the end of the frame: nothing may ask the freed gamepad meanwhile
+		gamepad.free() # never added to the tree on this path
 		get_tree().quit()
 		return
 	if not CrashLog.is_on(): # once per process: the breadcrumb next to portal.cfg (crash_log.gd); a seat's Godot log is in its own folder
