@@ -3,7 +3,7 @@
 // Per-platform lookups shared by the bench, the portal check and the tools (one place, no copies).
 import { join, delimiter, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { existsSync, mkdirSync, mkdtempSync, rmSync, statfsSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, rmSync, statSync, statfsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { defaultRom } from '../../tools/local-paths.mjs';
@@ -36,21 +36,37 @@ export function ensureWorktreePrepared() {
   if (r.status !== 0) throw new Error(`worktree preparation failed (sh tools/gate-prep.sh):\n${r.stdout}${r.stderr}`);
 }
 
-// On macOS Godot ignores XDG_DATA_HOME: godot-macos.sh runs the same binary with its user:// inside that folder.
-const isolated = (godot) => process.platform === 'darwin' && existsSync(godot)
-  ? join(dirname(fileURLToPath(import.meta.url)), 'godot-macos.sh') : godot;
+// On macOS Godot ignores XDG_DATA_HOME: godot-macos.sh runs the same binary with its user:// inside that folder. $GODOT may be a path or
+// a command name, which is looked up on the PATH like the shell does; one found nowhere comes back as it is, and the caller cannot start it.
+export function isolatedGodot(godot, platform = process.platform, path = process.env.PATH) {
+  if (platform !== 'darwin') return godot;
+  const found = godot.includes('/') ? existsSync(godot) : (path ?? '').split(':').some((dir) => dir && existsSync(join(dir, godot)));
+  return found ? join(dirname(fileURLToPath(import.meta.url)), 'godot-macos.sh') : godot;
+}
 
 // Godot (console build): $GODOT, else `godot` on the PATH, else the Windows WinGet install.
 // Under `node --test` the worktree is prepared first (every Godot-driving test asks for the binary at load time).
 export function findGodot() {
   if (process.env.NODE_TEST_CONTEXT) ensureWorktreePrepared();
-  if (process.env.GODOT) return isolated(process.env.GODOT);
+  if (process.env.GODOT) return isolatedGodot(process.env.GODOT);
   const exts = process.platform === 'win32' ? ['.exe', '.cmd', ''] : [''];
   for (const dir of (process.env.PATH ?? '').split(delimiter)) {
-    for (const ext of exts) { const p = join(dir, `godot${ext}`); if (dir && existsSync(p)) return isolated(p); }
+    for (const ext of exts) { const p = join(dir, `godot${ext}`); if (dir && existsSync(p)) return isolatedGodot(p); }
   }
   return join(process.env.LOCALAPPDATA ?? '', 'Microsoft', 'WinGet', 'Packages',
     'GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe', 'Godot_v4.7.2-stable_win64_console.exe');
+}
+
+// Only the library built for this machine can run the checks (portal/project/mgba.gdextension names them); one of another system does not count.
+// Returns the reason to skip a test, or false when the library is there.
+export function portalExtensionProblem(project, platform = process.platform, arch = process.arch) {
+  const target = {
+    'linux-x64': 'linux.template_release.x86_64.so', 'linux-arm64': 'linux.template_release.arm64.so', 'win32-x64': 'windows.template_release.x86_64.dll',
+    'darwin-arm64': 'macos.template_release.arm64.dylib', 'darwin-x64': 'macos.template_release.x86_64.dylib',
+  }[`${platform}-${arch}`];
+  if (!target) return `unsupported portal extension host: ${platform}/${arch}`;
+  const file = join(project, 'bin', `libmgba_godot.${target}`);
+  return statSync(file, { throwIfNoEntry: false })?.isFile() ? false : `missing extension: ${file} (run sh portal/build.sh)`;
 }
 
 // A private Godot user:// for one headless check. Godot resolves user:// from XDG_DATA_HOME (Linux; macOS through godot-macos.sh) or APPDATA (Windows)
