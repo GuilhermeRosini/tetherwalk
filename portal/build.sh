@@ -10,6 +10,8 @@
 #        sh portal/build.sh --android  (Android arm64-v8a with the NDK: the same sources and the same CMake flow)
 #        sh portal/build.sh --linux-arm64 (Linux arm64, cross-built on a Linux host with aarch64-linux-gnu-gcc/g++/ar; the library to
 #                                       ship comes from sh portal/build-linux-portable.sh --arm64, which has them in its container)
+#        sh portal/build.sh --macos    (macOS, this Mac's own architecture, the default on macOS, experimental: Xcode command line tools,
+#                                       CMake, Ninja, Python 3; sources and build in portal/.deps/ and portal/.build/macos/)
 #        sh portal/build.sh --fetch    (only downloads and verifies the sources)
 #        sh portal/build.sh --clean    (deletes the target's build tree first; the downloads are kept)
 # On Linux runs are serialised by flock on ${BUILD_LOCK_FILE:-<cache>/build.lock} (waits up to BUILD_LOCK_WAIT s, default 3600): they
@@ -56,6 +58,7 @@ DEPS="$P/.deps"
 [ "$(uname -s)" = Linux ] && DEPS="${COOP_PORTAL_CACHE:-${XDG_CACHE_HOME:-$HOME/.cache}/coop-portal}/deps"
 TARGET=windows
 [ "$(uname -s)" = Linux ] && TARGET=linux
+[ "$(uname -s)" = Darwin ] && TARGET=macos
 FETCH=
 CLEAN=
 for a in "$@"; do
@@ -64,13 +67,15 @@ for a in "$@"; do
     --linux) TARGET=linux ;;
     --linux-arm64) TARGET=linux-arm64 ;;
     --windows) TARGET=windows ;;
+    --macos) TARGET=macos ;;
     --fetch) FETCH=1 ;;
     --clean) CLEAN=1 ;;
-    *) echo "usage: sh portal/build.sh [--linux|--linux-arm64|--windows|--android] [--fetch] [--clean]" >&2; exit 2 ;;
+    *) echo "usage: sh portal/build.sh [--linux|--linux-arm64|--windows|--android|--macos] [--fetch] [--clean]" >&2; exit 2 ;;
   esac
 done
 BUILD="$P/.build" # Windows: .build/{lua,mgba,ext}; Android: .build/android/{lua,mgba,ext}
 [ "$TARGET" = android ] && BUILD="$P/.build/android"
+[ "$TARGET" = macos ] && BUILD="$P/.build/macos"
 [ "$TARGET" = linux ] && BUILD="${COOP_PORTAL_CACHE:-${XDG_CACHE_HOME:-$HOME/.cache}/coop-portal}/build-linux" # no spaces in the path
 # A Linux host cross-building Windows or Android: its own build trees in the cache too (the worktree path may hold spaces)
 if [ "$(uname -s)" = Linux ] && [ "$TARGET" != linux ]; then
@@ -91,6 +96,17 @@ if [ "$TARGET" = linux ]; then
   LUA_CFLAGS=-fPIC
   AR=$(command -v ar)
   CROSS="-DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_POSITION_INDEPENDENT_CODE=ON"
+elif [ "$TARGET" = macos ]; then
+  [ "$(uname -s)" = Darwin ] || { echo "the macos build needs a Mac" >&2; exit 1; }
+  for t in clang clang++ ar cmake ninja python3 curl; do
+    command -v "$t" >/dev/null 2>&1 || { echo "missing tool: $t (xcode-select --install; brew install cmake ninja python3)" >&2; exit 1; }
+  done
+  export MACOSX_DEPLOYMENT_TARGET=11.0
+  LUA_CC=clang
+  LUA_CFLAGS=-fPIC
+  AR=$(command -v ar)
+  CROSS="-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_POSITION_INDEPENDENT_CODE=ON"
+  CROSS="$CROSS -DCMAKE_OSX_ARCHITECTURES=$(uname -m) -DCMAKE_OSX_DEPLOYMENT_TARGET=$MACOSX_DEPLOYMENT_TARGET"
 elif [ "$TARGET" = linux-arm64 ]; then
   [ "$(uname -s)" = Linux ] || { echo "the linux-arm64 build needs a Linux host" >&2; exit 1; }
   for t in cmake ninja python3 curl sha256sum aarch64-linux-gnu-gcc aarch64-linux-gnu-g++ aarch64-linux-gnu-ar; do
@@ -181,14 +197,17 @@ if command -v cygpath >/dev/null 2>&1; then # Windows host: the compiler sees C:
 fi
 PATHMAP=${PATHMAP# }
 LINKMAP=
-[ "$TARGET" = windows ] || LINKMAP="-Wl,--build-id=none"
+case $TARGET in windows|macos) ;; *) LINKMAP="-Wl,--build-id=none" ;; esac
 # a tree configured without the maps is dropped so it is configured again with them (the Lua objects are checked by a marker)
 for d in "$BUILD/opus" "$BUILD/mgba" "$BUILD/ext"; do
   if [ -f "$d/CMakeCache.txt" ] && ! grep -q 'ffile-prefix-map' "$d/CMakeCache.txt"; then rm -rf "$d"; fi
 done
+# and so is an mGBA tree that was configured without finding Lua (see the Lua flags below)
+if grep -q 'LUA_INCLUDE_DIR-NOTFOUND' "$BUILD/mgba/CMakeCache.txt" 2>/dev/null; then rm -rf "$BUILD/mgba"; fi
 if [ -d "$BUILD/lua" ] && [ ! -f "$BUILD/lua/.pathmap" ]; then rm -rf "$BUILD/lua"; fi
 
 # ---- sources -------------------------------------------------------------------------------------------------------
+command -v sha256sum >/dev/null 2>&1 || sha256sum() { shasum -a 256 "$@"; } # macOS has shasum instead
 fetch() { # url sha256 file dir
   f="$DEPS/$3"
   if [ ! -f "$f" ] || ! echo "$2  $f" | sha256sum -c - >/dev/null 2>&1; then
@@ -257,9 +276,20 @@ echo "libopus: $OPUS_BUILD/libopus.a"
 # change made to mGBA's source). BUILD_LTO=OFF: with LTO the scripting engine fails (see harness/build.sh).
 MGBA_SRC="$DEPS/mgba-$MGBA_VERSION"
 MGBA_BUILD="$BUILD/mgba"
-sed -i 's/message(FATAL_ERROR "Windows requires epoxy module!")/message(STATUS "portal: no epoxy, no OpenGL")/' "$MGBA_SRC/CMakeLists.txt"
+[ "$TARGET" = macos ] || sed -i 's/message(FATAL_ERROR "Windows requires epoxy module!")/message(STATUS "portal: no epoxy, no OpenGL")/' "$MGBA_SRC/CMakeLists.txt"
+# CMake before 3.18 (Ubuntu 20.04, where the portable Linux libraries are built, ships 3.16) does not know Lua 5.4: it throws
+# away the LUA_INCLUDE_DIR given below and mGBA turns Lua off. There the answer is handed over instead of looked up.
+CMAKE_NUM=$(cmake --version | sed -n '1s/[^0-9]*//p')
+CMAKE_MAJOR=${CMAKE_NUM%%.*}
+CMAKE_MINOR=${CMAKE_NUM#*.}
+CMAKE_MINOR=${CMAKE_MINOR%%.*}
+LUA_GIVEN=
+if [ "$CMAKE_MAJOR" -eq 3 ] && [ "$CMAKE_MINOR" -lt 18 ]; then
+  LUA_MINOR=${LUA_VERSION#*.}
+  LUA_GIVEN="-DLua_FOUND=ON -DLUA_VERSION_MAJOR=${LUA_VERSION%%.*} -DLUA_VERSION_MINOR=${LUA_MINOR%%.*} -DLUA_VERSION_STRING=$LUA_VERSION"
+fi
 if [ ! -f "$MGBA_BUILD/build.ninja" ]; then
-  # shellcheck disable=SC2086 # CROSS is a list of flags
+  # shellcheck disable=SC2086 # CROSS and LUA_GIVEN are lists of flags
   cmake -S "$MGBA_SRC" -B "$MGBA_BUILD" -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
     $CROSS "-DCMAKE_C_FLAGS=$PATHMAP" "-DCMAKE_CXX_FLAGS=$PATHMAP" -DBUILD_LTO=OFF \
     -DBUILD_QT=OFF -DBUILD_SDL=OFF -DBUILD_STATIC=ON -DBUILD_SHARED=OFF \
@@ -267,7 +297,7 @@ if [ ! -f "$MGBA_BUILD/build.ninja" ]; then
     -DM_CORE_GB=ON -DM_CORE_GBA=ON -DUSE_DEBUGGERS=ON -DENABLE_SCRIPTING=ON -DUSE_LUA=ON \
     -DUSE_PNG=OFF -DUSE_ZLIB=OFF -DUSE_FFMPEG=OFF -DUSE_LIBZIP=OFF -DUSE_LZMA=OFF -DUSE_SQLITE3=OFF -DUSE_ELF=OFF \
     -DUSE_EDITLINE=OFF -DUSE_DISCORD_RPC=OFF -DUSE_GDB_STUB=OFF -DUSE_MINIZIP=OFF \
-    -DLUA_INCLUDE_DIR="$LUA_SRC" -DLUA_LIBRARY="$LUA_LIB" -Wno-dev >"$BUILD/mgba-configure.log" 2>&1 || { tail -30 "$BUILD/mgba-configure.log"; exit 1; }
+    -DLUA_INCLUDE_DIR="$LUA_SRC" -DLUA_LIBRARY="$LUA_LIB" $LUA_GIVEN -Wno-dev >"$BUILD/mgba-configure.log" 2>&1 || { tail -30 "$BUILD/mgba-configure.log"; exit 1; }
 fi
 cmake --build "$MGBA_BUILD" --target mgba >"$BUILD/mgba-build.log" 2>&1 || { tail -30 "$BUILD/mgba-build.log"; exit 1; }
 grep -q "define USE_LUA" "$MGBA_BUILD/include/mgba/flags.h" || { echo "libmgba was configured without Lua" >&2; exit 1; }
@@ -308,4 +338,5 @@ case $TARGET in
   linux) ls -l "$P"/project/bin/*.linux.*.so ;;
   linux-arm64) ls -l "$P"/project/bin/*.linux.*.arm64.so ;;
   android) ls -l "$P"/project/bin/*.android.*.so ;;
+  macos) ls -l "$P"/project/bin/*.macos.*.dylib ;;
 esac

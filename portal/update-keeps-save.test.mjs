@@ -7,15 +7,14 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findGodot } from '../harness/lib/platform.mjs';
+import { findGodot, portalExtensionProblem } from '../harness/lib/platform.mjs';
 import { findBase, hackRecords, findPatch } from '../tools/report-load.mjs';
 import { readConf } from '../tools/local-paths.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PROJECT = join(ROOT, 'portal', 'project');
 const GODOT = findGodot();
-const haveExt = existsSync(join(PROJECT, 'bin', 'libmgba_godot.linux.template_release.x86_64.so')) || existsSync(join(PROJECT, 'bin', 'libmgba_godot.windows.template_release.x86_64.dll'));
-const skip = !process.env.COOP_PATCH ? 'no COOP_PATCH: run it in the bench environment of one hack' : !existsSync(GODOT) ? 'no Godot' : !haveExt ? 'the portal extension is not built' : false;
+const skip = !process.env.COOP_PATCH ? 'no COOP_PATCH: run it in the bench environment of one hack' : !existsSync(GODOT) ? 'no Godot' : portalExtensionProblem(PROJECT);
 const tmp = mkdtempSync(join(tmpdir(), 'bt6a-d40-'));
 test.after(() => rmSync(tmp, { recursive: true, force: true }));
 

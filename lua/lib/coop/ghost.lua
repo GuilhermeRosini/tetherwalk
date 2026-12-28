@@ -231,6 +231,54 @@ function Coop:_replay(pos, slot, obj, r, src, view, other)
   return busy
 end
 
+-- ---- the slot a field move is waiting for ----
+-- A field move's script (or the party menu) leaves the Pokemon's party slot in gFieldEffectArguments[0], asks, and the game reads it
+-- later: after the answer, or after the player's pose. In the game alone nobody else moves meanwhile. A partner's ghost does, and
+-- each footprint, rustle of grass, ripple or splash it makes puts its own place there; the game would then take that number for a
+-- party slot and look for a Pokemon far past the party. Nothing else of the game's keeps a value there from one frame to the
+-- next, so while a script runs or the controls are locked the word is always a party slot when a frame ends.
+local PARTY_SIZE = 6
+local SCRIPT_RUNNING, SCRIPT_NONE = 0, 2 -- sGlobalScriptContextStatus
+local MODE_COMMANDS, MODE_WAIT = 1, 2 -- ScriptContext.mode (+1): goes through its commands, or waits for something (a text)
+local PREVENT_STEP = 6 -- struct PlayerAvatar: set while the player's pose for a field move plays (24 frames), and all the time one fishes
+local POSE_FRAMES = 120 -- longer than any pose: after them it is something else, and the partner's effects wait no more
+
+--- Is there a script or a lock, so that a field move may be waiting for its slot?
+---@param mem table
+---@return boolean
+local function slot_waits(mem)
+  return mem.read8(A.sGlobalScriptContextStatus) ~= SCRIPT_NONE or mem.read8(A.sLockFieldControls) ~= 0
+end
+
+--- Every frame, before anything else: the slot a field move left is put back when an effect has written over it.
+function Coop:_slot_tick()
+  local mem, at = self.env.mem, A.gFieldEffectArguments
+  if not at or self.test and self.test.failed then return end
+  if not (self.save:overworld() and slot_waits(mem)) then self.move_slot, self.move_result, self.pose = nil, nil, nil return end
+  self.pose = mem.read8(A.gPlayerAvatar + PREVENT_STEP) ~= 0 and (self.pose or 0) + 1 or 0
+  if self:_mid_frame() then return end -- an effect may be reading its own arguments right now; the next call comes before anybody else reads
+  local slot, res = mem.read32(at), mem.read16(A.gSpecialVar_Result)
+  local fresh = res ~= self.move_result
+  self.move_result = res
+  if slot < PARTY_SIZE then self.move_slot = slot return end
+  -- written over in the very frame it was set: the script has just found the slot (its result) and waits for its first text
+  if res < PARTY_SIZE and (not self.move_slot or fresh and mem.read8(A.sGlobalScriptContextStatus) == SCRIPT_RUNNING
+      and mem.read8(A.sGlobalScriptContext + 1) == MODE_WAIT) then self.move_slot = res end
+  self.move_slot = self.move_slot or 0
+  mem.write32(at, self.move_slot)
+  local me = self.save:object(self.save:player_object_id())
+  if me and me.active then mem.write32(at + 4, me.dir) end -- the other word the game keeps for a frame: where the player looks (Secret Power)
+end
+
+--- May the game read the slot in the next frame? The effects the stub makes (blob, icon, dust) write there just before, so they wait.
+---@return boolean
+function Coop:_slot_due()
+  local mem = self.env.mem
+  if not slot_waits(mem) then return false end
+  return mem.read8(A.gPlayerAvatar + PREVENT_STEP) ~= 0 and (self.pose or 0) <= POSE_FRAMES or self:_mid_frame()
+    or mem.read8(A.sGlobalScriptContextStatus) == SCRIPT_RUNNING and mem.read8(A.sGlobalScriptContext + 1) == MODE_COMMANDS
+end
+
 -- the sprite `sp` is a live surf blob that follows object `id` (the field effect's callback and data[2]; struct Sprite 0x44 bytes)
 local function blob_live(mem, sp, id)
   local at = A.gSprites + sp * 0x44
@@ -252,7 +300,7 @@ function Coop:_blob_cmd(obj, obj2)
     local b = self.blobs[slot]
     if b and not blob_live(self.env.mem, b.sp, b.obj) then b = nil; self.blobs[slot] = nil end
     local want = o and o.var == "surf"
-    if want and not b and self.frame - (self.blob_at[slot] or -M.BLOB_RETRY) >= M.BLOB_RETRY then
+    if want and not b and self.frame - (self.blob_at[slot] or -M.BLOB_RETRY) >= M.BLOB_RETRY and not self:_slot_due() then
       return { cmd = mailbox.CMD.BLOB, arg = 1, obj = o.id, x = o.x + K.MAP_OFFSET, y = o.y + K.MAP_OFFSET, slot = slot }
     elseif b and not (want and b.obj == o.id) then
       return { cmd = mailbox.CMD.BLOB, arg = 0, obj = b.sp, slot = slot }
@@ -290,7 +338,7 @@ function Coop:_icon_cmd(obj, obj2)
     local want = kind and bubble.ICON[kind] or false
     local b = self.icons[slot]
     if b and not icon_live(self.env.mem, b.sp, b.obj, b.arg) then b = nil; self.icons[slot] = nil end
-    if want and not b and self.frame - (self.icon_at[slot] or -M.ICON_RETRY) >= M.ICON_RETRY then
+    if want and not b and self.frame - (self.icon_at[slot] or -M.ICON_RETRY) >= M.ICON_RETRY and not self:_slot_due() then
       return { cmd = mailbox.CMD.ICON, arg = want, obj = o.id, slot = slot }
     elseif b and not (want == b.arg and b.obj == o.id) then
       return { cmd = mailbox.CMD.ICON, arg = 0, obj = b.sp, slot = slot }

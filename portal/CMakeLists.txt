@@ -1,6 +1,6 @@
 # The portal's GDExtension: libmgba (static, with Lua scripting) + libopus (static, the voice chat's codec) + WebRTC's AEC3 and NS (static, its echo canceller and noise suppressor) + Monocypher (the voice chat's encryption) + godot-cpp -> portal/project/bin/.
 # Configured by portal/build.sh, which passes the paths of the fetched sources and of the libraries it built.
-cmake_minimum_required(VERSION 3.17)
+cmake_minimum_required(VERSION 3.16)
 project(mgba_godot LANGUAGES C CXX)
 
 set(GODOTCPP_DIR "" CACHE PATH "godot-cpp source")
@@ -66,7 +66,11 @@ elseif(ANDROID)
     target_compile_definitions(aec3 PUBLIC WEBRTC_POSIX WEBRTC_LINUX WEBRTC_ANDROID WEBRTC_ARCH_ARM64 WEBRTC_HAS_NEON)
     target_link_libraries(aec3 PUBLIC log)
 else()
-    target_compile_definitions(aec3 PUBLIC WEBRTC_POSIX WEBRTC_LINUX)
+    if(APPLE)
+        target_compile_definitions(aec3 PUBLIC WEBRTC_POSIX WEBRTC_MAC)
+    else()
+        target_compile_definitions(aec3 PUBLIC WEBRTC_POSIX WEBRTC_LINUX)
+    endif()
     if(AEC3_CPU MATCHES "aarch64|arm64") # the NEON files listed above are only called with these, as on Android
         target_compile_definitions(aec3 PUBLIC WEBRTC_ARCH_ARM64 WEBRTC_HAS_NEON)
     endif()
@@ -91,6 +95,8 @@ elseif(UNIX AND NOT ANDROID AND NOT APPLE)
     # Linux: the C++ runtime inside the .so (nothing to install next to Godot); libmgba needs pthreads, dl and libm
     target_link_libraries(mgba_godot PRIVATE pthread dl m)
     target_link_options(mgba_godot PRIVATE -static-libstdc++ -static-libgcc -s)
+elseif(APPLE)
+    target_link_libraries(mgba_godot PRIVATE "-framework Foundation")
 else()
     # Android: the NDK links its C++ runtime statically by default (c++_static); bionic has pthreads and sockets
     target_link_options(mgba_godot PRIVATE -s)

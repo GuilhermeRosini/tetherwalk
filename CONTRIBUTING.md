@@ -44,7 +44,19 @@ sh portal/build.sh                    # builds the extension into portal/project
 godot --path portal/project           # runs the portal
 ```
 
-`sh portal/build.sh --linux` builds for Linux; the other targets are `--windows` and `--android` (`portal/export.sh` makes the packages). `portal/build.sh` documents the targets and their toolchains at the top of the file. The first run of the project imports its assets, which takes a moment.
+`sh portal/build.sh --linux` builds for Linux and `--macos`, on a Mac, for that Mac's own architecture (experimental, no package; it needs the Xcode command line tools and `brew install cmake ninja`); the other targets are `--windows` and `--android` (`portal/export.sh` makes the packages). `portal/build.sh` documents the targets and their toolchains at the top of the file. The first run of the project imports its assets, which takes a moment.
+
+### On a Mac
+
+Experimental: there is no download, and it is kept with the community's help. With the Xcode command line tools (`xcode-select --install`), `brew install cmake ninja` and Godot 4.7:
+
+```sh
+export GODOT="/Applications/Godot.app/Contents/MacOS/Godot"
+sh portal/build.sh                    # for this Mac's own architecture
+"$GODOT" --path portal/project        # opens the portal
+```
+
+Contributors have tried it on two Macs, each with their own version of this change: a two-player game over Tailscale on an M4 Max, and on an M1 a solo game saved and resumed, with two emulated players in one room. Intel Macs are untested.
 
 ## Security problems
 

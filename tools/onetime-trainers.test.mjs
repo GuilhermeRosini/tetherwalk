@@ -20,7 +20,10 @@ function trainersOf(dir) {
 
 const own = readdirSync(data).filter((d) => ['pairs.lua', 'onetime.lua'].every((f) => existsSync(join(data, d, f))));
 for (const [id, dir] of [['bpee', data], ...own.map((d) => [d, join(data, d)])]) {
-  test(`one-time rows: no trainer class is missing in ${id}`, () => {
+  // the trainer names are comments the exported tree leaves out of pairs.lua: with none there is no class to check
+  const named = readFileSync(join(dir, 'pairs.lua'), 'utf8').includes('-- TRAINER_');
+  const skip = named ? false : 'the trainer names are not in this tree\'s pairs.lua (generated comments, not exported)';
+  test(`one-time rows: no trainer class is missing in ${id}`, { skip }, () => {
     const by = new Map();
     for (const t of trainersOf(dir)) {
       const c = by.get(t.cls) ?? { n: 0, covered: 0 };
@@ -31,5 +34,16 @@ for (const [id, dir] of [['bpee', data], ...own.map((d) => [d, join(data, d)])])
     assert.ok(by.size > 20, `only ${by.size} classes read from pairs.lua`);
     const missing = [...by].filter(([cls, c]) => c.n >= 3 && c.covered === 0 && !STORY.has(cls)).map(([cls, c]) => `${cls} (${c.n})`);
     assert.deepEqual(missing, []);
+  });
+}
+
+// Pokemon Mansion's statues are a switch, pressed as often as the players like: as a shared scene (kind 2) the first press was the last
+// one, and one player alone could not press it at all.
+const FLAG_MANSION_SWITCH = 0x26C;
+for (const id of own.filter((d) => /^(bpr|bpg|rr)/.test(d))) {
+  test(`one-time rows: the Mansion's switch is nobody's scene in ${id}`, () => {
+    const kinds = [...readFileSync(join(data, id, 'onetime.lua'), 'utf8').matchAll(/^ {2}\{ 0x[0-9A-Fa-f]+, 0x([0-9A-Fa-f]+), (\d) \}/gm)]
+      .filter((m) => parseInt(m[1], 16) === FLAG_MANSION_SWITCH).map((m) => m[2]);
+    assert.deepEqual(kinds, ['0', '0', '0', '0']);
   });
 }
