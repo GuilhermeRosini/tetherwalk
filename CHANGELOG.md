@@ -4,6 +4,18 @@ All notable changes to Tetherwalk are listed here, in the style of [Keep a Chang
 The first public repository is published as a single commit, so this file and the [development log](docs/devlog.md) tell the history that
 commit does not carry. The reasoning behind the main technical choices is in [design decisions](docs/design-decisions/README.md).
 
+## [Unreleased]
+
+### Fixed
+
+- **Soul Link after a reset to the joint save**: a Pokémon that fell in your partner's game after the save, a game they are sent back
+  from, no longer buries your linked Pokémon. Likewise a species they saw there no longer stays seen in your Pokédex with the shared
+  "seen" rule.
+- **Shared Pokédex "seen" after a reset**: when your game loads an older save, your partner's seen species are sent again, instead of
+  only once they see a new one.
+- **Partner HP and progress on the portal**: they no longer stay frozen when the partner's connection drops and comes back within a
+  moment (for example Wi-Fi to mobile data).
+
 ## [0.1.0-alpha.5] - 2026-12-28
 
 Corrections to alpha 4, with no new feature. Update both apps. **On Android, download this version from tetherwalk.com and install it over
