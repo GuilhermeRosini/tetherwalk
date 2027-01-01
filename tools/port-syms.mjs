@@ -55,7 +55,7 @@ export const REFS = {
     ewram: [0x0203F780, 0x02040000],
     layout: [0x08000000, 0x02000000, 0x0203F780, 0x0203FFFF, 0x03007FF0],
     // the record's fields besides the identity (lua/data/roms.lua): FireRed rows carry the language and what the game lacks
-    record: (I) => `lang = "${LANG_TAG[I.gameCode[3]] ?? '?'}", lacks = { "both_bikes" }, `,
+    record: (I) => `lang = "${LANG_TAG[I.gameCode[3]] ?? '?'}", lacks = { "both_bikes", "own_walk_at_once" }, `,
     // Oak's lab has no sStarterMon: each ball's script holds its species (tweaks.lua rnd.starters); national = internal 1, 7, 4
     invariants: {
       'PalletTown_ProfessorOaksLab_EventScript_BulbasaurBall+0xa': [1],

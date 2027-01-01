@@ -95,7 +95,7 @@ function T.fairy_is_a_players_type_only_on_a_game_that_has_it()
 end
 
 function T.defaults_are_the_original_game()
-  for _, k in ipairs({ "own_indoors", "own_text_speed", "own_text_auto", "own_battle_anim", "own_skin", "own_autorun", "own_repel_renew",
+  for _, k in ipairs({ "own_indoors", "own_text_speed", "own_text_auto", "own_battle_anim", "own_skin", "own_autorun", "own_walk_at_once", "own_repel_renew",
       "egg_hatch", "egg_rate", "safari_steps", "safari_balls", "permadeath", "first_encounter", "dupes_clause", "shiny_clause",
       "nickname", "wipe", "soul_link", "mono_p1", "mono_p2", "species_clause", "centers", "conv_candies" }) do
     assert(rules.defaults[k] ~= nil, k)
@@ -128,6 +128,7 @@ function T.tweaks_write_and_restore()
   r.candy_cap = 25
   t:apply(r, nil)
   assert(m.read16(0x0811A1EC) == 0x46C0 and m.read16(0x08085480) == 0x46C0 and m.read16(0x0808AF76) == 0xD11B)
+  assert(m.read16(0x0808AEBA) == 0xE007, "a step starts without the turn, by default")
   assert(m.read16(0x080722D6) == 0x2002 and m.read16(0x080722C4) == 0x2004 and m.read16(0x08070B22) == 0x2142)
   assert(m.read16(0x080FC0E6) == 0x203C and m.read16(0x080FC0EE) == 0x0052 and m.read16(0x080FC15E) == 0x3800)
   assert(m.read16(0x08056CC6) == 0x46C0 and m.read16(0x08056CE6) == 0x46C0)
@@ -136,7 +137,7 @@ function T.tweaks_write_and_restore()
   t:apply(r, nil)
   assert(m.read16(0x0811A1EC) == 0x46C0 and m.read16(0x08085480) == 0xD004 and m.read16(0x080FC0EE) == 0x0092)
   assert(m.read16(0x080FC15E) == 0x3801 and m.read16(0x0806C17C) == 0x281E)
-  r = rules.merge({}); r.candy_cap = 0
+  r = rules.merge({ own_walk_at_once = false }); r.candy_cap = 0
   t:apply(r, nil)
   for _, c in ipairs(tweaks.CODE) do assert(m.read16(c[1]) == c[2], string.format("0x%08X back", c[1])) end
 end

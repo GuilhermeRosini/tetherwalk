@@ -85,7 +85,7 @@ func logic() -> void:
 		"ai_level": "original", "ai_cat_route": "original", "ai_cat_gym": "original", "ai_cat_leader": "original", "ai_cat_rival": "original",
 		"ai_cat_evil": "original", "ai_cat_elite": "original", "ai_cat_post": "original", "ai_plus": true,
 		"battle_style": "option", "clause_ohko": false, "clause_evasion": false,
-		"own_indoors": "original", "own_text_speed": "option", "own_text_auto": 0, "own_battle_anim": "option", "own_skin": "game", "own_clothes": "game", "own_hair": "game", "own_autorun": false, "final_duel": true, "final_duel_first_double": true, "final_duel_crown": true, "conv_heal_cooldown": 300,
+		"own_indoors": "original", "own_text_speed": "option", "own_text_auto": 0, "own_battle_anim": "option", "own_skin": "game", "own_clothes": "game", "own_hair": "game", "own_autorun": false, "own_walk_at_once": true, "final_duel": true, "final_duel_first_double": true, "final_duel_crown": true, "conv_heal_cooldown": 300,
 		"own_repel_renew": false, "own_watchable": true, "own_screen": false, "egg_hatch": 100, "egg_rate": 100, "safari_steps": 500, "safari_balls": 30, "permadeath": false,
 		"first_encounter": false, "dupes_clause": false, "shiny_clause": false, "nickname": false, "wipe": "whiteout", "soul_link": false,
 		"mono_p1": "any", "mono_p2": "any", "species_clause": false, "centers": "unlimited",
@@ -284,7 +284,7 @@ func library_logic() -> void:
 	ok("lib_record_bpgi_listed", bpgi_rec.size() == 1 and bpgi_rec[0].revision == 0 and roms_lua.contains(bpgi_rec[0].sha1) and bpgi_rec[0].sha1 == "a1dfea1493d26d1f024be8ba1de3d193fcfc651e", str(bpgi_rec))
 	# 5a: the options a ROM has no mechanic for (record "lacks", mirrored from roms.lua) are not offered, driven by the record
 	for rec in [bpre_rec[0], bpge_rec[0]]:
-		ok("lib_record_lacks_both_bikes_" + rec.code, rec.get("lacks", []).has("both_bikes") and roms_lua.contains("lacks = { \"both_bikes\" }"))
+		ok("lib_record_lacks_both_bikes_" + rec.code, rec.get("lacks", []).has("both_bikes") and roms_lua.contains("lacks = { \"both_bikes\", \"own_walk_at_once\" }"))
 	var lacking := Settings.new()
 	var all_live := lacking.live_entries(Settings.PAGE_COMMON).size()
 	lacking.lacks = bpre_rec[0].lacks

@@ -107,6 +107,7 @@ const META := {
 	"own_clothes": {"category": "My game", "level": "basic", "keywords": "clothes outfit cap hat bag colour color character appearance look"},
 	"own_hair": {"category": "My game", "level": "basic", "keywords": "hair colour color dye May Leaf character appearance look"},
 	"own_autorun": {"category": "My game", "level": "advanced", "keywords": "run shoes fast walk speed hold b"},
+	"own_walk_at_once": {"category": "My game", "level": "basic", "keywords": "walk turn move step delay lag face direction"},
 	"own_repel_renew": {"category": "My game", "level": "advanced", "keywords": "repel again"},
 	"own_watchable": {"category": "My game", "level": "basic", "keywords": "watch spectate battle partner privacy see"},
 	"own_screen": {"category": "My game", "level": "basic", "keywords": "watch screen live share view picture partner privacy stream"},

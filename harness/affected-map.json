@@ -20099,6 +20099,32 @@
     "together"
    ]
   },
+  "walk-at-once": {
+   "files": [
+    "harness/lib/patch.mjs",
+    "harness/lib/record-bc.mjs",
+    "harness/lib/tlsroom.mjs",
+    "harness/scenarios/walk-at-once.mjs",
+    "portal/loopback-tls.mjs",
+    "server/deliveries.mjs",
+    "server/pairkeys.mjs",
+    "server/restart.mjs",
+    "server/tls.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "coop",
+    "invite",
+    "names",
+    "pair",
+    "partner",
+    "rom",
+    "save",
+    "sha256",
+    "title"
+   ]
+  },
   "warehouse-admins": {
    "files": [
     "harness/lib/bot.mjs",

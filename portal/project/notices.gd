@@ -62,7 +62,7 @@ static func _a(key: String, text: String, kind := "", cancel := false) -> Dictio
 
 # The names the desktop builds ship beside the program (mgba.gdextension). Android keeps its library inside the APK.
 const CORE_FILES := {"Windows": ["libmgba_godot.windows.template_release.x86_64.dll"],
-	"Linux": ["libmgba_godot.linux.template_release.x86_64.so", "libmgba_godot.linux.template_release.arm64.so"]}
+	"Linux": [".libmgba_godot.linux.template_release.x86_64.so", "libmgba_godot.linux.template_release.x86_64.so", "libmgba_godot.linux.template_release.arm64.so"]}
 
 
 ## Why the emulator is not there, from what `dir` (the program's folder) holds: "missing" (the library is not beside the program),
@@ -88,7 +88,7 @@ static func core_steps(dir: String, os_name: String) -> Array:
 				Lang.t("If it goes on, play on another PC, on Linux or on Android, and report it on the project's GitHub page.")]
 		["Linux", "missing"]:
 			return [Lang.t("A part of the app is not beside the program. Close the app and unpack the whole archive with tar -xzf."),
-				Lang.t("Keep its files together and open Tetherwalk.sh inside that folder.")]
+				Lang.t("Keep its files together and open Tetherwalk inside that folder.")]
 		["Linux", "blocked"]:
 			return [Lang.t("A part of the app is there, but this computer did not load it. It needs a 64-bit Linux with glibc 2.31 or newer."),
 				Lang.t("Download the archive again from the Releases page and unpack the whole folder.")]

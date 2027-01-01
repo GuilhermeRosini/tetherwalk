@@ -96,6 +96,9 @@ func tidy() -> void:
 		var left := SelfUpdate.tidy()
 		if left != "":
 			CrashLog.note("update", "the last one: " + left)
+		if left != "undone" and version() != "":
+			SelfUpdate.clear_loose()
+			SelfUpdate.hide_library()
 
 
 ## Once per launch, quiet. Called from main.gd after the lobby is up.

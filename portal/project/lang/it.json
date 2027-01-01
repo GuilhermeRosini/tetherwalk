@@ -547,7 +547,7 @@
  "Windows may have blocked it: this version is not signed, and Smart App Control cannot let one program through. Do not turn off any protection.": "Forse Windows l'ha bloccata: questa versione non è firmata e il Controllo intelligente delle app non permette di lasciar passare un solo programma. Non disattivare nessuna protezione.",
  "If it goes on, play on another PC, on Linux or on Android, and report it on the project's GitHub page.": "Se continua, gioca su un altro PC, su Linux o su Android, e segnalalo sulla pagina GitHub del progetto.",
  "A part of the app is not beside the program. Close the app and unpack the whole archive with tar -xzf.": "Una parte dell'app non è accanto al programma. Chiudi l'app ed estrai tutto l'archivio con tar -xzf.",
- "Keep its files together and open Tetherwalk.sh inside that folder.": "Tieni insieme i suoi file e apri il Tetherwalk.sh in quella cartella.",
+ "Keep its files together and open Tetherwalk inside that folder.": "Tieni insieme i suoi file e apri il Tetherwalk in quella cartella.",
  "A part of the app is there, but this computer did not load it. It needs a 64-bit Linux with glibc 2.31 or newer.": "Una parte dell'app c'è, ma questo computer non l'ha caricata. Serve un Linux a 64 bit con glibc 2.31 o successiva.",
  "Download the archive again from the Releases page and unpack the whole folder.": "Scarica di nuovo l'archivio dalla pagina Releases ed estrai tutta la cartella.",
  "Allow the location (nearby devices) permission: Android needs it to open a local Wi-Fi.": "Concedi il permesso di posizione (dispositivi vicini): Android ne ha bisogno per aprire un Wi-Fi locale.",
@@ -2961,5 +2961,9 @@
  "You have version %s": "Hai la versione %s",
  "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "È disponibile la versione %s. Il gioco la scarica, si chiude e si riapre da solo. I tuoi salvataggi e le impostazioni restano.",
  "Putting the new version in place. The game opens again by itself.": "Installo la nuova versione. Il gioco si riapre da solo.",
- "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Il gioco non può scrivere nella propria cartella. Sposta quella cartella altrove, per esempio nei documenti, o scarica la nuova versione dalla pagina."
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Il gioco non può scrivere nella propria cartella. Sposta quella cartella altrove, per esempio nei documenti, o scarica la nuova versione dalla pagina.",
+ "Walk at once": "Cammina subito",
+ "Walk without turning first": "Camminare senza girarsi prima",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Una direzione fa partire subito il passo. Disattivato: come nel gioco originale, la prima pressione gira soltanto il personaggio, e un tocco rapido lo gira senza camminare.",
+ "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "La mod non può ancora cambiarlo in questo gioco. Il personaggio si gira prima, come nel gioco originale."
 }

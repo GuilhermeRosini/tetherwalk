@@ -110,6 +110,16 @@ func _run() -> void:
 	for bad in ["link", "outside", "noprogram", "cut"]:
 		install(bad)
 		ok("refuses_%s" % bad, SU.unpack(arg(bad)) != "" and is_version(1) and not FileAccess.file_exists(dir.path_join(SU.WORK + "/new/Tetherwalk.x86_64")))
+	# a download up to 0.4.0, everything loose, becomes one with arquivos/
+	install("tidied")
+	for n: String in ["licenses/a.txt", "LICENSE", "Tetherwalk.sh", "libmgba_godot.linux.template_release.x86_64.so"]:
+		put(dir.path_join(n), "1")
+	put(dir.path_join("lua/mine.txt"), "mine")
+	ok("no_arquivos_nothing_goes", SU.clear_loose() == 0 and is_version(1) and read("Tetherwalk.sh") == "1")
+	ok("the_new_folder_comes_in", SU.unpack(arg("folder")) == "" and SU.swap() == "" and read("arquivos/lua/coop_main.lua") == "lua 2")
+	ok("the_loose_files_go", SU.clear_loose() == 5 and Array(DirAccess.get_files_at(dir)) == ["Tetherwalk.x86_64", "my notes.txt"], str(DirAccess.get_files_at(dir)))
+	ok("only_they_go", read("lua/mine.txt") == "mine" and read("my notes.txt") == "mine" and read("arquivos/licenses/a.txt") == "2" and not DirAccess.dir_exists_absolute(dir.path_join("licenses")))
+	ok("once", SU.clear_loose() == 0)
 	# one file cannot be placed: a folder of the player's has its name
 	install("blocked")
 	put(dir.path_join("new.txt/kept.txt"), "in the way")

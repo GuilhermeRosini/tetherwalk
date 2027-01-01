@@ -498,7 +498,7 @@
  "Windows may have blocked it: this version is not signed, and Smart App Control cannot let one program through. Do not turn off any protection.": "Возможно, Windows её заблокировала: эта версия не подписана, а интеллектуальное управление приложениями не позволяет пропустить одну программу. Не отключайте защиту.",
  "If it goes on, play on another PC, on Linux or on Android, and report it on the project's GitHub page.": "Если так и останется, играйте на другом ПК, в Linux или на Android и сообщите об этом на странице проекта в GitHub.",
  "A part of the app is not beside the program. Close the app and unpack the whole archive with tar -xzf.": "Рядом с программой нет части приложения. Закройте приложение и распакуйте весь архив командой tar -xzf.",
- "Keep its files together and open Tetherwalk.sh inside that folder.": "Держите его файлы вместе и откройте Tetherwalk.sh в этой папке.",
+ "Keep its files together and open Tetherwalk inside that folder.": "Держите его файлы вместе и откройте Tetherwalk в этой папке.",
  "A part of the app is there, but this computer did not load it. It needs a 64-bit Linux with glibc 2.31 or newer.": "Часть приложения на месте, но этот компьютер её не загрузил. Нужен 64-битный Linux с glibc 2.31 или новее.",
  "Download the archive again from the Releases page and unpack the whole folder.": "Скачайте архив заново со страницы Releases и распакуйте всю папку.",
  "Allow the location (nearby devices) permission: Android needs it to open a local Wi-Fi.": "Разрешите доступ к местоположению (устройствам рядом): без него Android не откроет локальный Wi-Fi.",
@@ -2961,5 +2961,9 @@
  "You have version %s": "У вас версия %s",
  "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "Доступна версия %s. Игра сама загрузит её, закроется и откроется снова. Ваши сохранения и настройки останутся.",
  "Putting the new version in place. The game opens again by itself.": "Устанавливается новая версия. Игра сама откроется снова.",
- "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Игра не может записывать в свою папку. Переместите эту папку в другое место, например в документы, или загрузите новую версию со страницы."
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Игра не может записывать в свою папку. Переместите эту папку в другое место, например в документы, или загрузите новую версию со страницы.",
+ "Walk at once": "Идти сразу",
+ "Walk without turning first": "Идти, не поворачиваясь сначала",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Направление сразу начинает шаг. Выкл.: как в оригинальной игре, первое нажатие только поворачивает персонажа, а короткое нажатие поворачивает его без шага.",
+ "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Мод пока не может изменить это в этой игре. Персонаж сначала поворачивается, как в оригинальной игре."
 }

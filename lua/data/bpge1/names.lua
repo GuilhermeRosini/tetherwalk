@@ -7,6 +7,7 @@ return {
   ["CB2_ViewWallClock"] = false,
   ["CB2_WallClock"] = false,
   ["CB2_WhiteOut"] = 0x080566B9,
+  ["CheckMovementInputNotOnBike+0x22"] = false, -- a site or shared static in Emerald's code
   ["ChooseWildMonIndex_Fishing+0x32"] = 0x08082876,
   ["ChooseWildMonIndex_Fishing+0x3a"] = 0x0808287E,
   ["ChooseWildMonIndex_Fishing+0x42"] = 0x08082886,

@@ -13,11 +13,17 @@
 ##     renames a program that runs, and its DLLs). If one fails, all go back.
 ##   What is not in the archive is never touched. The next start removes WORK; a swap cut short (the power went) is undone there: old then
 ##     has files but not the program.
+##
+## Since 0.4.1 a download shows the program and FILES only; the emulator's library has to sit beside the program, so it is hidden. An older copy
+## that updates still has everything loose: the first start of the new one removes what now lives in FILES, and nothing else.
 extends RefCounted
 
 const UC := preload("res://update_check.gd")
 
 const WORK := ".update"
+const FILES := "arquivos"
+# loose files of the downloads up to 0.4.0 whose name in the new ones is another
+const LOOSE: Array[String] = ["Tetherwalk.sh", "libmgba_godot.linux.template_release.x86_64.so"]
 const PACKAGES := {"windows": "windows-x64.zip", "linux": "linux-x64.tar.gz"}
 const TRIES := 15 # a file an antivirus is reading: again, for 3 s
 const WAIT_MS := 200
@@ -204,6 +210,40 @@ static func _undo(put: Array[String], kept: Array[String], why: String) -> Strin
 	return why
 
 
+## Removes the loose files of a download up to 0.4.0: only those that are in FILES too, and LOOSE. How many
+static func clear_loose() -> int:
+	var at := folder()
+	if not FileAccess.file_exists(at.path_join(FILES).path_join("lua/coop_main.lua")) or not FileAccess.file_exists(at.path_join("lua/coop_main.lua")):
+		return 0
+	var n := 0
+	var dirs := {}
+	for f: String in LOOSE + _files(at.path_join(FILES)):
+		if f == "lua/coop_main.lua" or not FileAccess.file_exists(at.path_join(f)):
+			continue
+		n += 1 if DirAccess.remove_absolute(at.path_join(f)) == OK else 0
+		var d := f.get_base_dir()
+		while d != "":
+			dirs[d] = true
+			d = d.get_base_dir()
+	if DirAccess.remove_absolute(at.path_join("lua/coop_main.lua")) == OK: # the last one: cut short, the next start goes on
+		n += 1
+	dirs["lua"] = true
+	var deep := dirs.keys()
+	deep.sort_custom(func(a: String, b: String) -> bool: return a.length() > b.length())
+	for d: String in deep:
+		DirAccess.remove_absolute(at.path_join(d)) # refused while the player has something of their own in it
+	return n
+
+
+## Windows shows a file whatever its name: the library beside the program is marked hidden there
+static func hide_library() -> void:
+	if not OS.has_feature("windows"):
+		return
+	for f in DirAccess.get_files_at(folder()):
+		if f.begins_with("libmgba_godot.") and f.ends_with(".dll"):
+			FileAccess.set_hidden_attribute(folder().path_join(f), true)
+
+
 ## At every start: removes what an update left, after undoing one that was cut short. "" , "done" or "undone"
 static func tidy() -> String:
 	var work := folder().path_join(WORK)
@@ -228,9 +268,9 @@ static func start_again() -> void:
 	if OS.has_feature("windows"):
 		OS.set_restart_on_exit(true, PackedStringArray(args))
 		return
-	var launcher := "Jogar.sh" if FileAccess.file_exists(folder().path_join("Jogar.sh")) else "Tetherwalk.sh"
+	var launcher := "Jogar.sh" if FileAccess.file_exists(folder().path_join("Jogar.sh")) else program()
 	OS.create_process("sh", ["-c", START_LINUX, "sh", str(OS.get_process_id()), folder(), launcher] + args)
 
 
 # Waits for the process to end (10 s at most), and a second more for what its launcher closes after it
-const START_LINUX := 'pid=$1; cd "$2" || exit 1; run=$3; shift 3; n=0; while kill -0 "$pid" 2>/dev/null && [ $n -lt 50 ]; do sleep 0.2; n=$((n+1)); done; sleep 1; exec sh "./$run" "$@"'
+const START_LINUX := 'pid=$1; cd "$2" || exit 1; run=$3; shift 3; n=0; while kill -0 "$pid" 2>/dev/null && [ $n -lt 50 ]; do sleep 0.2; n=$((n+1)); done; sleep 1; exec "./$run" "$@"'

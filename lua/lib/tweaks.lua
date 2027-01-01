@@ -88,6 +88,9 @@ for _, c in ipairs({
   { N("Overworld_IsBikingAllowed+0xc"), 0xD004, "own_indoors", { both = 0x46C0 } },
   -- PlayerNotOnBikeMoving walks when B is not held (beq); auto-run walks when it is (bne)
   { N("PlayerNotOnBikeMoving+0x76"), 0xD01B, "own_autorun", { [true] = 0xD11B } },
+  -- CheckMovementInputNotOnBike, from a standstill with a direction not faced: it only turns (8 frames) before the first step,
+  -- unless the player was moving (beq). The branch always taken: the step starts at once
+  { N("CheckMovementInputNotOnBike+0x22"), 0xD007, "own_walk_at_once", { [true] = 0xE007 } },
   -- GetEggCyclesToSubtract returns 1 (2 with Flame Body or Magma Armor); doubled. TryProduceOrHatchEgg rolls
   -- Random() * 100 / 0xFFFF against the compatibility (20/50/70); a roll of 0-66 is x1.5 (70 always)
   { N("GetEggCyclesToSubtract+0x4a"), 0x2001, "egg_hatch", { [200] = 0x2002 } },
@@ -543,7 +546,7 @@ end
 
 M.KEYS = { "encounter_rate", "wild_even", "exp_share", "evs", "trade_evo", "catch_mult", "catch_min", "money_mult", "shop_price", "wild_level",
   "tm_reusable", "hm_forget", "clause_ohko", "clause_evasion", "trainer_level", "level_scale", "wild_scaled", "trainer_ai",
-  "first_run", "own_indoors", "own_autorun", "egg_hatch", "egg_rate", "safari_balls", "safari_steps", "nickname", "candy_cap", "rnd_seed",
+  "first_run", "own_indoors", "own_autorun", "own_walk_at_once", "egg_hatch", "egg_rate", "safari_balls", "safari_steps", "nickname", "candy_cap", "rnd_seed",
   "rnd_room", "ai_level", "ai_cat_route", "ai_cat_gym", "ai_cat_leader", "ai_cat_rival", "ai_cat_evil", "ai_cat_elite", "ai_cat_post" }
 for _, k in ipairs(rnd.KEYS) do M.KEYS[#M.KEYS + 1] = k end
 for _, k in ipairs(rnd.PICKS) do M.KEYS[#M.KEYS + 1] = k end

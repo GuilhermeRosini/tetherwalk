@@ -129,6 +129,7 @@ M.defaults = {
   own_clothes = "game",     -- this player's character's clothes colour (lib/skin.lua): "game"; "red", "blue", "green", "yellow", "purple", "orange", "pink", "teal"
   own_hair = "game",        -- this player's character's hair colour (lib/skin.lua; May and Leaf): "game"; "black", "blond", "red", "blue", "silver"
   own_autorun = false,      -- running without holding B (B walks), once the Running Shoes are had
+  own_walk_at_once = true,  -- a direction not faced starts the step at once (false: the game turns the character first)
   own_repel_renew = false,  -- a Repel about to run out is renewed from the bag (the same kind)
   own_watchable = true,     -- WB: the partner may watch this player's solo battles (a panel; off: the partner is told it is refused)
   own_screen = false,       -- the panel also shows this player's screen, live (lib/coop_watch.lua; needs own_watchable)

@@ -57,6 +57,7 @@ const WHY_SCOPES: Array = ["emerald", "frlg", "frlg_game", "rr41", "alone", "and
 # data (the ladders): the screen reads it with no code change.
 const WHY := {
 	"frlg/both_bikes": "This game has only one kind of bike, so there is no second bike to give.",
+	"frlg/own_walk_at_once": "The mod cannot change this in this game yet. Your character turns first, as in the original game.",
 	"rr41/wild_level": "This game keeps its wild Pokémon in its own way, which the mod cannot change yet. Wild levels stay as the game sets them.",
 	"rr41/wild_scaled": "This game keeps its wild Pokémon in its own way, which the mod cannot change yet. Wild levels stay as the game sets them.",
 	"rr41/leader_tm_late=true": "In this game, only while you are both connected.",
@@ -457,6 +458,8 @@ const CATALOG: Array[Dictionary] = [
 		"values": [["game", "As in the game"], ["black", "Black hair"], ["blond", "Blond hair"], ["red", "Red hair"], ["blue", "Blue hair"], ["silver", "Silver hair"]], "icons": "hair"},
 	{"id": "own_autorun", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "bool", "group": "rules", "live": true, "default": false, "name": "Auto-run",
 		"label": "Auto-run", "desc": "With the Running Shoes you run without holding B; hold B to walk."},
+	{"id": "own_walk_at_once", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "bool", "group": "rules", "live": true, "default": true, "name": "Walk at once",
+		"label": "Walk without turning first", "desc": "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking."},
 	{"id": "own_indoors", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "choice", "group": "rules", "live": true, "default": "original", "name": "Indoors",
 		"label": "Running and cycling indoors", "desc": "Also in buildings and caves where the game makes you walk.",
 		"values": [["original", "Only where the game allows it (original)"], ["run", "Running everywhere"], ["both", "Running and the bike everywhere"]]},

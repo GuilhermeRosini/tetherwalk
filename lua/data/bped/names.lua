@@ -7,6 +7,7 @@ return {
   ["CB2_ViewWallClock"] = 0x08134769,
   ["CB2_WallClock"] = 0x081348C1,
   ["CB2_WhiteOut"] = 0x08085F75,
+  ["CheckMovementInputNotOnBike+0x22"] = 0x0808AED6,
   ["ChooseWildMonIndex_Fishing+0x32"] = 0x080B4C26,
   ["ChooseWildMonIndex_Fishing+0x3a"] = 0x080B4C2E,
   ["ChooseWildMonIndex_Fishing+0x42"] = 0x080B4C36,

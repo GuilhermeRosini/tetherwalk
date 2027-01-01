@@ -15,4 +15,4 @@ if command -v node >/dev/null 2>&1 && [ -f ../server/index.mjs ]; then
   server=$!
   trap 'kill "$server" 2>/dev/null' EXIT INT TERM
 fi
-sh ./Tetherwalk.sh "$@"
+if [ -f Tetherwalk.sh ]; then sh ./Tetherwalk.sh "$@"; else ./Tetherwalk.x86_64 "$@"; fi # an update takes the launcher away

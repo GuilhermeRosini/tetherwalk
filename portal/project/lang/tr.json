@@ -498,7 +498,7 @@
  "Windows may have blocked it: this version is not signed, and Smart App Control cannot let one program through. Do not turn off any protection.": "Windows onu engellemiş olabilir: bu sürüm imzalı değil ve Akıllı Uygulama Denetimi tek bir programa izin veremiyor. Hiçbir korumayı kapatma.",
  "If it goes on, play on another PC, on Linux or on Android, and report it on the project's GitHub page.": "Böyle sürerse başka bir bilgisayarda, Linux'ta veya Android'de oyna ve projenin GitHub sayfasından bildir.",
  "A part of the app is not beside the program. Close the app and unpack the whole archive with tar -xzf.": "Uygulamanın bir parçası programın yanında değil. Uygulamayı kapat ve arşivin tamamını tar -xzf ile aç.",
- "Keep its files together and open Tetherwalk.sh inside that folder.": "Dosyalarını bir arada tut ve o klasördeki Tetherwalk.sh dosyasını aç.",
+ "Keep its files together and open Tetherwalk inside that folder.": "Dosyalarını bir arada tut ve o klasördeki Tetherwalk dosyasını aç.",
  "A part of the app is there, but this computer did not load it. It needs a 64-bit Linux with glibc 2.31 or newer.": "Uygulamanın bir parçası yerinde, ama bu bilgisayar onu yüklemedi. glibc 2.31 veya daha yeni bir 64 bit Linux gerekiyor.",
  "Download the archive again from the Releases page and unpack the whole folder.": "Arşivi Releases sayfasından yeniden indir ve klasörün tamamını aç.",
  "Allow the location (nearby devices) permission: Android needs it to open a local Wi-Fi.": "Konum (yakındaki cihazlar) iznini ver: yerel Wi-Fi açmak için Android bunu istiyor.",
@@ -2961,5 +2961,9 @@
  "You have version %s": "Sürümün: %s",
  "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "%s sürümü hazır. Oyun onu indirir, kapanır ve kendiliğinden yeniden açılır. Kayıtların ve ayarların korunur.",
  "Putting the new version in place. The game opens again by itself.": "Yeni sürüm yerleştiriliyor. Oyun kendiliğinden yeniden açılır.",
- "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Oyun kendi klasörüne yazamıyor. Klasörü belgelerin gibi başka bir yere taşı ya da yeni sürümü sayfadan indir."
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Oyun kendi klasörüne yazamıyor. Klasörü belgelerin gibi başka bir yere taşı ya da yeni sürümü sayfadan indir.",
+ "Walk at once": "Hemen yürü",
+ "Walk without turning first": "Önce dönmeden yürü",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Bir yön adımı hemen başlatır. Kapalı: özgün oyundaki gibi ilk basış karakterini yalnızca döndürür, kısa bir dokunuş yürümeden döndürür.",
+ "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Mod bunu bu oyunda henüz değiştiremiyor. Karakterin özgün oyundaki gibi önce döner."
 }

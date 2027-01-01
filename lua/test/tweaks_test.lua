@@ -40,13 +40,19 @@ local function same(env, snap)
   return true
 end
 
+-- every setting at its default but the one that is on: a step without the turn (own_walk_at_once)
+local function plain(r)
+  r.own_walk_at_once = false
+  return rules.merge(r)
+end
+
 function T.defaults_touch_nothing()
   local env = rom()
   local before = snapshot(env)
   local writes = 0
   local w = env.rom_write8
   env.rom_write8 = function(...) writes = writes + 1; return w(...) end
-  tweaks.new(env):apply(rules.merge({}), { average = 30, highest = 50 })
+  tweaks.new(env):apply(plain({}), { average = 30, highest = 50 })
   assert(writes == 0, "nothing written with every setting at its default")
   assert(same(env, before))
 end
@@ -56,7 +62,7 @@ function T.each_tweak_and_back()
   local m = env.mem
   local before = snapshot(env)
   local t = tweaks.new(env)
-  t:apply(rules.merge({ encounter_rate = 200, wild_even = true, exp_share = "none", evs = "none", trade_evo = "also",
+  t:apply(plain({ encounter_rate = 200, wild_even = true, exp_share = "none", evs = "none", trade_evo = "also",
     catch_mult = 200, money_mult = 150, shop_price = 50, wild_level = 10 }))
   assert(m.read16(0x080B5154) == 0x21B4 and m.read16(0x080B5156) == 0x00C9, "Random() % 1440")
   assert(m.read16(0x080B4AD2) == 0x210C and m.read16(0x0804A480) == 0x2CFF and m.read16(0x0806DB1E) == 0x2200)
@@ -65,13 +71,13 @@ function T.each_tweak_and_back()
   assert(m.read8(A.gSpeciesInfo + 0x1C + 8) == 90 and m.read8(A.gSpeciesInfo + 2 * 0x1C + 8) == 255, "catch rate x2, at most 255")
   assert(m.read16(A.gItems + 13 * 44 + 16) == 150 and m.read8(tweaks.MONEY + 1) == 8, "price x0.5, money x1.5 rounded")
   assert(m.read8(0x08700010) == 12 and m.read8(0x08700011) == 14, "wild levels +10")
-  t:apply(rules.merge({ wild_level = -5, catch_mult = 150 }))
+  t:apply(plain({ wild_level = -5, catch_mult = 150 }))
   assert(m.read8(0x08700010) == 1 and m.read8(0x08700011) == 1 and m.read8(A.gSpeciesInfo + 0x1C + 8) == 67, "from the originals")
-  t:apply(rules.merge({}))
+  t:apply(plain({}))
   assert(same(env, before), "all back")
   -- a script loaded again over a patched ROM still puts it back (the originals live in free ROM)
-  t:apply(rules.merge({ shop_price = 200, evs = "double", trade_evo = "also" }))
-  tweaks.new(env):apply(rules.merge({}))
+  t:apply(plain({ shop_price = 200, evs = "double", trade_evo = "also" }))
+  tweaks.new(env):apply(plain({}))
   assert(same(env, before), "back after a reload")
 end
 
@@ -82,7 +88,7 @@ function T.catch_min()
   local before = snapshot(env)
   local a, b = A.gSpeciesInfo + 0x1C + 8, A.gSpeciesInfo + 2 * 0x1C + 8 -- rates 45 and 200
   local t = tweaks.new(env)
-  local function set(r) t:apply(rules.merge(r)); return m.read8(a), m.read8(b) end
+  local function set(r) t:apply(plain(r)); return m.read8(a), m.read8(b) end
   local x, y = set({ catch_min = "90" })
   assert(x == 90 and y == 200, "the floor alone; a rate above it stays: " .. x .. " " .. y)
   x, y = set({ catch_min = "150", catch_mult = 200 })
@@ -97,9 +103,9 @@ function T.catch_min()
   set({})
   assert(same(env, before), "all back")
   set({ catch_min = "150" })
-  tweaks.new(env):apply(rules.merge({ catch_min = "off" }))
+  tweaks.new(env):apply(plain({ catch_min = "off" }))
   assert(same(env, before), "back after a reload")
-  assert(rules.merge({}).catch_min == "off" and rules.merge({ catch_min = 90 }).catch_min == "off", "no key or a wrong one: off")
+  assert(plain({}).catch_min == "off" and plain({ catch_min = 90 }).catch_min == "off", "no key or a wrong one: off")
 end
 
 function T.exp_share_party_and_back()
@@ -107,10 +113,10 @@ function T.exp_share_party_and_back()
   local m = env.mem
   local before = snapshot(env)
   local t = tweaks.new(env)
-  t:apply(rules.merge({ exp_share = "party" }))
+  t:apply(plain({ exp_share = "party" }))
   for _, a in ipairs({ 0x0804A480, 0x0804A586, 0x0804A66A }) do assert(m.read16(a) == 0x42A4, "cmp r4, r4") end
-  assert(rules.merge({ exp_share = "party" }).exp_share == "party")
-  t:apply(rules.merge({ exp_share = "held" }))
+  assert(plain({ exp_share = "party" }).exp_share == "party")
+  t:apply(plain({ exp_share = "held" }))
   assert(same(env, before), "held: the original bytes")
 end
 
@@ -119,7 +125,7 @@ function T.an_unknown_rom_is_not_patched()
   env.mem.write16(0x080B5154, 0x1234)
   local logs = {}
   env.log = function(s) logs[#logs + 1] = s end
-  tweaks.new(env):apply(rules.merge({ encounter_rate = 50 }))
+  tweaks.new(env):apply(plain({ encounter_rate = 50 }))
   assert(env.mem.read16(0x080B5154) == 0x1234 and #logs == 1 and logs[1]:find("encounter_rate"))
 end
 
@@ -129,11 +135,11 @@ function T.items_and_clauses()
   local m = env.mem
   local before = snapshot(env)
   local t = tweaks.new(env)
-  t:apply(rules.merge({ tm_reusable = true, hm_forget = true, clause_ohko = true, clause_evasion = true }))
+  t:apply(plain({ tm_reusable = true, hm_forget = true, clause_ohko = true, clause_evasion = true }))
   assert(m.read16(0x081B6EE6) == 0xE003 and m.read16(0x0806E822) == 0x2000 and m.read16(0x081B6D2C) == 0x2000)
   assert(m.read16(0x080518C8) == 0x46C0 and m.read16(0x08051940) == 0xE062, "Cmd_tryKO always fails")
   assert(m.read8(tweaks.MOVES + 104 * 12) == 85 and m.read8(tweaks.MOVES + 107 * 12) == 85, "Double Team, Minimize: Splash")
-  t:apply(rules.merge({}))
+  t:apply(plain({}))
   assert(same(env, before))
 end
 
@@ -144,24 +150,37 @@ function T.trainers_and_scaling()
   local before = snapshot(env)
   local t = tweaks.new(env)
   local ctx = { average = 30, highest = 50 }
-  t:apply(rules.merge({ trainer_level = 3, trainer_ai = "smart" }), ctx)
+  t:apply(plain({ trainer_level = 3, trainer_ai = "smart" }), ctx)
   assert(m.read8(0x08710002) == 23 and m.read8(0x0871000A) == 28 and m.read8(0x08710022) == 43, "+3 levels")
   assert(m.read8(tweaks.TRAINERS + 40 + 28) == 7 and m.read8(tweaks.TRAINERS + 80 + 28) == 7, "smart AI")
-  t:apply(rules.merge({ level_scale = "average", wild_scaled = "highest" }), ctx)
+  t:apply(plain({ level_scale = "average", wild_scaled = "highest" }), ctx)
   assert(m.read8(0x08710002) == 25 and m.read8(0x0871000A) == 30, "a party whose strongest is 25 rises by 5")
   assert(m.read8(0x08710022) == 40, "one already over the reference stays")
   assert(m.read8(0x08700010) == 48 and m.read8(0x08700011) == 50, "the wild table (2-4) rises to the highest, 50")
   ctx = { average = 32, highest = 50 }
-  assert(t:apply(rules.merge({ level_scale = "average", wild_scaled = "highest" }), ctx) and m.read8(0x08710002) == 27,
+  assert(t:apply(plain({ level_scale = "average", wild_scaled = "highest" }), ctx) and m.read8(0x08710002) == 27,
     "the party grew: applied again")
-  assert(not t:apply(rules.merge({ level_scale = "average", wild_scaled = "highest" }), ctx), "nothing changed: nothing written")
-  t:apply(rules.merge({ trainer_ai = "random", level_scale = "average" }), nil)
+  assert(not t:apply(plain({ level_scale = "average", wild_scaled = "highest" }), ctx), "nothing changed: nothing written")
+  t:apply(plain({ trainer_ai = "random", level_scale = "average" }), nil)
   assert(m.read8(tweaks.TRAINERS + 40 + 28) == 0 and m.read8(0x08710002) == 20, "no party: no scaling")
-  t:apply(rules.merge({}), ctx)
+  t:apply(plain({}), ctx)
   assert(same(env, before), "all back")
 end
 
 -- What the stub reads: EXP percent per side, the level cap from the badges, the shiny rolls, the traded bonus
+function T.a_step_starts_without_the_turn()
+  local env = rom()
+  local snap = snapshot(env)
+  local site
+  for _, c in ipairs(tweaks.CODE) do if c[3] == "own_walk_at_once" then site = c end end
+  local t = tweaks.new(env)
+  t:apply(rules.merge({}))
+  assert(env.mem.read16(site[1]) == 0xE007, "on by default")
+  assert(not rules.is_shared("own_walk_at_once"), "each player's own")
+  t:apply(plain({}))
+  assert(same(env, snap))
+end
+
 function T.the_stub_gets_exp_cap_and_shiny()
   local env = rom()
   F.game_boot(env, 0, 9, 10, 10, 1, 0)

@@ -29,6 +29,10 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 - **An Update button in the start menu** of this fork's downloads, for Windows and Linux: it names the version here, or a newer one as soon as
   the launch finds it. After one question the app downloads it, puts its files in place and opens again. Only the releases of this fork are
   taken, by the SHA-256 GitHub lists; if a file cannot be replaced, all go back. Saves, ROMs and settings are not touched.
+- **A step starts at once** (Emerald, on foot): a direction the character does not face no longer turns it first for 0.13 s. Each player can go
+  back to the game's own way in **Settings > My game > Walk without turning first**; there a quick tap turns without walking.
+- **The downloads of this fork show the program and one folder**, `arquivos`, for Windows and Linux. The emulator's library has to stay beside
+  the program, so it is hidden. A copy that updates from an older version is tidied at its first start.
 - **The mouse no longer aims a move at the partner by itself**: in a pair battle, a second click on the move just chosen, or a small movement
   over it, could turn it on the partner, for the player on the right. The partner is a target now only when clicked. The opponents' names and
   HP can be clicked too.

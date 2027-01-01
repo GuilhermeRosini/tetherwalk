@@ -115,9 +115,10 @@ static func lua_main() -> String:
 		return env
 	if OS.has_feature("android"):
 		return install_lua("res://lua_bundle", "user://lua")
-	var shipped := OS.get_executable_path().get_base_dir().path_join("lua/coop_main.lua")
-	if not OS.has_feature("editor") and FileAccess.file_exists(shipped):
-		return shipped
+	for lua in ["arquivos/lua", "lua"]: # the downloads of this fork keep everything but the program in arquivos/
+		var shipped := OS.get_executable_path().get_base_dir().path_join(lua).path_join("coop_main.lua")
+		if not OS.has_feature("editor") and FileAccess.file_exists(shipped):
+			return shipped
 	return ProjectSettings.globalize_path("res://").path_join("../../lua/coop_main.lua").simplify_path()
 
 

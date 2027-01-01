@@ -498,7 +498,7 @@
  "Windows may have blocked it: this version is not signed, and Smart App Control cannot let one program through. Do not turn off any protection.": "Mungkin Windows memblokirnya: versi ini tidak ditandatangani, dan Kontrol Aplikasi Cerdas tidak bisa meloloskan satu program saja. Jangan matikan perlindungan apa pun.",
  "If it goes on, play on another PC, on Linux or on Android, and report it on the project's GitHub page.": "Jika tetap begitu, mainkan di PC lain, di Linux, atau di Android, dan laporkan di halaman GitHub proyek.",
  "A part of the app is not beside the program. Close the app and unpack the whole archive with tar -xzf.": "Sebagian aplikasi tidak ada di samping program. Tutup aplikasi dan ekstrak seluruh arsip dengan tar -xzf.",
- "Keep its files together and open Tetherwalk.sh inside that folder.": "Biarkan file-filenya tetap bersama dan buka Tetherwalk.sh di folder itu.",
+ "Keep its files together and open Tetherwalk inside that folder.": "Biarkan file-filenya tetap bersama dan buka Tetherwalk di folder itu.",
  "A part of the app is there, but this computer did not load it. It needs a 64-bit Linux with glibc 2.31 or newer.": "Sebagian aplikasi ada di sana, tetapi komputer ini tidak memuatnya. Diperlukan Linux 64-bit dengan glibc 2.31 atau lebih baru.",
  "Download the archive again from the Releases page and unpack the whole folder.": "Unduh lagi arsip dari halaman Releases dan ekstrak seluruh folder.",
  "Allow the location (nearby devices) permission: Android needs it to open a local Wi-Fi.": "Izinkan izin lokasi (perangkat terdekat): Android membutuhkannya untuk membuka Wi-Fi lokal.",
@@ -2961,5 +2961,9 @@
  "You have version %s": "Versimu: %s",
  "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "Versi %s tersedia. Game mengunduhnya, menutup, lalu terbuka lagi sendiri. Save dan pengaturanmu tetap ada.",
  "Putting the new version in place. The game opens again by itself.": "Memasang versi baru. Game terbuka lagi sendiri.",
- "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Game tidak bisa menulis di foldernya sendiri. Pindahkan folder itu ke tempat lain, misalnya dokumenmu, atau unduh versi baru dari halamannya."
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Game tidak bisa menulis di foldernya sendiri. Pindahkan folder itu ke tempat lain, misalnya dokumenmu, atau unduh versi baru dari halamannya.",
+ "Walk at once": "Langsung jalan",
+ "Walk without turning first": "Berjalan tanpa berbalik dulu",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Arah langsung memulai langkah. Mati: seperti di game asli, tekanan pertama hanya memutar karaktermu, dan ketukan singkat memutar tanpa berjalan.",
+ "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Mod belum bisa mengubah ini di game ini. Karaktermu berbalik dulu, seperti di game asli."
 }

@@ -33,10 +33,11 @@ test('the update of a download of this fork (check_self_update.gd)', { skip, tim
   execFileSync('python3', ['-c', 'import shutil,sys; shutil.make_archive(sys.argv[1][:-4], "zip", sys.argv[2], "TetherwalkOnline")', zip, join(dir, 'good')]);
   symlinkSync('/etc/passwd', join(top('link', two), 'a-link'));
   top('outside', two);
+  top('folder', { 'Tetherwalk.x86_64': 'program 2', 'arquivos/lua/coop_main.lua': 'lua 2', 'arquivos/licenses/a.txt': '2', 'arquivos/LICENSE': '2' });
   top('noprogram', { 'readme.txt': 'x' });
   const cut = join(dir, 'cut.tar.gz');
   writeFileSync(cut, readFileSync(good).subarray(0, 120));
-  const files = { good, zip, cut, link: tar('link'), noprogram: tar('noprogram'), outside: tar('outside', '-P', '--transform', 's,new.txt,../../out.txt,') };
+  const files = { good, zip, folder: tar('folder'), cut, link: tar('link'), noprogram: tar('noprogram'), outside: tar('outside', '-P', '--transform', 's,new.txt,../../out.txt,') };
   let base = '';
   const server = createServer((req, res) => {
     const u = req.url.split('?')[0];

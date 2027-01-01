@@ -16,7 +16,7 @@ const SettingsScreen := preload("res://settings_screen.gd")
 const ChoiceDialog := preload("res://choice_dialog.gd")
 const Portal := preload("res://portal.gd")
 
-const GAMES := {"emerald": [], "firered": ["both_bikes"], "leafgreen": ["ai_plus", "both_bikes"]} # rom_library.gd: the record's "lacks" (adds LeafGreen)
+const GAMES := {"emerald": [], "firered": ["both_bikes", "own_walk_at_once"], "leafgreen": ["ai_plus", "both_bikes", "own_walk_at_once"]} # rom_library.gd: the record's "lacks" (adds LeafGreen)
 const IDS := ["recommended", "relaxed", "challenge", "nuzlocke", "hardcore_nuzlocke", "soul_link", "soul_link_random", "randomlocke", "super_nuzlocke",
 	"ironmon_standard", "easy", "hard", "cheat_sandbox"]
 
