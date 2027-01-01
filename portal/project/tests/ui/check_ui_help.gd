@@ -129,7 +129,7 @@ func behaviour() -> void:
 func named() -> void:
 	var pv := await open_page(VIEWS.small)
 	var text := all_text(pv[1])
-	ok("says_which_key_is_start", text.contains("Keyboard: Enter is START."))
+	ok("says_which_key_is_start", text.contains("Keyboard: Tab is START."))
 	var phone: Array = HelpPage.topics(["touch"], keys, true).filter(func(t: Dictionary) -> bool: return t.id == "saves")
 	ok("a_phone_names_no_key", not phone[0].items.any(func(i: Array) -> bool: return i[1].begins_with("Keyboard")))
 	for name: String in NAMED:
@@ -241,7 +241,7 @@ func the_first_game_says_the_keys(main: Control) -> void:
 	await process_frame
 	c._tick_notice()
 	var said: String = main.notice.text
-	ok("the_first_game_says_the_keys", said.contains("Enter is Start") and said.ends_with("Esc opens the menu.") and main.notice.visible, said)
+	ok("the_first_game_says_the_keys", said.contains("Tab is Start") and said.ends_with("Esc opens the menu.") and main.notice.visible, said)
 	ok("long_enough_to_try_them", main.notice_until - Time.get_ticks_msec() > 12000)
 	main._dismiss_notice()
 	c.keys_at = 1

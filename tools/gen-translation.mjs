@@ -30,6 +30,9 @@ const LETTERS = [['ã', 'a', 'ñ', 6], ['õ', 'o', 'ñ', 6], ['Ã', 'A', 'Ñ', 3
 const BOX = 208; // pixels of a line of the message box
 const PHONE = 184; // and of a POKéNAV call's, which has the phone beside it: the files named story-phone, and what the scripts call with pokenavcall
 const DEX = 224; // and of a POKéDEX entry: the files named desc-dex
+// What BIRCH asks before the adventure stays in its box until the next line, and the game then wipes only this much of it
+// (NewGameBirchSpeech_ClearWindow: 27 columns of 6 pixels): a longer line leaves its end behind
+const BIRCH = { box: 162, at: new Set([0x2c8bd0, 0x2c8bdd, 0x2c8bff, 0x2c8c1c]) };
 const VAR = { V00: 60, V01: 42, V02: 60, V03: 60, V04: 60, V05: 0, V06: 42 }; // the widest usual value of a name
 
 // The game's characters; ã õ Ã Õ are on four it never prints (lib/translation.lua draws them)
@@ -189,6 +192,7 @@ function main() {
   }
   const sites = pointers(rom);
   for (const r of rows) if (sites.get(r.at)?.some((a) => rom[a - 1] === 0xdf)) r.box = PHONE;
+  for (const r of rows) if (BIRCH.at.has(r.at)) r.box = BIRCH.box;
   const widths = rom.subarray(WIDTHS, WIDTHS + 512);
   const width = (s) => measure(s, widths);
   const english = (at) => rom.subarray(at, rom.indexOf(0xff, at));

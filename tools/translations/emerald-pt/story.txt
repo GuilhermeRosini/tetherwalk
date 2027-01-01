@@ -11,7 +11,7 @@
 2c897b|Oi! Desculpe a demora!\pEste é o mundo dos POKéMON!\pMeu nome é BIRCH.\pMas todos me chamam de PROFESSOR POKéMON.\p
 2c8a1f|Este mundo é habitado por criaturas chamadas POKéMON.\pNós, humanos, vivemos com eles: às vezes como amigos de brincadeira, às vezes como colegas de trabalho.\pE, de vez em quando, nos unimos para batalhar contra outros.\pMas, apesar dessa amizade, não sabemos tudo sobre os POKéMON.\pNa verdade, existem muitos e muitos segredos sobre eles.\pPara desvendar esses mistérios, eu faço pesquisas. É esse o meu trabalho.\p
 2c8bd0|E você, quem é?
-2c8bdd|Você é um garoto? Ou é uma garota?
+2c8bdd|Você é um garoto?|Ou é uma garota?
 2c8bff|Certo. Qual é o seu nome?
 2c8c1c|Então é {V01}{V05}?
 2c8c2a|Ah, claro!\pVocê é {V01}{V05}, que vai morar em LITTLEROOT, a minha cidade. Agora entendi!\p

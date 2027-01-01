@@ -26,19 +26,7 @@ cp "$BASE"/licenses/*.txt "$P/project/notices/licenses/"
 
 cp -R "$BASE" "$WORK/app"
 # The project sits at the end of the executable: <project> <its size, 8 bytes> "GDPC"
-python3 - "$WORK/app/Tetherwalk.x86_64" "$WORK/app.pck" <<'PY'
-import struct
-import sys
-exe, pack = sys.argv[1], open(sys.argv[2], "rb").read()
-data = open(exe, "rb").read()
-if data[-4:] != b"GDPC":
-    sys.exit("no project at the end of the executable")
-start = len(data) - 12 - struct.unpack("<Q", data[-12:-4])[0]
-if data[start:start + 4] != b"GDPC" or pack[:4] != b"GDPC":
-    sys.exit("the project is not where it should be")
-pack += bytes(-len(pack) % 8)
-open(exe, "wb").write(data[:start] + pack + struct.pack("<Q", len(pack)) + b"GDPC")
-PY
+python3 "$P/put-project.py" "$WORK/app/Tetherwalk.x86_64" "$WORK/app.pck"
 rm -rf "$WORK/app/lua"
 cp -R "$ROOT/lua" "$WORK/app/lua"
 rm -rf "$WORK/app/lua/test"

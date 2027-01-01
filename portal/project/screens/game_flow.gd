@@ -11,6 +11,7 @@ const CodeCover := preload("res://code_cover.gd")
 const SavesScreen := preload("res://saves_screen.gd")
 const BetaScope := preload("res://beta_scope.gd")
 const CrashLog := preload("res://crash_log.gd")
+const Gamepad := preload("res://gamepad.gd")
 const JoinGame := preload("res://join_game.gd")
 const Lang := preload("res://lang.gd")
 const NoticeFilter := preload("res://notice_filter.gd")
@@ -20,6 +21,7 @@ const PartnerSafety := preload("res://partner_safety.gd")
 const Portal := preload("res://portal.gd")
 const Settings := preload("res://settings.gd")
 const SettingsScreen := preload("res://settings_screen.gd")
+const SpeedPact := preload("res://speed_pact.gd")
 const SlotStore := preload("res://slot_store.gd")
 const TrioRoom := preload("res://trio_room.gd")
 const UiPrefs := preload("res://ui_prefs.gd")
@@ -196,10 +198,56 @@ func _leave_room() -> void:
 	shell.menu.hide()
 
 # The extras choices (and whether the OBS view wants the game's snapshot) go to the running client
-# the one-tap speed button (touch pad, Tab): x1 -> x2 -> x3 -> x4 -> x8 -> x1. It writes the same fast_forward preference the Extras
+# the one-tap speed button (touch pad, F): x1 -> x2 -> x3 -> x4 -> x8 -> x1. It writes the same fast_forward preference the Extras
 # page shows, so both stay in step; the client is told at once.
+# With a partner in the room it asks: the speed runs once both have it (speed_pact.gd).
 func _cycle_speed() -> void:
-	_choose_speed(Portal.next_speed(int(shell.extras_prefs.value("fast_forward"))))
+	var own := int(shell.extras_prefs.value("fast_forward"))
+	var wish := _partner_wish()
+	if wish.y == 0:
+		_choose_speed(Portal.next_speed(own))
+		return
+	var n := speed_pact.press(own, wish.y)
+	_choose_speed(n)
+	if n > 1 and n != wish.y:
+		shell.panels_ctl._notice(Lang.t("You asked for x%d. It starts when %s accepts") % [n, _speed_partner()])
+
+var speed_pact := SpeedPact.new() # one per game
+var _speed_core := 0 # the game it is of
+
+# The slowest and the fastest wish of the partners, (0, 0) with none
+func _partner_wish() -> Vector2i:
+	var x: Variant = shell.status.get("x")
+	return Vector2i(int(x.get("fl", 0)), int(x.get("fp", 0))) if x is Dictionary else Vector2i.ZERO
+
+func _speed_partner() -> String:
+	return Lang.t("Partner") if shell.trio_room.active else shell.boxes_ctl._partner_name()
+
+# What this player presses for Speed: the key, the controller's button, or the button on the screen
+func _speed_button() -> String:
+	var pad = shell.gamepad
+	if pad.attached() and pad.last_used != Gamepad.USED_KEYBOARD:
+		var token: String = pad.bindings_for(pad.active_guid())[Gamepad.SPEED]
+		if token != "":
+			return Gamepad.token_text(token, pad.active_family())
+	return Lang.t("the speed button") if OS.has_feature("mobile") else Gamepad.key_label(pad.speed_keycode())
+
+# Every frame (not while the hold key is down: that wish is not a choice)
+func _speed_pact_tick(now: int) -> void:
+	if speed_hold:
+		return
+	if shell.core != null and shell.core.get_instance_id() != _speed_core:
+		_speed_core = shell.core.get_instance_id()
+		speed_pact = SpeedPact.new()
+	var own := int(shell.extras_prefs.value("fast_forward"))
+	var wish := _partner_wish()
+	var r := speed_pact.step(own, wish.x, wish.y, now)
+	if r.own != own:
+		_choose_speed(r.own)
+	match r.say:
+		"ask": shell.panels_ctl._notice(Lang.t("%s wants to play at x%d. Press %s to accept") % [_speed_partner(), wish.y, _speed_button()])
+		"on": shell.panels_ctl._notice(Lang.t("Everyone accepted: the game runs at x%d. %s goes back to normal") % [r.own, _speed_button()])
+		"off": shell.panels_ctl._notice(Lang.t("Back to the normal speed"))
 
 # The chosen factor changes: saved, told to the client (so the partner's limit follows) and shown
 func _choose_speed(factor: int) -> void:
@@ -256,7 +304,7 @@ func _tell_speed_scene(want: int, covered: bool) -> void:
 # The first time the slower player holds this one back, one notice says why the chosen speed does not run
 func _tell_speed_held(want: int, covered: bool) -> void:
 	_tell_speed_scene(want, covered)
-	if _speed_held_told or not Portal.speed_held(want, shell.status.get("x"), covered):
+	if _partner_wish().y > 0 or _speed_held_told or not Portal.speed_held(want, shell.status.get("x"), covered):
 		return
 	_speed_held_told = true
 	shell.panels_ctl._notice(Lang.t("Your partner plays slower: you both play at the same speed while you can see each other"))
@@ -284,7 +332,7 @@ func _send_extras() -> void:
 # The game reads the route guide while its page is open or the OBS view runs (the OBS card shows what the player revealed). The
 # streamer panel alone asks for the snapshot only (it draws no route guide: a phone does not read it for nothing).
 func _extras_call() -> String:
-	var call: String = shell.extras_prefs.lua_call(shell.obs_ctl.wants_data(), shell.route_guide != null or shell.obs_ctl.is_on(), shell.ach_on)
+	var call: String = shell.extras_prefs.lua_call(shell.obs_ctl.wants_data(), shell.route_guide != null or shell.obs_ctl.is_on(), shell.ach_on).replace("coop.extras({", "coop.extras({ag=true,")
 	return call.replace("ff=%d" % int(shell.extras_prefs.value("fast_forward")), "ff=%d" % _held_speed()) if speed_hold else call
 
 func _quit_to_lobby() -> void:
@@ -853,6 +901,8 @@ func _on_core_line(raw: String) -> void:
 					shell.panels_ctl._notice(Lang.t("Slow connection: your partner may move a little late."))
 			elif shell.link_quality.ms != was_ms and is_instance_valid(shell.menu) and shell.menu.visible:
 				shell.menu_ctl._refresh_line() # the open Menu shows the delay
+		"mouse":
+			shell.mouse_menu.over(shell.screen, r.over)
 		"chunk":
 			pass # a piece of a longer line (the spoiler log, a long status line): taken by route_line; no print, no notice
 		"debug":

@@ -45,7 +45,8 @@ M.X_FLUSH = 1800    -- frames between two writes of the pair's counters to the c
 
 -- The extras state (self.x). Short keys, kept short because they also name fields of the "xw" and "px" messages:
 --   o        what this player's portal switched on: hp (partner's party HP), pr (progress), st (statistics page), ob (OBS view),
---            rg (route guide), ac (achievements), ff (fast-forward factor 1-4 or 8), fs (shared scenes run faster too)
+--            rg (route guide), ac (achievements), ff (fast-forward factor 1-4 or 8), fs (shared scenes run faster too), ag (in a room
+--            the fast-forward is agreed on: it runs at the slowest wish wherever everyone is, and the portal hears the partners' wishes)
 --   pw, peer what the partner wants of this game (pw) and the data it last sent (peer; peer.hp and peer.f: its party HP and flags)
 --   me_g, me_m, me_ob   this game's last sent progress, map and OBS view; ob_key, ob_n, obs: the OBS view's change tracking
 --   sig, sig_at, sig_in_at   a quick signal in or out and the frame it happened (in: by the sender's seat, 0 in a room of two)
@@ -79,7 +80,7 @@ function Coop:set_extras(o)
   local x, ff = self.x, int(o.ff)
   if (o.fs == true) ~= x.o.fs then x.ff_sent = nil end -- the partner hears it at once
   x.o = { hp = o.hp == true, pr = o.pr == true, st = o.st == true, ob = o.ob == true, rg = o.rg == true, ac = o.ac == true,
-    ff = speed(ff) or 1, fs = o.fs == true }
+    ff = speed(ff) or 1, fs = o.fs == true, ag = o.ag == true }
   if not x.o.rg then x.rg_view, x.rg_key = nil, nil end
   if not x.o.pr then x.me_g, x.me_m = nil, nil end
   if x.o.ff == 1 then x.ff, x.fm = false, nil end
@@ -128,6 +129,7 @@ function Coop:x_view()
     v.ff = x.ff
     if x.fm and x.fm < o.ff then v.fm = x.fm end -- the players in view hold this one's choice down
   end
+  if o.ag then v.fl, v.fp = x.wish_lo, x.wish_hi end
   v.sig = x.sig
   if o.ac and x.ach then -- the achievements unlocked this session and how far the counting ones are (lib/achieve.lua)
     v.ach = x.ach:view()
@@ -252,6 +254,21 @@ function Coop:_x_on_ff(msg, from)
   end
 end
 
+-- The slowest and the fastest wish of the partners in the room, nil with none. One that told nothing plays at x1.
+function Coop:_ff_partners()
+  if not self.trio then
+    if peers.refused({ bad = self.peer_bad }) then return nil end
+    local n = self.x.peer_ff or 1
+    return n, n
+  end
+  local lo, hi
+  for _, s in ipairs(self.peers and self.seat and peers.present(self.peers, self.seat, true) or {}) do
+    local n = self.peers[s].ff or 1
+    lo, hi = math.min(lo or n, n), math.max(hi or n, n)
+  end
+  return lo, hi
+end
+
 -- Tells this game's choice when it changed (and again after every hello), and works out the factor the players in view impose.
 function Coop:_x_speed()
   local x = self.x
@@ -259,7 +276,9 @@ function Coop:_x_speed()
   if not ok then x.sight = {} -- away: no limit, at once
   elseif x.ff_sent ~= x.o.ff and self:send({ t = "ff", k = math.min(x.o.ff, 4), kx = x.o.ff > 4 and x.o.ff or nil, pb = 1, fs = x.o.fs and 1 or nil })
   then x.ff_sent = x.o.ff end
-  local low
+  local low, lo, hi
+  if ok and x.o.ag then lo, hi = self:_ff_partners() end
+  if lo ~= x.wish_lo or hi ~= x.wish_hi then x.wish_lo, x.wish_hi, x.rev = lo, hi, x.rev + 1 end
   if ok and x.o.ff > 1 then
     local me = self.save:position() -- nil out of the overworld: a battle or a menu shows nobody
     local function weigh(seat, theirs, r)
@@ -275,7 +294,7 @@ function Coop:_x_speed()
       weigh(0, x.peer_ff, self.remote)
     end
     -- in a pair battle nobody is "in view", and a shared scene may put a player out of it: the partners' wishes themselves
-    low = self:_ff_pair() or self:_ff_scene() or low
+    low = self:_ff_pair() or self:_ff_scene() or lo or low
     if low and low >= x.o.ff then low = nil end
   end
   if low ~= x.fm then x.fm, x.rev = low, x.rev + 1 end

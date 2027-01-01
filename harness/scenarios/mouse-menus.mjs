@@ -34,7 +34,11 @@ export default async function (t, states) {
     await fresh({ level: 20, hp: 60, stat: 30, exp: 5000 });
     await e.press(KEY.START, 4, 40);
     // rows of 16 from y 17: POKéDEX, POKéMON, BAG, POKéNAV, name, SAVE, OPTION, EXIT
+    const hand = () => e.logs.filter((l) => l.startsWith('@@coop-mouse')).at(-1) === '@@coop-mouse 1';
+    await mouse('move', 60, 100, 20);
+    t.check('the field is nothing to click: the arrow', !hand());
     await mouse('move', 200, 105, 90);
+    t.check('an option is: the hand', hand());
     t.check('pointing moves the cursor of the start menu', (await e.r8(MENU + 2)) === 5, await e.r8(MENU + 2));
     await mouse('left', 200, 57, 200);
     t.check('a click opens the bag', (await e.r32(CB2)) === BAG);

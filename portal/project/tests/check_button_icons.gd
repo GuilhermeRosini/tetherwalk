@@ -46,9 +46,9 @@ func _initialize() -> void:
 	var g := Gamepad.new()
 	g.add_device(0, "DualSense", "guid-ps", false, 0x054c)
 	g.add_device(1, "Xbox Controller", "guid-x", false, 0x045e)
-	g.handle(key(KEY_X))
+	g.handle(key(KEY_E))
 	var l := ButtonIcons.labels_for(g)
-	ok("icons_keyboard", l == {"a": "X", "b": "Z", "l": "A", "r": "S", "start": "ENTER", "select": "BKSP"}, str(l))
+	ok("icons_keyboard", l == {"a": "E", "b": "Q", "l": "Z", "r": "X", "start": "TAB", "select": "CAPS", "up": "W", "down": "S", "left": "A", "right": "D"}, str(l))
 	g.handle(button(0, 0))
 	l = ButtonIcons.labels_for(g)
 	ok("icons_playstation", l.a == "@cross" and l.b == "@circle" and l.l == "L1" and l.start == "OPT", str(l))
@@ -64,13 +64,13 @@ func _initialize() -> void:
 	g.values.icons = "gba"
 	ok("icons_gba_option", ButtonIcons.labels_for(g).is_empty())
 	g.values.icons = "keyboard"
-	ok("icons_keyboard_option", ButtonIcons.labels_for(g).a == "X")
+	ok("icons_keyboard_option", ButtonIcons.labels_for(g).a == "E")
 	g.values.icons = "playstation"
-	g.handle(key(KEY_X))
+	g.handle(key(KEY_E))
 	ok("icons_playstation_option", ButtonIcons.labels_for(g).a == "@cross")
 	g.values.icons = "auto"
-	g.keys = {"Up": KEY_W, "Down": KEY_S, "Left": KEY_A, "Right": KEY_D}
-	ok("icons_moved_directions_are_named", ButtonIcons.labels_for(g).up == "W")
+	g.keys = {"Up": KEY_I, "Down": KEY_K, "Left": KEY_J, "Right": KEY_L}
+	ok("icons_moved_directions_are_named", ButtonIcons.labels_for(g).up == "I")
 	g.keys = {}
 
 	# a change shows only when two looks agree, and once
@@ -79,10 +79,10 @@ func _initialize() -> void:
 	icons.tick(g, core, 0)
 	ok("icons_one_look_is_not_enough", core.calls.is_empty())
 	icons.tick(g, core, 250)
-	ok("icons_two_looks_change_them", core.calls.size() == 1 and core.calls[0].contains('"ENTER"'), str(core.calls))
+	ok("icons_two_looks_change_them", core.calls.size() == 1 and core.calls[0].contains('"CAPS"'), str(core.calls))
 	g.handle(button(0, 0)) # a brush of the controller between two looks
 	icons.tick(g, core, 500)
-	g.handle(key(KEY_X))
+	g.handle(key(KEY_E))
 	icons.tick(g, core, 750)
 	icons.tick(g, core, 1000)
 	ok("icons_a_brush_changes_nothing", core.calls.size() == 1, str(core.calls.size()))
@@ -111,7 +111,7 @@ func _initialize() -> void:
 		r.keyboard_claims = true
 		r.claim(0)
 		r.claim(1)
-		var presses := [key(KEY_X), button(3, 0)]
+		var presses := [key(KEY_E), button(3, 0)]
 		if first == "controller":
 			presses.reverse()
 		ok("join_%s_first_press_only_takes_the_place" % first, r.target(presses[0]) == Router.TARGET_NOBODY and r.target(presses[1]) == Router.TARGET_NOBODY)

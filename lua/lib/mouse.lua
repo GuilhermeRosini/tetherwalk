@@ -15,6 +15,7 @@ local A, B, RIGHT, LEFT, UP, DOWN = 1, 2, 16, 32, 64, 128
 M.HOLD = 3   -- frames a press lasts
 M.WAIT = 14  -- frames a cursor has to answer one
 M.TRIES = 3  -- presses without an answer before the mouse gives up
+M.LOOK = 6   -- frames between two looks at what is under the mouse
 M.LIFE = 300 -- frames after which a way not finished is forgotten
 
 function M.new(mem) return setmetatable({ mem = mem, held = 0, hold = 0, rest = 0, queue = {} }, M) end
@@ -195,6 +196,18 @@ function M:screen()
     end
   end
   return mem.read32(d.main + 4) == d.battle and battle(self) or nil
+end
+
+--- Is there an option of a menu under the mouse? Looked at a few times a second: nothing is read while the mouse is not over the picture
+function M:over(frame)
+  if not self.at then self.on = false
+  elseif frame >= (self.look or 0) or frame + M.LOOK < (self.look or 0) then
+    self.look = frame + M.LOOK
+    self.d = DATA[romselect.current and romselect.current.id]
+    local s, x, y = self.d and self:screen() or nil, self.at.x, self.at.y
+    self.on = s ~= nil and (s.pick(x, y) ~= nil or s.button ~= nil and s.button(x, y) ~= nil)
+  end
+  return self.on or false
 end
 
 function M:press(k) self.held, self.hold, self.rest = k, M.HOLD, 2 end

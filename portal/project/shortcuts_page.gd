@@ -64,7 +64,8 @@ func setup(pad: Gamepad, touch: RefCounted, talk_key: bool) -> void:
 func _keyboard(pad: Gamepad, talk_key: bool) -> void:
 	_open("keyboard", Lang.t("Keyboard"))
 	for k in Gamepad.GBA:
-		_row(_button_name(k), Gamepad.key_label(pad.key_code(k)))
+		var also := " / " + Gamepad.key_label(Gamepad.RUN_KEY) if k == "B" and pad.run_key_on() else ""
+		_row(_button_name(k), Gamepad.key_label(pad.key_code(k)) + also)
 	_row(Lang.t("Speed"), Gamepad.key_label(pad.speed_keycode()))
 	_row(Gamepad.action_name(Gamepad.HOLD), Gamepad.key_label(pad.hold_keycode()) if pad.hold_key != "" else Lang.t("Not assigned"))
 	for i in Gamepad.SIGNAL_ACTIONS.size():

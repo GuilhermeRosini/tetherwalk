@@ -149,6 +149,33 @@
     "title"
    ]
   },
+  "agreed-speed": {
+   "files": [
+    "harness/lib/patch.mjs",
+    "harness/lib/record-bc.mjs",
+    "harness/lib/tlsroom.mjs",
+    "harness/scenarios/agreed-speed.mjs",
+    "portal/loopback-tls.mjs",
+    "server/deliveries.mjs",
+    "server/pairkeys.mjs",
+    "server/restart.mjs",
+    "server/tls.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "coop",
+    "extras",
+    "invite",
+    "json",
+    "names",
+    "pair",
+    "partner",
+    "rom",
+    "sha256",
+    "title"
+   ]
+  },
   "ai-baseline": {
    "files": [
     "harness/arena.mjs",

@@ -11,8 +11,12 @@ commit does not carry. The reasoning behind the main technical choices is in [de
   The descriptions, the Pokédex, the menus and the mod's own messages too; words that are pictures (the POKéNAV's titles) and the word list of letters and profiles are still in English. Names of Pokémon, moves, items and places stay in English. The ROM file never changes, and partners may each use their own language.
 - **The mouse in the game's menus** (English Emerald): point at an option to choose it, left button to accept, right button to go back, the
   wheel for up and down. The start menu, choices, the bag, the party, the battle and its targets, and the title menu; elsewhere the left
-  button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is a
-  white glove or an arrow (**Settings > Controls > Mouse**).
+  button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is an
+  arrow that turns into a white glove over what can be clicked, in the app too (**Settings > Controls > Mouse**).
+- **New default keys**: W A S D move, Shift held runs (it is a second B), E is A, Q is B, Tab is Start, Caps Lock is Select, Z and X are L
+  and R, F changes the speed. The app's menus read W A S D, E and Q too. Keys you chose yourself stay.
+- **Fast-forward is agreed on in a room**: the speed key asks, the partner is told and accepts with the same key, and only then both games
+  run faster, wherever the players are. Either one goes back to x1 for both. A room starts at x1.
 - **Start menu**: the app opens on a menu of its own that asks one thing at a time. Single player: which game, which save file, and it
   starts. Multiplayer: play on this PC, create a room or join one. The landscape changes with the game, a game without its ROM asks for it,
   and a button switches between Portuguese and English. The lobby as it was is under "Other games and saves".

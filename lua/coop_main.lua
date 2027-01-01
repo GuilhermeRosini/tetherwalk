@@ -154,7 +154,15 @@ local function emit_status(force)
   end
 end
 
-callbacks:add("frame", function() if c:on_frame() ~= false then emit_status() end end)
+local mouse_told = false
+callbacks:add("frame", function()
+  if c:on_frame() ~= false then emit_status() end
+  local over = c.mouse:over(c.frame)
+  if over ~= mouse_told then -- the portal draws the pointer: a hand over an option
+    mouse_told = over
+    console:log("@@coop-mouse " .. (over and 1 or 0))
+  end
+end)
 callbacks:add("keysRead", function() c:on_keys_read() end)
 callbacks:add("shutdown", function() c:uninstall(); c:disconnect() end)
 

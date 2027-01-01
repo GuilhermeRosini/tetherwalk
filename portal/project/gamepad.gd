@@ -38,11 +38,13 @@ const ACTIONS := ["A", "B", "L", "R", "Select", "Start", "Up", "Down", "Left", "
 const PULSES := ["Speed", "SignalCome", "SignalWait", "Menu"]
 const SIGNAL_KEY_DEFAULTS := ["1", "2"] # "" when the player already put another job on the key
 const SIGNAL_CFG := ["signal_come_key", "signal_wait_key",]
-const SPEED_KEY_DEFAULT := "Tab"
+const SPEED_KEY_DEFAULT := "F"
 const HOLD_KEY_DEFAULT := "Space" # "" when the player already put another job on it
 # The keyboard's game keys when the player has not chosen (main.gd KEYS is the same table the other way round): physical keys
-const KEY_DEFAULTS := {"A": KEY_X, "B": KEY_Z, "Select": KEY_BACKSPACE, "Start": KEY_ENTER, "Right": KEY_RIGHT, "Left": KEY_LEFT, "Up": KEY_UP,
-	"Down": KEY_DOWN, "R": KEY_S, "L": KEY_A}
+const KEY_DEFAULTS := {"A": KEY_E, "B": KEY_Q, "Select": KEY_CAPSLOCK, "Start": KEY_TAB, "Right": KEY_D, "Left": KEY_A, "Up": KEY_W,
+	"Down": KEY_S, "R": KEY_X, "L": KEY_Z}
+# B is also the run button: a second key for it, held while walking, as long as no other job is on that key
+const RUN_KEY := KEY_SHIFT
 # The one key no job can take: Esc is back / menu everywhere
 const RESERVED_KEYS := [KEY_ESCAPE]
 # Menus follow the pad's GBA A / B assignment: one button means "yes" everywhere.
@@ -65,7 +67,7 @@ const CATALOG: Array[Dictionary] = [
 		"values": [["auto", "Automatic (what you used last)"], ["keyboard", "Keyboard"], ["playstation", "PlayStation"], ["gba", "Game Boy Advance"]],
 		"desc": "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now."},
 	{"id": "mouse", "kind": "choice", "default": "glove", "label": "Mouse",
-		"values": [["glove", "White glove"], ["arrow", "Arrow"], ["off", "Off (the system's pointer, the game ignores it)"]],
+		"values": [["glove", "Arrow, and a white glove over what can be clicked"], ["arrow", "Always the arrow"], ["off", "Off (the system's pointer, the game ignores it)"]],
 		"desc": "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now."},
 	{"id": "hide_touch", "kind": "bool", "default": true, "label": "Hide the touch keys while a controller is in use", "desc": "Touching the screen shows them again."},
 	{"id": "deadzone", "kind": "range", "default": 50, "min": 20, "max": 80, "step": 5, "unit": "%", "label": "Dead zone of the left stick"},
@@ -684,8 +686,15 @@ func key_code(action: String) -> int:
 	return keys.get(action, KEY_DEFAULTS[action])
 
 
+## Whether the run key is B now: the player put nothing else on it
+func run_key_on() -> bool:
+	return not (RUN_KEY in keys.values() or RUN_KEY in [speed_keycode(), hold_keycode(), signal_keycode(0), signal_keycode(1)])
+
+
 ## True when a game key reads this key (given as a physical key or as the logical key it makes on this layout)
 func is_game_key(code: int) -> bool:
+	if code == RUN_KEY and run_key_on():
+		return true
 	for a in GBA:
 		var c := key_code(a)
 		if c == code or logical_of(c) == code:
@@ -707,6 +716,8 @@ func keyboard_mask() -> int:
 	for a in GBA:
 		if Input.is_physical_key_pressed(key_code(a)):
 			m |= BITS[a]
+	if Input.is_physical_key_pressed(RUN_KEY) and run_key_on():
+		m |= BITS["B"]
 	return m
 
 
@@ -715,6 +726,8 @@ func key_masks() -> Dictionary:
 	var out := {}
 	for a in GBA:
 		out[key_code(a)] = out.get(key_code(a), 0) | BITS[a]
+	if run_key_on():
+		out[RUN_KEY] = BITS["B"]
 	return out
 
 

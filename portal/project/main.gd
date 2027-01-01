@@ -111,8 +111,8 @@ const CONFIG := "user://portal.cfg" # COOP_PORTAL_CFG overrides it (the headless
 # keyboard -> GBA key mask (mGBA): A 1, B 2, Select 4, Start 8, Right 16, Left 32, Up 64, Down 128, R 256, L 512
 # The keyboard's DEFAULT keys: gamepad.gd (KEY_DEFAULTS) holds the player's choice over them and is what _process reads
 const KEYS := {
-	KEY_X: 1, KEY_Z: 2, KEY_BACKSPACE: 4, KEY_ENTER: 8,
-	KEY_RIGHT: 16, KEY_LEFT: 32, KEY_UP: 64, KEY_DOWN: 128, KEY_S: 256, KEY_A: 512,
+	KEY_E: 1, KEY_Q: 2, KEY_SHIFT: 2, KEY_CAPSLOCK: 4, KEY_TAB: 8,
+	KEY_D: 16, KEY_A: 32, KEY_W: 64, KEY_S: 128, KEY_X: 256, KEY_Z: 512,
 }
 const CONNECT_PATIENCE_MS := 8000
 const BADGE_MS := 5000 # how long the request count stays on a touch screen after a new request arrives
@@ -641,6 +641,8 @@ func _input(event: InputEvent) -> void:
 			voice_key = event.pressed
 			voice_ptt = event.pressed # push to talk: held while the key is down
 			voice.ptt_down = voice_ptt
+	if event is InputEventKey and _game_key_in_menu(event):
+		return
 	if (event is InputEventMouseButton or event is InputEventScreenTouch) and event.pressed:
 		_mouse_since_pad = true
 		_by_keys = false
@@ -703,13 +705,36 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 	elif core != null and gamepad.is_hold_key(event) and top.is_empty() and not menu.visible and layout_editor == null and overlay_editor == null:
 		get_viewport().set_input_as_handled() # held, not pressed: _process reads it, and no focused button takes it
+	elif event is InputEventKey and _game_is_up() and gamepad.is_game_key(Gamepad.phys_of(event)):
+		get_viewport().set_input_as_handled() # the game's (Start is on Tab): it does not move the focus between the buttons around the picture
 	elif cancel and ((core != null and (menu.visible or saves_screen != null or ach_screen != null or route_guide != null)) or (core == null and not top.is_empty() and not top.own_pad)): # B closes the menu, or goes up
 		_back(true)
 		get_viewport().set_input_as_handled()
 
+# The app's own menus read the keys the player has for the game too: the directions are the arrows, A is Enter and B is Esc
+const MENU_KEYS := {"Up": KEY_UP, "Down": KEY_DOWN, "Left": KEY_LEFT, "Right": KEY_RIGHT, "A": KEY_ENTER, "B": KEY_ESCAPE}
+
+func _game_key_in_menu(event: InputEventKey) -> bool:
+	if event.ctrl_pressed or event.alt_pressed or event.meta_pressed or gamepad.key_listening or gamepad.listening != "" or gamepad._typing() \
+			or not gamepad.keyboard_owner or _game_is_up() or (core == null and not screens.top().is_empty() and is_instance_of(screens.top().screen, load("res://screens/modified_play.gd"))):
+		return false
+	if event.keycode == KEY_ENTER or event.keycode == KEY_SPACE or MENU_KEYS.values().has(event.keycode):
+		return false
+	for k: String in MENU_KEYS:
+		if gamepad.key_code(k) == Gamepad.phys_of(event):
+			var as_key := event.duplicate() as InputEventKey
+			as_key.keycode = MENU_KEYS[k]
+			as_key.physical_keycode = MENU_KEYS[k]
+			as_key.unicode = 0
+			get_viewport().push_input(as_key)
+			if is_inside_tree():
+				get_viewport().set_input_as_handled()
+			return true
+	return false
+
 # The game is what the player is looking at and typing into: no menu, page, dialog or text field over it
 func _game_is_up() -> bool:
-	return core != null and screens.top().is_empty() and not menu.visible and layout_editor == null and overlay_editor == null \
+	return core != null and menu != null and not menu.visible and screens.top().is_empty() and layout_editor == null and overlay_editor == null \
 		and game_settings == null and saves_screen == null and ach_screen == null and route_guide == null \
 		and not (is_instance_valid(pick_overlay) and pick_overlay.visible) and ChoiceDialog.current(self) == null and not gamepad._typing()
 
@@ -832,6 +857,7 @@ func _process(delta: float) -> void:
 		_shot_core = core
 	if TwoPlayers.active == null or seat == 0:
 		MouseMenu.show_pointer(gamepad.values.mouse, get_tree().root.size.y)
+	MouseMenu.point_at(get_viewport().gui_get_hovered_control())
 	if core == null or screen == null or app_paused or closed: # in the background the game waits (Android rarely runs this then anyway); once closed the core is unloaded and has no picture
 		return
 	var covered := menu.visible or game_settings != null or saves_screen != null or ach_screen != null or route_guide != null or shortcuts_page != null # a panel is over the game: the keys go to it
@@ -874,6 +900,7 @@ func _process(delta: float) -> void:
 	flow_ctl._set_speed_hold(holding)
 	var want: int = flow_ctl._held_speed() if holding else extras_prefs.value("fast_forward")
 	var fast := Portal.fast_factor(want, status.get("x"), covered)
+	flow_ctl._speed_pact_tick(now)
 	flow_ctl._show_speed(want, fast)
 	flow_ctl._tell_speed_held(extras_prefs.value("fast_forward"), covered)
 	if (fast > 1) != _fast_now:

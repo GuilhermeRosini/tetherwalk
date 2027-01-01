@@ -2,7 +2,7 @@
 
 ## The mouse: the pointer of the whole app, drawn here, and what it does over the game's picture. Pointing at an option of a game's menu
 ## moves the cursor there, the left button takes it, the right one is B, the wheel goes up and down; lua/lib/mouse.lua presses the
-## buttons. Nothing is sent while a panel or a question is over the game. The option is Gamepad's "mouse". One per seat: in a split
+## buttons. The pointer is an arrow, and a hand over what a click takes. Nothing is sent while a panel or a question is over the game. The option is Gamepad's "mouse". One per seat: in a split
 ## screen the mouse plays the half it is over.
 extends RefCounted
 
@@ -10,49 +10,42 @@ const Tokens := preload("res://theme_tokens.gd")
 
 # K outline, W white, S shade
 const GLOVE: Array[String] = [
-	".....KKK...........",
-	"....KWWWK..........",
-	"....KWWWK..........",
-	"....KWWWK..........",
-	"....KWWWK..........",
-	"....KWWWK..........",
-	"....KWWWKKK........",
-	"....KWWWKWWKKK.....",
-	"....KWWWKWWKWWKKK..",
-	".KK.KWWWKWWKWWKWWK.",
-	"KWWKKWWWWWWWWWKWWK.",
-	"KWWWKWWWWWWWWWWWWK.",
-	".KWWWWWWWWWWWWWWWK.",
-	"..KWWWWWKWWKWWKWWK.",
-	"..KWWWWWKWWKWWKWSK.",
-	"...KWWWWKWWKWWKWSK.",
-	"...KWWWWWWWWWWWSK..",
-	"....KWWWWWWWWWSSK..",
-	".....KSSSSSSSSSK...",
-	"....KKKKKKKKKKKKK..",
-	"....KWWWWWWWWWWSK..",
-	"....KWWWWWWWWWSSK..",
-	".....KKKKKKKKKKK..."]
+	"....KK........",
+	"...KWWK.......",
+	"...KWWK.......",
+	"...KWWK.......",
+	"...KWWKKK.....",
+	"...KWWKWWKKK..",
+	"KK.KWWKWWKWWK.",
+	"KWKKWWWWWKWWKK",
+	"KWWKWWWWWWWWWK",
+	".KWWWWWWWWWWWK",
+	"..KWWWKWWKWWSK",
+	"..KWWWKWWKWWSK",
+	"...KWWWWWWWSK.",
+	"....KSSSSSSK..",
+	"...KKKKKKKKKK.",
+	"...KWWWWWWWSK.",
+	"...KKKKKKKKKK."]
 const ARROW: Array[String] = [
-	"KKK................",
-	"KWWKK..............",
-	"KWWWWKK............",
-	".KWWWWWKK..........",
-	".KWWWWWWWKK........",
-	"..KWWWWWWWWKK......",
-	"..KWWWWWWWWWWKK....",
-	"...KWWWWWWWWWWWKK..",
-	"...KWWWWWWWWWWWWWK.",
-	"....KWWWWWWWWWSSKK.",
-	"....KWWWWWWWSKKK...",
-	".....KWWWWWSK......",
-	".....KWWWWSK.......",
-	"......KWWWK........",
-	"......KWWSK........",
-	".......KWK.........",
-	".......KSK.........",
-	"........K.........."]
-const TIP := {"glove": Vector2(6, 0), "arrow": Vector2(0, 0)}
+	"KK............",
+	"KWKK..........",
+	"KWWWKK........",
+	"KWWWWWKK......",
+	".KWWWWWWKK....",
+	".KWWWWWWWWKK..",
+	".KWWWWWWWWWWKK",
+	"..KWWWWWWWWWWK",
+	"..KWWWWWWWSSKK",
+	"..KWWWWWWSKK..",
+	"...KWWWWWSK...",
+	"...KWWWWSK....",
+	"...KWWWWSK....",
+	"....KWWSK.....",
+	"....KWWSK.....",
+	"....KWSK......",
+	".....KK......."]
+const TIP := {"glove": Vector2(4, 0), "arrow": Vector2(0, 0)}
 const BUTTONS := {MOUSE_BUTTON_LEFT: "left", MOUSE_BUTTON_RIGHT: "right", MOUSE_BUTTON_WHEEL_UP: "up", MOUSE_BUTTON_WHEEL_DOWN: "down"}
 
 static var _drawn := "" # the pointer the system shows now
@@ -73,16 +66,32 @@ static func image_of(look: String, zoom: int) -> Image:
 	return img
 
 
-## Shows the chosen pointer, in whole pixels of a size that suits the window
+## Shows the chosen pointer, in whole pixels of a size that suits the window: the arrow, and with "glove" the hand over what can be clicked
 static func show_pointer(look: String, height: float) -> void:
 	var zoom := clampi(roundi(height / 540.0), 1, 4)
 	var key := "%s %d" % [look, zoom]
 	if key == _drawn or DisplayServer.get_name() == "headless":
 		return
 	_drawn = key
-	var img: Image = null if look == "off" else image_of(look, zoom)
 	for shape in [Input.CURSOR_ARROW, Input.CURSOR_POINTING_HAND]:
-		Input.set_custom_mouse_cursor(img, shape, TIP.get(look, Vector2.ZERO) * zoom)
+		var drawn := "glove" if look == "glove" and shape == Input.CURSOR_POINTING_HAND else "arrow"
+		Input.set_custom_mouse_cursor(null if look == "off" else image_of(drawn, zoom), shape, TIP[drawn] * zoom if look != "off" else Vector2.ZERO)
+
+
+## What can be clicked shows the hand: the button, slider or list under the mouse. The game's picture says it itself (over)
+static func point_at(c: Control) -> void:
+	if c == null or c.mouse_default_cursor_shape not in [Control.CURSOR_ARROW, Control.CURSOR_POINTING_HAND]:
+		return
+	if c is BaseButton:
+		c.mouse_default_cursor_shape = Control.CURSOR_ARROW if c.disabled else Control.CURSOR_POINTING_HAND
+	elif c is Slider or c is TabBar or c is ItemList:
+		c.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+
+
+## The hand over an option of the game's menus (the client's line "@@coop-mouse"), the arrow over the rest of the picture
+func over(picture: Control, option: bool) -> void:
+	if picture != null:
+		picture.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND if option else Control.CURSOR_ARROW
 
 
 ## A place on the control that shows the game, as the game's own 240x160; (-1, -1) beside the picture

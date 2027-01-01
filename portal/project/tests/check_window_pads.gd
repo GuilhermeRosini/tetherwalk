@@ -203,7 +203,7 @@ func keyboard_and_phone() -> void:
 	var w1 := window(1)
 	var w2 := window(2)
 	ok("keys_the_keyboard_reads_the_same_in_a_later_window", w2.keyboard_mask() == w1.keyboard_mask() and w2.key_masks() == w1.key_masks())
-	ok("keys_a_game_key_is_still_a_game_key_in_a_later_window", w2.is_game_key(KEY_Z) == w1.is_game_key(KEY_Z))
+	ok("keys_a_game_key_is_still_a_game_key_in_a_later_window", w2.is_game_key(KEY_Q) == w1.is_game_key(KEY_Q))
 	ok("keys_the_keyboard_owner_is_not_tied_to_the_pad_rule", w2.keyboard_owner == w1.keyboard_owner and w2.key_code("A") == w1.key_code("A"))
 	# the phone controller sets the seat's mask directly, not through the pad filter
 	w2.mask = 0

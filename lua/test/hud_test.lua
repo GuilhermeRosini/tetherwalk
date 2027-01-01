@@ -227,6 +227,28 @@ function T.a_partner_that_never_tells_its_speed_puts_no_limit()
   assert(fm(w.a) == nil)
 end
 
+-- "ag": the portal's rooms, where the fast-forward is agreed on
+function T.an_agreed_speed_waits_for_the_other_wherever_they_are()
+  local w = setup()
+  for _, c in ipairs({ w.a, w.b }) do c:set_extras({ ff = 1, ag = true }) end
+  stand(w.envB, 60, 60) -- far out of view
+  w.frames(Coop.FF_SIGHT_CALM + 30)
+  assert(w.a:x_view().fl == 1 and w.a:x_view().fp == 1, "the partner is there, at x1")
+  w.a:set_extras({ ff = 4, ag = true })
+  w.frames(5)
+  assert(fm(w.a) == 1, "asked, not accepted: x1")
+  assert(w.b:x_view().fp == 4, "the other hears the wish")
+  w.b:set_extras({ ff = 4, ag = true })
+  w.frames(5)
+  assert(fm(w.a) == nil and fm(w.b) == nil and w.a:x_view().fl == 4, "both: nothing holds it")
+  w.b:set_extras({ ff = 1, ag = true })
+  w.frames(5)
+  assert(fm(w.a) == 1, "one goes back: both do")
+  w.b:leave()
+  w.frames(3)
+  assert(fm(w.a) == nil and w.a:x_view().fl == nil, "alone: no agreement to wait for")
+end
+
 function T.an_invalid_speed_is_ignored()
   local w = speeds(4, 1)
   for _, bad in ipairs({ 0, 5, -1, 2.5, "2", true }) do

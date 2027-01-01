@@ -503,15 +503,15 @@ func speed_button() -> void:
 	main.pad.lift(0)
 	ok("speed_button_writes_the_extras_pref", main.extras_prefs.value("fast_forward") == 2 and main.cfg.get_value("extras", "fast_forward", 0) == 2)
 	var before: int = main.extras_prefs.value("fast_forward")
-	main._input(kk(KEY_TAB))
-	var after_tab: int = main.extras_prefs.value("fast_forward")
-	main.gamepad.speed_key = "Q"
-	main._input(kk(KEY_TAB))
+	main._input(kk(KEY_F))
+	var after_f: int = main.extras_prefs.value("fast_forward")
+	main.gamepad.speed_key = "T"
+	main._input(kk(KEY_F))
 	var after_old: int = main.extras_prefs.value("fast_forward")
-	main._input(kk(KEY_Q))
+	main._input(kk(KEY_T))
 	var after_new: int = main.extras_prefs.value("fast_forward")
-	main.gamepad.speed_key = "Tab"
-	ok("speed_key_follows_the_binding", after_tab != before and after_old == after_tab and after_new != after_old, "%d %d %d %d" % [before, after_tab, after_old, after_new])
+	main.gamepad.speed_key = "F"
+	ok("speed_key_follows_the_binding", after_f != before and after_old == after_f and after_new != after_old, "%d %d %d %d" % [before, after_f, after_old, after_new])
 	main._cycle_speed() # x4 -> x8 -> x1 -> x2, where the next checks expect it
 	main._cycle_speed()
 	main._cycle_speed()
@@ -670,6 +670,33 @@ func speed_hold(main: Node) -> void:
 	mine.load_from(cfg)
 	ok("hold_default_never_takes_a_key_or_button_in_use", mine.hold_key == "" and mine.key_code("A") == KEY_SPACE and mine.bindings_for("g").HoldSpeed == "" and mine.bindings_for("g").R == "a:5:+")
 	mine.free()
+
+	# a partner's wish is asked about, the Speed key accepts it, and either one ends it for both (speed_pact.gd holds the rules)
+	main.extras_prefs.values.fast_forward = 1
+	var heard := func(lo: int, hi: int, now: int) -> void:
+		main.status["x"] = {"ff": true, "fl": lo, "fp": hi, "fm": lo}
+		main.flow_ctl._speed_pact_tick(now)
+	heard.call(1, 1, 0)
+	heard.call(4, 4, 1000)
+	main.panels_ctl._panel_notice("-")
+	heard.call(4, 4, 2000)
+	ok("speed_wish_is_asked_about", main.notice.text.contains("x4") and main.notice.text.contains("accept") and main.extras_prefs.value("fast_forward") == 1, main.notice.text)
+	main._input(kk(KEY_F))
+	ok("speed_key_accepts_the_wish", main.extras_prefs.value("fast_forward") == 4)
+	heard.call(4, 4, 2100)
+	ok("speed_agreed_is_told", main.flow_ctl.speed_pact.agreed and main.notice.text.contains("Everyone accepted"), main.notice.text)
+	heard.call(1, 1, 2200)
+	ok("speed_ends_with_the_partner", main.extras_prefs.value("fast_forward") == 1 and main.notice.text.contains("normal speed"), main.notice.text)
+	main._input(kk(KEY_F))
+	ok("speed_asking_says_who_has_to_accept", main.extras_prefs.value("fast_forward") == 2 and main.notice.text.contains("x2"), main.notice.text)
+	main.extras_prefs.values.fast_forward = 4
+	var was: RefCounted = main.core
+	main.core = FakeCore.new()
+	heard.call(1, 1, 3000)
+	ok("speed_another_game_starts_at_x1", main.extras_prefs.value("fast_forward") == 1, str(main.extras_prefs.value("fast_forward")))
+	main.core = was
+	main.status["x"] = {"ff": true}
+	main.extras_prefs.values.fast_forward = 2
 
 # The two quick signals on a key and a button: one per press, only with the game up, a partner and the option on
 func quick_signals(main: Node) -> void:

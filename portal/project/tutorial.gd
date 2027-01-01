@@ -14,7 +14,8 @@ const Settings := preload("res://settings.gd")
 const BetaScope := preload("res://beta_scope.gd")
 
 const SEEN_KEY := "tutorial_seen"
-const ARROWS := {KEY_RIGHT: 16, KEY_LEFT: 32, KEY_UP: 64, KEY_DOWN: 128} # the arrow keys and the direction each one presses by default
+const ARROWS := {KEY_RIGHT: 16, KEY_LEFT: 32, KEY_UP: 64, KEY_DOWN: 128} # the arrow keys and the direction each one presses when they are the player's
+const WASD := {KEY_W: 64, KEY_A: 32, KEY_S: 128, KEY_D: 16} # and the default ones
 
 
 static func seen(cfg: ConfigFile) -> bool:
@@ -81,7 +82,13 @@ static func key_line(key_map: Dictionary, with_menu := false) -> String:
 	var arrows := true
 	for code in ARROWS:
 		arrows = arrows and (int(key_map.get(code, 0)) & ARROWS[code]) != 0
+	var wasd := true
+	for code in WASD:
+		wasd = wasd and (int(key_map.get(code, 0)) & WASD[code]) != 0
 	var parts: Array = [Lang.t("arrow keys move")] if arrows else []
+	if wasd:
+		parts.append(Lang.t("%s move") % " ".join(WASD.keys().map(key_name)))
+		arrows = true
 	var codes := key_map.keys()
 	codes.sort_custom(func(a, b): return int(key_map[a]) < int(key_map[b]) if int(key_map[a]) != int(key_map[b]) else a < b)
 	for code in codes:

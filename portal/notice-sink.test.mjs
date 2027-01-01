@@ -118,7 +118,7 @@ test('notice bubble: the Lua side writes a notice only through notify', () => {
   assert.equal(notices.length, 1, 'one console:log writes a notice (env.notify)');
   assert.ok(/notify = function\(text\)/.test(entry.split('\n').find((l) => /NOTICE_PREFIX/.test(l)) ?? ''));
   for (const a of logs) {
-    assert.ok(/NOTICE_PREFIX|"@@coop-(debug|event|perf|pair) "|STATUS_PREFIX|^l$|^text$|^s$|^s\)|logline\.lines/.test(a) || /^(text|s|l)\b/.test(a), 'an unexpected console:log: ' + a);
+    assert.ok(/NOTICE_PREFIX|"@@coop-(debug|event|perf|pair|mouse) "|STATUS_PREFIX|^l$|^text$|^s$|^s\)|logline\.lines/.test(a) || /^(text|s|l)\b/.test(a), 'an unexpected console:log: ' + a);
   }
   for (const f of readdirSync(join(ROOT, 'lua', 'lib'), { recursive: true }).map((f) => f.split('\\').join('/')).filter((f) => f.endsWith('.lua'))) {
     const src = readFileSync(join(ROOT, 'lua', 'lib', f), 'utf8');

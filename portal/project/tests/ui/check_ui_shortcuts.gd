@@ -75,7 +75,7 @@ func desktop() -> void:
 	ok("f1_opens", main.shortcuts_page != null)
 	if main.shortcuts_page == null:
 		return
-	ok("keys_default", shown("keyboard", "A") == "X" and shown("keyboard", "Speed") == "Tab", shown("keyboard", "A"))
+	ok("keys_default", shown("keyboard", "A") == "E" and shown("keyboard", "Speed") == "F", shown("keyboard", "A"))
 	ok("fixed_keys", shown("keyboard", "This list") == "F1" and shown("keyboard", "Full screen") == "F11" and shown("keyboard", "Save a picture (in a game)") == "F12")
 	ok("pad_listed_without_a_pad", has_section("controller"))
 	ok("no_touch_on_a_desktop", not has_section("touch"))
@@ -84,6 +84,15 @@ func desktop() -> void:
 	key(KEY_DOWN)
 	await frames()
 	ok("arrows_scroll", scroll.scroll_vertical > 0, str(scroll.scroll_vertical))
+	var at := scroll.scroll_vertical
+	key(KEY_W)
+	await frames()
+	ok("the_game_keys_move_too", scroll.scroll_vertical < at, "%d %d" % [at, scroll.scroll_vertical])
+	key(KEY_Q)
+	await frames()
+	ok("the_back_key_goes_back", main.shortcuts_page == null)
+	key(KEY_F1)
+	await frames()
 	key(KEY_F1)
 	await frames()
 	ok("f1_closes", main.shortcuts_page == null)
@@ -100,7 +109,7 @@ func desktop() -> void:
 	await frames()
 	ok("esc_closes", main.shortcuts_page == null)
 
-	main.gamepad.set_game_key("A", KEY_F1)
+	main.gamepad.set_game_key("L", KEY_F1) # A would be Enter in the menus
 	key(KEY_F1)
 	await frames()
 	ok("f1_as_a_game_key_opens_nothing", main.shortcuts_page == null)

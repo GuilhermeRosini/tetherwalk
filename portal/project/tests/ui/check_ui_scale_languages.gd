@@ -1149,7 +1149,7 @@ func tutorial_checks() -> void:
 	ok("tutorial_every_screen_has_text", empty.is_empty(), str(empty))
 	# the controls are the code's: the keyboard line names every key main.gd reads, the menu line names Esc, the Guide button, the handle
 	var line: String = Tutorial.key_line(KEYS)
-	ok("tutorial_keyboard_keys_from_the_code", line == "Keyboard: arrow keys move, X is A, Z is B, Backspace is Select, Enter is Start, S is R, A is L.", line)
+	ok("tutorial_keyboard_keys_from_the_code", line == "Keyboard: W A S D move, E is A, Q is B, Shift is B, CapsLock is Select, Tab is Start, X is R, Z is L.", line)
 	ok("tutorial_menu_names_the_ways", screens[4].lines.size() == 3 and screens[4].lines[0].contains("Esc") and screens[4].lines[1].contains("Guide") and screens[4].lines[1].contains("Select and Start")
 		and screens[4].lines[2].contains("double-tap") and screens[4].lines[2].contains("Menu handle"), str(screens[4].lines))
 	ok("tutorial_menu_hold_time_is_the_codes", Gamepad.MENU_HOLD_S < 1.0 and not screens[4].lines[1].contains("seconds"), str(Gamepad.MENU_HOLD_S))

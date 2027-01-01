@@ -333,6 +333,7 @@ static func parse_event(line: String) -> Dictionary:
 
 
 const PERF_PREFIX := "@@coop-perf "
+const MOUSE_PREFIX := "@@coop-mouse " # 1 or 0: an option of the game's menus is under the mouse
 # A client log line meant for the log only (debug detail: result codes, counters, reasons): the portal prints it and shows nothing
 # 
 const DEBUG_PREFIX := "@@coop-debug "
@@ -398,7 +399,7 @@ static func part_reset(st_lines: Lines = null) -> void:
 
 
 ## THE router of the client's console lines (main.gd's loop calls nothing else). Returns {kind, ...}:
-##   status {status}   event {event}   perf {rtt}   chunk (a piece of a longer line, nothing to do)   debug {text}
+##   status {status}   event {event}   perf {rtt}   mouse {over}   chunk (a piece of a longer line, nothing to do)   debug {text}
 ##   notice {text}     the only kind that may reach the bubble, and even then through NoticeFilter.clean at the bubble
 ##   error {text}      a Lua / mGBA failure: the player gets NoticeFilter.friendly_error, the text goes to the log
 ##   log {text}        anything else, "@@" lines the portal does not know included: the log file only
@@ -421,6 +422,8 @@ static func route_line(raw: String, st_lines: Lines = null) -> Dictionary:
 	if line.begins_with(PERF_PREFIX):
 		var pf := parse_perf(line)
 		return {"kind": "perf", "rtt": int(pf.get("rtt", -1))} if not pf.is_empty() else {"kind": "log", "text": line}
+	if line.begins_with(MOUSE_PREFIX):
+		return {"kind": "mouse", "over": line.ends_with("1")}
 	if line.begins_with(DEBUG_PREFIX):
 		return {"kind": "debug", "text": line.substr(DEBUG_PREFIX.length())}
 	if line.begins_with(NoticeFilter.NOTICE_PREFIX):

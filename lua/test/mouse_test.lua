@@ -126,6 +126,21 @@ T.off_forgets_what_was_asked = emerald(function()
   assert(g:run(40) == "")
 end)
 
+T.it_says_when_an_option_is_under_it = emerald(function()
+  local g = game({ last = 2 })
+  local function over(x, y)
+    if x then g.mouse:event("move", x, y) end
+    g.frame = g.frame + Mouse.LOOK
+    return g.mouse:over(g.frame)
+  end
+  assert(not over(), "a mouse that is not over the picture")
+  assert(over(200, 30), "an option")
+  assert(not over(20, 100), "beside the menu")
+  assert(over(200, 30))
+  g.mouse:event("off")
+  assert(not over(), "gone")
+end)
+
 function T.another_game_has_the_buttons_alone()
   local was = romselect.current
   romselect.current = { id = "bpre" }
