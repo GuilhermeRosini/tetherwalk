@@ -796,7 +796,7 @@ func gamepad_in_the_portal() -> void:
 	var rows := find_all(page, "Button", []).filter(func(b): return String(b.name).begins_with("assign_"))
 	ok("pad_page_has_a_row_per_gba_key", rows.size() == 29, str(rows.size())) # ten GBA keys + Speed + hold + two signals + Menu on the pad, ten keyboard keys, the keyboard's Speed, hold and signal keys
 	ok("pad_page_speed_rows", page.find_child("assign_Speed", true, false) != null and page.find_child("assign_speed_key", true, false) != null and page.find_child("reset_speed_key", true, false) != null)
-	ok("pad_page_option_rows", find_all(page, "CheckBox", []).filter(func(c): return not String(c.name).begins_with("listen_")).size() == 1 and find_all(page, "OptionButton", []).size() == 2 and find_all(page, "HSlider", []).size() == 5)
+	ok("pad_page_option_rows", find_all(page, "CheckBox", []).filter(func(c): return not String(c.name).begins_with("listen_")).size() == 1 and find_all(page, "OptionButton", []).size() == 3 and find_all(page, "HSlider", []).size() == 5)
 	# remap from the page
 	page.find_child("assign_A", true, false).pressed.emit()
 	await process_frame

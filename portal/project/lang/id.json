@@ -2939,5 +2939,10 @@
  "Other games and saves": "Game dan simpanan lain",
  "Which save?": "Simpanan yang mana?",
  "Type the room code": "Ketik kode room",
- "Multiplayer": "Multipemain"
+ "Multiplayer": "Multipemain",
+ "Mouse": "Mouse",
+ "White glove": "Sarung tangan putih",
+ "Arrow": "Panah",
+ "Off (the system's pointer, the game ignores it)": "Mati (penunjuk sistem, game mengabaikannya)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "Di menu game: arahkan untuk memilih, tombol kiri untuk menerima, kanan untuk kembali, roda untuk naik dan turun. Untuk saat ini hanya Emerald bahasa Inggris."
 }

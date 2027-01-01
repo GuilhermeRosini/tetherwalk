@@ -167,7 +167,7 @@
   "%d h %d min",
   "Orange"
  ],
- "it": [
+ "it": ["Mouse", 
   "Streaming",
   "Pixel",
   "Controller %d",
@@ -201,7 +201,7 @@
   "%d min",
   "%d h %d min"
  ],
- "id": [
+ "id": ["Mouse", 
   "Streaming",
   "Pokémon Emerald",
   "Pokémon FireRed",
@@ -367,7 +367,7 @@
   "ISO (2026-11-11)",
   "GBA ROM"
  ],
- "pt": ["Multiplayer", 
+ "pt": ["Mouse", "Multiplayer", 
   "Streaming",
   "Pokémon Emerald",
   "Pokémon FireRed",

@@ -2939,5 +2939,10 @@
  "Other games and saves": "다른 게임과 저장",
  "Which save?": "어떤 저장인가요?",
  "Type the room code": "방 코드 입력",
- "Multiplayer": "멀티플레이"
+ "Multiplayer": "멀티플레이",
+ "Mouse": "마우스",
+ "White glove": "하얀 장갑",
+ "Arrow": "화살표",
+ "Off (the system's pointer, the game ignores it)": "끔 (시스템 포인터, 게임은 무시)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "게임 메뉴에서: 가리켜 선택, 왼쪽 버튼으로 확인, 오른쪽 버튼으로 뒤로, 휠로 위아래. 지금은 영어판 에메랄드만 지원합니다."
 }

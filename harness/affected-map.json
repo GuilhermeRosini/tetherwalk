@@ -44,6 +44,7 @@
   "logline",
   "mailbox",
   "mon",
+  "mouse",
   "names",
   "npcs",
   "obs",
@@ -7104,6 +7105,57 @@
     "save",
     "sha256",
     "title"
+   ]
+  },
+  "mouse-menus": {
+   "files": [
+    "harness/lib/patch.mjs",
+    "harness/scenarios/mouse-menus.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "coop",
+    "mon",
+    "mouse",
+    "rom",
+    "title"
+   ]
+  },
+  "mouse-pair-battle": {
+   "files": [
+    "harness/lib/patch.mjs",
+    "harness/lib/record-bc.mjs",
+    "harness/lib/tlsroom.mjs",
+    "harness/lib/way-out.mjs",
+    "harness/scenarios/mouse-pair-battle.mjs",
+    "harness/scenarios/pair-battle-switches.mjs",
+    "harness/scenarios/wild-pair-battle.mjs",
+    "portal/loopback-tls.mjs",
+    "server/deliveries.mjs",
+    "server/pairkeys.mjs",
+    "server/restart.mjs",
+    "server/tls.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "aiplus_hook",
+    "coop",
+    "follow",
+    "invite",
+    "mon",
+    "mouse",
+    "names",
+    "pair",
+    "partner",
+    "reserve",
+    "rom",
+    "save",
+    "screen",
+    "sha256",
+    "title",
+    "together",
+    "tune"
    ]
   },
   "museum-second-grunt-after-level-up": {

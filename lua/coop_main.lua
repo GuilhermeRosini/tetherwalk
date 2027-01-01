@@ -184,6 +184,7 @@ coop = {
   shown = function(on) c:set_shown(on) end, -- this seat's game is on screen (true) or not (false: it draws no ghosts)
   one_view = function(on) c:set_one_view(on) end, -- the session is in One view (true) or not: the leash's screen box needs it
   key_icons = function(labels) return key_icons:set(labels) end, -- what the game's texts show for each button (lib/keyicons.lua)
+  mouse = function(what, x, y) c.mouse:event(what, x, y) end, -- the mouse over the game's picture (lib/mouse.lua)
   signal = function(i) return c:send_signal(i) end, -- a quick signal to the partner (index 1-5 of lib/hud.lua SIGNALS)
   portal_status = function() emit_status(true) end, -- the portal asks for the status line again
   pair_battle = function(a, b) return c:pair_battle(a, b) end, -- pair battle against trainers a and b

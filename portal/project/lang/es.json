@@ -2939,5 +2939,10 @@
  "Other games and saves": "Otros juegos y partidas",
  "Which save?": "¿Qué partida?",
  "Type the room code": "Escribe el código de la sala",
- "Multiplayer": "Multijugador"
+ "Multiplayer": "Multijugador",
+ "Mouse": "Ratón",
+ "White glove": "Guante blanco",
+ "Arrow": "Flecha",
+ "Off (the system's pointer, the game ignores it)": "Desactivado (puntero del sistema, el juego lo ignora)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "En los menús del juego: apunta para elegir, botón izquierdo para aceptar, derecho para volver, rueda para subir y bajar. Por ahora solo Emerald en inglés."
 }

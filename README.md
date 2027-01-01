@@ -35,6 +35,8 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | **Começar sem complicação** | O primeiro jogo abre direto; a lista de saves só aparece quando existe algum. O painel de dois jogadores mostra só o essencial, e o resto fica em "Mais opções". |
 | **Ícones que trocam sozinhos** | Os textos do jogo mostram a tecla ou o botão que você realmente aperta e acompanham o último aparelho usado (teclado, PlayStation, Xbox ou Nintendo). Por enquanto só no Emerald em inglês. |
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
+| **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma, botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
+| **Opção "Mouse"** | Em Configurações > Controles: luva branca, seta ou desligado. |
 | **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
 | **Botões** | X (Cross) confirma; Círculo e Quadrado voltam. Dá para trocar em "Layout dos botões". |
 
@@ -42,8 +44,8 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 `GODOT=<Godot 4.7.2> sh portal/local-build.sh <pasta do Tetherwalk baixado>` e dê dois cliques em "Jogar Pokemon Online".
 A ROM é você quem coloca: nenhuma vem aqui, e o arquivo dela nunca é alterado.
 
-**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones no FireRed e no LeafGreen, mouse dentro do jogo e tradução
-do jogo para o português.
+**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones e mouse no FireRed e no LeafGreen, mouse nas telas de
+escrever o nome, de opções e do PC de Pokémon, e tradução do jogo para o português.
 
 > [!IMPORTANT]
 > **Tetherwalk is in alpha.** Every feature is labelled by how well it is proven, and nothing is labelled Stable yet. No person has

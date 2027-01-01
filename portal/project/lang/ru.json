@@ -2939,5 +2939,10 @@
  "Other games and saves": "Другие игры и сохранения",
  "Which save?": "Какое сохранение?",
  "Type the room code": "Введите код комнаты",
- "Multiplayer": "Вместе"
+ "Multiplayer": "Вместе",
+ "Mouse": "Мышь",
+ "White glove": "Белая перчатка",
+ "Arrow": "Стрелка",
+ "Off (the system's pointer, the game ignores it)": "Выкл. (системный указатель, игра его не замечает)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "В меню игры: наведите, чтобы выбрать, левая кнопка подтверждает, правая возвращает, колесо двигает вверх и вниз. Пока только английский Emerald."
 }

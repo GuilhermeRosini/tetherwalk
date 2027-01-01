@@ -129,6 +129,9 @@ const PICTURE := {
 	"badge_other": "8C661F",
 }
 
+# The pixels of the pointer (mouse_menu.gd): outline, white, shade
+const POINTER := {"K": "202633", "W": "ffffff", "S": "bec8d8"}
+
 # The start menu (start_menu.gd): light boxes with a rim in the game's colour over its landscape, the same in every theme. The ink reads
 # on the paper and on the row picked; "mark" and "mark_dark" are the row marker's top and its shade.
 const START := {

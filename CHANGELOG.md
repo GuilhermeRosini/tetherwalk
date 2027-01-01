@@ -6,6 +6,10 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
+- **The mouse in the game's menus** (English Emerald): point at an option to choose it, left button to accept, right button to go back, the
+  wheel for up and down. The start menu, choices, the bag, the party, the battle and its targets, and the title menu; elsewhere the left
+  button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is a
+  white glove or an arrow (**Settings > Controls > Mouse**).
 - **Start menu**: the app opens on a menu of its own that asks one thing at a time. Single player: which game, which save file, and it
   starts. Multiplayer: play on this PC, create a room or join one. The landscape changes with the game, a game without its ROM asks for it,
   and a button switches between Portuguese and English. The lobby as it was is under "Other games and saves".

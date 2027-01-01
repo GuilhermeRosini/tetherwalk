@@ -2939,5 +2939,10 @@
  "Other games and saves": "Diğer oyunlar ve kayıtlar",
  "Which save?": "Hangi kayıt?",
  "Type the room code": "Oda kodunu yaz",
- "Multiplayer": "Çok oyunculu"
+ "Multiplayer": "Çok oyunculu",
+ "Mouse": "Fare",
+ "White glove": "Beyaz eldiven",
+ "Arrow": "Ok",
+ "Off (the system's pointer, the game ignores it)": "Kapalı (sistem imleci, oyun yok sayar)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "Oyunun menülerinde: seçmek için göster, sol düğme onaylar, sağ düğme geri döner, tekerlek yukarı ve aşağı gider. Şimdilik yalnızca İngilizce Emerald."
 }

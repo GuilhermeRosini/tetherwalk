@@ -188,6 +188,7 @@ const META := {
 	"touch/menu_back": {"category": "Controls", "level": "advanced", "keywords": "touch buttons menu back"},
 	"touch/menu_handle": {"category": "Controls", "level": "advanced", "keywords": "touch menu handle open"},
 	"pad/layout": {"category": "Controls", "level": "basic", "keywords": "controller gamepad buttons remap assign"},
+	"pad/mouse": {"category": "Controls", "level": "basic", "keywords": "mouse pointer cursor click glove arrow wheel"},
 	"pad/icons": {"category": "Controls", "level": "basic", "keywords": "controller keyboard buttons icons pictures prompts playstation xbox"},
 	"pad/hide_touch": {"category": "Controls", "level": "advanced", "keywords": "controller gamepad hide touch buttons"},
 	"pad/deadzone": {"category": "Controls", "level": "advanced", "keywords": "controller stick dead zone drift sensitivity"},

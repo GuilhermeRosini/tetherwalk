@@ -36,6 +36,7 @@ const TouchPad := preload("res://touch_pad.gd")
 const TouchPrefs := preload("res://touch_prefs.gd")
 const Gamepad := preload("res://gamepad.gd")
 const ButtonIcons := preload("res://button_icons.gd")
+const MouseMenu := preload("res://mouse_menu.gd")
 const LayoutEditor := preload("res://touch_layout_editor.gd")
 const Perf := preload("res://perf.gd")
 const LinkQuality := preload("res://link_quality.gd")
@@ -166,6 +167,7 @@ var ff_clock := 0.0 # wall-clock credit of the fast-forward
 var overlay_editor: OverlayEditor # "Place the overlays" while it is open
 var gamepad := Gamepad.new() # game controllers (gamepad.gd): their keys join the keyboard's and the touch keys', and the [gamepad] section of the cfg
 var button_icons := ButtonIcons.new() # the buttons the game's texts name, as this player presses them
+var mouse_menu := MouseMenu.new() # the mouse in the game's menus
 var layout_editor: LayoutEditor
 var friends := Friends.new()
 var library := RomLibrary.new()
@@ -826,6 +828,8 @@ func _process(delta: float) -> void:
 		if core != null:
 			ProblemShot.clear(config_path)
 		_shot_core = core
+	if TwoPlayers.active == null or seat == 0:
+		MouseMenu.show_pointer(gamepad.values.mouse, get_tree().root.size.y)
 	if core == null or screen == null or app_paused or closed: # in the background the game waits (Android rarely runs this then anyway); once closed the core is unloaded and has no picture
 		return
 	var covered := menu.visible or game_settings != null or saves_screen != null or ach_screen != null or route_guide != null or shortcuts_page != null # a panel is over the game: the keys go to it
@@ -845,6 +849,7 @@ func _process(delta: float) -> void:
 	if menu_badge != null and touch:
 		menu_ctl._show_badge(Time.get_ticks_msec())
 	button_icons.tick(gamepad, core, Time.get_ticks_msec())
+	mouse_menu.tick(gamepad.values.mouse, core, asked)
 	var mask := pad.mask if pad and not asked else 0
 	if not asked:
 		mask |= gamepad.keyboard_mask() # the keyboard's game keys: KEYS unless the player chose others (Settings > Controller)

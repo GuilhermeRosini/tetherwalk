@@ -31,6 +31,7 @@ local options = require("lib.options")
 local art = require("lib.art")
 local duel = require("lib.duel")
 local screen = require("lib.screen")
+local mouse = require("lib.mouse")
 local solo = require("lib.solo")
 local reunite = require("lib.reunite")
 local invite = require("lib.invite")
@@ -88,6 +89,7 @@ function M.new(env)
     reqs = {}, mine = {}, req_n = 0, answer = nil, shown = nil, rules_rev = 0,
     -- screen sync: the title follow and the shared boxes; the keys this client added to the game
     screen = screen.new(env.mem), keys_added = 0,
+    mouse = mouse.new(env.mem), mouse_added = 0, -- the mouse in the game's menus, and the keys it holds
     -- story lock-step: the shared scene running here ({ p, sid, state = "shared", role, steps,
     -- step }: the per-player steps it ran and the one under way), the last SCENE_SEQ seen; this game's request ({ s, p, g, m,
     -- ask, state }) and the partner's ({ s, p, g, m, lt, f, ask, go, state }), our counter, a start to make again, the B
@@ -364,6 +366,10 @@ function Coop:_frame()
   if self.keys_added ~= 0 and self.env.keys then
     self.env.keys.clear(self.keys_added)
     self.keys_added = 0
+  end
+  if self.mouse_added ~= 0 and self.env.keys then
+    self.env.keys.clear(self.mouse_added)
+    self.mouse_added = 0
   end
   local test = self.test
   if test and test.failed then return end -- a modified game that failed the self-test: it plays alone, untouched

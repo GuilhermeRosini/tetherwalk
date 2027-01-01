@@ -51,6 +51,7 @@ func _game_screen() -> void:
 	shell.screen.set_anchors_preset(Control.PRESET_TOP_LEFT)
 	shell.screen.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	shell.screen.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	shell.screen.gui_input.connect(func(e: InputEvent): shell.mouse_menu.take(e, shell.screen.size))
 	shell.screen.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	shell.game.add_child(shell.screen)
 	_apply_video()

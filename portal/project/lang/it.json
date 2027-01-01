@@ -2939,5 +2939,10 @@
  "Other games and saves": "Altri giochi e salvataggi",
  "Which save?": "Quale salvataggio?",
  "Type the room code": "Scrivi il codice della stanza",
- "Multiplayer": "Multigiocatore"
+ "Multiplayer": "Multigiocatore",
+ "Mouse": "Mouse",
+ "White glove": "Guanto bianco",
+ "Arrow": "Freccia",
+ "Off (the system's pointer, the game ignores it)": "Disattivato (puntatore di sistema, il gioco lo ignora)",
+ "In the game's menus: point to choose, left button to accept, right button to go back, wheel for up and down. English Emerald only for now.": "Nei menu del gioco: punta per scegliere, tasto sinistro per confermare, destro per tornare indietro, rotella per su e giù. Per ora solo Emerald in inglese."
 }

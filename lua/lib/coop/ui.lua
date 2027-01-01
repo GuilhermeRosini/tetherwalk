@@ -452,6 +452,11 @@ function Coop:cheat_badge(i, on) return self.extras:badge(i, on) end
 function Coop:on_keys_read()
   local k = self.env.keys
   if not k or (self.test and self.test.failed) then return end
+  local mouse = self.mouse:keys(self.frame) & ~k.get()
+  if mouse ~= 0 then -- as if the player had pressed them: the rules below see no difference
+    k.add(mouse)
+    self.mouse_added = self.mouse_added | mouse
+  end
   local held = k.get()
   local off = self.screen:filter(held & ~self.keys_added) -- the player's own keys (a second read this frame sees ours)
   local replay = self.trade:replaying() -- FireRed's Quest Log recap: only the player's own skip button may end it
