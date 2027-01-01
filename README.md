@@ -37,7 +37,7 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
 | **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma, botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
 | **Opção "Mouse"** | Em Configurações > Controles: luva branca, seta ou desligado. |
-| **Emerald em português** | Com o app em português, o Emerald em inglês aparece traduzido na hora. **Já traduzidos:** menus do dia a dia, batalha, todas as falas da história e dos personagens, TV, telefonemas do POKéNAV, concursos, Battle Frontier, descrições de itens, golpes e habilidades e a Pokédex até o nº 160. **Ainda em inglês:** o resto da Pokédex e algumas telas. Nomes de Pokémon, golpes, itens e lugares ficam em inglês de propósito. O arquivo da ROM não muda, e cada jogador pode usar um idioma. |
+| **Emerald em português** | Com o app em português, o Emerald em inglês aparece traduzido na hora. **Já traduzidos:** menus do dia a dia, batalha, todas as falas da história e dos personagens, TV, telefonemas do POKéNAV, concursos, Battle Frontier, descrições de itens, golpes e habilidades, a Pokédex inteira, as telas dos menus e os avisos do próprio co-op dentro do jogo. **Ainda em inglês:** as palavras que são figuras do jogo (como os títulos do POKéNAV) e a lista de palavras prontas para cartas e perfil. Nomes de Pokémon, golpes, itens e lugares ficam em inglês de propósito. O arquivo da ROM não muda, e cada jogador pode usar um idioma. |
 | **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
 | **Botões** | X (Cross) confirma; Círculo e Quadrado voltam. Dá para trocar em "Layout dos botões". |
 
@@ -46,8 +46,7 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 A ROM é você quem coloca: nenhuma vem aqui, e o arquivo dela nunca é alterado.
 
 **Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones e mouse no FireRed e no LeafGreen, mouse nas telas de
-escrever o nome, de opções e do PC de Pokémon, o resto da tradução do Emerald (o resto da Pokédex,
-algumas telas e os avisos do próprio co-op dentro do jogo) e a tradução do FireRed e do LeafGreen.
+escrever o nome, de opções e do PC de Pokémon, e a tradução do FireRed e do LeafGreen.
 
 > [!IMPORTANT]
 > **Tetherwalk is in alpha.** Every feature is labelled by how well it is proven, and nothing is labelled Stable yet. No person has

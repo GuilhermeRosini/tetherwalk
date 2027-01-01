@@ -19,6 +19,8 @@ function table(lang) {
   return out;
 }
 const EN = table('en'), OWN = REC.lang === 'en' ? EN : table(REC.lang);
+// COOP_GAME_LANGUAGE (lib/emu.mjs) puts a game's texts in another language, and the mod's messages with them
+const SHOWN = [...new Set((process.env.COOP_GAME_LANGUAGE ?? '').split(',').filter((l) => l && l !== REC.lang))].map(table);
 
 /** The text of a key in the active ROM's language (English if the language lacks it). */
 export function msg(key) {
@@ -27,9 +29,15 @@ export function msg(key) {
   return s;
 }
 
-/** A RegExp matching the message of `key` wherever it appears in a log line. */
+/** A RegExp matching the message of `key` wherever it appears in a log line, in any language the games of this run show. */
 export function msgRe(key, flags = '') {
-  const src = msg(key).split(/(%[sd%]|\n|\.\.\.|…)/).map((p) => {
+  const texts = [msg(key), ...SHOWN.map((t) => t[key]).filter(Boolean)];
+  return new RegExp(texts.length === 1 ? source(texts[0]) : `(?:${texts.map(source).join('|')})`, flags);
+}
+
+// the text as a regex source
+function source(text) {
+  return text.split(/(%[sd%]|\n|\.\.\.|…)/).map((p) => {
     if (p === '%s') return '.+?';
     if (p === '%d') return '\\d+';
     if (p === '%%') return '%';
@@ -37,7 +45,6 @@ export function msgRe(key, flags = '') {
     if (p === '...' || p === '…') return '(?:\\.\\.\\.|…)';
     return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ +/g, '\\s+');
   }).join('');
-  return new RegExp(src, flags);
 }
 
 /** A RegExp matching any of several messages (by key), optionally with extra literal alternatives (regex source strings, e.g. a debug log). */

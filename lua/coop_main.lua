@@ -26,6 +26,7 @@ if not rom or not romselect.playable(rom) then
   return
 end
 local Coop = require("lib.coop")
+local strings = require("lib.strings")
 local logline = require("lib.logline")
 
 local buffer = console:createBuffer("Coop")
@@ -186,7 +187,11 @@ coop = {
   own_language = function(on) c:set_own_language(on == true) end, -- "Each player in their own language" (off by default)
   shown = function(on) c:set_shown(on) end, -- this seat's game is on screen (true) or not (false: it draws no ghosts)
   one_view = function(on) c:set_one_view(on) end, -- the session is in One view (true) or not: the leash's screen box needs it
-  language = function(lang) return translation:set(lang) end, -- the game's own texts in the player's language (lib/translation.lua)
+  language = function(lang) -- the game's own texts in the player's language (lib/translation.lua), and the mod's with them
+    local on = translation:set(lang)
+    strings.use(on and lang or nil)
+    return on
+  end,
   key_icons = function(labels) return key_icons:set(labels) end, -- what the game's texts show for each button (lib/keyicons.lua)
   mouse = function(what, x, y) c.mouse:event(what, x, y) end, -- the mouse over the game's picture (lib/mouse.lua)
   signal = function(i) return c:send_signal(i) end, -- a quick signal to the partner (index 1-5 of lib/hud.lua SIGNALS)

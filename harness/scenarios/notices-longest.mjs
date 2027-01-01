@@ -3,7 +3,7 @@
 // notices-longest: the two longest notices of each language (lua/data/text/*.lua) in the game's own box (coop.textbox on).
 // Pass = every word of the notice is in the box's pages, in order (nothing cut), every line fits the box by the ROM's own glyph
 // widths, a page holds at most two lines, A closes it and the player is in free control again. Frames of each page of the longest
-// French and German ones go to .local/<...>/notice-shots/ (never committed).
+// French, German and Portuguese ones go to .local/<...>/notice-shots/ (never committed).
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Duo } from '../lib/duo.mjs';
@@ -53,7 +53,7 @@ export default async function (t, states) {
     await d.connect();
     await d.step(600);
     await d.A.lua('coop.textbox(true)');
-    for (const lang of ['de', 'fr', 'es', 'it', 'en']) {
+    for (const lang of ['de', 'fr', 'es', 'it', 'pt', 'en']) {
       for (const [k, key] of (await d.A.lua(LONGEST(lang))).split('|').entries()) {
         const tag = `${lang} ${key}`;
         t.check(`${tag}: free before`, (await d.until(() => free(d.A), { max: 600 })) >= 0);
@@ -64,7 +64,7 @@ export default async function (t, states) {
         const [whole, widest, lines, pages, big] = m.split('|');
         t.check(`${tag}: in the box, whole, every line inside 208 px, two lines a page`, whole === 'true' && Number(widest) <= 208 && Number(lines) <= 2,
           `whole ${whole}, widest ${widest} px, ${lines} lines, ${pages} pages, biggest step ${big} bytes`);
-        const shoot = k === 0 && (lang === 'fr' || lang === 'de') && open >= 0;
+        const shoot = k === 0 && (lang === 'fr' || lang === 'de' || lang === 'pt') && open >= 0;
         let presses = 0;
         for (; presses < 14 && (await d.A.lua('return tostring(coop.client.gbox.showing)')) !== 'nil'; presses++) {
           await d.step(shoot || presses === 0 ? 400 : 200);

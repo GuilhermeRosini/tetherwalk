@@ -722,7 +722,7 @@ end
 
 -- the labels of the menu with every entry fit in the mailbox, in every language
 function T.the_longest_menu_fits()
-  for _, lang in ipairs({ "en", "es", "fr", "de", "it" }) do
+  for _, lang in ipairs({ "en", "es", "fr", "de", "it", "pt" }) do
     local t, list = require("data.text." .. lang), {}
     for i, k in ipairs({ "trade", "give_mon", "give_item", "duel", "reunite", "continue", "cancel" }) do list[i] = t["menu." .. k] end
     assert(#trade.labels(list) <= mailbox.TR_TEXT_BYTES - 1, lang)

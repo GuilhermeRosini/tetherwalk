@@ -2,7 +2,7 @@
 
 -- The mod's own in-game messages: one English table (data/text/en.lua) and, per language, a file that holds only the keys it
 -- translates (data/text/<lang>.lua). The language is the `lang` field of the active ROM's record (data/roms.lua, set by
--- lib/romselect.lua); a ROM without one, a language without a file and a key a file does not hold all fall back to English,
+-- lib/romselect.lua) until M.use names another, the one the game's own texts are shown in (lib/translation.lua); a ROM without one, a language without a file and a key a file does not hold all fall back to English,
 -- never to an error.
 local romselect = require("lib.romselect")
 local M = {}
@@ -19,11 +19,19 @@ local function tbl(lang)
   return loaded[lang] or nil
 end
 
---- The language code of the active ROM ("en" when none is selected).
+-- The languages a game can be shown in that no ROM has: their letters are drawn by lib/translation.lua, so M.use is called with its leave
+local SHOWN = { "pt" }
+local used
+
+--- The messages in this language from now on; nil, or one without a file, brings the ROM's own back.
+---@param lang string?
+function M.use(lang) used = lang and loaded[lang] and lang or nil end
+
+--- The language code of the messages: the one M.use named, else the active ROM's ("en" when none is selected).
 ---@return string
 function M.lang()
   local rec = romselect.current
-  return rec and rec.lang or "en"
+  return used or rec and rec.lang or "en"
 end
 
 --- The message for a key in the active language, falling back to English and then to the key itself: a key nobody defined is a bug in the code, not in a translation, so it prints as its own name and is seen (the unit test lists every key the sources use).
@@ -37,5 +45,6 @@ end
 
 tbl("en")
 tbl(M.lang())
+for _, lang in ipairs(SHOWN) do tbl(lang) end
 
 return M

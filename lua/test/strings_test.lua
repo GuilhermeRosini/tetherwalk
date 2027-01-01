@@ -37,7 +37,7 @@ end
 local function unencodable(s)
   for c in s:gmatch(utf8.charpattern) do
     if #c > 1 then
-      if not charset[c] then return c end
+      if not charset[c] and not trade.DRAWN[c] then return c end
     elseif not trade.text(c):byte() or (trade.text(c) == "\0" and c ~= " ") then return c end
   end
 end
@@ -55,6 +55,19 @@ function T.english_is_the_default_and_the_fallback()
   end)
   -- a key nobody defined shows as its own name
   assert(strings.get("no.such.key") == "no.such.key")
+end
+
+-- The app's language wins over the ROM's while the game's own texts are shown in it, and only with a file
+function T.the_shown_language_is_used_until_it_is_taken_back()
+  romselect.current = { lang = "en" }
+  strings.use("pt")
+  assert(strings.lang() == "pt" and strings.get("menu.cancel") == "Cancelar")
+  strings.use("zz")
+  assert(strings.lang() == "en")
+  strings.use("pt")
+  strings.use(nil)
+  assert(strings.get("menu.cancel") == en["menu.cancel"])
+  romselect.current = nil
 end
 
 function T.record_language_is_read_from_the_rom_record()
@@ -97,7 +110,7 @@ function T.every_language_file_is_consistent_with_english()
   end
 end
 
-local LANGUAGES = { "es", "fr", "de", "it" }
+local LANGUAGES = { "es", "fr", "de", "it", "pt" }
 
 -- the file is read like the game reads it, but a broken file is an error here (strings.lua falls back to English instead, so a
 -- syntax error in a translation would otherwise pass every test as English)
@@ -143,6 +156,7 @@ function T.every_language_round_trips_through_the_charset()
       assert(not bytes:find("\255"), lang .. ": " .. k .. " holds the end-of-text byte")
       local back = trade.untext(bytes .. "\255")
       local want = s:gsub("…", "..."):gsub("\n", "") -- untext drops the line breaks
+      if lang == "pt" then want = want:gsub("õ", "œ") end -- drawn on the byte of the other (lib/trade.lua)
       assert(back == want, lang .. ": " .. k .. " does not round-trip: " .. back)
       -- no character other than a plain space became the space byte
       local plain, i = 0, 0
@@ -163,7 +177,7 @@ function T.siblings_wording()
   for k, v in pairs(en) do
     if k:match("^intro%.gender") then assert(not v:lower():find("little"), k .. " says little") end
   end
-  for _, lang in ipairs({ "en", "es", "fr", "de", "it" }) do
+  for _, lang in ipairs({ "en", "es", "fr", "de", "it", "pt" }) do
     local t = require("data.text." .. lang)
     for _, beat in ipairs({ "truck", "birch", "wallace", "balls", "dex", "hof" }) do
       local one, two = t["sib." .. beat], t["sib." .. beat .. "_trio"]

@@ -215,7 +215,7 @@ function main() {
       if (extra.length) throw new Error(`codes the game's text lacks: ${extra}`);
       const lost = was.codes.filter((c) => !is.codes.includes(c));
       if (lost.length) notes.push(`${r.where}: without ${lost}`);
-      for (const line of text.split(/\||\\[pl]/)) if (width(line) > r.box) throw new Error(`a line of ${width(line)} pixels: ${line}`);
+      for (const line of text.split(/\||\\[pl]/)) if (width(line) > (r.story ? r.box : Math.max(r.box, room))) throw new Error(`a line of ${width(line)} pixels: ${line}`);
       if (!sites.has(r.at)) throw new Error('nothing points at it');
       done.push({ at: r.at, bytes });
       same.set(eng.toString('hex'), bytes);

@@ -73,20 +73,24 @@ for i = 0, 25 do CHARS[65 + i], CHARS[97 + i] = 0xBB + i, 0xD5 + i end
 for c, v in pairs({ [" "] = 0x00, ["!"] = 0xAB, ["?"] = 0xAC, ["."] = 0xAD, ["-"] = 0xAE, ["'"] = 0xB4, [","] = 0xB8,
   ["/"] = 0xBA, [":"] = 0xF0, ["%"] = 0x5B, ["+"] = 0x2E, ["\n"] = 0xFE }) do CHARS[c:byte()] = v end
 local ACCENTS = require("data.charset")
+-- The letters of a translation: on bytes the game never prints, drawn or already there (lib/translation.lua, tools/gen-translation.mjs)
+local DRAWN = { ["ã"] = 0x1D, ["õ"] = 0x25, ["Ã"] = 0x08, ["Õ"] = 0x10, ["Â"] = 0x03, ["Ç"] = 0x04, ["Ê"] = 0x07, ["Ô"] = 0x0F }
+M.DRAWN = DRAWN
 
 --- "..." is the game's one-character ellipsis; a character the tables do not hold becomes a space
 ---@param s string ASCII/UTF-8 text
 ---@return string game-charset bytes
 function M.text(s)
   return (s:gsub("%.%.%.", "\u{2026}"):gsub(utf8.charpattern, function(c)
-    return string.char(#c == 1 and CHARS[c:byte()] or ACCENTS[c] or 0)
+    return string.char(#c == 1 and CHARS[c:byte()] or ACCENTS[c] or DRAWN[c] or 0)
   end))
 end
 
 -- The other way (a name read from the ROM): up to the 0xFF end; accents as such, the ellipsis as "..."; a placeholder (0xFC/0xFD
 -- and its byte) and anything else the tables do not hold are left out
 local BACK = {}
-for c, v in pairs(ACCENTS) do BACK[v] = c end
+for c, v in pairs(DRAWN) do BACK[v] = c end
+for c, v in pairs(ACCENTS) do BACK[v] = c end -- last: a name of a French game may hold the œ an õ is drawn on
 BACK[0xB0] = "..."
 for c, v in pairs(CHARS) do if c >= 32 and c < 127 then BACK[v] = string.char(c) end end
 -- "Pokéblock" is one drawing in five pieces, the same bytes for a different word in each language's font (read off the glyphs of

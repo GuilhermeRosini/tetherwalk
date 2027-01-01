@@ -1,0 +1,11 @@
+# Emerald (English, USA/Europe): what an event sent to the game says.
+674b16|A {V02} BERRY virou uma {V03} BERRY.
+674b42|Você já tinha recebido a {V02} BERRY.
+674b6a|O seu POKéMON da equipe ganhou uma FITA especial.
+674b9e|A POKéDEX agora tem o MODO NACIONAL.
+674bd4|Chegou uma palavra rara.
+674bf0|{V02} chegou!
+674c02|A sua equipe está cheia. {V02} não pôde vir.
+674c31|Um novo TREINADOR chegou a HOENN.
+674c86|Estes dados não servem nesta versão.
+675497|Ah, sinto muito, {V01}. O bolso de KEY ITEMS da sua BOLSA está cheio.\pGuarde algo no seu PC e volte para buscar isto.

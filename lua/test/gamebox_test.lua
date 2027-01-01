@@ -51,7 +51,7 @@ function T.steps_join_lines_in_pages_and_pages_in_steps()
 end
 
 function T.every_text_of_the_tables_fits_the_box_steps()
-  for _, lang in ipairs({ "en", "es", "fr", "de", "it" }) do
+  for _, lang in ipairs({ "en", "es", "fr", "de", "it", "pt" }) do
     for k, v in pairs(require("data.text." .. lang)) do
       local g = gamebox.new(nil, w6)
       for _, st in ipairs(g:steps(v:gsub("%%s", "Abcdefghij"):gsub("%%d", "99"))) do

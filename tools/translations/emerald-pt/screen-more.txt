@@ -1,0 +1,557 @@
+# Emerald (English, USA/Europe): the remaining screens: ribbons, records, prompts of the word list, minigames, the wireless menus.
+5ea369|POKéMON ALUGADO
+5ea38d|APELO
+5ea394|ATR.
+5ea678|OVO de POKéMON curioso,|recebido no lugar especial.
+5ea877|PÔSTER
+5eae27|MACH
+5eaeb8|NV. ABERTO
+5eaf9f|CADEIRA DE VIDRO
+5eafab|MESA DE VIDRO
+5eafb6|TREECKO 1.000 FICHAS
+5eafcf|TORCHIC 1.000 FICHAS
+5eafe8|MUDKIP   1.000 FICHAS
+5eb002|  50 FICHAS    ¥1.000
+5eb017|500 FICHAS  ¥10.000
+5eb089|TM32{C1348}1.500 FICHAS
+5eb09c|TM29{C1348}3.500 FICHAS
+5eb0af|TM35{C1348}4.000 FICHAS
+5eb0c2|TM24{C1348}4.000 FICHAS
+5eb0d5|TM13{C1348}4.000 FICHAS
+5eb1a9|TABELA
+5eb1b6|COMEÇAR JÁ
+5eb212|BOLSA
+5eb227|CONCURSO LINK
+5eb234|SOBRE O MODO E
+5eb241|SOBRE O MODO G
+5eb29a|BARRACA VERM.
+5eb2a3|BARRACA AZUL
+5eb32d|EM DUPLA NORMAL
+5eb33e|EM DUPLA VARIADA
+5eb350|EM DUPLA ÚNICA
+5eb361|EM DUPLA PERITA
+5eb372|CENTRO TROCAS
+5eb37f|COLISEU
+5eb3c6|SER O LÍDER
+5eb3d4|ENTRAR
+5eb3df|DOIS ESTILOS
+5eb3f1|NÍVEL ABERTO
+5eb3fc|TIPO E Nº
+5eb40a|ITENS
+5eb415|SÍMBOLOS
+5eb424|PONTOS
+5eb42f|INFO DA TOWER
+5eb43a|POKéMON
+5eb444|SALÃO
+5eb45c|REGRAS
+5eb469|JUIZ: MENTE
+5eb475|JUIZ: TÉCNICA
+5eb482|JUIZ: CORPO
+5eb48e|CONFRONTO
+5eb496|TABELA
+5eb4a3|DUPLO KO
+5eb4ad|REGRAS BÁSICAS
+5eb4b9|TROCA: COM QUEM
+5eb4c7|TROCA: NÚMERO
+5eb4d4|TROCA: NOTAS
+5eb4e0|NÍVEL ABERTO
+5eb4eb|O BÁSICO
+5eb4f9|A NATUREZA
+5eb508|OS GOLPES
+5eb516|SEM FORÇA
+5eb523|NO APERTO
+5eb532|PYRAMID: POKéMON
+5eb543|PYRAMID: RIVAIS
+5eb555|PYRAMID: MAPA
+5eb563|BOLSA
+5eb56e|POKéNAV E BOLSA
+5eb57e|ITENS
+5eb589|ORDEM
+5eb597|POKéMON
+5eb5a6|TREINADORES
+5eb5e5| segundos
+5eb5f9|Garotão
+5eb601|Garotona
+5eb651|CADEIRA BONITA
+5eb65e|MESA BONITA
+5eb77d|SALA DO RANKING
+5eb78a|TROCA DE PRÊMIOS
+5ec029|Nº {D00}
+5ec06c|Junte quatro palavras ou frases
+5ec08a|e faça o seu perfil.
+5ec0a1|Junte seis palavras ou frases
+5ec0be|e faça uma mensagem.
+5ec0d2|Ache palavras para o que
+5ec0f0|você sente agora.
+5ec117|Junte nove palavras ou frases
+5ec135|e faça uma mensagem.
+5ec149|Mude só uma palavra ou frase
+5ec168|e melhore a canção do BARDO.
+5ec185|O seu perfil
+5ec192|O que sente no começo da batalha
+5ec1b5|O que diz se vence uma batalha
+5ec1d6|O que diz se perde uma batalha
+5ec1f8|A resposta
+5ec203|A mensagem da CARTA
+5ec228|A canção nova
+5ec235|Junte duas palavras ou frases
+5ec252|e faça uma frase da moda.
+5ec26c|A frase da moda
+5ec27e|é a mostrada. Tudo bem?
+5ec291|Junte duas palavras ou frases
+5ec2ae|para ensinar a ela.
+5ec2ca|Ache palavras que combinem
+5ec2df|com este TREINADOR.
+5ec2f4|A imagem:
+5ec2ff|Entre as opções da lista,
+5ec31a|escolha a resposta do quiz!
+5ec339|e crie um quiz!
+5ec34c|Escolha uma palavra ou frase
+5ec366|como resposta do quiz.
+5ec37b|A resposta:
+5ec391|A frase do aprendiz:
+5ec3a6|Parar de editar?
+5ec3b4|Desistir da CARTA do POKéMON?
+5ec3d2|e preencha o questionário.
+5ec3f2|Responda à entrevista!
+5ec410|Todo o texto que está editando
+5ec42f|vai ser apagado. Tudo bem?
+5ec4c9|Só dá para mudar uma frase.
+5ec4e9|Fica a canção original.
+5ec520|Junte duas palavras ou frases.
+5ec5aa|PERFIL
+5ec5b2|No começo da batalha:
+5ec5c9|Ao vencer a batalha:
+5ec5e0|Ao perder a batalha:
+5ec5f6|A canção do BARDO
+5ec606|O que está na moda?
+5ec620|Entrevista
+5ec62a|Boa frase
+5ec636|Pergunta do fã
+5ec650|Frase do aprendiz
+5ec664|QUESTIONÁRIO
+5ec672|Não dá para parar aqui.
+5ec688|É preciso completar esta parte.
+5ec6a8|Quiz de {D00}
+5ec6b2|Dama
+5ec6b7|Depois de ler a pergunta,
+5ec6d4|aperte o Botão A.
+5ec6f2|Qual é a resposta?
+5ec706|Quer desistir deste quiz
+5ec727|agora?
+5ec732|Este quiz está bom?
+5ec743|Crie um quiz!
+5ec752|Escolha a resposta!
+5ec765|A letra não pode ser apagada.
+5ec782|LIGA POKéMON
+5ec791|CENTRO POKéMON
+5ec9d2|BALSA
+5ec9d8|BASE SECRETA
+5ec9e4|ESCONDERIJO
+5ecb0c|MÁQUINAS
+5ecb12|ROLETA
+5ecb72|o prêmio máximo
+5ecb7a|o primeiro
+5ecb80|o segundo
+5ecb87|o terceiro
+5ecf78|Nº ID
+5ecfb8|ESTREIA NO HALL DA FAMA  
+5ecfcd|BATALHAS LINK
+5ecfda|BATALHAS POR CABO
+5ed010|TROCAS DE POKéMON
+5ed01f|TROCAS E BATALHAS UNION
+5ed042|Esperando o outro TREINADOR|ler o seu CARTÃO DE TREINADOR.
+5ed09f|CONCURSOS COM AMIGOS
+5ed0b6|PONTOS DE BATALHA
+5ed0e0|V/{C0104}{C0305}{V02}{C0102}{C0303}  SEGUIDAS {C0104}{C0305}{V03}
+5ed164|{V02} SIMPLES
+5ed170|{V02} DUPLA
+5ed193|Dar
+5ed198|Não precisa
+5ed1b8|Vamos anunciar o resultado!
+5ed1d0|O resultado da 1ª rodada!
+5ed1e9|O resultado da 2ª rodada!
+5ed1fa|{V03} de {V02} venceu!
+5ed207|Aguardando a comunicação…
+5ed23c|MAIÚSC.
+5ed242|minúsc.
+5ed24f|SÍMBOL.
+5ed265|Sair da conversa?
+5ed274|Guardar o texto onde?
+5ed289|Guardar o texto aqui?
+5ed29d|Digite um texto.
+5ed2a9|{D00} entrou!
+5ed2bd|{D00} saiu.
+5ed2e8|Saindo da conversa…
+5ed2fa|{D00}, que é LÍDER, saiu.|A conversa acabou.
+5ed325|O texto guardado mudou.|Posso salvar o jogo?
+5ed3d8|Se o LÍDER sair, a conversa|acaba. Tudo bem?
+5ed40f|OLÁ
+5ed423|BATALHA
+5ed42a|VAMOS
+5ed434|PERDÃO
+5ed43a|EBA{KF9F9}
+5ed440|OBRIGADO
+5ed44a|TCHAU!
+5ed453|Atacar os pontos fracos!
+5ed46b|STEEL é o melhor.
+5ed483|Subo até cachoeiras para
+5ed49d|achar uma pedra rara!
+5ed4b3|Apesar de tudo, sou o mais
+5ed4ce|forte e animado!
+5ed4e3|Lutar com o saber!
+5ed4fa|Vou usar vários POKéMON.
+5ed516|Vou ser melhor PROF. de
+5ed52f|POKéMON que o meu pai!
+5ed547|Não sou muito de batalhas.
+5ed563|Uso qualquer POKéMON!
+5ed579|Eu e os meus POKéMON
+5ed58f|ajudamos o meu pai.
+5ed5f0|Vamos ao BERRY CRUSH?|Escolha uma FRUTA.\p
+5ed62c|Espere cada um escolher|uma FRUTA.
+5ed65c|{C17}{C0B6f01}Vocês fizeram {V02} unidades de|BERRY POWDER bem fino.{C18}\pO seu total de BERRY POWDER|é {V03}.\p
+5ed6c8|Gravando o resultado no seu|save.\lEspere, por favor.
+5ed704|Jogar BERRY CRUSH de novo?
+5ed724|Você não tem FRUTAS.|O jogo será cancelado.
+5ed754|Alguém saiu.|O jogo será cancelado.
+5ed788|Acabou o tempo.\pNão deu para fazer um bom|BERRY POWDER…\p
+5ed7bc|Aguardando a comunicação…
+5ed810|Velocidade:
+5ed820|Finura:
+5ed830| min 
+5ed840| seg
+5ed850| vez/s
+5ed860|Quem apertou mais vezes
+5ed878|Resultado
+5ed88c|Os mais precisos
+5ed8a0|Os que mais cooperaram
+5ed8b8|Os mais fortes
+5ed8dc|Os mais rápidos
+5ed8f4|{V02} JOG.
+5ed8ff|Símbolos
+5ed90e|Gravação
+5ed91c|Pontos
+5ed932|Ver o MAPA DA FRONTIER.
+5ed94d|Ver o CARTÃO.
+5ed961|Ver a batalha gravada.
+5ed977|Guardar o FRONTIER PASS.
+5ed993|Seus Pontos de Batalha.
+5ed9af|Símbolos que você juntou.
+5ed9c7|Battle Tower - Habilidade
+5ed9e5|Battle Dome - Tática
+5eda02|Battle Palace - Espírito
+5eda21|Battle Arena - Garra
+5eda3c|Battle Factory - Saber
+5eda5e|Battle Pike - Sorte
+5eda78|Battle Pyramid - Coragem
+5eda96|Não há batalha gravada.
+5edb0f|Derrote os rivais até o topo!|É a prova da sua habilidade.
+5edb4e|Vença sempre no torneio!|É a prova da sua tática.
+5edb8b|Veja o seu POKéMON lutar!|É a prova do seu espírito.
+5edbc2|Vença com POKéMON em equipe!|É a prova da sua garra.
+5edc00|Vença com POKéMON alugados!|É a prova do seu saber.
+5edc45|Escolha um de três caminhos!|É a prova da sua sorte.
+5edc84|Explore e chegue ao topo!|É a prova da sua coragem.
+5edcde|PÓ
+5edce5|RECORDES: DODRIO BERRY-PICKING
+5edd02|FRUTAS colhidas:
+5edd12|Melhor pontuação:
+5edd1e|FRUTAS seguidas com|cinco jogadores:
+5edd49|O resultado do BERRY-PICKING!
+5edd86|A classificação!
+5edd9b|Os prêmios!
+5eddbd|Quem ficou em primeiro|ganha: {D00}!
+5edde2|Não cabe mais nada!
+5eddfb|O espaço encheu.
+5ede18|Jogar de novo?
+5ede2c|Alguém saiu.|A ligação será cancelada.
+5ede5d| pontos
+5ede65|Aguardando a comunicação…
+5ede7c| pontos
+5ede8d|RECORDES: POKéMON JUMP
+5edea2|Pulos seguidos:
+5edeb2|Melhor pontuação:
+5edebe|EXCELLENT seguidos:
+5eded3|Que pontuação! Prêmio:|{D01} {D00}!
+5edef4|O espaço encheu.
+5edf11|Não cabe mais nada!
+5edf2a|Jogar de novo?
+5edf3e|Alguém saiu.|A ligação será cancelada.
+5edf6f|Aguardando a comunicação…
+5edf86|{V01}: Concurso Link
+5edfb0|Amigo
+5ee158|{V01}: Sala de Batalha Simples
+5ee178|{V01}: Sala de Batalha em Dupla
+5ee198|{V01}: Sala de Multi Battle
+5ee1b7|{V01}: Sala de Multi Battle Link
+5ee1db|{V01}: Torneio Simples
+5ee1fe|{V01}: Torneio em Dupla
+5ee221|{V01}: Salão de Batalha Simples
+5ee241|{V01}: Salão de Batalha em Dupla
+5ee261|{V01}: Escolha de Batalha
+5ee27c|{V01}: Torneio de Nocaute
+5ee298|{V01}: Troca, Batalha Simples
+5ee2b8|{V01}: Troca, Batalha em Dupla
+5ee2d8|{V01}: Jornada de Batalha
+5ee2f9|ABERTO
+5ee302|Seguidas: {V02}
+5ee311|ATUAL
+5ee320|ANT.
+5ee326|Trocas
+5ee332|Total
+5ee338|Concluídas: {V02}
+5ee349|Títulos: {V02}
+5ee35b|Salas: {V02}
+5ee36d|Concluiu:{C1105}{V02}
+5ee381|Nocautes: {V02}
+5ee392|Vezes: {V02}
+5ee39c|Andares: {V02}
+5ee3b8|NV. ABERTO
+5ee3c4|Seguidas: {V03}
+5ee3d4|Concluídas: {V03}
+5ee3e8|Salas: {V03}
+5ee3fc|Nocautes: {V03}
+5ee410|Andares: {V03}
+5ee44f|BERRY BLENDER|RECORDE DE VELOCIDADE!
+5ee473|2 JOG.|3 JOG.|4 JOG.
+5ee49a|ACHOU!
+5ee4a4|Erro de comunicação…|Confira todas as ligações,|desligue e ligue de novo.
+5ee4f7|Erro de comunicação…
+5ee50c|Chegue mais perto dos outros.|Evite obstáculos entre vocês.
+5ee553|Botão A: Balcão de Registro
+5ee572|Botão A: Tela de Título
+5ee61d|{C0106}{C0307}MONO
+5ee628|{C0106}{C0307}ESTÉREO
+5ee647|{C0106}{C0307}NORMAL
+5ee667|{V02} JOG.
+5ee670|BRONZE
+5ee677|COBRE
+5ee728|Andar 1
+5ee730|Andar 2
+5ee738|Andar 3
+5ee740|Andar 4
+5ee748|Andar 5
+5ee750|Andar 6
+5ee758|Andar 7
+5ee760|Topo
+5ee765|Aguardando a ligação…|… … Botão B: Cancelar
+5ee788|Aperte A para carregar o evento.|… … Botão B: Cancelar
+5ee7bf|Carregando o evento…
+5ee7ce|Não tire o cabo Game Link.|Não desligue o jogo.
+5ee80a|O evento foi carregado.
+5ee827|Erro ao carregar.|Fim da sessão.
+5ee85e|JOGADOR: {C1110}{C0104}{C0305}{V01}{C0102}{C0303}||Este documento certifica|que você conseguiu|completar a sua|POKéDEX {V02}.||{C1342}{C0104}{C0305}GAME FREAK
+5eea46|HP MÁX.
+5eea78|De 
+5eea7e|Misturando registros…
+5eea8e|Os registros foram misturados.|Obrigado por esperar.
+5eeb7e|Dama
+5eeb83|liso
+5eeb8c|redondo
+5eeb95|pesado
+5eeb9e|brilhante
+5eeba4|grudento
+5eebab|pontudo
+5eebb2|POKéMON ALUGADO
+5eebc1|Escolha o primeiro POKéMON.
+5eebdb|Escolha o segundo POKéMON.
+5eebf6|Escolha o terceiro POKéMON.
+5eec10|ALUGAR
+5eec1d|OUTROS
+5eec2d|Estes três POKéMON estão bem?
+5eec50|Não dá para repetir.
+5eec66|TROCA
+5eec73|Escolha qual vai dar.
+5eec8b|Escolha qual vai receber.
+5eeca5|TROCAR
+5eecb2|OUTRO
+5eecbb|Parar de trocar?
+5eecd1|PARA TROCAR
+5eecf0|Aceita este POKéMON?
+5eed0a|Já há um igual na equipe.
+5eed41|Situação da Comunicação Sem Fio
+5eed5f|Trocando:
+5eed6f|Batalhando:
+5eed80|Na UNION ROOM:
+5eed9a|Em comunicação:
+5eedb0|{D00} jog.
+5eedbb|{D01} jog.
+5eedc6|{D02} jog.
+5eedd1|{D03} jog.
+5eee08|COMUNICAÇÃO SEM FIO
+5eee20|AMIGO
+5eee28|SAIR
+5eee30|RECEBER
+5eee38|ENVIAR
+5eee40|TIRAR
+5eee48|Recebe vários eventos por|Comunicação Sem Fio.
+5eee8c|Leia os WONDER CARDS que|você tem.
+5eeeb8|Leia as NEWS que chegaram.
+5eeed4|Voltar à tela de título.
+5eeef0|Você não tem um WONDER CARD.|Vamos receber um novo.
+5eef2c|Você não tem WONDER NEWS.|Vamos receber uma nova.
+5eef68|De onde deve vir o|WONDER CARD?
+5eef94|De onde devem vir as|WONDER NEWS?
+5eefe8|Comunicando…
+5eeff8|Comunicação concluída.
+5ef014|Erro de comunicação.
+5ef02c|A comunicação foi cancelada.
+5ef050|Jogar fora o WONDER CARD|e receber um novo?
+5ef084|Falta receber o presente deste|CARD. Trocar mesmo assim?
+5ef0c8|Chegou um WONDER CARD|de {V02}.
+5ef0f4|Chegou uma WONDER NEWS|de {V02}.
+5ef124|Chegou um novo|WONDER CARD.
+5ef14c|Chegou uma nova|WONDER NEWS.
+5ef178|Chegou um novo SELO.
+5ef198|Chegou um novo TREINADOR.
+5ef1b4|Você já tinha esse|WONDER CARD.
+5ef1d8|Você já tinha essa|WONDER NEWS.
+5ef200|Você já tinha esse|SELO.
+5ef21c|Não há mais espaço para|SELOS.
+5ef244|O seu registro foi enviado por|COMUNICAÇÃO SEM FIO.
+5ef280|Você não pode aceitar um CARD|deste TREINADOR.
+5ef2b4|Você não pode aceitar NEWS|deste TREINADOR.
+5ef2e4|Nada foi enviado…
+5ef2fc|O que quer fazer com os|WONDER CARDS?
+5ef330|O que quer fazer com as|WONDER NEWS?
+5ef360|Enviando o WONDER CARD…
+5ef37c|Enviando a WONDER NEWS…
+5ef39c|O WONDER CARD foi enviado|a {V02}.
+5ef3c4|A WONDER NEWS foi enviada|a {V02}.
+5ef3f0|Um SELO foi enviado a {V02}.
+5ef410|Um PRESENTE foi a {V02}.
+5ef42c|O outro TREINADOR já tem|o mesmo WONDER CARD.
+5ef460|O outro TREINADOR já tem|a mesma WONDER NEWS.
+5ef494|O outro TREINADOR já tem|o mesmo SELO.
+5ef4c4|O outro TREINADOR cancelou|a comunicação.
+5ef4f0|Não dá para enviar um MYSTERY|GIFT a este TREINADOR.
+5ef520|Sem o CARD, o evento dele não|acontece. Jogar fora?
+5ef55c|Posso jogar fora esta|WONDER NEWS?
+5ef584|Você não recebeu o PRESENTE.|Jogar fora mesmo assim?
+5ef5bc|Os dados vão ser salvos.|Espere, por favor.
+5ef5e0|Salvo.|Aperte o Botão A.
+5ef60c|O WONDER CARD foi jogado fora.
+5ef630|A WONDER NEWS foi jogada fora.
+5ef664|{KF80A}ESCOLHE {KF800}OK {KF801}SAI
+5ef678|{KF80A}ESCOLHE {KF800}OK {KF801}VOLTA
+5ef68d|BATALHAS DE {V01}
+5ef6a1|V {V02} D {V03} E {V04}
+5ef6bd|{C1353}VIT.{C1380}DERR.{C13b0}EMP.
+5ef6d2|Aguardando a comunicação…
+5ef6e9|Sair do jogo?
+5ef6f8|Você tem 9.999 FICHAS.
+5ef710|As suas FICHAS acabaram.|Fim de jogo!
+5ef734|Você não tem três FICHAS.
+5ef750|REEL TIME|É a sua chance de mirar|e acertar os sinais!|O Reel Time dura o número|de giros que você ganhou.|Acaba num Grande Bônus.
+5ef7da|Os dois parecem se dar|muito bem.
+5ef7ff|Os dois parecem se dar bem.
+5ef81a|Os dois não parecem gostar|muito um do outro.
+5ef846|Os dois preferem brincar com|outros POKéMON.
+5ef88a|TEMPOS
+5ef895|TEMPO FINAL 
+5efa3e|GOLPES
+5efa67|APELO
+5efa6e|ATR.
+5efbd2|Aguardando a comunicação…|Esperando o outro escolher.
+5efc0c|A batalha foi recusada.{C083c}
+5efc27|Batalha recusada.{C083c}
+5efcb5|TUDO
+5efcc8|QUIZ
+5efccd|RESP.
+5e82e5|Não dá para usar o MYSTERY GIFT|com o Adaptador Sem Fio.
+5e8328|Não dá para usar MYSTERY EVENTS|com o Adaptador Sem Fio.
+5cccee|TORNEIO DE BATALHA
+5ccd0d|Semifinal
+5ccdbb|Mente
+5ccdc0|Técnica
+5ccdc6|Corpo
+5ccdcb|{V00}{C110d}Decisão{C110d}{V01}
+5cce76|{V0F} parece não|conseguir usar a sua força!
+5cce9f|Os olhos de {V13}|brilharam!
+5ccebd|{V13} toma posição!
+5cceda|{V13} começou a rosnar!
+5ccef4|{V13} quer mais!
+5ccf54|JUIZ: Acabou! Agora os jurados|vão decidir quem venceu!
+5ccf9b|JUIZ: Categoria 1, Mente!|Quem mostrou mais garra!\p
+5ccfe2|JUIZ: Categoria 2, Técnica!|Quem usou melhor os golpes!\p
+5cd029|JUIZ: Categoria 3, Corpo!|Quem tem mais vitalidade!\p
+5cd071|JUIZ: Decisão: {V00} a {V01}!|Venceu {V05} de {V23}!\p
+5cd0a6|JUIZ: Decisão: {V00} a {V01}!|Venceu {V06} de {V1D}!\p
+5cd0db|JUIZ: Decisão: 3 a 3!|Deu empate!\p
+5cd107|{V05} venceu {V06}|por decisão do JUIZ!
+5cd13c|{V05} perdeu para {V06}|por decisão do JUIZ!
+5cd170|{V05} empatou com {V06}|por decisão do JUIZ!
+5cd1a1|JUIZ: {V05} VS {V06}!|Comecem a batalha!
+5cd21e|{V23} desistiu da batalha!
+5cd28f|Quer gravar a batalha no seu|FRONTIER PASS?
+5cd2cb|O resultado de {V23} foi gravado|no FRONTIER PASS.
+617ea3|O Berry Program do seu POKéMON|Ruby/Sapphire será atualizado.|{C0104}{C0305}Aperte o Botão A.
+617f07|Confira se a ligação dos seus|aparelhos é igual a esta.|{C0104}{C0305}SIM: Aperte o Botão A.|NÃO: Desligue e tente de novo.
+617f97|Ligue o POKéMON Ruby/Sapphire|segurando START e SELECT juntos.|Depois, confira se aparece|a figura acima.
+618020|Transmitindo. Espere, por favor.|{C0104}{C0305}Não desligue o jogo nem tire|o cabo Game Link do|Game Boy Advance.
+618092|Siga as instruções na tela do|POKéMON Ruby/Sapphire.
+6180d7|A transmissão falhou.|{C0104}{C0305}Tente de novo.
+5a5c09|MESINHA
+6217d9|ganhar CONCURSOS.
+6238ae|Venceu no nível Normal!
+6238c2|Venceu no nível Super!
+6238d5|Venceu no nível Hyper!
+6238e8|Venceu no nível Master!
+6238fc|Por vencer o Nível 50
+62390e|na BATTLE TOWER.
+623923|Por vencer o Nível Aberto
+62393b|na BATTLE TOWER.
+623950|FITA por ter virado
+623968|modelo de um desenho.
+623981|FITA por ter
+623994|se esforçado muito.
+623869|CONCURSO DE ESTILO
+623876|CONCURSO DE BELEZA
+623885|CONCURSO DE FOFURA
+623892|CONC. DE ESPERTEZA
+6238a0|CONCURSO DE DUREZA
+623a8a|FITA DE CAMPEÃO
+623a9a|NACIONAL DE 2003
+623ab0|COPA MUNDIAL 2003
+623ac0|FITA DE VICE
+623ad1|FITA DE SEMIFINAL
+623ae5|REGIONAL DE 2004
+623afb|NACIONAL DE 2004
+623b11|COPA MUNDIAL 2004
+623b21|REGIONAL DE 2005
+623b37|NACIONAL DE 2005
+623b4d|COPA MUNDIAL 2005
+623b5d|COPA DE BATALHA
+623b70|FITA DE PRESENÇA
+623b85|LIGA POKéMON
+623b94|COPA ADVANCE
+623ba0|Torneio POKéMON
+623bb3|FITA de participação
+623bc8|Evento POKéMON
+623bd6|Festival POKéMON
+623be7|Por vencer desafios
+623bfb|FITA comemorativa
+623c10|FITA por vencer
+623c23|todos os desafios.
+623c3c|100 vitórias seguidas
+623c4d|Venceu a DARKNESS TOWER
+623c62|Venceu a RED TOWER
+623c72|Venceu a BLACKIRON TOWER
+623c88|Venceu a FINAL TOWER
+623c9a|Nasce uma lenda
+623ca8|CENTRO POKéMON TOKYO
+623cbd|CENTRO POKéMON OSAKA
+623cd2|CENTRO POKéMON NAGOYA
+623ce8|CENTRO POKéMON NY
+623cfa|FITA das férias de verão
+623d12|FITA das férias de inverno
+623d29|FITA das férias da primavera
+623d40|FITA sempre verde
+623d51|FITA de dia especial
+623d68|FITA do esforço
+623d7b|FITA de muitos amigos
+623d92|FITA cheia de energia
+623da8|FITA comemorativa
+623dbf|para um POKéMON amado.
+623dd4|FITA que mostra
+623de6|amor pelos POKéMON.

@@ -1,0 +1,111 @@
+# Emerald (English, USA/Europe): what each decoration is.
+5a4748|Mesinha para uma|pessoa.
+5a4764|Mesinha em forma de|POKé BALL.
+5a4794|Mesa grande de aço.|Ponha enfeites em|cima.
+5a47cc|Mesa grande de|madeira. Ponha|enfeites em cima.
+5a4803|Mesa grande de|folhas. Ponha|enfeites em cima.
+5a483c|Mesa enorme de|vidro. Cabem muitos|enfeites.
+5a4872|Mesa enorme de|tijolo. Cabem|muitos enfeites.
+5a48a8|Mesa enorme de|troncos. Cabem|muitos enfeites.
+5a48e1|Mesa enorme de|pedra. Cabem muitos|enfeites.
+5a4914|Cadeirinha para uma|pessoa.
+5a4930|Cadeirinha em forma|de POKé BALL.
+5a4961|Cadeirinha de aço.
+5a497e|Cadeirinha de|vidro.
+5a499b|Cadeirinha de|folhas.
+5a49b9|Cadeirinha de|madeira.
+5a49d5|Cadeirinha de|tijolo.
+5a49f2|Cadeirinha de|troncos.
+5a4a0e|Cadeirinha de|pedra.
+5a4a2a|Vaso com planta|bem vermelha.
+5a4a44|Vaso com flor|tropical.
+5a4a69|Vaso de flores|fofas.
+5a4a80|Vaso grande com|muitas flores|coloridas.
+5a4aa8|Planta grande,|feito sombrinha,|num vaso.
+5a4ad6|Planta grande e|vistosa num vaso.
+5a4afe|Tijolo vermelho. Dá|para pôr enfeites|em cima.
+5a4b35|Tijolo amarelo. Dá|para pôr enfeites|em cima.
+5a4b6a|Tijolo azul. Dá para|pôr enfeites em|cima.
+5a4b9d|Balão vermelho com|água. Estoura se|pisar.
+5a4bd4|Balão azul com|água. Estoura se|pisar.
+5a4c0c|Balão amarelo com|água. Estoura se|pisar.
+5a4c44|Barraca vermelha e|grande. Dá para se|esconder.
+5a4c6e|Barraca azul e|grande. Dá para se|esconder.
+5a4c99|Ponha sobre um|buraco para|atravessar.
+5a4cc7|Serve para descer|da plataforma.
+5a4cec|Cerquinha que|fecha a passagem.
+5a4d32|Pneu velho e|grande. Dá para pôr|enfeites.
+5a4d67|Pedestal grande|com degraus.
+5a4d84|Bola grande de|lama. Desmancha se|pisar.
+5a4db1|Porta estranha que|as pessoas|atravessam.
+5a4de2|Enfeite de areia.|Desmancha se|tocar.
+5a4e11|Prêmio por 50|vitórias seguidas|na BATTLE TOWER.
+5a4e43|Prêmio por 100|vitórias seguidas|na BATTLE TOWER.
+5a4e76|Cópia em vidro de|uma escultura do|MUSEU.
+5a4eaf|TV de brinquedo,|pequena e cinza.
+5a4ece|TV de brinquedo com|a cara de um|SEEDOT.
+5a4ef9|TV de brinquedo com|a cara de um|SKITTY.
+5a4f24|Tapete curioso que|brilha se pisar.
+5a4f4c|Tapete que faz|pular quem pisa.
+5a4f7a|Tapete que faz|girar quem pisa.
+5a4fa9|Tapete que toca um|dó grave se pisar.
+5a4fd8|Tapete que toca um|ré se pisar.
+5a5003|Tapete que toca um|mi se pisar.
+5a502f|Tapete que toca um|fá se pisar.
+5a505b|Tapete que toca um|sol se pisar.
+5a5086|Tapete que toca um|lá se pisar.
+5a50b2|Tapete que toca um|si se pisar.
+5a50dd|Tapete que toca um|dó agudo se pisar.
+5a510d|Tapete com desenho|de SURF. Ponha|itens em cima.
+5a5141|Tapete com desenho|de THUNDER. Ponha|itens.
+5a5178|Tapete com desenho|de FIRE BLAST.|Ponha itens.
+5a51b2|Tapete com desenho|de POWDER SNOW.|Ponha itens.
+5a51eb|Tapete com desenho|de ATTRACT. Ponha|itens.
+5a5223|Tapete com desenho|de FISSURE. Ponha|itens.
+5a525a|Tapete com desenho|de SPIKES. Ponha|itens.
+5a5290|Pôster pequeno com|POKé BALLS.
+5a5a58|Boneco grande.|Ponha num tapete|ou numa mesa.
+5a59c0|Almofada de grama.|Ponha num tapete|ou numa mesa.
+5a59f3|Almofada de fogo.|Ponha num tapete|ou numa mesa.
+5a5a25|Almofada de água.|Ponha num tapete|ou numa mesa.
+5a534c|Pôster grande de|PIKACHU e PICHU.
+5a52b8|Pôster pequeno de|TREECKO.
+5a52dd|Pôster pequeno de|TORCHIC.
+5a5302|Pôster pequeno de|MUDKIP.
+5a5326|Pôster pequeno de|AZURILL.
+5a537b|Pôster grande de|SEVIPER.
+5a53a0|Pôster grande de|RELICANTH.
+5a53c7|Pôster grande de|WINGULL.
+5a53ec|Pôster grande de|SMOOCHUM.
+5a5412|Boneco de PICHU.|Ponha num tapete|ou mesa.
+5a543d|Boneco de PIKACHU.|Ponha num tapete|ou mesa.
+5a546a|Boneco de MARILL.|Ponha num tapete|ou mesa.
+5a5496|Boneco de TOGEPI.|Ponha num tapete|ou mesa.
+5a54c2|Boneco de|CYNDAQUIL. Ponha|num tapete ou mesa.
+5a54f1|Boneco de|CHIKORITA. Ponha|num tapete ou mesa.
+5a5520|Boneco de|TOTODILE. Ponha|num tapete ou mesa.
+5a554e|Boneco de|JIGGLYPUFF. Ponha|num tapete ou mesa.
+5a557e|Boneco de MEOWTH.|Ponha num tapete|ou mesa.
+5a55aa|Boneco de|CLEFAIRY. Ponha|num tapete ou mesa.
+5a55d8|Boneco de DITTO.|Ponha num tapete|ou mesa.
+5a5603|Boneco de|SMOOCHUM. Ponha|num tapete ou mesa.
+5a5631|Boneco de TREECKO.|Ponha num tapete|ou mesa.
+5a565e|Boneco de TORCHIC.|Ponha num tapete|ou mesa.
+5a568b|Boneco de MUDKIP.|Ponha num tapete|ou mesa.
+5a56b7|Boneco de DUSKULL.|Ponha num tapete|ou mesa.
+5a56e4|Boneco de WYNAUT.|Ponha num tapete|ou mesa.
+5a5710|Boneco de BALTOY.|Ponha num tapete|ou mesa.
+5a573c|Boneco de KECLEON.|Ponha num tapete|ou mesa.
+5a5769|Boneco de AZURILL.|Ponha num tapete|ou mesa.
+5a5797|Boneco de SKITTY.|Ponha num tapete|ou mesa.
+5a57c3|Boneco de SWABLU.|Ponha num tapete|ou mesa.
+5a57ef|Boneco de GULPIN.|Ponha num tapete|ou mesa.
+5a581b|Boneco de LOTAD.|Ponha num tapete|ou mesa.
+5a5846|Boneco de SEEDOT.|Ponha num tapete|ou mesa.
+5a5872|Almofada de|PIKACHU. Ponha num|tapete ou mesa.
+5a58a2|Almofada de|MARILL. Ponha num|tapete ou mesa.
+5a58d1|Almofada de|SMOOCHUM. Ponha|num tapete ou mesa.
+5a5902|Almofada de|ZIGZAGOON. Ponha|num tapete ou mesa.
+5a5934|Almofada de|SPINDA. Ponha num|tapete ou mesa.
+5a5963|Almofada de|SABLEYE. Ponha num|tapete ou mesa.
+5a5993|Almofada de BALL.|Ponha num tapete|ou mesa.
