@@ -28,6 +28,8 @@ static var site := "https://github.com"
 static var folder_override := ""
 static var program_override := ""
 
+static var _exe := OS.get_executable_path() # read before any swap: Linux then names the file where it was moved to, in WORK/old
+
 
 ## The version of this download ("0.4.0"), the third word of its update.txt; "" in any other build
 static func version(baked_file := UC.BAKED) -> String:
@@ -92,11 +94,11 @@ static func look(tree: SceneTree, repo: String, current: String, platform: Strin
 # ---- putting it in place ------------------------------------------------------------------------------------------------------------
 
 static func folder() -> String:
-	return folder_override if folder_override != "" else OS.get_executable_path().get_base_dir()
+	return folder_override if folder_override != "" else _exe.get_base_dir()
 
 
 static func program() -> String:
-	return program_override if program_override != "" else OS.get_executable_path().get_file()
+	return program_override if program_override != "" else _exe.get_file()
 
 
 ## Whether files can be made in the program's folder (asked before anything is downloaded)

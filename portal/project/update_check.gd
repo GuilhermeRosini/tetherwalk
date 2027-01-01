@@ -398,6 +398,7 @@ static func download(tree: SceneTree, file: Dictionary, name: String, cancel_hol
 	var req := HTTPRequest.new()
 	req.max_redirects = 6
 	req.download_file = tmp
+	req.download_chunk_size = 1048576 # one read a frame: the usual 64 KB would hold any line to 4 MB/s
 	tree.root.add_child(req)
 	cancel_holder["request"] = req
 	if req.request(str(file.url)) != OK:
