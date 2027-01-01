@@ -327,7 +327,8 @@ func gamepad_logic() -> void:
 	var g := Gamepad.new()
 	g.setup(cfg, path)
 	g.add_device(0, "Test pad", "guid-one", false)
-	# the default layout, by position: the bottom button is B, the right one is A (Godot's JOY_BUTTON_A is the bottom one)
+	g.set_value("layout", "position")
+	# by position: the bottom button is B, the right one is A (Godot's JOY_BUTTON_A is the bottom one)
 	var want := {JOY_BUTTON_B: 1, JOY_BUTTON_A: 2, JOY_BUTTON_LEFT_SHOULDER: 512, JOY_BUTTON_RIGHT_SHOULDER: 256, JOY_BUTTON_BACK: 4, JOY_BUTTON_START: 8,
 		JOY_BUTTON_DPAD_RIGHT: 16, JOY_BUTTON_DPAD_LEFT: 32, JOY_BUTTON_DPAD_UP: 64, JOY_BUTTON_DPAD_DOWN: 128}
 	var wrong := []
@@ -347,7 +348,8 @@ func gamepad_logic() -> void:
 	g.set_value("layout", "label")
 	ok("pad_mapping_by_label", held_mask(g, 0, JOY_BUTTON_A) == 1 and held_mask(g, 0, JOY_BUTTON_B) == 2 and held_mask(g, 0, JOY_BUTTON_LEFT_SHOULDER) == 512)
 	g.set_value("layout", "nonsense")
-	ok("pad_bad_layout_defaults", g.value("layout") == "position")
+	ok("pad_bad_layout_defaults", g.value("layout") == "label")
+	g.set_value("layout", "position")
 	# the left stick: a dead zone, eight directions
 	ok("pad_stick_inside_the_dead_zone", stick_mask(g, 0.3, 0.2) == 0)
 	ok("pad_stick_right", stick_mask(g, 0.9, 0.1) == 16)
@@ -455,7 +457,7 @@ func gamepad_logic() -> void:
 	bad.set_value("gamepad", "maps", {"g": {"A": "b:3", "B": "rm -rf", "Turbo": "b:4", "L": "a:99:+"}, "h": 5})
 	var g3 := Gamepad.new()
 	g3.load_from(bad)
-	ok("pad_bad_cfg_is_cleaned", g3.value("layout") == "position" and g3.value("deadzone") == 80 and g3.value("hide_touch") == true
+	ok("pad_bad_cfg_is_cleaned", g3.value("layout") == "label" and g3.value("deadzone") == 80 and g3.value("hide_touch") == true
 		and g3.maps == {"g": {"A": "b:3"}}, str(g3.maps))
 	ok("pad_token_names", Gamepad.token_text("b:1").begins_with("B / Circle") and Gamepad.token_text("a:5:+") == "RT / R2" and Gamepad.token_text("b:30") == "Button 30")
 	g.free()
@@ -584,6 +586,7 @@ func g7_logic() -> void:
 	silent_logic()
 	var g := Gamepad.new()
 	g.setup(ConfigFile.new(), "user://check_ui_g7.cfg")
+	g.set_value("layout", "position")
 	g.add_device(0, "8BitDo A", "guid-8bd", false, 0, "SN1")
 	g.add_device(1, "8BitDo B", "guid-8bd", false, 0, "SN2")
 	g.add_device(2, "Plain pad", "guid-pl", false, 0)
@@ -726,6 +729,7 @@ func gamepad_in_the_portal() -> void:
 	var g: Gamepad = main.gamepad
 	var pad: TouchPad = main.pad
 	g.add_device(0, "Test pad", "guid-one", false)
+	g.set_value("layout", "position")
 	# the controller's keys reach the core, with the keyboard's and the touch keys'
 	g.handle(jb(0, JOY_BUTTON_B))
 	g.handle(jb(0, JOY_BUTTON_DPAD_LEFT))
@@ -792,7 +796,7 @@ func gamepad_in_the_portal() -> void:
 	var rows := find_all(page, "Button", []).filter(func(b): return String(b.name).begins_with("assign_"))
 	ok("pad_page_has_a_row_per_gba_key", rows.size() == 29, str(rows.size())) # ten GBA keys + Speed + hold + two signals + Menu on the pad, ten keyboard keys, the keyboard's Speed, hold and signal keys
 	ok("pad_page_speed_rows", page.find_child("assign_Speed", true, false) != null and page.find_child("assign_speed_key", true, false) != null and page.find_child("reset_speed_key", true, false) != null)
-	ok("pad_page_option_rows", find_all(page, "CheckBox", []).filter(func(c): return not String(c.name).begins_with("listen_")).size() == 1 and find_all(page, "OptionButton", []).size() == 1 and find_all(page, "HSlider", []).size() == 5)
+	ok("pad_page_option_rows", find_all(page, "CheckBox", []).filter(func(c): return not String(c.name).begins_with("listen_")).size() == 1 and find_all(page, "OptionButton", []).size() == 2 and find_all(page, "HSlider", []).size() == 5)
 	# remap from the page
 	page.find_child("assign_A", true, false).pressed.emit()
 	await process_frame

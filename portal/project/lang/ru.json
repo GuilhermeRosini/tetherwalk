@@ -2047,7 +2047,6 @@
  "The program must be switched on, on both devices.": "Программа должна быть включена на обоих устройствах.",
  "With Tailscale, the host has to share the device: on its website, open Machines, then the device's menu, Share.": "С Tailscale хост должен поделиться устройством: на сайте откройте Machines, затем меню устройства, Share.",
  "If Windows asks about the firewall on the host's PC, press Allow access. If it still does not connect, search Windows for \"Allow an app through Windows Firewall\" and tick Tetherwalk under both Private and Public.": "Если Windows на ПК хоста спросит о брандмауэре, нажмите «Разрешить доступ». Если всё ещё не подключается, найдите в поиске Windows «Разрешение взаимодействия с приложением через брандмауэр Windows» и отметьте Tetherwalk в столбцах «Частная» и «Публичная».",
- "Player %d, press a button": "Игрок %d, нажмите кнопку",
  "Player %d: connect a controller or phone": "Игрок %d: подключите геймпад или телефон",
  "Player %d: connect a controller": "Игрок %d: подключите геймпад",
  "Two players already share this window. Press F9 for its controls.": "Два игрока уже делят это окно. Нажмите F9, чтобы открыть управление.",
@@ -2918,5 +2917,11 @@
  "Your partner's game is in another language. Your partner has to turn on \"Each player in their own language\" on their device (Settings > My game). If it is not there, they need to update Tetherwalk.": "Игра напарника на другом языке. Напарник должен включить «Каждый на своём языке» на своём устройстве (Настройки > Моя игра). Если такой настройки нет, ему нужно обновить Tetherwalk.",
  "These two languages can't play together yet. Use the same game language on both devices.": "Эти два языка пока нельзя использовать вместе. Выберите один и тот же язык игры на обоих устройствах.",
  "Your stories are different. Talk to your partner in the game and pick Reunite, then choose Together.": "Ваши сюжеты различаются. Поговорите с напарником в игре и выберите «Reunite», а затем — «Вместе».",
- "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Ждёт ли сюжет обоих игроков. Сохранение это не помечает. После раздельной игры поговорите с напарником в игре и выберите «Reunite», прежде чем вернуться к режиму «Вместе»."
+ "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Ждёт ли сюжет обоих игроков. Сохранение это не помечает. После раздельной игры поговорите с напарником в игре и выберите «Reunite», прежде чем вернуться к режиму «Вместе».",
+ "Button icons": "Значки кнопок",
+ "Automatic (what you used last)": "Авто (последнее устройство)",
+ "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now.": "Что тексты игры показывают для каждой кнопки. Текст, который уже на экране, сохраняет свой значок. Пока только в английской Emerald.",
+ "Player %d, press a key or a button": "Игрок %d, нажмите клавишу или кнопку",
+ "PlayStation": "PlayStation",
+ "Game Boy Advance": "Game Boy Advance"
 }

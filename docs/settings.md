@@ -378,7 +378,8 @@ Every button can be reassigned here, as can the keyboard keys of the game, of th
 
 | Setting | Key | Default | Values and effect |
 |---|---|---|---|
-| Button layout | `pad/layout` | Nintendo way | By position (Nintendo), or Cross accepts (Sony and Xbox). |
+| Button layout | `pad/layout` | Sony and Xbox way | Cross accepts, Circle or Square goes back (Sony and Xbox), or by position (Nintendo). |
+| Button icons | `pad/icons` | Automatic | What the game's texts show for each button: the device used last, the keyboard, a PlayStation controller or the GBA. English Emerald only for now. |
 | Hide the touch keys while a controller is in use | `pad/hide_touch` | On | Touching the screen shows them again. |
 | Dead zone of the left stick | `pad/deadzone` | 50% | 20 to 80%. |
 | Hold Select + Start this long to open the menu | `pad/menu_hold_s` | 0.8 s | 0.4 to 2 s. |

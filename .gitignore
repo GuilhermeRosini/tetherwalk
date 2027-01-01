@@ -30,6 +30,9 @@ portal/.build/
 portal/project/bin/
 
 portal/dist/
+# a playable copy of this tree (portal/local-build.sh)
+/Jogo/
+/*.desktop
 
 # Android: the Gradle build template Godot installs, the plugin AAR, and keystores
 portal/project/android/

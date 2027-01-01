@@ -2047,7 +2047,6 @@
  "The program must be switched on, on both devices.": "Program iki cihazda da açık olmalı.",
  "With Tailscale, the host has to share the device: on its website, open Machines, then the device's menu, Share.": "Tailscale'de kurucu cihazını paylaşmalı: sitesinde Machines'i, sonra cihazın menüsünü, Share'i aç.",
  "If Windows asks about the firewall on the host's PC, press Allow access. If it still does not connect, search Windows for \"Allow an app through Windows Firewall\" and tick Tetherwalk under both Private and Public.": "Kurucunun bilgisayarında Windows güvenlik duvarını sorarsa Erişime izin ver'e bas. Yine bağlanmazsa Windows'ta \"Windows Güvenlik Duvarı üzerinden bir uygulamaya izin ver\" diye arat ve Tetherwalk için hem Özel hem Genel kutusunu işaretle.",
- "Player %d, press a button": "%d. oyuncu, bir düğmeye bas",
  "Player %d: connect a controller or phone": "Oyuncu %d: oyun kolu ya da telefon bağla",
  "Player %d: connect a controller": "Oyuncu %d: bir oyun kolu bağla",
  "Two players already share this window. Press F9 for its controls.": "Bu pencereyi zaten iki oyuncu paylaşıyor. Kontroller için F9 tuşuna bas.",
@@ -2918,5 +2917,11 @@
  "Your partner's game is in another language. Your partner has to turn on \"Each player in their own language\" on their device (Settings > My game). If it is not there, they need to update Tetherwalk.": "Eşinin oyunu başka bir dilde. Eşinin kendi cihazında \"Herkes kendi dilinde\" seçeneğini açması gerekiyor (Ayarlar > Oyunum). Seçenek yoksa Tetherwalk'u güncellemeli.",
  "These two languages can't play together yet. Use the same game language on both devices.": "Bu iki dil henüz birlikte oynayamıyor. İki cihazda da aynı oyun dilini kullanın.",
  "Your stories are different. Talk to your partner in the game and pick Reunite, then choose Together.": "Hikâyeleriniz farklı. Oyunda partnerinle konuşup “Reunite” seçeneğini seç, ardından Birlikte'yi seç.",
- "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Hikâye iki oyuncuyu da bekler mi. Kaydı işaretlemez. Ayrı oynadıktan sonra Birlikte'ye dönmeden önce oyunda partnerinle konuşup “Reunite” seçeneğini seç."
+ "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Hikâye iki oyuncuyu da bekler mi. Kaydı işaretlemez. Ayrı oynadıktan sonra Birlikte'ye dönmeden önce oyunda partnerinle konuşup “Reunite” seçeneğini seç.",
+ "Button icons": "Düğme simgeleri",
+ "Automatic (what you used last)": "Otomatik (en son kullandığın)",
+ "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now.": "Oyunun metinlerinin her düğme için gösterdiği simge. Ekrandaki bir metin simgesini korur. Şimdilik yalnızca İngilizce Emerald.",
+ "Player %d, press a key or a button": "%d. oyuncu, bir tuşa veya düğmeye bas",
+ "PlayStation": "PlayStation",
+ "Game Boy Advance": "Game Boy Advance"
 }

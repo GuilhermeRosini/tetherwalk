@@ -6,6 +6,11 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
+- **Button icons** (English Emerald): the game's texts show the key or the controller button you really press and follow the device you used
+  last. Settings > Controls > "Button icons" fixes them to the keyboard, PlayStation or the GBA. Only your own screen changes.
+- **Two players on one PC**: whoever presses a key or a button first is player 1, the next one is player 2.
+- **Controller buttons**: Cross (A) accepts and Circle or Square goes back unless you chose a layout before.
+
 ## [0.1.0-alpha.6] - 2026-12-31
 
 New options and many corrections. Update both apps: several corrections need it on both sides, and trades and gifts between alpha 5 and

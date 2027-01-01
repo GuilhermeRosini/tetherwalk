@@ -58,9 +58,12 @@ const AXIS_ASSIGN := 0.6 # and is taken by the assignment mode beyond this
 
 # id; kind: bool / choice (values: [[value, label], ...]) / range (min, max, step, unit); default (same shape as touch_prefs.gd)
 const CATALOG: Array[Dictionary] = [
-	{"id": "layout", "kind": "choice", "default": "position", "label": "Button layout",
+	{"id": "layout", "kind": "choice", "default": "label", "label": "Button layout",
 		"values": [["position", "Nintendo way: Circle accepts, Cross goes back (by position: the bottom button is B, the one to its right is A)"],
 			["label", "Sony and Xbox way: Cross accepts, Circle goes back (by label: the A button is A, the B button is B)"]]},
+	{"id": "icons", "kind": "choice", "default": "auto", "label": "Button icons",
+		"values": [["auto", "Automatic (what you used last)"], ["keyboard", "Keyboard"], ["playstation", "PlayStation"], ["gba", "Game Boy Advance"]],
+		"desc": "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now."},
 	{"id": "hide_touch", "kind": "bool", "default": true, "label": "Hide the touch keys while a controller is in use", "desc": "Touching the screen shows them again."},
 	{"id": "deadzone", "kind": "range", "default": 50, "min": 20, "max": 80, "step": 5, "unit": "%", "label": "Dead zone of the left stick"},
 	{"id": "menu_hold_s", "kind": "range", "default": MENU_HOLD_S, "min": 0.4, "max": 2.0, "step": 0.1, "unit": " s", "label": "Hold Select + Start this long to open the menu"},
@@ -72,6 +75,7 @@ const CATALOG: Array[Dictionary] = [
 # What every GBA key is bound to by default. "b:N" is joypad button N, "a:N:+" / "a:N:-" is axis N pushed that way.
 # The face buttons depend on the layout option; the rest is the same (Godot's JOY_BUTTON_*: 4 Back, 6 Start, 9 and 10 the shoulders, 11-14 the D-pad).
 const BASE := {"L": "b:9", "R": "b:10", "Select": "b:4", "Start": "b:6", "Up": "b:11", "Down": "b:12", "Left": "b:13", "Right": "b:14", "Speed": "b:8", "HoldSpeed": "a:5:+", "SignalCome": "", "SignalWait": "", "Menu": "b:5"}
+const LEFT_FACE := "b:2"
 const BUTTON_NAMES := {
 	0: "A / Cross (bottom)", 1: "B / Circle (right)", 2: "X / Square (left)", 3: "Y / Triangle (top)", 4: "Back / View / Share", 5: "Guide / Home",
 	6: "Start / Menu / Options", 7: "Left stick click", 8: "Right stick click", 9: "LB / L1", 10: "RB / R1",
@@ -101,6 +105,10 @@ var key_listening: bool: # the next key pressed is assigned (to the Speed key or
 		return key_target != ""
 var last_input := "" # what the last button, axis push or key was ("Button 17", "Axis 6 +", "Key F"): the support line of the Controller page
 var last_device := -1
+const USED_KEYBOARD := -1
+const USED_NONE := -2
+const USED_TOUCH := -3
+var last_used := USED_NONE # the device the last game press came from: a controller, or one of the three above (button_icons.gd)
 var last_input_device := -1 # the controller the "Last input" came from (-1: a key), so two pads of one model can be told apart
 # Several players on one PC (seats.gd): the controllers this window listens to. All of them by default (as before); or only the ones
 # ticked on the Controller page, kept for this session (not in the cfg) by identity: GUID + serial number when the system gives one,
@@ -553,6 +561,11 @@ func bindings_for(guid: String) -> Dictionary:
 	return m
 
 
+## The Sony and Xbox way has two buttons for B, the right one and the left one: true when the left one is free to be it
+func left_is_b(map: Dictionary) -> bool:
+	return values.layout == "label" and map["B"] == "b:1" and not map.values().has(LEFT_FACE)
+
+
 static func keycode_of(key_name: String) -> int:
 	return OS.find_keycode_from_string(key_name)
 
@@ -971,6 +984,7 @@ func handle(event: InputEvent) -> bool:
 	if event is InputEventScreenTouch:
 		if event.pressed:
 			in_use = false # the screen was touched: the touch keys come back
+			last_used = USED_TOUCH
 		return false
 	if event is InputEventJoypadButton:
 		var dev: int = event.device
@@ -1048,6 +1062,7 @@ func _type_by_pad(event: InputEvent) -> bool:
 
 # The controller used last (the menus follow its A / B)
 func _use(dev: int) -> void:
+	last_used = dev
 	if last_device != dev:
 		last_device = dev
 		sync_ui_buttons()
@@ -1127,6 +1142,7 @@ func _handle_key(event: InputEventKey) -> bool:
 		return _take_pad_row_key(event)
 	if event.pressed and not event.echo and is_game_key(phys_of(event)) and not _typing():
 		in_use = true # a keyboard on a phone: the touch keys step aside until the screen is touched
+		last_used = USED_KEYBOARD
 	return false
 
 
@@ -1161,6 +1177,8 @@ func _recompute() -> void:
 		for k in GBA:
 			if _held(dev, map[k]):
 				m |= BITS[k]
+		if left_is_b(map) and _held(dev, LEFT_FACE):
+			m |= BITS["B"]
 		var stick := Vector2(_axes.get(dev, {}).get(JOY_AXIS_LEFT_X, 0.0), _axes.get(dev, {}).get(JOY_AXIS_LEFT_Y, 0.0))
 		m |= TouchPad.dir_mask(stick, values.deadzone / 100.0)
 	mask = m

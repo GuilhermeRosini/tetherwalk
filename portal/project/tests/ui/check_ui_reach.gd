@@ -52,7 +52,7 @@ func button_press(b: int) -> void:
 
 func accept() -> void:
 	if pad:
-		button_press(JOY_BUTTON_B) # the default layout: the right button is the GBA's A, "yes" in the menus
+		button_press(JOY_BUTTON_B) # the Nintendo way: the right button is the GBA's A, "yes" in the menus
 	else:
 		key(KEY_ENTER)
 
@@ -226,6 +226,7 @@ func audit_at(size: String, with_pad: bool) -> void:
 	main.gamepad.devices.clear()
 	if pad:
 		main.gamepad.add_device(0, "Test pad", "guid-reach", false, 0)
+		main.gamepad.set_value("layout", "position")
 	await frames()
 	clear_dialogs()
 	root.gui_release_focus()

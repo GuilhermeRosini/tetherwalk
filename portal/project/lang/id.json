@@ -2047,7 +2047,6 @@
  "The program must be switched on, on both devices.": "Program harus menyala di kedua perangkat.",
  "With Tailscale, the host has to share the device: on its website, open Machines, then the device's menu, Share.": "Dengan Tailscale, host harus membagikan perangkatnya: di situsnya, buka Machines, lalu menu perangkat, Share.",
  "If Windows asks about the firewall on the host's PC, press Allow access. If it still does not connect, search Windows for \"Allow an app through Windows Firewall\" and tick Tetherwalk under both Private and Public.": "Jika Windows di PC host bertanya soal firewall, tekan Izinkan akses. Jika tetap tidak tersambung, cari \"Izinkan aplikasi melalui Windows Firewall\" di Windows, lalu centang Tetherwalk di Pribadi dan Publik.",
- "Player %d, press a button": "Pemain %d, tekan tombol",
  "Player %d: connect a controller or phone": "Pemain %d: sambungkan kontroler atau HP",
  "Player %d: connect a controller": "Pemain %d: sambungkan kontroler",
  "Two players already share this window. Press F9 for its controls.": "Dua pemain sudah berbagi jendela ini. Tekan F9 untuk kontrolnya.",
@@ -2918,5 +2917,11 @@
  "Your partner's game is in another language. Your partner has to turn on \"Each player in their own language\" on their device (Settings > My game). If it is not there, they need to update Tetherwalk.": "Game rekanmu dalam bahasa lain. Rekanmu harus menyalakan \"Setiap pemain dengan bahasanya\" di perangkatnya (Pengaturan > Game-ku). Kalau pilihan itu tidak ada, ia perlu memperbarui Tetherwalk.",
  "These two languages can't play together yet. Use the same game language on both devices.": "Dua bahasa ini belum bisa bermain bersama. Gunakan bahasa game yang sama di kedua perangkat.",
  "Your stories are different. Talk to your partner in the game and pick Reunite, then choose Together.": "Cerita kalian berbeda. Bicaralah dengan partnermu di game dan pilih “Reunite”, lalu pilih Bersama.",
- "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Apakah cerita menunggu kedua pemain. Tidak menandai save. Setelah bermain sendiri-sendiri, bicaralah dengan partnermu di game dan pilih “Reunite” sebelum kembali ke Bersama."
+ "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Apakah cerita menunggu kedua pemain. Tidak menandai save. Setelah bermain sendiri-sendiri, bicaralah dengan partnermu di game dan pilih “Reunite” sebelum kembali ke Bersama.",
+ "Button icons": "Ikon tombol",
+ "Automatic (what you used last)": "Otomatis (yang terakhir dipakai)",
+ "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now.": "Yang ditampilkan teks game untuk setiap tombol. Teks yang sudah ada di layar tetap memakai ikonnya. Untuk saat ini hanya Emerald bahasa Inggris.",
+ "Player %d, press a key or a button": "Pemain %d, tekan tombol keyboard atau controller",
+ "PlayStation": "PlayStation",
+ "Game Boy Advance": "Game Boy Advance"
 }

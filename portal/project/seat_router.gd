@@ -5,7 +5,7 @@
 ## seat.
 ## - A pad (joypad button or axis) goes to the seat it was handed to (pad_seat). A pad nobody holds goes nowhere, except while a seat
 ##   waits for "Player N, press a button" (claim): its first press hands the pad to that seat and is swallowed.
-## - The keyboard goes to one seat (keyboard_seat, player 1 by default).
+## - The keyboard goes to one seat (keyboard_seat, player 1 by default). While keyboard_claims is on, a key takes a place as a button does.
 ## - Mouse and touch are positional: the view under the pointer takes them (TARGET_POSITIONAL); the shell does not route them.
 ## - The menus' A / B: Godot's ui_accept / ui_cancel live in the one global InputMap, but each seat may follow a different pad layout
 ##   (gamepad.gd apply_ui_buttons). Right before the shell pushes a pad event into a seat, it has that seat's gamepad write its own pair
@@ -14,12 +14,14 @@ extends RefCounted
 
 const TARGET_NOBODY := -1
 const TARGET_POSITIONAL := -2
+const KEYBOARD := -1 # the keyboard in `claimed`
 
 var pad_seat := {} # joypad device -> seat index
 var keyboard_seat := 0 # -1: the keyboard drives nobody
 var ui_sync := {} # seat -> Callable that writes the seat's ui_accept / ui_cancel into the InputMap (its gamepad's sync_ui_buttons)
 var claims: Array = [] # seats waiting for "press a button", first in line first
-var claimed: Array = [] # [seat, device] of every claim made (the checks and the shell's start screen read it)
+var keyboard_claims := false # the keyboard is waiting to be handed out too: its first key takes the next place, like a pad's first press
+var claimed: Array = [] # [seat, device] of every claim made, device -1 for the keyboard (the checks and the shell's start screen read it)
 
 var _last_id := 0
 var _last_target := TARGET_NOBODY
@@ -47,6 +49,12 @@ func _compute(e: InputEvent) -> int:
 			claimed.append([seat, dev])
 		return TARGET_NOBODY
 	if e is InputEventKey:
+		if keyboard_claims and not claims.is_empty():
+			if e.pressed and not e.echo:
+				keyboard_claims = false
+				keyboard_seat = claims.pop_front()
+				claimed.append([keyboard_seat, KEYBOARD])
+			return TARGET_NOBODY
 		return keyboard_seat
 	if is_positional(e):
 		return TARGET_POSITIONAL

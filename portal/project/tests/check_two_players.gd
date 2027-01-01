@@ -491,6 +491,10 @@ func pads() -> void:
 	ok("second_press_is_player_2", shell.router.pad_seat.get(0) == 1 and shell.claiming_seat() == -1)
 	ok("swapped_pads_follow", g1.devices.keys() == [1] and g2.devices.keys() == [0], "%s %s" % [g1.devices.keys(), g2.devices.keys()])
 	ok("claiming_press_is_swallowed", shell.router.target(pad_event(0, false)) == 1 and shell.routed >= before + 1)
+	var routed_were: int = shell.routed
+	shell._input(pad_event(0))
+	ok("a_double_press_of_the_same_pad_waits", shell.routed == routed_were)
+	shell._settle_until = 0
 	shell.router.release(0) # a pad is unplugged
 	shell.pads.erase(0)
 	shell.sync_pads()

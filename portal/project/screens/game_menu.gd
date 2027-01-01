@@ -310,7 +310,7 @@ func _pick_changed() -> void:
 	shell.pick_overlay.visible = shell.trio_pick.is_active()
 	if not shell.trio_pick.is_active():
 		return
-	var h = PickCard.hints(str(shell.gamepad.values.get("layout", "position")), shell.gamepad.active_family())
+	var h = PickCard.hints(str(shell.gamepad.values.get("layout", "label")), shell.gamepad.active_family())
 	shell.pick_overlay.add_child(PickCard.build(shell.trio_pick, h, _pick_join, _pick_leave))
 	if shell.trio_pick.can_join():
 		shell.gamepad.focus(shell.pick_overlay, kept if kept != "" else "pick_join") # a player who can join has the accept button on it; a queued one on nothing, so a second X never leaves

@@ -22,6 +22,25 @@ A free, open-source co-op mod for Game Boy Advance adventures, built on mGBA, an
 
 </div>
 
+## Esta versão (fork de GuilhermeRosini)
+
+Este é um fork do [Tetherwalk](https://github.com/tetherwalk/tetherwalk), feito para jogar a história em dupla. O projeto original, os
+créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o que muda aqui.
+
+| Mudança | Como funciona |
+| --- | --- |
+| **Ícones que trocam sozinhos** | Os textos do jogo mostram a tecla ou o botão que você realmente aperta e acompanham o último aparelho usado (teclado, PlayStation, Xbox ou Nintendo). Por enquanto só no Emerald em inglês. |
+| **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
+| **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
+| **Botões** | X (Cross) confirma; Círculo e Quadrado voltam. Dá para trocar em "Layout dos botões". |
+
+**Para jogar no Linux:** baixe a versão Linux oficial do Tetherwalk, rode
+`GODOT=<Godot 4.7.2> sh portal/local-build.sh <pasta do Tetherwalk baixado>` e dê dois cliques em "Jogar Pokemon Online".
+A ROM é você quem coloca: nenhuma vem aqui, e o arquivo dela nunca é alterado.
+
+**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones no FireRed e no LeafGreen, tradução do jogo para o português
+e o menu inicial próprio.
+
 > [!IMPORTANT]
 > **Tetherwalk is in alpha.** Every feature is labelled by how well it is proven, and nothing is labelled Stable yet. No person has
 > finished a full co-op game with it. Online play is **not offered yet**: the two devices connect on your own network.

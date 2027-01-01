@@ -39,6 +39,7 @@ func held(g: Gamepad, device: int, button: int) -> int:
 func window(seat_n: int) -> Gamepad:
 	var g := Gamepad.new()
 	g.setup(ConfigFile.new(), "user://bl1b_%d.cfg" % seat_n)
+	g.values.layout = "position" # the presses below are written for it: the right button is A
 	g.add_device(0, "Pad A", "guid-a", false, 0, "SA")
 	g.add_device(1, "Pad B", "guid-b", false, 0, "SB")
 	g.add_device(2, "Pad C", "guid-c", false, 0, "SC")

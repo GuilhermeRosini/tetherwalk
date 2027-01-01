@@ -349,7 +349,7 @@ Playing with three players and the one-window view are **experimental**.
 On a PC you can play together on one screen, with two game pads, or with one pad and the keyboard:
 
 1. From the main screen, press **New game** and pick **Two players in one window**. If you already have a saved game together, it is in **Settings > Controls > Controller**, not during a game. The window splits in two halves, side by side or stacked (choose the **Layout**, or leave it on **Auto**). **F9** hides and shows the panel.
-2. Each pad is given a half by itself. If they are the wrong way round, press **Assign controllers**, then press a button on each pad when the panel asks for that player.
+2. With a controller connected, the window asks each player to press something: the first to press a key or a button is player 1, the next one player 2. Esc gives the devices out by itself. To do it again, press **Assign controllers**.
 3. Choose which half the **Keyboard** drives, and whether the **Sound** comes from one half or from **Both**.
 4. Pick the game in the lobby if the app asks for it, then **Play together on this PC** starts a local game between the two halves, with nothing to scan or type. **Quit both** saves and closes them.
 5. For a third player, press **Add a third player** before **Play together on this PC**: the room is made for the players already in. The button that closes them all is then **Quit all**.

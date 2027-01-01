@@ -2047,7 +2047,6 @@
  "The program must be switched on, on both devices.": "O programa precisa estar ligado nos dois aparelhos.",
  "With Tailscale, the host has to share the device: on its website, open Machines, then the device's menu, Share.": "Com o Tailscale, o anfitrião precisa compartilhar o aparelho: no site, abra Machines, depois o menu do aparelho, Share.",
  "If Windows asks about the firewall on the host's PC, press Allow access. If it still does not connect, search Windows for \"Allow an app through Windows Firewall\" and tick Tetherwalk under both Private and Public.": "Se o Windows perguntar sobre o firewall no PC do anfitrião, clique em Permitir acesso. Se ainda não conectar, procure no Windows \"Permitir um aplicativo pelo Firewall do Windows\" e marque Tetherwalk em Privada e em Pública.",
- "Player %d, press a button": "Jogador %d, aperte um botão",
  "Player %d: connect a controller or phone": "Jogador %d: conecte um controle ou celular",
  "Player %d: connect a controller": "Jogador %d: conecte um controle",
  "Two players already share this window. Press F9 for its controls.": "Dois jogadores já compartilham esta janela. Pressione F9 para os controles.",
@@ -2918,5 +2917,11 @@
  "Your partner's game is in another language. Your partner has to turn on \"Each player in their own language\" on their device (Settings > My game). If it is not there, they need to update Tetherwalk.": "O jogo do seu parceiro está em outro idioma. Seu parceiro precisa ativar \"Cada jogador no seu idioma\" no aparelho dele (Configurações > Meu jogo). Se a opção não aparecer, ele precisa atualizar o Tetherwalk.",
  "These two languages can't play together yet. Use the same game language on both devices.": "Esses dois idiomas ainda não podem jogar juntos. Usem o mesmo idioma de jogo nos dois aparelhos.",
  "Your stories are different. Talk to your partner in the game and pick Reunite, then choose Together.": "As histórias de vocês são diferentes. Fale com seu parceiro no jogo e escolha “Reunite”; depois, escolha Juntos.",
- "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Se a história espera os dois jogadores. Não marca o save. Depois de jogar em Individual, fale com seu parceiro no jogo e escolha “Reunite” antes de voltar para Juntos."
+ "Whether the story waits for both players. It does not mark the save. After playing Individual, talk to your partner in the game and pick Reunite before going back to Together.": "Se a história espera os dois jogadores. Não marca o save. Depois de jogar em Individual, fale com seu parceiro no jogo e escolha “Reunite” antes de voltar para Juntos.",
+ "Button icons": "Ícones dos botões",
+ "Automatic (what you used last)": "Automático (o último que você usou)",
+ "What the game's texts show for each button. A text already on screen keeps its icon. English Emerald only for now.": "O que os textos do jogo mostram para cada botão. Um texto que já está na tela mantém o ícone. Por enquanto só no Emerald em inglês.",
+ "Player %d, press a key or a button": "Jogador %d, aperte uma tecla ou um botão",
+ "PlayStation": "PlayStation",
+ "Game Boy Advance": "Game Boy Advance"
 }

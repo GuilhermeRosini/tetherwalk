@@ -35,6 +35,7 @@ const QR := preload("res://qr.gd")
 const TouchPad := preload("res://touch_pad.gd")
 const TouchPrefs := preload("res://touch_prefs.gd")
 const Gamepad := preload("res://gamepad.gd")
+const ButtonIcons := preload("res://button_icons.gd")
 const LayoutEditor := preload("res://touch_layout_editor.gd")
 const Perf := preload("res://perf.gd")
 const LinkQuality := preload("res://link_quality.gd")
@@ -164,6 +165,7 @@ var voice: Node = null # the voice chat of an online room (voice_chat.gd); off u
 var ff_clock := 0.0 # wall-clock credit of the fast-forward
 var overlay_editor: OverlayEditor # "Place the overlays" while it is open
 var gamepad := Gamepad.new() # game controllers (gamepad.gd): their keys join the keyboard's and the touch keys', and the [gamepad] section of the cfg
+var button_icons := ButtonIcons.new() # the buttons the game's texts name, as this player presses them
 var layout_editor: LayoutEditor
 var friends := Friends.new()
 var library := RomLibrary.new()
@@ -836,6 +838,7 @@ func _process(delta: float) -> void:
 		pad.picture = boxes_ctl._picture_rect()
 	if menu_badge != null and touch:
 		menu_ctl._show_badge(Time.get_ticks_msec())
+	button_icons.tick(gamepad, core, Time.get_ticks_msec())
 	var mask := pad.mask if pad and not asked else 0
 	if not asked:
 		mask |= gamepad.keyboard_mask() # the keyboard's game keys: KEYS unless the player chose others (Settings > Controller)

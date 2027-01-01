@@ -77,6 +77,9 @@ var _drawn_lines: Array = []
 var _panel: PanelContainer
 var _panel_lang := "" # the language its rows were written in
 var _claim_label: Label
+const SETTLE_MS := 250 # after a press took a place, the same device's next ones wait this long: a double press does not also press what has the focus
+var _settle_until := 0
+var _settle_device := -2 # Router.KEYBOARD or a pad
 var _status: Label
 var _box: VBoxContainer
 var _claimed_n := 0
@@ -109,6 +112,8 @@ static func enter(first: Node) -> String:
 	if why != "":
 		shell.queue_free()
 		return why
+	if shell.pads.values().any(func(p): return not p.get("silent", false)): # a keyboard and a controller, or several: who presses first is player 1
+		shell.start_claims()
 	shell._panel.visible = true # "Play together on this PC" is on it, and nothing else on screen says it is there
 	return ""
 
@@ -668,15 +673,37 @@ func sync_pads() -> void:
 	Seats.current = 0
 
 
-## "Player 1, press a button": the pads are let go and each seat claims the next press in turn
+## "Player 1, press a key or a button": the keyboard and the pads are let go and each seat claims the next press in turn. A phone's seat has
+## its player already.
 func start_claims() -> void:
 	router.pad_seat.clear()
 	left_by.clear()
 	router.claims.clear()
 	for i in mains.size():
-		router.claim(i)
+		if not is_phone_seat(i):
+			router.claim(i)
+	_keys_chosen = true
+	set_keyboard_seat(-1)
+	router.keyboard_claims = true
 	_claimed_n = router.claimed.size()
 	sync_pads()
+	_update_claim_label()
+
+
+## Esc, or every place taken: a keyboard nobody took goes to the first player with nothing to play with, else to player 1
+func end_claims() -> void:
+	var cut := not router.claims.is_empty()
+	router.claims.clear()
+	router.keyboard_claims = false
+	if router.keyboard_seat < 0:
+		var to := 0
+		for i in mains.size():
+			if not router.pad_seat.values().has(i) and not is_phone_seat(i):
+				to = i
+				break
+		set_keyboard_seat(to)
+	if cut:
+		auto_assign()
 	_update_claim_label()
 
 
@@ -690,7 +717,7 @@ func _update_claim_label() -> void:
 	var s := claiming_seat()
 	_claim_label.visible = s >= 0
 	if s >= 0:
-		_claim_label.text = Lang.t("Player %d, press a button") % (s + 1)
+		_claim_label.text = Lang.t("Player %d, press a key or a button") % (s + 1)
 
 
 func _on_pad(device: int, connected: bool) -> void:
@@ -873,10 +900,20 @@ func _process(_delta: float) -> void:
 		relayout()
 	_feed_reserve()
 	_update_lines()
+	if not router.claims.is_empty() and router.claims.any(is_phone_seat): # a phone took a place that was waiting for a press
+		router.claims = router.claims.filter(func(i): return not is_phone_seat(i))
+		_update_claim_label()
+		if router.claims.is_empty():
+			end_claims()
 	if router.claimed.size() != _claimed_n: # a press was given to a seat
 		_claimed_n = router.claimed.size()
+		_settle_until = Time.get_ticks_msec() + SETTLE_MS
+		_settle_device = router.claimed[-1][1]
+		set_keyboard_seat(router.keyboard_seat)
 		sync_pads()
 		_update_claim_label()
+		if router.claims.is_empty():
+			end_claims()
 	if stage == "hosting" and mains[0].status.get("in_room", false):
 		stage = "joining"
 		for i in range(1, mains.size()):
@@ -995,6 +1032,14 @@ func _input(e: InputEvent) -> void:
 		if e.pressed and e.keycode == KEY_ESCAPE:
 			get_viewport().set_input_as_handled()
 			ChoiceDialog.back(self)
+		return
+	if e is InputEventKey and e.pressed and e.keycode == KEY_ESCAPE and not router.claims.is_empty():
+		get_viewport().set_input_as_handled()
+		end_claims()
+		return
+	if Time.get_ticks_msec() < _settle_until and ((e is InputEventKey and e.pressed and _settle_device == Router.KEYBOARD) \
+			or (e is InputEventJoypadButton and e.pressed and e.device == _settle_device)):
+		get_viewport().set_input_as_handled()
 		return
 	_wake(e)
 	var t := router.target(e)

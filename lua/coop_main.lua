@@ -105,6 +105,8 @@ local c = Coop.new({
   set_reg = function(name, v) return emu:writeRegister(name, v) end,
 })
 
+local key_icons = require("lib.keyicons").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end })
+
 local STATUS_PREFIX = "@@coop-status "
 local json = require("lib.json")
 local last_status
@@ -181,6 +183,7 @@ coop = {
   own_language = function(on) c:set_own_language(on == true) end, -- "Each player in their own language" (off by default)
   shown = function(on) c:set_shown(on) end, -- this seat's game is on screen (true) or not (false: it draws no ghosts)
   one_view = function(on) c:set_one_view(on) end, -- the session is in One view (true) or not: the leash's screen box needs it
+  key_icons = function(labels) return key_icons:set(labels) end, -- what the game's texts show for each button (lib/keyicons.lua)
   signal = function(i) return c:send_signal(i) end, -- a quick signal to the partner (index 1-5 of lib/hud.lua SIGNALS)
   portal_status = function() emit_status(true) end, -- the portal asks for the status line again
   pair_battle = function(a, b) return c:pair_battle(a, b) end, -- pair battle against trainers a and b

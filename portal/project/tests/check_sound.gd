@@ -259,7 +259,7 @@ func _initialize() -> void:
 	for e in Gamepad.CATALOG:
 		if e.id == "layout":
 			lay = e
-	ok("layout_default_unchanged", lay.default == "position")
+	ok("layout_default_is_cross_accepts", lay.default == "label")
 	ok("layout_values_unchanged", lay.values[0][0] == "position" and lay.values[1][0] == "label")
 	ok("position_is_nintendo_way", lay.values[0][1].contains("Nintendo") and lay.values[0][1].contains("Circle accepts, Cross goes back"))
 	ok("label_is_sony_xbox_way", lay.values[1][1].contains("Sony") and lay.values[1][1].contains("Xbox") and lay.values[1][1].contains("Cross accepts, Circle goes back"))
