@@ -1,0 +1,228 @@
+# Emerald (English, USA/Europe): the POKéMON CONTEST's own screens. Two short lines each.
+2780b3|Quando todos puderem…|Botão A: Confirmar\lBotão B: Cancelar
+2780f2|Conectar {V02} jogadores?|Botão A: Confirmar\lBotão B: Cancelar
+278131|Aguardando conexão…|… … Botão B: Cancelar
+27cb82|Um golpe que agrada muito.
+27cb9b|Depois deste golpe, leva|sustos com mais facilidade.
+27cbce|Agrada muito, mas é o|último golpe até o fim.
+27cc03|Pode repetir sem|cansar o JURADO.
+27cc34|Evita uma vez o susto|dado pelos outros.
+27cc5d|Evita os sustos dados|pelos outros.
+27cc81|Evita um pouco os sustos|dados pelos outros.
+27ccae|Depois deste golpe, leva|sustos com menos facilidade.
+27cce7|Assusta um pouco o|POKéMON da frente.
+27cd0f|Assusta um pouco quem|já se apresentou.
+27cd3f|Assusta quem se|apresentou logo antes.
+27cd73|Assusta todos que já|se apresentaram.
+27cda6|Assusta muito o|POKéMON da frente.
+27cdcb|Assusta muito quem|já se apresentou.
+27cdf8|=27cd3f
+27ce2c|=27cd73
+27ce5f|Tira dos outros a|atenção do JURADO.
+27ce89|Assusta quem tem a|atenção do JURADO.
+27cebe|Atrapalha os outros e|perde o turno seguinte.
+27ceef|Assusta quem usou um|golpe do mesmo tipo.
+27cf1e|Assusta muito quem|usou golpe de ESTILO.
+27cf4d|Assusta muito quem|usou golpe de BELEZA.
+27cf7e|Assusta muito quem|usou golpe de FOFURA.
+27cfad|Assusta muito quem usou|golpe de ESPERTEZA.
+27cfdd|Assusta muito quem|usou golpe de DUREZA.
+27d00d|Deixa nervoso o|POKéMON seguinte.
+27d037|Deixa nervosos todos|os que vêm depois.
+27d061|Piora a condição de quem|já se apresentou.
+27d093|Assusta muito quem está|em boa condição.
+27d0bd|Funciona muito bem se|for o primeiro.
+27d0e8|Funciona muito bem se|for o último.
+27d112|Agrada tanto quanto os|golpes anteriores.
+27d13f|Agrada tanto quanto o|golpe anterior.
+27d16e|Agrada mais quanto mais|tarde for usado.
+27d1a1|O efeito muda conforme|a hora em que é usado.
+27d1d6|Bom se for do mesmo tipo|do golpe anterior.
+27d20a|Bom se for de tipo|diferente do anterior.
+27d23f|Depende de como foi a|apresentação anterior.
+27d26e|Melhora a condição e|evita o nervosismo.
+27d2a3|Funciona bem se quem usa|está em boa condição.
+27d2da|No próximo turno, vai|mais cedo.
+27d309|No próximo turno, vai|mais tarde.
+27d336|Facilita embaralhar a|ordem do próximo turno.
+27d369|Embaralha a ordem do|próximo turno.
+27d39a|Anima a plateia em|qualquer CONCURSO.
+27d3ce|Assusta muito quem foi|bem na apresentação.
+27d401|Melhor quanto mais|animada a plateia.
+27d436|Impede por um tempo que|a plateia se anime.
+27d4ea|ESTILO
+27d4ef|BELEZA
+27d4f6|FOFURA
+27d4fb|ESPERT.
+27d501|DUREZA
+27d507|Vez nº {V02}!|Que golpe vai usar?
+27d531|Vez nº {V02}!|Não pode participar!
+27d55a|{V02} usou|{V03}!
+27d56f|{V02} ficou só|olhando.{C080f}{C080f}{C080f}{C080f}
+27d597|Acabaram as|apresentações!{C080f}{C080f}{C080f}{C080f}
+27d5c1|Mas foi atrapalhado.
+27d5dc|Seguiu a deixa de outro|POKéMON.
+27d600|Mas deu errado.
+27d612|Foi melhor que de|costume.
+27d62d|O JURADO desviou o|olhar, sem motivo.
+27d654|Ele se esforçou para|corrigir os erros.
+27d67e|Não pode usar mais|nenhum golpe.
+27d69c|Funcionou bem demais!
+27d6ba|Foi tão bem quanto o|POKéMON em destaque.
+27d6e5|O JURADO ficou cheio|de expectativa.
+27d706|Funcionou bem.
+27d71d|Foi um pouco melhor|que de costume.
+27d743|{V02} não chamou|nenhuma atenção…{C09}
+27d764|{V02} não chamou|muita atenção…{C09}
+27d785|{V02} chamou um|pouco de atenção.{C09}
+27d7a5|{V02} chamou|muita atenção.{C09}
+27d7c8|{V02} chamou|toda a atenção.{C09}
+27d7e8|{V02} ainda não|se apresentou.{C09}
+27d831|O JURADO não mudou de|ideia sobre {V02}.
+27d855|{V04} de {V02}|mudou as opiniões.
+27d872|Passou o efeito do|golpe de {V02}.
+27d88f|Passou o efeito do|golpe especial.
+27d8b5|Todas as apresentações|pareceram iguais.
+27d8e4|Tirou o brilho de|{V03}.
+27d8fe|Tirou o brilho de quem|veio antes.
+27d926|Roubou a atenção de|{V03}.
+27d947|=27d8e4
+27d961|Tirou muito o brilho|dos outros.
+27d986|Cresceu a expectativa|por {V02}.
+27d9b1|=27d8fe
+27d9d9|Tirou o brilho do|favorito do JURADO.
+27da03|Cortou pela metade o|brilho dos outros.
+27da31|Brilhou para compensar|a atrapalhada.
+27da5b|Não pode mais se|apresentar.
+27da85|Foi fantástico e|comoveu o JURADO.
+27dab2|Cresceu a expectativa|pelos próximos.
+27dada|Brilhou tanto quanto|golpes especiais.
+27db03|Brilhou tanto quanto|{V02}.
+27db1f|Quem foi atrapalhado|chamou menos atenção.
+27db4e|Todas as apresentações|ficaram iguais.
+27db75|Ficou mais atento aos|outros POKéMON.{C080f}{C080f}{C080f}{C080f}
+27dbb0|{V02} não pode|mais se apresentar.{C080f}{C080f}{C080f}{C080f}
+27dbe0|Ele se acalmou um|pouquinho.{C080f}{C080f}{C080f}{C080f}
+27dc0f|Ele nem liga mais para|os outros POKéMON.{C080f}{C080f}{C080f}{C080f}
+27dc45|Ele liga menos para os|outros POKéMON.{C080f}{C080f}{C080f}{C080f}
+27dc7c|Ele quase não liga para|os outros POKéMON.{C080f}{C080f}{C080f}{C080f}
+27dcb4|Tentou assustar os|outros POKéMON.{C080f}{C080f}{C080f}{C080f}
+27dce7|Tentou deslumbrar os|outros.{C080f}{C080f}{C080f}{C080f}
+27dd12|O JURADO tirou os olhos|de {V02}.{C080f}{C080f}{C080f}{C080f}
+27dd3d|Tentou deixar nervoso|o POKéMON seguinte.{C080f}{C080f}{C080f}{C080f}
+27dd6f|{V02} ficou|nervoso.{C080f}{C080f}{C080f}{C080f}
+27dd8e|Tentou deixar nervoso|quem está esperando.{C080f}{C080f}{C080f}{C080f}
+27ddc7|Provocou quem está|indo bem.{C080f}{C080f}{C080f}{C080f}
+27ddf2|{V02} recuperou a|boa forma.{C080f}{C080f}{C080f}{C080f}
+27de14|Tentou atrapalhar quem|está indo bem.{C080f}{C080f}{C080f}{C080f}
+27de44|{V02}, em destaque,|caprichou mais ainda.{C080f}{C080f}{C080f}{C080f}
+27de73|{V02}, quase sem|atenção, se esforçou.{C080f}{C080f}{C080f}{C080f}
+27dea5|Foi tão bem quanto os|POKéMON anteriores.{C080f}{C080f}{C080f}{C080f}
+27ded9|{V02} não foi|nada bem.{C080f}{C080f}{C080f}{C080f}
+27df02|Foi tão bem quanto o|POKéMON anterior.{C080f}{C080f}{C080f}{C080f}
+27df3a|=27ded9
+27df63|=27ded9
+27df8c|{V02} foi até|que bem.{C080f}{C080f}{C080f}{C080f}
+27dfb8|{V02} foi|bastante bem.{C080f}{C080f}{C080f}{C080f}
+27dfe2|{V02} foi|excelente.{C080f}{C080f}{C080f}{C080f}
+27e00c|{V02} foi um|fiasco.{C080f}{C080f}{C080f}{C080f}
+27e02f|{V02} não foi|muito bem.{C080f}{C080f}{C080f}{C080f}
+27e05f|=27df8c
+27e08b|=27dfb8
+27e0b5|{V02} foi muito|bem.{C080f}{C080f}{C080f}{C080f}
+27e0dd|=27dfe2
+27e107|É do mesmo tipo do|anterior: muito bom!{C080f}{C080f}{C080f}{C080f}
+27e143|Não é do mesmo tipo do|anterior: muito bom!{C080f}{C080f}{C080f}{C080f}
+27e17f|Brilhou muito mais que|o POKéMON anterior.{C080f}{C080f}{C080f}{C080f}
+27e1bb|Não foi tão bem quanto|o POKéMON anterior.{C080f}{C080f}{C080f}{C080f}
+27e1f3|{V02} está em|ótima condição.{C080f}{C080f}{C080f}{C080f}
+27e220|A boa fase de {V02}|fez tudo brilhar!{C080f}{C080f}{C080f}{C080f}
+27e254|Avançou na fila para a|próxima vez.{C080f}{C080f}{C080f}{C080f}
+27e289|Recuou na fila para a|próxima vez.{C080f}{C080f}{C080f}{C080f}
+27e2c5|Embaralhou a ordem do|próximo turno.{C080f}{C080f}{C080f}{C080f}
+27e2fe|O JURADO olhou com|interesse: {V02}.{C080f}{C080f}{C080f}{C080f}
+27e32e|A combinação de golpes|foi bem.{C080f}{C080f}{C080f}{C080f}
+27e35b|A combinação de golpes|foi muito bem.{C080f}{C080f}{C080f}{C080f}
+27e38d|A combinação de golpes|foi excelente.{C080f}{C080f}{C080f}{C080f}
+27e3c1|{V02} conseguiu|desviar o olhar.{C080f}{C080f}{C080f}{C080f}
+27e3eb|{V02} conseguiu|não ver.{C080f}{C080f}{C080f}{C080f}
+27e416|{V02} não se abala|com essas coisas.{C080f}{C080f}{C080f}{C080f}
+27e448|{V02} se distraiu|um pouco.{C080f}{C080f}{C080f}{C080f}
+27e473|=27dcb4
+27e4a6|{V02} olhou para|baixo, distraído.{C080f}{C080f}{C080f}{C080f}
+27e4d5|{V02} virou para|trás, distraído.{C080f}{C080f}{C080f}{C080f}
+27e504|{V02} soltou|um grito.{C080f}{C080f}{C080f}{C080f}
+27e531|{V02} deu|um pulo.{C080f}{C080f}{C080f}{C080f}
+27e55a|{V02} se distraiu|e tropeçou.{C080f}{C080f}{C080f}{C080f}
+27e58a|{V02} não se mexe,|de tão nervoso.{C080f}{C080f}{C080f}{C080f}
+27e5b2|Mas deu errado.{C080f}{C080f}{C080f}{C080f}
+27e5d0|Mas não conseguiu deixar|o alvo nervoso.{C080f}{C080f}{C080f}{C080f}
+27e606|Mas não conseguiu deixar|ninguém nervoso.{C080f}{C080f}{C080f}{C080f}
+27e638|Mas foi ignorado…{C080f}{C080f}{C080f}{C080f}
+27e658|Mas não melhorou a|condição…{C080f}{C080f}{C080f}{C080f}
+27e68b|A má condição fraquejou|a apresentação.{C080f}{C080f}{C080f}{C080f}
+27e6c4|{V02} nem se|abalou.{C080f}{C080f}{C080f}{C080f}
+27e6e3|{V02} decepcionou|ao repetir o golpe.{C080f}{C080f}{C080f}{C080f}
+27e717|{V04} de {V02}|foi um sucesso.{C080f}{C080f}{C080f}{C080f}
+27e73c|{V04} de {V02}|não agradou aqui…{C080f}{C080f}{C080f}{C080f}
+27e76a|{V04} de {V02}|animou a plateia.{C080f}{C080f}{C080f}{C080f}
+27e793|{V02} não joga no|próximo turno…{C080f}{C080f}{C080f}{C080f}
+27e7ba|Chamou a atenção da|plateia.{C080f}{C080f}{C080f}{C080f}
+27e7ea|A plateia ainda olha para|{V04}.{C080f}{C080f}{C080f}{C080f}
+27e817|{V03} de|{V02} foi ignorado.{C080f}{C080f}{C080f}{C080f}
+27e837|timidez
+27e83f|aflição
+27e847|preguiça
+27e850|hesitação
+27e85a|medo
+27e85f|estilo
+27e868|beleza
+27e86f|fofura
+27e878|esperteza
+27e882|dureza
+27e894|de ESTILO
+27e89e|de BELEZA
+27e8aa|de FOFURA
+27e8b4|de ESPERT.
+27e8bf|de DUREZA
+27e8da|Aguardando!
+27ea1f|NÍVEL NORMAL
+27ea2b|NÍVEL SUPER
+27ea36|NÍVEL HYPER
+27ea41|NÍVEL MASTER
+27ea4d|LINK
+27ea52|ESTILO
+27ea5b|BELEZA
+27ea62|FOFURA
+27ea6b|ESPERTEZA
+27ea75|DUREZA
+27ea7f|Estilo sem parar:|o inestimável {V02}
+27eaa6|Olá, olá!|{V02}, o bonitão
+27eace|O maravilhoso, incrível|e grandioso {V02}
+27eafa|A última Vênus do século:|a beleza de {V02}
+27eb27|O sorriso radiante|de {V02}
+27eb47|Ídolo do CENTRO POKéMON:|{V02}, o incomparável
+27eb79|O doce e querido {V02}
+27eb91|O lindo retrato|de {V02}
+27ebb2|Dê uma piscadinha!|{V02}, o fofinho
+27ebd7|O maestro da esperteza:|{V02}, o sábio
+27ec03|{V02}: o escolhido|entre todos os POKéMON
+27ec28|O momento elegante do|excelente {V02}
+27ec4e|O veloz e musculoso|{V02}
+27ec73|O forte, mais forte e|fortíssimo {V02}
+27ec9a|O durão e poderoso|{V02}
+27ed65|Mesmo preço
+27ed78|Nada
+27ed80|Vão custar mais.
+27ed95|Vão custar menos.
+27edaa|Mesmo preço
+27edb5|Macho
+27edba|Fêmea
+27edc1|Nenhum
+27edc9|Senhores
+27edd5|Senhoras
+27ede4|Mesmo número
+27edf0|Ninguém
+2745cd|com muita beleza
+2745de|com fofura
+2745e5|com graça

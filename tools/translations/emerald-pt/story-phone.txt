@@ -1,0 +1,162 @@
+# Emerald (English, USA/Europe): the POKéNAV's calls and PROF. BIRCH's opinions of the POKéDEX.
+2a5d6c|Entre mais na grama e procure POKéMON com mais atenção.
+2a5dab|Parece que está pegando o jeito. Mas daqui em diante é mais difícil.
+2a5df1|Alguns POKéMON só aparecem em certos lugares. É preciso insistir.
+2a5e34|Bom, podia ter mais, mas agora já está com mais cara de POKéDEX.
+2a5e83|Está indo muito bem. Continue se esforçando.
+2a5eb9|Tem usado alguma VARA? Há muitos POKéMON no mar.
+2a5ef4|Em vez de só pegar POKéMON, que tal fazê-los evoluir?
+2a5f39|Esta vai ser uma POKéDEX fantástica. É o que estou sentindo.
+2a5f82|Já juntou tudo isso… O seu talento é notável!
+2a5fb9|Já foi à SAFARI ZONE?\pDizem que alguns POKéMON só podem ser pegos lá.
+2a6018|Enfim chegou à marca de 100 espécies.\pEsta POKéDEX impressiona!
+2a6061|Talvez haja POKéMON que se acham com o ROCK SMASH.
+2a609c|Devia conseguir mais POKéMON trocando com outras pessoas.
+2a60d5|Ouvi falar de POKéMON que evoluem quando passam a amar de verdade os TREINADORES.
+2a6124|Eu não fazia ideia de que havia tantas espécies de POKéMON na região de HOENN.
+2a616f|Às vezes, alguns POKéMON surgem em grande número.\pNão perca essas oportunidades.
+2a61d6|Vendo a sua POKéDEX, dá para ter uma ótima ideia dos POKéMON da região de HOENN.
+2a623a|Eu diria que você já pode ser PROFESSOR POKéMON, e dos bons!
+2a6287|Com uma POKéDEX assim tão completa, já é profissional!
+2a62c9|Falta muito pouco para completar esta POKéDEX. Sinto isso nos ossos!
+2a6312|Parabéns! A sua POKéDEX está completa!
+2a971c|Oi, {V01}! Aqui é {V02}.\pVi um {V03} há um tempo, mas não consegui pegar.\pE foi por tão pouco! Bom, até mais!
+2a9798|Alô, {V01}. Aqui é {V02}.\pTentei pegar um belo {V03} agora há pouco.\pMas ele fugiu. Que decepção!\pÉ isso, tchau!
+2a9813|E aí, {V01}! Sou eu, {V02}.\pAcabei de tentar pegar um {V03}, mas ele fugiu.\pE foi por tão pouco!\pEstragou o meu dia… Bom, até mais!
+2a98a8|Ei, {V01}. Aqui é {V02}.\pConhece o POKéMON {V03}? Quase peguei um.\pFoi há pouco tempo. Achei que era meu, mas escapou.\pSe eu vir de novo, com certeza vou pegar.\pTá bom, até depois.
+2a9977|Oi, {V01}! É {V02}. Tem pegado algum POKéMON?\pHá pouco, quase peguei um, mas ele se soltou.\pBom, se cuide!
+2a99fd|Ei, {V01}. É {V02}. Pegou algum POKéMON?\pOutro dia quase peguei um. Mas ele deu um jeito de escapar.\pSe cuide.
+2a9a78|…Hã, {V01}? Sou eu, {V02}.\pAh, espere! Espere! Vou pegar este {V03}…\pAaargh! Ele fugiu! Foi por muito pouco!
+2a9ae8|Oh, {V01}, como vai? Aqui quem fala é {V02}.\pTem conseguido pegar POKéMON?\pHá pouco cheguei bem perto, mas o meu alvo se soltou.\pTenho que tentar mais! Até a próxima!
+2a9ba7|Oh, {V01}, oi! Aqui é {V02}!\pE então? Está juntando mais POKéMON?\pEu ando com muito azar! Todos fogem de mim!\pAté mais!
+2a9c36|Oh, {V01}, alô… Aqui é {V02}.\pOlhe, faltou um fio de cabelo para eu pegar um {V03}…\pMas ele me escapou…\pTenho que tentar mais. A gente se vê.
+2a9cc8|Ah, {V01}. Aqui é {V02}. Como vão as coisas?\pTentei pegar um {V03} selvagem, mas ele conseguiu fugir.\pQue sensação de derrota…
+2a9d44|Alô, {V01}. Sou eu, {V02}. Ainda pega POKéMON?\pTenho tentado também, mas não é tão fácil.\pComo é profundo o caminho dos POKéMON!
+2a9dd7|Ah, alô, {V01}! É {V02}! Tem pegado POKéMON?\pTenho tentado também, mas com pouco sucesso.\pComo é profundo o caminho dos POKéMON!
+2a9e70|Ah, oi, {V01}, como vai? Aqui é {V02}.\pAgora mesmo, tentei pegar um {V03} muito fofo.\pMas ele fugiu! Ah, que decepção!\pTchauzinho!
+2a9efd|Ei, {V01}! Aqui é {V02}!\pAndo pensando em tentar pegar uns POKéMON.\pMas não acho nenhum. É um grande mistério!\pNão sei mais o que fazer! A gente se vê!
+2a9fab|Oi, {V01}! Aqui é {V02}.\pTentei batalhar com outro TREINADOR, mas perdi.\pFoi uma decepção. Bom, até mais!
+2aa028|Alô, {V01}. Aqui é {V02}.\pDesafiei outra pessoa depois da nossa batalha.\pFoi por pouco, mas acabei perdendo. Paciência!
+2aa099|E aí, {V01}! Sou eu, {V02}.\pAcabei de levar uma surra numa batalha.\pAcho que tenho que criar melhor o meu time!
+2aa100|Ei, {V01}. Aqui é {V02}.\pTentei outra batalha ontem, mas a vitória não veio.\pO meu time precisa crescer. Tá bom, até depois.
+2aa188|Oi, {V01}! É {V02}.\pComo vão as coisas?\pCompro todas as batalhas, mas quase nunca ganho.\pNão consigo acertar! Bom, se cuide!
+2aa214|Ei, {V01}. Aqui é {V02}.\pComo está indo?\pTenho batalhado muito, mas com pouco sucesso.\pNão consigo entrar no ritmo. Se cuide.
+2aa2a1|Aqui é {V02}. Como está indo?\pPerdi uma batalha ontem e não penso em outra coisa.\pTenho que bolar um plano… Até mais.
+2aa31b|Oh, {V01}, como vai? Aqui quem fala é {V02}.\pComo estão os seus POKéMON? Perdi outro dia.\pTenho que tentar mais! Até a próxima!
+2aa3a8|Oh, {V01}, oi! Aqui é {V02}!\pEscute, escute, você tem que ouvir isto!\pTive uma batalha POKéMON, mas perdi no último segundo.\pAh, que raiva!
+2aa442|Oh, {V01}, alô… Aqui é {V02}.\pAgora há pouco, tive uma batalha. Só que perdi.\pTenho que criar mais os meus POKéMON. A gente se vê.
+2aa4c5|Ah, {V01}. É {V02}. Como vão os seus POKéMON?\pAcabei de perder mais uma batalha.\pBom, até mais!
+2aa520|Alô, {V01}. Sou eu, {V02}. Ainda batalha muito?\pEu perdi há pouco, então treino o time do zero.\pVamos nos encontrar de novo.
+2aa5ad|Ah, alô, {V01}! Aqui é {V02}!\pEspero que esteja tudo bem.\pHá pouquinho eu estava numa batalha.\p{V01}, não fique sem se mexer, faça como eu. Até!
+2aa64d|Ah, oi, {V01}. Aqui é {V02}.\pTudo bem com você?\pMas devia passar em casa de vez em quando.\pTchauzinho!
+2aa6af|Oi, {V01}! Aqui é {V02}!\pBatalhei com outro TREINADOR. Ganhei! Ganhei!\pO meu {V03} se esforçou muito. Que maravilha!
+2aa730|Alô, {V01}! É {V02}!\pTive uma batalha ontem e ganhei! Fantástico!
+2aa77a|E aí, {V01}! Sou eu, {V02}! Como vão as batalhas?\pOutro dia eu batalhei, e o meu {V03} deu um show!\pNa nossa próxima batalha, {V01}, quem perde não sou eu!
+2aa81c|Ei, {V01}. Aqui é {V02}.\pTive uma luta hoje. Ganhei, mas foi por pouco.\pO meu {V03} teve um desempenho inspirado.
+2aa88c|Oi, {V01}! É {V02}.\pComo vão as coisas? Tem batalhado muito?\pEu acabei de ganhar uma! O meu {V03} foi genial!\pEspere só. Na próxima eu venço! Bom, se cuide!
+2aa934|Ei, {V01}. Aqui é {V02}.\pComo está indo?\pAndo com muita sorte. Acabei de ganhar uma batalha!\pNa nossa próxima batalha, não vou perder de jeito nenhum!
+2aa9d3|{V01}? Aqui é {V02}.\pO meu {V03} é uma força! Ele venceu outra agora!\pMal posso esperar por uma revanche com você.
+2aaa40|Oh, {V01}, como vai? Aqui quem fala é {V02}.\pEspero que esteja bem. Eu queria contar que ganhei.\pO meu {V03} se esforçou demais por essa vitória.\pAté a próxima!
+2aaae4|Oh, {V01}, oi! Aqui é {V02}!\pComo vão os seus POKéMON? Os meus ganharam agora!\pO meu {V03} foi espetacular, devo dizer!\pEu queria que você visse! Até a próxima!
+2aab8c|Oh, {V01}, alô… Aqui é {V02}.\pComo a vida tem tratado você?\pOs meus POKéMON parecem cheios de energia.\pAcabei de ganhar com eles. A gente se vê.
+2aac25|Ah, {V01}. Aqui é {V02}.\pTem batalhado? Hoje ganhei mais uma!\pNinguém me segura! Gahahaha! Bom, até mais!
+2aac9d|Alô, {V01}. Sou eu, {V02}.\pTudo bem com você? Eu continuo cheio de vida!\pAgora mesmo ganhei outra. Ainda não vou dar lugar a vocês, jovens!
+2aad41|Ah, alô, {V01}! Aqui é {V02}!\pEspero que esteja bem. Eu continuo com todo o pique!\pPois ganhei outra batalha. Ainda não vou perder para gente jovem!\pAté a próxima!
+2aae00|Ah, oi, {V01}. Aqui é {V02}.\pTive uma batalha há pouco, e o meu {V03} foi demais!\pEu queria que você tivesse visto, {V01}. Tchauzinho!
+2aae7f|Oi, {V01}! Aqui é {V02}.\pHã? Espere, está perto de {V03}?\pUau, então temos que batalhar! Espero você! Até!
+2aaef1|Alô, {V01}! É {V02}.\pOh? Por acaso está perto de {V03} agora?\pQuer batalhar agora? Eu espero você! Até já!
+2aaf69|E aí, {V01}! Sou eu, {V02}.\pEi, está perto de {V03} agora?\pQue tal batalhar comigo agora mesmo?\pNão vou perder de novo! Espero você! Até já!
+2ab010|Ei, {V01}. Aqui é {V02}.\pOnde você está agora? Hã? {V03}?\pQuer batalhar agora? Eu espero. Até já!
+2ab076|Oi, {V01}! É {V02}. Como vão as coisas?\pVocê está onde agora? {V03}?\pBom, que tal uma revanche rápida agora mesmo?\pVou ficar de olho. Até já!
+2ab11a|Ei, {V01}. É {V02}. Como vão os seus POKéMON?\pAh, é mesmo? Está perto de {V03}?\pEntão é melhor a gente ter uma revanche.\pEu espero, claro. Até já!
+2ab1b4|…Er, {V01}? Aqui é {V02}…\pAh, por acaso está perto de {V03}?\pEntão vamos batalhar. Quer dizer, agora mesmo.\pVou mostrar os meus POKéMON. Espero você.
+2ab23d|Oh, {V01}, como vai? Aqui quem fala é {V02}.\pEspero que esteja bem. Ah, está perto de {V03}.\pEntão, gostaria de ter uma batalha comigo?\pEu espero você. Até já!
+2ab2e9|Oh, {V01}, oi! Aqui é {V02}!\pTudo em dia? Ah, está perto de {V03}?\pBom, então não acha que a gente devia batalhar?\pNão me faça esperar demais!
+2ab382|Oh, {V01}, alô… Aqui é {V02}.\pComo vão as coisas? Ah, está perto de {V03}.\pEntão devíamos batalhar agora.\pEstou à sua espera. Venha rápido!
+2ab410|Ah, {V01}. Aqui é {V02}.\pAh, então está perto de {V03}?\pBom, então temos que ter uma batalha, não acha?\pEspero você por aqui! Até já!
+2ab4b0|Alô, {V01}. Sou eu, {V02}. Onde você está agora?\p{V03}? É bem perto daqui!\pQue tal uma batalha agora?\pEu posso esperar. Até já!
+2ab538|Ah, alô, {V01}! Aqui é {V02}!\pEspero que esteja bem. Oh, está perto de {V03}?\pJá que não é longe, venha batalhar comigo.\pEu espero você. Até logo.
+2ab5e4|Ah, oi, {V01}. Aqui é {V02}.\pComo é? …{V03}? É bem pertinho.\pNão acha que devíamos ter uma batalha?\pVou procurar você! Tchauzinho!
+2ab670|Oi, {V01}! Aqui é {V02}.\pQuer batalhar comigo?\pEspero você perto de {V03}!
+2ab6cd|Alô, {V01}! É {V02}.\pQuer batalhar comigo de novo?\pVocê me acha perto de {V03}. Estou à sua espera!
+2ab73c|E aí, {V01}! Sou eu, {V02}.\pOs meus POKéMON ficaram bem mais fortes.\pQuero medir essa força com os seus POKéMON, {V01}.\pEntão vamos batalhar!\pEspero você perto de {V03}.
+2ab808|Ei, {V01}. Aqui é {V02}. Como vão as coisas?\pOs meus POKéMON estão bem fortes agora.\pEi, que tal outra batalha comigo?\pVamos nos ver perto de {V03}, tá?
+2ab8b7|Oi, {V01}! É {V02}.\pOs meus POKéMON estão crescendo direitinho.\pEu queria muito batalhar com você de novo.\pFico de olho em você por {V03}. Até já!
+2ab95d|Ei, {V01}. É {V02}. Espero que esteja tudo bem.\pEu queria outra batalha com você. O que me diz?\pSe der vontade de batalhar, venha a {V03}.\pAté mais!
+2aba03|…Er, {V01}? É {V02}… Os seus POKéMON crescem?\pOs meus ficaram mais fortes. Queria mostrar.\pEstou por {V03}. Venha lutar comigo.\pA gente se vê.
+2aba9f|Oh, {V01}, como vai? Aqui quem fala é {V02}.\pEspero que esteja bem. Meus POKéMON estão animados.\pSe passar por aqui, me dê uma revanche, por favor.\pEstou por {V03}. Até lá, tchau!
+2abb62|Oh, {V01}, oi! É {V02}! Como vão os seus POKéMON?\pOs meus só melhoram. Queria mostrar para você, {V01}.\pEstou por {V03}. Se for perto, vamos batalhar.\pEspero ver você logo!
+2abc26|Oh, {V01}, alô… É {V02}. Como vão as coisas?\pOs meus POKéMON estão bem mais fortes que antes.\pEu adoraria outra batalha com você, {V01}.\pEstou por {V03}. Venha, se estiver perto.
+2abce9|Ah, {V01}. Aqui é {V02}. Onde você está agora?\pOs meus POKéMON estão cheios de vida. Parece que querem ver os seus POKéMON, {V01}.\pEstamos por {V03} agora. Venha nos procurar.
+2abda2|Alô, {V01}. Sou eu, {V02}.\pSaiba que os meus POKéMON ficaram bem robustos.\pEu queria vê-los numa batalha com você, {V01}.\pEstamos por {V03}. Venha quando quiser!
+2abe5e|Ah, alô, {V01}! É {V02}! Seus POKéMON vão bem?\pOs meus estão com tanta saúde que nem parece que podem perder!\pEu adoraria ter outra batalha com você.\pSe estiver perto de {V03}, venha nos ver.
+2abf36|Ah, oi, {V01}. É {V02}. Espero que esteja bem.\pAh, sim! Os meus POKéMON estão bem mais fortes!\pNão acha que a gente devia batalhar, {V01}?\pEsperamos você perto de {V03}.\pVenha quando quiser, tá?
+2ac009|Sou eu, {V02}, das montanhas!\pDesde que nos vimos, passou a gostar mais das montanhas?\pQuase não vejo você nas montanhas…\pDa próxima vez, a gente se vê perto de {V03}.
+2ac0bd|Aqui é {V02}. Alô.\pEu falava de você agora a uma nova TREINADORA.\pFalei de um TREINADOR forte que cria bem os POKéMON.\pEspero que você vire um TREINADOR que todos admirem.\pEspero que a gente se veja de novo!
+2ac18c|Alô! É {V02}.\pAdoro o lugar onde estou. Tem um cheirinho tão doce!\pAcho que alguém plantou FRUTAS, e elas floresceram.\pA gente se vê por aí!
+2ac228|Alô! Trinta anos de exploração, {V02} às ordens!\pParece que você viaja com energia por toda parte.\pDescobriu alguma ruína nova? Se sim, me conte!\pAgora, com licença, tenho ruínas a explorar.
+2ac30c|É {V02}!\pSabe o que estou fazendo? Vendo as ondas na praia!\pAi… As ondas brilham tanto. Daqui o mar é mais bonito. Deu fome, tchauzinho!
+2ac3b6|Nhac-nhac… Ah, oi, é {V02}. Adoro comer na praia.\pMeus POKéMON e eu estamos ótimos. De barriga cheia! Vou nadar. Tchau!
+2ac446|Alô, aqui é {V02}…\pAndo meio cansado dessa história de COOLTRAINER…\pTodo mundo me acha perfeito, e isso me faz tentar ser assim mesmo.\pMas acho que isso faz parte de ser COOLTRAINER.\pO jeito é me esforçar… e aguentar sorrindo.\pVocê é a única pessoa a quem eu podia contar isto.\pMas, quando a gente se vir, não vou choramingar, tá?
+2ac5c7|Uhul, é {V02}! Como vai?\pTenho criado os meus POKéMON com você como meta.\pNão pretendo perder na nossa próxima batalha.\pNão é ótimo ter amigos TREINADORES? Até a próxima!
+2ac682|É {V02}… Agora mesmo, atrás de você… Não havia algo…?\pO poder dos POKéMON que dormem no MT. PYRE…\pEle me fala de você…\pVá embora depressa e nunca olhe para trás…\pHihihi… Adeus…
+2ac755|Aqui é {V02}. Como vai?\pNão é prático conversar assim, de longe?\pAntes, para falar com alguém, o meu pai tinha que me levar de carro…\pTenho que ir agora. Que bom que conversamos.
+2ac82c|É {V02}! Quer ouvir uma coisa?\pAdoro a SAFARI ZONE, mas sempre me perco lá!\pÉ muita grama alta! E o lugar é grande demais!\pPronto, desabafei, já me sinto melhor!\pVou à SAFARI ZONE de novo! Até!
+2ac914|Alô, é {V02}. Sim, exato, sou rico, sim.\pSaiba que a minha fortuna cresceu desde a última vez.\pAlém disso, os meus POKéMON ficaram mais fortes.\pNão paro de sentir que este mundo existe para mim!\pOh, nem precisa falar nada! Todos sabem que é verdade!\pOh, com licença, tenho um jantar de gala para ir.
+2aca59|Ufufufufu… Sou eu, {V02}…\pAdivinha o que estou vendo? Dois {V03} batalhando.\pTalvez eu tente pegar o vencedor… Ufufufufufu…\pE-estou meio sem tempo. Tenho que ir.
+2acb02|Oh, é {V02}!\pEu já estava me cansando do ABANDONED SHIP.\pMas, como já estou aqui e quero vencer você uma vez, vou ficar mais um pouco.\pSe der vontade, por que não vem me ver?\pAcho que é hoje que enfim vou desafiar o homem ao lado para uma luta.\pA gente se vê!
+2acc3f|Sou {V02}! O homem do mar!\pSabe o que eu acho?\pOs TREINADORES do mar são os mais durões de todos!\pVocê devia aprender comigo e treinar no mar…\pOpa, lá vem uma onda gigante!\pÉ uma ótima chance de treinar! Desculpe, tenho que ir!
+2acd2f|É {V02}! Olhe, tenho ensinado caratê aos meus POKéMON.\pMas agora são melhores que eu! Só perco para eles!\pPosso perder para POKéMON, mas não perco para outro TREINADOR, não senhor!\pTemos que batalhar de novo! Ugwaah!
+2ace1e|Sou eu, {V02}. Como anda a viagem?\p…Uau, é mesmo? Parece muito emocionante!\pAcho que dá para fazer uma música sobre isso.\p…Ei, estou sentindo! Já ouço os acordes na cabeça.\pTenho que escrever esta música direito, então fui! Até!
+2acf32|Aqui é {V02}… Ouça a minha nova música.\pLalala, {V03}, {V03}! Por que você é {V03}? Por que não sou você, {V03}? Lala, {V03} e {V02}, {V02} e {V03}…\pRepete o refrão e vai sumindo…
+2acfbe|Sou {V02}, sabe, que entende tudo de acampar!\pNa nossa batalha, eu só podia mesmo perder.\pAfinal, eu entendo é de acampar.\pMas, ganhando ou perdendo, gosto de batalhar acampando.\pBatalhe de novo com a gente, tá? E vamos acampar também!
+2ad0ac|Sou eu, eu, {V02}!\pPara falar a verdade, queria subir outras montanhas.\pMas não sei se teria moças como no MT. CHIMNEY.\pSe souber de outra montanha com moças, me avise!\pEhehehe, a gente se vê!
+2ad1df|Aqui é {V02}. Hoje senti que ia falar com você.\pO meu desejo de vencer você cresce dia e noite.\pVocê tem um rival assim, não tem? Queria que fosse eu…\pQue bom que me ouviu. Até mais!
+2ad2a8|É {V02}.\pQuando há um TREINADOR forte por perto, às vezes eu sinto isso.\pPassou por perto, {V01}? Talvez fosse você.\pEspero a sua visita. Tchau!
+2ad34f|Alô, aqui é {V02}. Parece que você está bem, {V01}.\pViajei o mundo todo, mas devo dizer que gostei muito desta região.\pPretendo ficar por aqui um tempo. Que tal nos vermos?\pNão esqueci as suas técnicas brilhantes.\pEspero mesmo por uma revanche.
+2ad44e|Snif… É… {V02}… …Buá…\pA ROXANNE me deu uma bronca na aula hoje.\pMas não é que eu não goste dela.\pA ROXANNE diz bem o que eu errei, para eu aprender.\pPode apostar que amanhã vou à ESCOLA DE TREINADORES!\pAté mais!
+2ad53a|É {V02}!\pA ROXANNE me deixou batalhar com ela ontem.\pO resultado… Horrível, nem precisava perguntar.\pMas adorei que a ROXANNE me deixou desafiá-la!\pNem imagina como a admiro ainda mais agora!\pVou me concentrar e dar duro! Melhor eu ir!
+2ad642|Oi, é a ANNA! Hoje estou de novo com a MEG, minha parceira mais nova.\pAdoro cuidar da MEG e dos POKéMON. São tão fofos!\pQueria cuidar deles como se fossem meus irmãos!\pAh, oi, MEG! Trouxe os pãezinhos?\pHã? Não, não, não trato você como minha escrava!\pVocê perdeu a luta, e o castigo é ir comprar o pão!\pEu nunca faria isso, MEG! Você é muito especial!\pTenho que ir agora. Está na hora do lanche!
+2ad92e|Ohoho!\pAqui é {V02}! Quero falar dos meus POKéMON queridos!\pPor favor, escute isto. É sobre o meu querido {V03}.\pSempre que alguém o pega no colo, ele pula para os meus braços!\pOh… Oh… Pode haver alegria maior?\pOh, é uma sensação divina!\pQue bom que dividi a minha alegria com você.\pBom, tenho que ir. Tchau!
+2ada8f|Eu sou… {V02}. As pessoas me chamam de EXPERT.\pMas de uma coisa eu sei. Eu não seria EXPERT só com as minhas forças.\pSó com a ajuda dos POKéMON um TREINADOR vira EXPERT.\pHumpf! Acho que acabei de dizer algo muito profundo!\pDespeço-me com bom humor!
+2adb9b|É {V02}. Que bom falar com você!\pSinto vida nova nesta banheira de águas termais.\pBatalhei com muitos jovens, mas você ainda é o melhor TREINADOR de todos.\pImagino que será EXPERT na velhice! Ohohoho…
+2adc92|Uhu! Aqui é {V02}! Beleza?\pPode ser imaginação, mas, quando ganho batalhas, o meu short fica melhor. De verdade.\pComo assim? É meio difícil de explicar, mas… Como é que eu digo… O meu short fica mais macio!\pE, quando batalhei com você, {V01}, ele ficou áspero.\p… … … … … … Você não acreditou nisso, né? Ehehehe, é só isso! Tchau!
+2ade08|Ahoy! Aqui é {V02}!\pComo sempre, estou pescando com toda a vontade!\pDá para pescar em outro lugar além do mar e dos rios?\pTenho uma vontade enorme de pescar em qualquer lugar!\pAi, puxa vida! A minha linha embaraçou!\pTenho que ir! Ache novos lugares para eu pescar!
+2adf07|E aí! É {V02}. Está levando a vida numa boa?\pDesde criança, sabe, eu sempre fui da calma, né?\pNunca fui de me estressar nem de correr com nada.\pMas quem diria, hoje faço TRIATLO.\pNão dá para saber aonde a vida vai levar a gente, sabe?\pAgora você é TREINADOR, mas quem sabe o futuro, né?\pImagine só você dando aulas, ou fazendo arte. Legal, né?\pMas, ei, fique na paz. Numa boa. A gente se vê.
+2ae0d9|Aqui é {V02}! Estou pedalando agora.\pAdoro nadar e correr, mas pedalar é o meu grande amor!\pSinto o corpo inteiro virar um só com o vento.\pÉ tão emocionante que parece que estou voando!\pCerto! Hoje vou bater o recorde da CYCLING ROAD!\pEncare esse desafio também! Até mais!
+2ae1fd|Ei, é {V02}! Estou bem no meio de um triatlo!\pMas, olhe, sempre tenho tempo para um papo!\pTreinar com os POKéMON é bom demais!\pSem dizer nada, entramos em sintonia, como um só coração.\pÉ inspirador!\pArf… Falar correndo… Estou ficando sem fôlego… Arf… Tenho…que…ir…
+2ae327|Oi, é {V02}. Para ter mais resistência, treine na altitude!\pTente correr no topo de uma montanha. Logo falta o ar!\pO ar já está faltando aqui também! Até mais!
+2ae3da|Ah, é {V02}, alô.\pTenho nadado muito, mas nunca chego a EVERGRANDE.\pTalvez eu só esteja nadando em círculos.\pNão, não, não é possível. Uahahaha. Se cuide!
+2ae489|Ei, é {V02}… Opa!\pTchibum!\pGlub-glub-glub-glub…\pSplash!\pSnif-snif! Snif-snif!\pEi! Desculpe por isso! É que passei bronzeador.\pAí o meu POKéNAV escorregou da mão e caiu na água!\pMas, olha, o POKéNAV da DEVON é resistente. Aguentou o mergulho!\pEnfim, estou tomando sol, então a gente conversa depois.
+2ae5cd|Alô, aqui é {V02}.\pDas três provas do triatlo, a que mais gosto é nadar.\pMas, se ficar tempo demais no mar, não vou enrugar toda?\pAi, o triatlo exige tanto do corpo! Tchau!
+2ae698|Alô, {V01}. Aqui é {V02}.\pComo vão os seus POKéMON?\pOs meus POKéMON DRAGON estão em plena forma. Até logo.
+2ae704|Aqui é {V02}.\pO meu {V03} está ainda mais forte que da outra vez.\pNão vou perder para você de novo. Espere só a próxima!\pA gente se vê!
+2ae78f|Aqui quem fala é {V02}.\pContinuei os meus estudos da arte de se esconder.\pMas fui bem até demais. Ninguém consegue me achar. O sucesso me traz solidão…\pComo fumaça, eu sumo! Adeus!
+2ae859|Aqui é {V02}. Continuei o meu treino.\pO meu {V03} está ficando bem forte.\pTreinar na praia funciona, como eu pensava. Até!
+2ae8e6|Como vai? Aqui é {V02}.\pQuando será que esta cinza nojenta vai parar de cair?\pSe cair demais, vai cobrir o desenho da minha sombrinha…\pPrometa que a gente vai se ver de novo!
+2ae998|Oi, aqui é {V02}.\pSabia que é mais fácil boiar no mar que na piscina?\pÉ só ficar sem se mexer, e o corpo boia por conta própria.\pMas, se boiar por muito tempo, cuidado para a água não levar você para longe.\p…Ei, onde é que eu estou? É melhor eu ir!
+2aea8f|Oh, {V01}, alô! É {V02}. Estou nas montanhas.\pMas o chão é irregular demais. Não dá para armar a barraca…\pOh, tive uma ideia brilhante!\pTalvez os meus POKéMON possam pisar e alisar o chão!\pVou tentar isso! Tchauzinho!
+2aeb77|Ah, oi, oi, aqui é {V02}!\pCrio POKéMON com a LIV! A gente se esforça muito!\pSe a gente se esforçar mais, vira número um? Tchauzinho!
+2aebfa|Aqui é {V02}!\pSou MARINHEIRO, mas agora não estou num navio.\pAí me pergunto: como se chama um MARINHEIRO em terra firme?\pÉ nisso que tenho pensado enquanto olho as ondas.\pMuito bem, até a próxima!
+2aecc1|É {V02}. E aí? Pegou mais POKéMON?\pSe pegar um POKéMON novo, tem que vir me mostrar.\pNão vou pedir para ficar com ele, juro. Espero você. Até.
+2aed52|Aqui é {V02}.\pVocê cria os seus POKéMON da melhor forma?\pO ar é puro onde estou. É o lugar perfeito para criar POKéMON.\pSe quiser mesmo se dedicar a criar POKéMON, venha para {V03}. Se cuide.
+2aeef4|Aqui é {V02}.\pQuem coopera com os POKéMON fica bem na natureza.\pTodos deviam entender isso e cooperar mais com os POKéMON.\pSeria o ideal. Acho isso mesmo.\pCreio que você está no caminho certo! Até depois!
+2aefda|Oi, é {V02}. Sabe, o TREINADOR sempre prevenido!\p{V01}, tem itens suficientes? Os POKéMON estão prontos?\pManter tudo em ordem o tempo todo é o segredo para seguir viagem.\pVou conferir as minhas coisas! Fique de olho!
+2af0e7|É {V02}! É {V02}!\pPassa muita gente por {V03}, então todo dia me desafiam TREINADORES de todo tipo.\pHoje, ganhei cinco batalhas e só perdi três!\pComo você foi hoje? Da próxima vez me conte, tá?
+2af1b8|Sou eu, {V02}.\pTodos gostam de mim porque tenho muitos POKéMON BUG, né?\pBom, hoje levei um monte dos meus favoritos para a escola.\pA menina de quem eu gosto chorou! Pode rir, se quiser.\pTenho que mostrar a ela como os POKéMON BUG são legais.\pSnif… Até mais!
+2af2c4|Arf! Arf! Arf! Arf!\pOi! É {V02}! Arf! Arf!\pConversar… Enquanto escalo… É puxado… Arf! Arf!\pUgh! Uf… Está mais íngreme… A gente conversa…depois… Arf! Arf! Arf!
+2af371|Ah, oi!\pAinda estou procurando tesouros com a KIRA!\pTalvez nem tenha nenhum tesouro por aqui…\pMas o importante para mim é procurar ao lado da KIRA.\pAh, ei, KIRA! P-por que está brava?\pNão estou ignorando você, amor! É a única para mim!\p…{V01}, tenho que ir, tchau!
+2af480|Aqui é {V02}!\pFui treinar no GINÁSIO de DEWFORD de novo.\pO BRAWLY, o LÍDER DO GINÁSIO, parece mais forte agora.\pDiz que as ondas bravas o deixam mais forte…\pMas continua descolado como sempre. As moças o adoram! Dá até inveja, sendo sincero.\pSerá… Que o amigo dele, BRUNO, é igual ao BRAWLY?\pSabe, todo suado, com cheiro forte, e chamando os outros de “ondão”, essas coisas.\pMas, ei, ter ciúme assim não é muito bonito, né?\pQue tal esquecer que tivemos esta conversa? Até mais!
+2af671|É um prazer falar com um TREINADOR jovem como você.\pImagino que você vá gostar de POKéMON em qualquer idade.\pNão seria bom ter uma parceria como a nossa?\pClaro, {V01}, você já tem a confiança e a companhia dos seus POKéMON.\pJá tem tudo para ter laços longos e duradouros!\pHahaha! Nunca desanime!
+2af7d8|Oi, aqui é {V02}! Acabamos de ganhar uma batalha!\pA gente não ganha muito, mas era um NADADOR bonitão.\pA minha irmã ficou uma fera!\pEla queria fingir que era fraca para impressionar!\pEla sempre briga comigo, ganhando ou perdendo!\p{V01}, pode falar com ela da próxima vez?\pTá bom, até mais!
+2af8f7|É {V02}, sim. Ontem saí para o mar.\pEu esperava achar uma ruína nova para explorar.\pMas a maré me levou de volta ao começo.\pAinda batalho mal, também… Pode zombar de mim… Mas não vou desistir.\pVai chegar o dia em que vou descobrir uma ruína nova!\pEra só isso! Por ora, adeus!
+2afa39|Ahoy! Sou eu, {V02}! Estou na ROUTE 108! Ou seja, onde sempre estou!\pHoje, uma NADADORA linda passou por mim!\pAí dei um susto nela com um grito!\pE ela me olhou muito feio!\pFoi tudo da ROUTE 108! Com vocês, {V02}!
+2afb26|É {V02}!\pEstou sem muito tempo, mas quis avisar que venci cinco TREINADORES hoje de novo.\pSe eu seguir assim, acho que venço você na próxima.\pAcho que daremos bons rivais. Por ora, tchau!
+2afc07|Oi! Aqui é {V02}. Ouvi a notícia!\pDizem que você foi muito bem em {V03}.\pQue demais, {V04} vitórias seguidas? Até!
+2afc78|Alô, é {V02}! Ouvi falar de você!\pDizem que teve {V04} vitórias seguidas em {V03}.\pQue demais! Vou me esforçar mais também! Até!
+2afcff|E aí, {V01}! Sou eu, {V02}.\pSoube que você arrasou em {V03}!\pUma série de {V04} vitórias… É um belo recorde, não?\pTenho que melhorar também! Até já!
+2afda7|Ei, {V01}. Aqui é {V02}. Beleza?\pDizem por aí que você teve {V04} vitórias seguidas em {V03}.\pTenho que correr atrás também. Até!
+2afe3d|Oi, {V01}! É {V02}.\pVocê ganhou {V04} batalhas seguidas em {V03}? Que demais!\pTenho que treinar mais os meus POKéMON. Até já!
+2afeca|Ei, {V01}. É {V02}. Como vai?\pAliás, soube da façanha: {V04} vitórias seguidas em {V03}.\pIsso me inspira a criar o meu time.
+2aff64|…Er, {V01}? É {V02}…\pAh, é, você foi até {V03}, né?\pE ganhou {V04} batalhas seguidas.\pAh, um POKéMON raro! Tenho que ir!
+2afff0|Oh, {V01}, como vai? Aqui quem fala é {V02}. Espero que esteja bem.\pMas está, sim. Soube que ganhou {V04} seguidas em {V03}.\pÉ impressionante! Que o sucesso continue.

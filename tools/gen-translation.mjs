@@ -28,6 +28,7 @@ const WIDTHS = 0x6542e4; // the normal font's glyph widths
 const FONTS = [0x62bae4, 0x633ce4, 0x63bee4, 0x6440e4, 0x64c2e4];
 const LETTERS = [['ã', 'a', 'ñ', 6], ['õ', 'o', 'ñ', 6], ['Ã', 'A', 'Ñ', 3], ['Õ', 'O', 'Ñ', 3]];
 const BOX = 208; // pixels of a line of the message box
+const PHONE = 184; // and of a POKéNAV call's, which has the phone beside it: the files named story-phone, and what the scripts call with pokenavcall
 const VAR = { V00: 60, V01: 42, V02: 60, V03: 60, V04: 60, V05: 0, V06: 42 }; // the widest usual value of a name
 
 // The game's characters; ã õ Ã Õ are on four it never prints (lib/translation.lua draws them)
@@ -102,28 +103,28 @@ export function widest(bytes, widths) {
 }
 
 // Words into lines no wider than the box; `|` stays a break
-export function wrap(page, width) {
+export function wrap(page, width, box = BOX) {
   const lines = [];
   for (const part of page.split('|')) {
     let line = '';
     for (const word of part.trim().split(' ')) {
       const longer = line ? `${line} ${word}` : word;
-      if (line && width(longer) > BOX) { lines.push(line); line = word; } else line = longer;
+      if (line && width(longer) > box) { lines.push(line); line = word; } else line = longer;
     }
     lines.push(line);
   }
   return lines;
 }
 
-const pressesOf = (pages, width) => pages.reduce((n, p) => n + Math.max(0, wrap(p, width).length - 2), pages.length - 1);
+const pressesOf = (pages, width, box) => pages.reduce((n, p) => n + Math.max(0, wrap(p, width, box).length - 2), pages.length - 1);
 
 // A story text in boxes of two lines with exactly `presses` presses: pages that fit in one box are joined, or cut after a sentence, until
 // it does. Null when there is no way (the translation is too long).
-export function paginate(text, presses, width) {
+export function paginate(text, presses, width, box = BOX) {
   const tail = /\\p$/.test(text) ? '\\p' : '';
   let pages = text.replace(/\\p$/, '').split('\\p').map((p) => p.trim());
   const want = presses - (tail ? 1 : 0);
-  for (let n = pressesOf(pages, width); n !== want; n = pressesOf(pages, width)) {
+  for (let n = pressesOf(pages, width, box); n !== want; n = pressesOf(pages, width, box)) {
     // the ways to join two pages, or to cut one: after a sentence, after a comma, and last in the middle of one
     const ways = [[], [], []];
     pages.forEach((p, i) => {
@@ -136,13 +137,13 @@ export function paginate(text, presses, width) {
         for (const at of cuts) ways[kind].push([...pages.slice(0, i), p.slice(0, at).trim(), p.slice(at), ...pages.slice(i + 1)]);
       });
     });
-    const closer = (t) => { const k = pressesOf(t, width); return n > want ? k < n && k >= want : k > n && k <= want; };
-    const even = (t) => n < want && pressesOf(t, width) === n; // no closer yet, but a page that ends with a sentence: the next cut may be
+    const closer = (t) => { const k = pressesOf(t, width, box); return n > want ? k < n && k >= want : k > n && k <= want; };
+    const even = (t) => n < want && pressesOf(t, width, box) === n; // no closer yet, but a page that ends with a sentence: the next cut may be
     const next = ways[0].find(closer) ?? ways[0].find(even) ?? ways[1].find(closer) ?? ways[2].find(closer);
     if (!next) return null;
     pages = next;
   }
-  return pages.map((p) => wrap(p, width).map((l, i) => (i === 0 ? '' : i === 1 ? '|' : '\\l') + l).join('')).join('\\p') + tail;
+  return pages.map((p) => wrap(p, width, box).map((l, i) => (i === 0 ? '' : i === 1 ? '|' : '\\l') + l).join('')).join('\\p') + tail;
 }
 
 export function readSource(name, text) {
@@ -151,14 +152,15 @@ export function readSource(name, text) {
     if (!line || line.startsWith('#')) return;
     const m = /^([0-9a-f]{6})\|(.*)$/.exec(line);
     if (!m) throw new Error(`${name}:${i + 1}: not "<place>|<text>"`);
-    rows.push({ at: parseInt(m[1], 16), text: m[2], where: `${name}:${i + 1}`, story: name.startsWith('story') });
+    rows.push({ at: parseInt(m[1], 16), text: m[2], where: `${name}:${i + 1}`, story: name.startsWith('story'), box: name.startsWith('story-phone') ? PHONE : BOX });
   });
   return rows;
 }
 
 function pointers(rom) {
   const sites = new Map();
-  const opcode = (a) => (rom[a - 2] === 0x0f && rom[a - 1] === 0) || rom[a - 1] === 0x67 || rom[a - 6] === 0x5c || rom[a - 10] === 0x5c || rom[a - 14] === 0x5c;
+  // loadword, message, messageautoscroll, messageinstant, pokenavcall, bufferstring, trainerbattle (two or three texts)
+  const opcode = (a) => [0x67, 0x9b, 0xdb, 0xdf].includes(rom[a - 1]) || (rom[a - 2] === 0x85 && rom[a - 1] < 3) || (rom[a - 2] === 0x0f && rom[a - 1] === 0) || rom[a - 6] === 0x5c || rom[a - 10] === 0x5c || rom[a - 14] === 0x5c;
   for (let a = 0; a < DATA_END; a++) {
     if (rom[a + 3] !== 0x08) continue;
     if (a % 4 !== 0 && !(a >= SCRIPTS[0] && a < SCRIPTS[1] && opcode(a))) continue;
@@ -185,6 +187,7 @@ function main() {
     byPlace.set(r.at, r);
   }
   const sites = pointers(rom);
+  for (const r of rows) if (sites.get(r.at)?.some((a) => rom[a - 1] === 0xdf)) r.box = PHONE;
   const widths = rom.subarray(WIDTHS, WIDTHS + 512);
   const width = (s) => measure(s, widths);
   const english = (at) => rom.subarray(at, rom.indexOf(0xff, at));
@@ -196,8 +199,8 @@ function main() {
     try {
       let text = r.text.startsWith('=') ? byPlace.get(parseInt(r.text.slice(1), 16)).text : r.text;
       if (r.story) {
-        const fit = paginate(text, was.presses, width);
-        if (!fit) throw new Error(`no way to ${was.presses} presses (now ${pressesOf(text.replace(/\\p$/, '').split('\\p'), width) + (/\\p$/.test(text) ? 1 : 0)})`);
+        const fit = paginate(text, was.presses, width, r.box);
+        if (!fit) throw new Error(`no way to ${was.presses} presses (now ${pressesOf(text.replace(/\\p$/, '').split('\\p'), width, r.box) + (/\\p$/.test(text) ? 1 : 0)})`);
         text = fit;
       }
       const bytes = encode(text);
@@ -211,7 +214,7 @@ function main() {
       if (extra.length) throw new Error(`codes the game's text lacks: ${extra}`);
       const lost = was.codes.filter((c) => !is.codes.includes(c));
       if (lost.length) notes.push(`${r.where}: without ${lost}`);
-      for (const line of text.split(/\||\\[pl]/)) if (width(line) > BOX) throw new Error(`a line of ${width(line)} pixels: ${line}`);
+      for (const line of text.split(/\||\\[pl]/)) if (width(line) > r.box) throw new Error(`a line of ${width(line)} pixels: ${line}`);
       if (!sites.has(r.at)) throw new Error('nothing points at it');
       done.push({ at: r.at, bytes });
       same.set(eng.toString('hex'), bytes);
@@ -226,7 +229,7 @@ function main() {
     if (bytes) done.push({ at, bytes });
   }
   for (const r of rows.filter((x) => x.story && !x.text.startsWith('='))) {
-    const fit = paginate(r.text, facts([...english(r.at)]).presses, width) ?? '';
+    const fit = paginate(r.text, facts([...english(r.at)]).presses, width, r.box) ?? '';
     for (const page of fit.split('\\p').slice(0, -1)) if (!/[.!?…”:]$/.test(page)) notes.push(`${r.where}: a page ends in the middle of a sentence: ${page.slice(-40)}`);
   }
   if (argv.includes('--notes')) console.log(notes.join('\n'));

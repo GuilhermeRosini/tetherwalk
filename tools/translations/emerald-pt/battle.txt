@@ -239,6 +239,8 @@
 5ccb6a|confusão
 5ccb74|paixão
 5ccb79| e 
+5ccb88|são
+5ccb8c|são
 5ccb9e|{C0200}Vitória
 5ccba5|{C0200}Derrota
 5ccbad|{C0200}Empate

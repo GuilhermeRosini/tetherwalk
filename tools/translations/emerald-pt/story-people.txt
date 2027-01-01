@@ -1,0 +1,171 @@
+# Emerald (English, USA/Europe): the reporters, the people of LILYCOVE, the DAY CARE, the BERRY BLENDER.
+280270|Uau!\pDá para ver que você dá muito carinho ao seu {V02}.\pCerto, o nome dele é {V03}.\pPosso pedir um favor?\pSou repórter de TV e estou fazendo uma pesquisa sobre POKéMON.\pVocê responderia a algumas perguntas simples?
+28034f|Ótimo! Obrigada!\pCerto, lá vai. Só preciso de respostas rápidas, tudo bem?
+280393|Quando você viu {V02} pela primeira vez, o que sentiu?\pComo você descreveria esse sentimento?
+2803ef|O seu {V02} recebe muito carinho.\pSe fosse comparar com algo de que você gosta, com o que seria?
+280454|Esta pergunta também é sobre o seu querido {V02}.\pO que foi que atraiu você em {V02}?
+2804ac|Certo, faz sentido.\pA próxima pergunta talvez seja um pouco mais difícil.\pLá vai…\pO que os POKéMON significam para você?
+280523|Entendo!\pHmhm…\pCerto! Obrigada pela ajuda.\pFoi divertido conversar com você, e aprendi muito.\pTalvez a nossa entrevista passe na TV. Fique de olho!\pCerto, é só isso. Tchauzinho!
+2805e2|Ah, tudo bem…\pBom, se der vontade de falar de POKéMON, estou aqui!
+28062e|Gosto deste trabalho: a gente aprende muito com as entrevistas.
+280674|Oi, você parece ser muito próximo do seu {V02}.\pSabe de uma coisa? Sou repórter de TV.\pViajo por aí entrevistando as pessoas sobre POKéMON.\pVocê falaria um pouco do seu {V02} para mim?
+28073b|Uau, obrigada!\pCerto, então conte o que quiser sobre o seu {V02}.
+280789|Uau… Que relato interessante.\pVocê e {V02} são mesmo muito unidos, não são?\pAcho que isso vai dar uma ótima matéria para a TV.\pPrometo que vou fazer um programa divertido com isso. Fique de olho para não perder!\pCerto, é só isso. Tchauzinho!
+2811a0|Oh? Será que você gosta de POKéMON?\pEstou aqui a trabalho para a TV.\pReúno histórias recentes de POKéMON e TREINADORES.\pSe não se importar, pode contar algo sobre você?
+28126d|Reúno histórias recentes de POKéMON e TREINADORES.\pSe não se importar, pode contar algo sobre você?
+2812f2|Ah, pode? Obrigada!\pEntão conte alguma coisa interessante que aconteceu com você e os POKéMON nos últimos tempos.
+281367|Ah, entendo…\pBom, se tiver uma história interessante, me avise.
+2813b9|Ah, que história animadora!\pVou fazer de tudo para contá-la na televisão.\pDeve passar qualquer dia desses. Fique de olho!
+28144d|Hmmm… Tenho uma boa história para a TV.\pÉ melhor eu escrever logo!
+281bcb|Oi!\pAdoro {V02}. O que você acha de {V02}?
+281c06|Sei, sei. É isso que você acha desse TREINADOR.
+281c3d|Você se esqueceu completamente de {V02}?
+281c65|Adoro {V02}. O que você acha de {V02}?
+281c95|De zero a cem, que nota você dá para a força de {V02}?
+281ccd|=281c3d
+281cf5|Ah, entendo! Você devia conhecer {V02} um dia desses. Tenho certeza de que também vai virar fã!
+281d40|Sei, sei.\pObrigada! É muito bom saber disso.\pVou contar aos outros fãs de {V02} para a gente conversar.
+281db4|Logo vai passar na TV um especial sobre {V02}.\pNão perca!
+28af05|GABBY: Oh! Achamos um TREINADOR com cara de forte bem aqui!\pCerto, câmera ligada! Vamos à entrevista.
+28af7d|GABBY: Oh! Você é {V01}! Oi! Lembra da gente?\pMostre o quanto ficou mais forte! Certo, começa a entrevista!
+28b000|GABBY: Meus olhos não mentem! Descobri um TREINADOR incrível!
+28b042|GABBY: Demais! Demais! Quem é você?!\pEu sabia que tinha algo grande quando vi você!\pAh, deixe eu explicar. Viajamos por toda parte entrevistando todo tipo de TREINADOR que aparece.\pE então, nos dá um tempinho para uma entrevista?
+28b137|GABBY: “{V02}!”\pLembra? Foi a frase que você nos deu da última vez.\pEu nunca, nunca me esqueço dessas coisas!
+28b1b3|Da última vez, você nos derrubou antes que a gente reagisse…\pEnfim, o que acha? Quer dar outra entrevista?
+28b23d|Da última vez, você não jogou uma POKé BALL na gente?\pFicamos chocados! E contamos para todo mundo, todo mundo!\pEnfim, o que acha? Quer dar outra entrevista?
+28b2fa|Da última vez, você nos venceu com um uso esperto dos itens.\pEnfim, o que acha? Quer dar outra entrevista?
+28b379|Da última vez, até que nós não fizemos feio.\pEnfim, o que acha? Quer dar outra entrevista?
+28b3f3|Enfim, o que acha? Quer dar outra entrevista?
+28b433|Quer? Obrigada!\pCerto, diga o que sentiu na nossa batalha. Mas tem que ser uma frase curtinha e bem marcante. Já!
+28b4ab|GABBY: Mmm, isso! É a frase perfeita!\pSinto que isto vai dar um ótimo programa de TV.\pTalvez passe na TV, então fique de olho!\pCerto! A gente se vê!
+28b577|GABBY: Ah…\pTudo bem, mas não desista! Vamos ficar de olho em você!
+28b5c0|GABBY: Vamos ficar de olho em você!
+28b5ec|GABBY: Será que há por aí um TREINADOR forte, com muitos POKéMON?
+28b62d|GABBY: Uau, você é mesmo demais!\pVocê ficou muito, muito mais forte desde a última batalha.\pA gente acertou quando viu em você um TREINADOR de sucesso.\pE então, enfim, o que você acha? Dessa vez topa dar uma entrevista para nós?
+28b719|GABBY: Que batalha intensa! A câmera pegou tudo?
+28b75c|TY: Ei, olhe só! Um TREINADOR com cara de forte, e bem aqui neste lugar! A câmera já está ligada!
+28b7b1|TY: Ei, olhe só! Eu me lembro de você!\pVou filmar esta batalha inteirinha com esta câmera aqui!
+28b805|TY: Você leva jeito! Consegui umas imagens de primeira!
+28b841|TY: Você só tem esse POKéMON e mais nada?\pCom mais POKéMON, as imagens ficariam melhores, mas…
+28b8b1|TY: É, achamos um TREINADOR de sucesso. Que furo para nós!
+28b8f6|TY: É, peguei tudo. A batalha inteira está na câmera.
+28e1b1|Oi, eu sou o NEGOCIADOR. Quer trocar enfeites comigo?
+28e1e8|Ah… Você me deixou na maior tristeza…
+28e20e|Mas nós dois já trocamos enfeites.
+28e23f|Se quiser algum dos meus enfeites, é só falar.
+28e27f|Não quer nada? Eu me sinto rejeitado…
+28e2a9|Esse enfeite já foi de {V02}.\pVocê quer?
+28e2e3|Hã… Espere aí. Você não tem nenhum enfeite!
+28e323|Certo, escolha o enfeite que você vai me dar.
+28e356|Não quer trocar comigo? Eu me sinto rejeitado…
+28e380|Não cabe mais nenhum {V03}. Você não tem espaço para isto.
+28e3c4|Certo, então troco o meu {V04} pelo seu {V03}?
+28e3ec|Esse enfeite está em uso. Não dá para trocar.
+28e424|Negócio fechado! Vou mandar o meu enfeite para o seu PC.
+28e45a|Opa! Desculpe! Esse enfeite é muito raro. Dele eu não abro mão de jeito nenhum, nem pensar!\pNão quer escolher outro?
+28e5f6|Eu sou o CONTADOR DE HISTÓRIAS. Falo de TREINADORES lendários, daqueles que ninguém esquece.\pQuer ouvir uma história?
+28e64d|=28e1e8
+28e673|Conheço estas lendas. Qual história você quer ouvir?
+28e6ae|Mas não conheço nenhum TREINADOR lendário. Por isso, não tenho histórias.\pOnde haverá um TREINADOR digno de uma lenda?
+28e726|O que é isso?! Você… Você…\p{V03}: {V02} vez(es)?!\pÉ mesmo magnífico! Nasceu uma nova lenda!
+28e78a|Fico pensando: será que há outros TREINADORES com lendas ainda maiores esperando para serem descobertas?
+28e7ee|Você é TREINADOR?\pEntão diga: tem alguma história que seja pelo menos um pouco lendária?
+28e881|Hmm… Não estou satisfeito…\pQueria que você me trouxesse algo digno de ser chamado de lenda.
+28e8d9|Queria que mais gente se interessasse pelas minhas histórias épicas de TREINADORES lendários.
+29022f|Eu sou o TAGARELA! Tenho uma história brilhante para você!\pQuer ouvir a minha história?
+290281|=28e1e8
+2902a7|E eu também estava pensando…
+2902bd|Acho que é só isso…\pTemos que conversar de novo! Tchauzinho!
+29038e|Oi, eu sou o BARDO. Quer ouvir a minha canção?
+2903c0|=28e1e8
+2903e6|Ah, que canção comovente… Queria tocá-la para os outros…
+290421|E então? Gostou da minha canção?\pMas não estou muito contente com a letra.\pQue tal escrever uma letra nova para mim?
+29049b|=28e1e8
+2904c1|Muito obrigado! Vou cantá-la para você.
+2904eb|Era assim que você queria a canção?
+290514|Certo! Então é isso. Vou cantar esta canção por um tempo.
+29054c|E aí! Me chamam de DESCOLADO. Vou ensinar o que está na moda.
+290598|Mas, ei, eu já ensinei o que está na moda para você.\pQuero espalhar a novidade para mais gente.
+290602|Mas, ei, você já sabe muito sobre o que está na moda.\pNão tenho nada novo para ensinar!
+290666|Ei, já ouviu falar em “{V02}”?\pO que quer dizer? Bom… Pergunte ao seu pai ou à sua mãe, certo?
+29072e|Parece que dá para cortar esta árvore com CUT!\pQuer usar CUT?
+290771|{V02} usou {V03}!
+29077d|Parece que dá para cortar esta árvore com CUT!
+29083a|Parece que dá para quebrar esta rocha. Quer usar ROCK SMASH?
+29087f|É uma rocha dura, mas um POKéMON talvez consiga quebrá-la.
+29092c|É uma rocha enorme, mas um POKéMON talvez consiga empurrá-la.\pQuer usar STRENGTH?
+29098c|{V02} usou STRENGTH!\pCom o STRENGTH de {V02}, agora dá para mover as rochas!
+2909d6|É uma rocha enorme, mas um POKéMON talvez consiga empurrá-la.
+290a16|Com STRENGTH, agora dá para mover as rochas.
+290a8e|Uma parede de água despenca com um rugido poderoso.
+290ac3|É uma cachoeira enorme. Quer usar WATERFALL?
+290afc|{V02} usou WATERFALL.
+290baa|O mar é fundo aqui. Um POKéMON talvez consiga mergulhar.
+290be8|O mar é fundo aqui. Quer usar DIVE?
+290c1a|{V02} usou DIVE.
+290c28|Uma luz vem lá de cima. Um POKéMON talvez consiga subir.
+290c6e|Uma luz vem lá de cima. Quer usar DIVE?
+290cb7|Parece que não há nada aqui…
+291687|Olá, TREINADOR! Que sorriso lindo você tem.\pTenho um passatempo: coleciono perfis de TREINADORES POKéMON.
+2916ff|E então? Posso ver o seu perfil?
+291729|Você faz o seu perfil juntando quatro palavras ou frases.\pVeja, vou mostrar um exemplo de perfil com quatro textos.\pVocê pode trocar esses quatro textos por outros, do jeito que quiser, até o perfil ficar com a sua cara.\pHá muitos textos para usar.\pEles ficam em grupos, como POKéMON, estilo de vida e passatempos, para você achar tudo com mais facilidade.\pPrimeiro, escolha o grupo de textos para ver a lista.\pDepois, escolha o texto que quiser.\pRepita com os outros, e o seu perfil fica pronto.
+291969|Oba! Obrigada! Então vamos ver.
+291991|Ah, não, é sério?\pImaginei que alguém como você teria um perfil maravilhoso…
+2919dc|Ah? Agora não está com vontade?\pBom, para mim, qualquer hora serve!
+291a1b|Olá, TREINADOR! Que sorriso lindo você tem.
+291a4f|Posso ver o seu novo perfil?
+291a6b|Oba! Obrigada!\pTomara que seja ainda melhor do que o que você já me mostrou.
+291aba|Ah, você gosta do seu perfil como ele está.\pEu entendo você: ele já é maravilhoso assim.
+291b22|F-fantástico!\pO seu perfil é maravilhoso! Ele diz mesmo quem você é.\pOra, qualquer pessoa ficaria encantada com você!\pObrigada!
+291fcf|Sou o SENHOR DA CRECHE.\pAjudo a cuidar dos preciosos POKéMON dos TREINADORES.\pSe quiser deixar um POKéMON conosco, fale com a minha esposa.
+29205d|Ah, é você!\pA gente cuidava do seu POKéMON e, minha nossa, que surpresa!\pO seu POKéMON tinha um OVO!\pNão sabemos como ele foi parar lá, mas estava com o POKéMON.\pVocê quer ficar com ele, não quer?
+292114|Ah, é você! Que bom ver você. O seu {V02} está ótimo.
+292149|Bom, então eu fico com ele. Obrigado!
+29216a|Você não tem espaço para ele… Volte quando tiver.
+2921a4|{V01} recebeu o OVO do SENHOR DA CRECHE.
+2921cf|Cuide bem dele.
+2921e5|Aliás, o seu {V02} parecia estar fazendo amizade com {V04}, de {V03}.\pAcho até que o vi receber uma CARTA.
+292299|Ah, é você! O seu {V02} e o seu {V03} estão ótimos.
+2922c6|Eu vou ficar mesmo com ele. Você quer, não quer?
+2922f4|Sou a SENHORA DA CRECHE.\pPodemos cuidar dos seus POKéMON.\pQuer deixar um deles conosco?
+292349|De qual POKéMON devemos cuidar?
+292370|Certo, vamos cuidar do seu {V02} por um tempo.\pVolte mais tarde para buscá-lo.
+2923af|Podemos cuidar de dois POKéMON seus. Quer deixar mais um?
+2923f6|Meu marido estava procurando você.
+292416|Ah, tudo bem então. Volte sempre.
+292432|Você não tem dinheiro suficiente…
+29244f|Quer levar o outro também?
+292476|Certo. Volte sempre.
+292488|Ah, é você! Que bom ver você. Seu POKéMON só pode estar bem!
+2924cc|O seu {V02} subiu {V03} nível(is).
+2924ef|A sua equipe está cheia. Abra espaço e volte a falar comigo.
+292549|Se quiser o seu {V02} de volta, são ¥{V03}.
+292575|Perfeito! Aqui está o seu POKéMON.
+292593|{V01} pegou {V02} de volta com a SENHORA DA CRECHE.
+2925bb|Oh? Mas você só tem um POKéMON.\pVolte outra hora.
+2925f6|Quer o seu POKéMON de volta?
+292617|Se deixar esse POKéMON comigo, com o que vai batalhar?\pVolte outra hora.
+29266d|Hã? Ora, ora.\pSe deixar esse POKéMON comigo, você vai ficar só com um.\pÉ melhor pegar mais alguns antes, digo eu.
+292e28|Excelente!
+292e33|Ah… Você deixou este velhinho triste…
+292e78|Então vamos começar!\pHora do BERRY BLENDER!
+292ea6|Certo, então uma pequena explicação.\pAh, não se preocupe, é bem simples.\pQuando a seta do BLENDER chegar à sua marca, aperte o Botão A.\pÉ só isso. Experimente e vai ver como é fácil.
+29307d|Se tivesse sobrado alguma FRUTA, eu daria uma a você…\pMas hoje não tenho nenhuma de sobra. Fica para a próxima.
+2931aa|Vamos logo misturar!
+293237|Certo!
+29323d|Que pena…\pMas estamos sempre aqui quando der vontade de misturar!
+2932c3|Então vamos começar!\pHora do BERRY BLENDER!
+2932f1|Certo! Vou explicar!\pQuando a seta do BLENDER chegar à sua marca, aperte o Botão A. Nem antes, nem depois disso.\pÉ só isso. Bem fácil, não acha?
+29354e|Minha nossa!
+293558|Ah, minha nossa…\pVocê nos deixou de boca aberta!
+2935b1|Certo, querida criança! Vamos começar!\pHora do BERRY BLENDER!
+2935e5|Minha nossa!\pEntão vou explicar com calma.\pQuando a seta do BLENDER chegar à sua marca, aperte o Botão A.\pÉ só isso. Não é simples?
+2937f9|Certo! É hoje que bato o recorde de velocidade do BLENDER!
+293842|Minha nossa! Você tem cara de quem mistura bem. Não quer se juntar a nós? Vai ser muito divertido!
+293955|Procurando os seus amigos… … … Botão B: Cancelar
+293986|{V02} chegou.
+293992|{V02} e {V03} chegaram.
+2939a5|{V02}, {V03} e {V04} chegaram.
+2939bd|Você não tem FRUTAS. Não dá para usar o BERRY BLENDER.
+293af0|Oh? Você não tem nenhuma FRUTA?\pOra, assim não dá, não é mesmo?\pSe não se importar com as sobras, pode ficar com uma das minhas FRUTAS.
+293bb4|Oh? Você não tem nenhuma FRUTA?\pSe tivesse sobrado alguma, eu daria uma a você…\pMas hoje não tenho nenhuma de sobra. Desculpe.

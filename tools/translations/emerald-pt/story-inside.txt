@@ -1,0 +1,1395 @@
+# Emerald (English, USA/Europe): inside the houses, the shops and the gyms.
+1f800e|PAI: Hm?\pEi, é {V01}!\pFaz tempo que não vejo você, mas você parece… mais forte.\pÉ a impressão que eu tenho. Mas o seu velho ainda não desistiu!\pAh, sim, tenho algo para você. Foi mandado por um tal de MR. BRINEY, que pediu que eu entregasse em mãos.
+1f80fe|PAI: Hm, uma PASSAGEM de balsa?\pSe bem me lembro, há portos em SLATEPORT e LILYCOVE.
+1f815b|É melhor eu voltar ao GINÁSIO de PETALBURG.\pMÃE, obrigado por cuidar da casa enquanto estou fora.
+1f81b9|MÃE: Esse seu PAI…\pVem para casa depois de tanto tempo e só fala de POKéMON.\pEle devia relaxar e ficar mais um pouco.
+1f824b|MÃE: É uma notícia urgente?
+1f826f|Interrompemos com uma notícia urgente!\pEm vários locais de HOENN, há relatos de um POKéMON de cor BZZT… voando pelos céus da região.\pA identidade desse POKéMON ainda é desconhecida.\pVoltamos agora com a nossa programação de filmes.
+1f8351|MÃE: {V01}, você ouviu?\pDe que cor disseram que era aquele POKéMON?
+1f83a1|MÃE: Ora, veja só! Ainda existem POKéMON desconhecidos.
+1fb05d|Ei, a sua BOLSA está cheia.
+1fb073|BRENDAN: Onde vou procurar POKéMON agora…
+1fb0a2|É uma máquina que parece séria. O PROF. deve usar na pesquisa.
+1fb0e7|É um PC de pesquisa. Melhor não mexer.
+1fb124|Está abarrotada de livros sobre POKéMON.
+1fb148|É um livro difícil demais de ler.
+1fb16d|PROF. BIRCH: Bem…\p{V01}{V05} e {V06}, vocês dois me ajudaram a estudar os POKéMON.\pGraças a vocês, estamos descobrindo fatos novos.\pParece que, na região de HOENN, também existem POKéMON que vêm de outras regiões bem distantes daqui.\pIsso mostra como a natureza de HOENN é rica e variada. É um verdadeiro tesouro para quem pesquisa.\pPor isso acho necessário passar a sua POKéDEX para o Modo NACIONAL, que inclui todos eles.\pVamos, deixem eu ver as suas POKéDEX.
+1fb30f|MAY: Eheheh!\pQue legal, até a minha POKéDEX vai ser atualizada!\pÉ porque você pegou muitos POKéMON, {V01}{V05}!
+1fb38e|BRENDAN: Andei por toda HOENN observando os POKéMON.\pAgradeça a mim pela POKéDEX em Modo NACIONAL.\pÉ, que sorte a sua, {V01}!
+1fb419|PROF. BIRCH: Certo, tudo pronto!
+1fb436|A POKéDEX de {V01} passou para o Modo NACIONAL!
+1fb466|PROF. BIRCH: Mas escute. Você chegou a CAMPEÃO, mas a sua jornada POKéMON ainda não acabou.\pO caminho dos POKéMON não tem fim.\pEm algum lugar, há um matinho esperando por você!
+1fb528|MAY: Acho que vou dar um tempo na pesquisa de campo.\pVou ajudar o PROF. aqui por um tempo.
+1fb58a|BRENDAN: Por enquanto, vou dar um tempo na pesquisa de campo.\pVou ajudar o PROF. aqui por um tempo.
+1fb5f9|PROF. BIRCH: Ah, {V01}{V05}! Vamos ver a sua POKéDEX.\p… … … … … … … … … … … …\pSim, não há dúvida.\pVocê completou mesmo a POKéDEX da região de HOENN.\pIsso é mais do que impressionante.\pTenho um presente para você.\pÉ um agradecimento pelo trabalho fantástico que você fez.\pO presente é um POKéMON raro, que só existe em outra região!\pPode escolher um destes três POKéMON!
+1fb787|PROF. BIRCH: São POKéMON raros, que só existem em outra região!\pPode escolher um destes três POKéMON!
+1fb7f6|PROF. BIRCH: O POKéMON FIRE, CYNDAQUIL, chamou a sua atenção!\pContinua com um ótimo olho!\pEntão, quer o CYNDAQUIL?
+1fb869|PROF. BIRCH: O POKéMON WATER, TOTODILE, é a sua escolha!\pVocê sabe escolher bem.\pEntão, quer o TOTODILE?
+1fb8e0|PROF. BIRCH: O POKéMON GRASS, CHIKORITA, é a sua escolha!\pVocê sabe mesmo o que faz.\pEntão, quer a CHIKORITA?
+1fb959|PROF. BIRCH: Pense com calma antes de decidir.\pTodos são POKéMON valiosíssimos.
+1fb9d7|{V01} recebeu {V02} do PROF. BIRCH!
+1fba2c|PROF. BIRCH: Escute, {V01}{V05}. Você completou a POKéDEX de HOENN, mas a sua jornada POKéMON ainda não acabou.\pO caminho dos POKéMON não tem fim.\pEm algum lugar, há um matinho esperando por você!
+1fbaf8|Você já recebeu o POKéMON prometido. Melhor deixar os outros.
+1fbb68|MAY: {V01}{V05}, e depois disto… O que você vai fazer?\pVai continuar batalhando para ficar cada vez melhor?\pOu vai tentar completar a POKéDEX NACIONAL?\pEu fico aqui para ajudar o PROF.
+1fbc2d|BRENDAN: Em vez de juntar POKéMON, prefiro treinar com calma o que eu escolhi.
+1fbc8d|MAY: Ah, oi, {V01}{V05}! Já foi àquele lugar de que todo mundo anda falando, a BATTLE FRONTIER?
+1fbcd2|BRENDAN: Ei, {V01}! Você já foi àquele lugar de que todo mundo anda falando, a BATTLE FRONTIER?
+1fc3f3|É muito bom viver numa ilha pequena como esta, em harmonia com os POKéMON e com a família. Não troco por nada.
+1fc45b|Deixei o grande porto de SLATEPORT CITY quando me casei.\pA vida passa devagar nesta ilhinha. Mas viver cercada por este mar tão bonito também é felicidade.
+1fc510|ZIGZAGOON: Guguuh!
+1fc557|Há uma caverna de pedra na beira da cidade.\pDizem que lá dá para achar pedras raras.
+1fc5ae|Mesmo desmaiado e sem poder batalhar, um POKéMON ainda pode usar um golpe aprendido com uma HIDDEN MACHINE (HM).
+1fc9d6|Ei, como vai, futuro CAMPEÃO {V01}?\pBRAWLY, o LÍDER daqui, usa POKéMON do tipo FIGHTING.\pIr contra ele com o tipo NORMAL é procurar encrenca.\pPOKéMON FIGHTING batem com muita força nos do tipo NORMAL, então tome bastante cuidado!\pE o pior: o GINÁSIO é escuro como o fundo do mar.\pMas ele clareia quando você vence os TREINADORES no caminho.\pEi, é isso aí, vá com tudo!
+1fcb5c|Opa! Aqui ficou claro demais!\pO seu futuro também é brilhante!
+1fcb9f|Quem manda é a força! Venha!
+1fcbb8|Faltou força…
+1fcbca|Sua habilidade venceu a minha força! Sua técnica é admirável!
+1fcc0a|O BRAWLY nem precisa se envolver!\pEu acabo com você!
+1fcc45|Mas… Como? Como perdi tão fácil?
+1fcc6b|Não vou desperdiçar esta derrota. Ela vai me animar a treinar!\pUm dia vou ser LÍDER DE GINÁSIO…\pNão, vou ser CAMPEÃO da LIGA POKéMON!
+1fcd01|Não me ignore! Não é culpa minha se você chorar!
+1fcd3c|Buáááááá! Eu perdi!
+1fcd4f|Batalho no escuro para deixar o coração mais forte.\pMas é tão escuro que nunca vejo o rosto do BRAWLY…
+1fcdb8|Ufufu… Está tropeçando no escuro?
+1fcde5|Ah, você… Não quero nem saber de você!
+1fce08|Você merece se perder e voltar lá para a entrada!
+1fce48|Vou mostrar a garra de um homem do mar!
+1fce75|Como isso aconteceu? Eu não costumo perder assim!
+1fceab|É, sim! Você merece ver o nosso LÍDER DE GINÁSIO.
+1fcedc|Se quiser passar, vai ter que me vencer!
+1fcf0a|Grrrrr! Força demais para mim!
+1fcf26|Você venceu! Vá atrás daquela INSÍGNIA!
+1fcf44|Eu sou BRAWLY! LÍDER DO GINÁSIO de DEWFORD!\pAs ondas bravas daqui me sacudiram, e eu fiquei mais forte ainda na escuridão total da caverna!\pEntão você quer me desafiar? Quero ver do que você é capaz!
+1fd008|Uau! Você causou uma onda muito maior do que eu esperava!\pVocê me derrubou!\pCerto, você me pegou. Leve esta INSÍGNIA!
+1fd07d|{V01} recebeu a KNUCKLE BADGE do BRAWLY.
+1fd0a8|Com a KNUCKLE BADGE, todo POKéMON até o nível 30 obedece, mesmo os que vieram de trocas com outras pessoas.\pE você pode usar o golpe de HM FLASH fora das batalhas.\pSe quiser, use também esta TECHNICAL MACHINE.
+1fd181|Essa TM08 contém BULK UP.\pÉ um golpe que aumenta o ATAQUE e a DEFESA.\p… … … … … …
+1fd1e0|BRAWLY, LÍDER DE GINÁSIO, foi registrado no POKéNAV.
+1fd20d|Vejo o seu talento virar uma onda gigante e causar um espanto enorme entre os TREINADORES um dia!
+1fd272|GINÁSIO DE DEWFORD TOWN
+1fd28b|GINÁSIO DE DEWFORD TOWN\pTREINADORES APROVADOS POR BRAWLY: {V01}
+1fd2c4|BRAWLY: A onda recua, mas sempre volta para a praia.\pUma onda gigante de talento como você… Eu sabia que ia voltar!\pMostre o quanto você subiu!
+1fd367|Uau! A onda me pegou de novo!
+1fd37b|BRAWLY: As batalhas são vastas e profundas. Não dá para ver o fundo. São iguaizinhas ao mar da nossa HOENN!
+1fd3de|BRAWLY: A onda recua, mas sempre volta para a praia.\pUma onda gigante de talento como você… Eu sabia que ia voltar!\pOh? Você só tem um POKéMON que pode batalhar.\pDesculpe, mas volte com pelo menos dois POKéMON.
+1fd818|O que está na moda? Ora, só pode ser “{V02}”!\pNão imagino a minha vida sem “{V02}”!
+1fd877|O que está na moda? Ora, só pode ser “{V02}”!\pMas já estou enjoando disso.\pPreciso achar a próxima sensação.
+1fd8ed|Estou ensinando ao meu POKéMON|“{V02}”,|mas não vai nada bem.\pAcho que é um pouco demais.
+1fd948|Estou estudando esta moda:|“{V02}”.\pÉ verdade que há uma ligação profunda|entre “{V02}”|e “{V03}”?
+1fd9b3|Ah! Então o meu palpite estava certo!\pEstou um passo mais perto de ficar na moda, iupi!
+1fda06|O quê?! É mesmo?!\pNão é fácil para um velho como eu acompanhar as modas!
+1fda5c|Toda essa história de|“{V02}”…|Não tem um programa de TV sobre isso?
+1fda99|Do outro lado do mar…\p“{V02}”|é ainda mais popular?
+1fdac4|Eu coleciono produtos oficiais de|“{V02}”,|com selo e tudo.\pTenho BONECOS oficiais de|“{V02}”…\pRoupas oficiais da marca|“{V02}”…\pE livros ilustrados oficiais de|“{V02}”,|todos com licença.\pHeheh, é tudo meu! Não divido nada com você!
+1fdb89|COMO RECONHECER|“{V02}” DE|QUALIDADE…\pA LIGAÇÃO ENTRE|“{V02}” E|OS POKéMON…\p“{V02}”|NO DIA A DIA…\pEstá cheia de livros sobre|“{V02}”.
+1fdc05|O título é “O GRITO DE|{V02}”.
+1fdc21|O título é “O SORRISO DE|{V02}”.
+1fdc3c|O título é “O ÚLTIMO|{V02}”.
+1fdc57|O título é “O NASCIMENTO DE|{V02}”.
+1fdc76|Eu vi “{V02}”! Legal, né?\pÉ, tipo, a coisa mais legal que existe!\pFoi incrível! Era de verdade, ah, se era!
+1fdce2|Ah, não, não, não.\pIsso que você diz ter visto,|“{V02}”,|não era de verdade.\pO autêntico é muito mais… Como posso dizer? Mais afiado, e ao mesmo tempo mais suave, entende?\pAh, não importa. É assombroso!
+1fdd95|Ei, escute, eu compus uma música para|“{V02}”.\p“{V02}”|faz muito sucesso agora.\pCerto, escute! … …\pOh!|{V02}!\pQue maravilha,|{V02}!
+1fde0e|… …\pOuso dizer, meu caro, que seria bom treinar o seu canto antes de se meter com|“{V02}”.
+1fde77|Enfim, como eu dizia, devíamos reunir todos e fazer uma festa de|“{V02}”|na ilha.
+1fded8|Oh, que ideia sensacional!\pAssim vamos saber de uma vez por todas quem é o melhor em|“{V02}”.|Brilhante, mesmo!\pA partir de hoje, a nossa vida vai girar em torno de “{V02}”!
+1fdf72|Mas eu estava pensando…\pNão acha que|“{V02}”|deixou de ser moda e já faz parte|do nosso dia a dia?
+1fdff1|Como disse? Tanto assim?\pMas é verdade que|“{V02}”|não sai da sua cabeça, quer você|esteja de olhos abertos ou dormindo.\pSem dúvida, você é o PROFESSOR de|“{V02}”, meu velho!
+1fe09a|Se você e eu formos uma dupla, ninguém vai nos vencer quando o assunto for|“{V02}”!
+1fe0f2|Exatamente, meu amigo!\pSeremos a DUPLA “{V02}”!\pNão é uma bela imagem? Hahahah!
+1fe142|Para mim, SLUDGE BOMB está no auge. É o máximo.\pHã? Está me dizendo que não conhece SLUDGE BOMB?\pQue coisa mais triste. Vou dar um a você.
+1fe1ed|Adoro SLUDGE BOMB.\pMas os POKéMON com o golpe|“{V02}”|também estão na moda.
+1fe27a|Encha os olhos com isto!\pÉ uma SILK SCARF. É a última palavra em moda, é sim!\pAh, seus olhos estão brilhando! Você aprecia o meu estilo!\pAh, você é um encanto! Tome. Quero que fique com ela!
+1fe356|Ah, você não tem espaço?\pEscute bem, este LENÇO é indispensável! Ora, eu venderia todos os meus itens só para conseguir um igual!
+1fe3d1|A SILK SCARF aumenta a força dos golpes do tipo NORMAL.\pÉ um LENÇO maravilhoso, que combina com quase todo POKéMON!
+1fe444|Uau, você cruzou o mar para visitar DEWFORD?\pSerá que veio por causa do BRAWLY?\pEle é tão legal… Todo mundo o adora.
+1fe53e|Boas-vindas à LOJA DE ERVAS! Remédios eficazes e baratos!
+1fe584|Veio ver os remédios de ervas de LAVARIDGE?\pQue atitude admirável.\pGostei de você! Leve isto!
+1fe5eb|Esse CHARCOAL que eu dei serve para fazer remédio de ervas.\pE faz maravilhas quando um POKéMON o segura.\pEle aumenta a força dos golpes do tipo FIRE.
+1fe685|Remédio de ervas funciona muito bem. Mas o seu POKéMON vai ficar chateado. Deve ser horrível de tão amargo!
+1fe9bf|Ei, como vai, futuro CAMPEÃO {V01}?\pFLANNERY, a LÍDER de LAVARIDGE, usa o tipo FIRE.\pA paixão dela pelos POKéMON queima mais que um vulcão.\pNão chegue perto demais, ou vai se queimar! Dê um banho de água nela e vá com tudo para cima!
+1feab8|Uau! Que batalha escaldante!
+1feade|Ai ai ai ai! Credo, está quente!
+1feafb|Não enxergo nada com o suor nos olhos…
+1feb1c|Ficar na areia quente ativa a circulação.\pE alivia a dor nas juntas.
+1feb7b|Estou tentando relaxar. Não venha me estressar!
+1febc0|Tomara que a FLANNERY queime você direitinho!
+1febe1|Haaah… Ufa…\pFicar tempo demais na areia quente cansa a gente…
+1fec31|Você já deve estar sem forças. Não quer descansar um pouco aqui na areia quentinha com a gente, não?\pMas saiba que manter a força de vontade é muito importante para todo TREINADOR.
+1fece3|Quem brinca com fogo se queima…
+1fed02|Você tem mesmo talento… Mas a nossa LÍDER FLANNERY é forte.\pSe não tomar cuidado, vai se queimar feio.
+1fed72|Seu POKéMON aguenta um calor de 200 graus?
+1fed9e|Não queimou o bastante…
+1fedbb|O magma tem uns 200 graus, pelo que eu sei.\pSeus POKéMON me venceram, então devem sobreviver ao magma.
+1fee22|Hã… Certo, vou batalhar com você.
+1fee42|Ah, mas você é forte demais.
+1fee5d|Vou ser uma TREINADORA linda e forte como a FLANNERY.
+1fee9d|Vamos, anime-se! Vamos antes que eu esfrie!
+1feed5|Está tão quente, mas o meu coração gelou…
+1fef07|Com esse espírito de luta ardendo em você, talvez tenha chance contra a nossa LÍDER.
+1fef60|Vê como as chamas ardem? Elas já festejam a minha vitória!
+1fefa7|Algo não deu certo.
+1fefc2|E daí? Eu disse: e daí? Eu ando descalço sobre brasas!\p…Nem pense em tentar isso!
+1ff025|Amo as montanhas, mas amo ainda mais os vulcões.
+1ff05f|Bom, acho que perdi sem nunca ter o controle da batalha.
+1ff09a|Fico aqui porque virei fã da força da FLANNERY.\pHehehehe.
+1ff0dc|Boas-vindas… Não, espere.\pReles TREINADOR, que bom que conseguiu chegar até aqui!\pA mim foi confiada a… Não, espere.\pEu sou FLANNERY, e sou a LÍDER deste GINÁSIO!\pHã… Não ouse me subestimar, mesmo que eu tenha virado LÍDER há tão pouco tempo!\pCom o que herdei do meu avô, vou, hã… mostrar os golpes quentes que treinamos nesta terra de fogo!
+1ff233|Ah… Acho que eu me esforcei demais…\pEu… Eu virei LÍDER DE GINÁSIO há pouco tempo.\pTentei demais ser alguém que eu não sou.\pTenho que fazer do meu jeito. Senão, confundo os meus POKéMON.\pObrigada por me ensinar isso. Você merece isto aqui.
+1ff32f|{V01} recebeu a HEAT BADGE da FLANNERY.
+1ff359|Com a HEAT BADGE, todo POKéMON até o nível 50 obedece você por completo, mesmo os que vieram de trocas com outras pessoas, sem reclamar de nada.\pE os POKéMON podem usar o golpe de HM STRENGTH fora das batalhas.\pIsto é um sinal do meu agradecimento. Pode pegar sem vergonha!
+1ff45c|Essa TM50 contém OVERHEAT.\pÉ um golpe que causa um dano enorme no oponente.\pMas ele também reduz muito o AT. ESP do POKéMON que o usa. Talvez não seja o melhor para batalhas longas.
+1ff517|FLANNERY, LÍDER DE GINÁSIO, foi registrada no POKéNAV.
+1ff546|Sua força me lembra alguém…\pAh! Já sei! Você batalha como o NORMAN, o LÍDER de PETALBURG.
+1ff5a9|GINÁSIO DE LAVARIDGE TOWN
+1ff5c4|GINÁSIO DE LAVARIDGE TOWN\pTREINADORES APROVADOS POR FLANNERY: {V01}
+1ff601|FLANNERY: Perder uma batalha não vai me desanimar.\pEu amo os POKéMON. Eu amo batalhar. E… eu amo este GINÁSIO, do chão até o teto!\pVamos trocar golpes superquentes em outra batalha!
+1ff69f|Ufa! Quase entrei em erupção!
+1ff6bf|FLANNERY: Perdi a batalha, mas estou totalmente satisfeita.\pNão é sempre que tenho uma batalha tão quente.\pVamos fazer outra dessas um dia!
+1ff75e|FLANNERY: Perder uma batalha não vai me desanimar.\pEu amo os POKéMON. Eu amo batalhar. E… eu amo este GINÁSIO, do chão até o teto!\pVamos trocar golpes superquentes em outra batalha!\pAh, espere. Você só tem um POKéMON que pode batalhar?\pDetesto dizer isso, mas venha com pelo menos dois POKéMON.
+1ff92e|Minha mulher está aquecendo um EGG nas termas. Ela me contou.\pEla deixou dois POKéMON na CRECHE. E lá acharam esse EGG!
+1ff9bb|ZIGZAGOON: Pshoo!
+1ffa10|Use X SPEED para aumentar a VELOC. do POKéMON na batalha.\pAssim ele ataca primeiro. É uma vantagem e tanto!
+1ffa83|No topo do MT. CHIMNEY há uma delícia que só se vende lá.\pDê para um POKéMON: ele vai ficar muito feliz.
+1ffb37|Acho que os POKéMON ficam mais próximos de quem passa tempo com eles.\pQuanto mais tempo, melhor. É o que eu acho.
+1ffbad|É quase mágico como ficar sentado nas termas dá energia.\pQueria que os meus POKéMON também pudessem entrar.
+1ffc21|Hohoho! Ei, criança, dá para ir às termas por aqui.\pSe os POKéMON descansam, os TREINADORES também devem descansar.
+1ffd19|Está difícil decidir se faço o meu SKITTY evoluir ou não.\pÉ só usar esta MOON STONE, mas é tão difícil decidir…\pSe ele evoluir, vai ficar muito mais forte.\pMas também vai ficar tão diferente.
+1ffdfa|SKITTY: Miauô?
+1ffe09|Este NUGGET que eu achei aqui… Acho que vou ter que vender, já que não serve para mais nada.
+200304|Fufufufufu.\pVou fazer todos pensarem que sou só uma criança.\pAí dou um susto neles e fico com o título!
+200382|Sabe que as BATTLE TENTS têm provas diferentes em cada cidade?\pA minha favorita, com certeza, é a BATTLE TENT de FALLARBOR TOWN.\pAcho fantástico como os TREINADORES lutam com toda a fé nos seus POKéMON, até o último instante da batalha.
+20045a|Ouvi falar de uma tal tenda, então vim acampar.\pNão sabia que as tendas de hoje são tão luxuosas!\pJá que estou aqui, vou tentar batalhar!
+200501|SCOTT: Oi, {V01}{V05}! Então você veio a esta BATTLE TENT!\pO pessoal daqui costuma ser calmo e sossegado.\pMas, sabe, eu procuro gente com…\pComo posso dizer?\pAlguém transbordando de vontade de vencer.\pSe houvesse um TREINADOR assim, eu logo…\pOpa! Deixe para lá! Continue se esforçando!
+200653|SCOTT: Em vez de perder tempo com alguém como eu, que tal encarar logo o desafio lá dentro?
+200c6b|Ah, olá. Você é?\pCerto, seu nome é {V01}{V05}. Vejo que você é TREINADOR.\pEntão você usa o Sistema de Armazenamento que eu criei.\pComo cheguei a essa conclusão? É simples dedução.\pVocê falou comigo porque queria usar este PC.\pAh, desculpe. Eu sou a LANETTE.\pFico mesmo feliz: que ótimo que você usa o Sistema.\pSe puder, venha me visitar. Minha casa fica na ROUTE 114.
+200e22|Como seriam os POKéMON de muito, muito tempo atrás?\pTalvez o MANÍACO POR FÓSSEIS, na beira da cidade, saiba.
+200e8b|Nos campos de FALLARBOR, plantamos mudas de árvores bem fortes, que crescem até na cinza do vulcão.
+200fee|PROF. COZMO: Ah… Eu nunca devia ter caído na conversa da TEAM MAGMA e contado onde é que se acham os METEORITES…\pAquele METEORITE de METEOR FALLS… Nunca mais vai ser meu…
+2010a2|Oh! Hã?\pEsse item…\pSerá que…?\pÉ o METEORITE que a TEAM MAGMA levou de METEOR FALLS?\pPor favor, posso ficar com ele?\pNão peço de graça. Que tal em troca desta TM?
+201159|PROF. COZMO: Esta TM representa a minha gratidão por tudo o que você fez por mim. Por favor, use bem!
+2011a5|PROF. COZMO: Ah, nem acredito. Isto é muito, muito bom!\pIsto vai ajudar demais a minha pesquisa!
+201212|PROF. COZMO: Ah, mas… Que decepção enorme…
+201249|PROF. COZMO: Por favor, posso ficar com esse METEORITE?\pNão peço de graça. Que tal em troca desta TM?
+2012bc|O PROF. COZMO foi para METEOR FALLS, na ROUTE 114, junto com umas pessoas da TEAM MAGMA.
+201310|Pobre PROF. COZMO… Está tão triste… Tenho pena dele.
+20134b|Veja o PROF. COZMO… Ele está tão feliz! Acho uma graça.
+20145c|Eu sou o PROFESSOR DE GOLPES.\pConheço todos os golpes que os POKéMON aprendem, um por um, e sei ensinar todos eles aos POKéMON.\pSe quiser, posso ensinar um golpe a um POKéMON seu.\pCobro uma HEART SCALE. Estou juntando delas agora.
+201541|Oh! É isso! É uma HEART SCALE de verdade!\pDeixe eu adivinhar: quer que eu ensine um golpe?
+2015a5|Qual POKéMON vai ter aula?
+2015c3|Qual golpe devo ensinar?
+2015de|Desculpe…\pParece que não há nenhum golpe que eu possa ensinar a ele.
+201627|{V01} entregou uma HEART SCALE em troca.
+201653|Se o seu POKéMON precisar de um golpe, volte com uma HEART SCALE.
+201697|Hã? Não há um golpe sequer que eu possa ensinar a um EGG.
+201bd4|Se um POKéMON não gosta de um golpe, ele o usa de má vontade.\pNão importa se ele é forte ou não.\pPor exemplo, um POKéMON de natureza GENTLE talvez não goste de machucar os seus oponentes.\pSe ele não mostra tudo o que pode, talvez esteja usando, sem querer, um golpe de que não gosta.
+201d11|Minha irmã mais velha é gentil. Mas, quando ela fica brava, dá muito, muito medo, você nem imagina!\pAposto que um POKéMON gentil também dá medo quando fica bravo!
+201d9e|O que eu sinto pelo meu POKéMON… É uma atração profunda…\pAh, oi, você não viu isso, viu? Bom, não importa.\pQue tal esta TM para o seu POKéMON?
+201e43|O que eu sinto pelo meu POKéMON… Com certeza é recíproco!\pEle batalha exatamente do jeito que eu quero!
+201eb1|Que golpes você ensinou ao seu POKéMON?\pAcho que você teria vantagem se ele soubesse se curar ou se proteger. Pense nisso com carinho.
+201f3f|SCOTT: Olá, {V01}{V05}! Imaginei que veria você aqui.\pNuma BATTLE TENT dá para encontrar TREINADORES fortes.\pNão importam as regras, nem o jeito de batalhar.\p{V01}{V05}, espero que você dê o melhor de si!
+202025|SCOTT: Venho sempre aqui na esperança de ver TREINADORES fortes em ação, seja qual for a situação.
+2025d5|Em qualquer batalha POKéMON, o X SPECIAL é essencial.\pEle aumenta a força de alguns golpes, mas só por uma batalha.
+20264c|Parece que não vendem guias de estratégia para a BATTLE TENT…\pO jeito é usar a própria cabeça mesmo…
+2026c9|A NEST BALL funciona melhor com POKéMON mais fracos.\pSó dá para comprar aqui em VERDANTURF.
+20275a|Você não pode se considerar TREINADOR de verdade se não tiver fé nos seus próprios POKéMON.\pSó quem acredita de verdade nos seus POKéMON consegue vencer até o fim, sem desistir no meio.
+20280b|A razão para visitar VERDANTURF…\pÉ a BATTLE TENT. Nem precisa dizer.\pOu há alguém aqui que você veio ver?
+202993|WALLY: Perdi para você, {V01}, mas não estou mais triste.\pÉ que agora tenho um novo objetivo na vida. Com o meu RALTS, vou desafiar os GINÁSIOS POKéMON e virar um grande TREINADOR, que nem você.\pFique de olho em mim, {V01}. Vou ser mais forte do que você.\pQuando eu for, vou desafiar você para outra batalha.
+202abe|WALLY: Fique de olho em mim, {V01}. Vou ser mais forte do que você.\pQuando eu for, vou desafiar você para outra batalha.
+202b37|TIO: Ah! {V01}{V05}! O WALLY está na casa ao lado.\pMas, puxa, preciso contar uma coisa.\pA natureza daqui está fazendo maravilhas pela saúde do WALLY.\pTalvez não seja só a natureza. Podem ser os POKéMON que estão dando esperança ao menino.
+202c20|O WALLY foi embora… Saiu escondido, sem ninguém…
+202c4e|TIO: É mesmo? O WALLY foi tão longe assim sem a ajuda de ninguém, e eu aqui sem saber de nada…\pBom, tenho que admitir: ele é mesmo filho do meu irmão.
+202ccf|WANDA: Você é? Ah, sim, já sei!\pVocê é {V01}, de quem o WALLY me falou.\pSou a WANDA, prima do WALLY. Muito prazer!\pAcho que o WALLY ficou bem mais animado desde que veio para cá.
+202d91|WANDA: Não se preocupe com o WALLY. Ele vai ficar bem.\pConheço o meu priminho, e ele também tem os POKéMON com ele.
+202e00|Graças a você, posso ver a minha namorada todo dia, a hora que eu quiser. Se estou feliz? Pode apostar!
+202e47|O namorado da minha filha é um rapaz muito decidido.\pEle cavou um túnel sem parar só para poder vê-la.\pMinha filha fica preocupada e vai muito ao túnel.
+202f19|É incrível. O namorado da minha filha cavava o túnel com as mãos!\pÉ impressionante!
+202f73|Se algo acontecesse ao WALLY, eu nunca mais conseguiria olhar nos olhos dos pais dele, em PETALBURG…
+202fdb|O WALLY estava em EVER GRANDE?\pOs pais dele, em PETALBURG, ficariam espantados!
+2030ed|Mostre o seu POKéMON. Vou ver o quanto ele gosta de você.\pOh. O seu POKéMON…
+203141|Ele adora você. Não tem como ele gostar mais de você do que isso. Até eu fico feliz só de olhar.
+203192|Ele parece muito feliz. Dá para ver que gosta muito de você.
+2031d1|Ele gosta bastante de você. Parece querer um pouco de mimo.
+203213|Ele está se acostumando com você. Parece confiar em você.
+203249|Ele ainda não se acostumou com você. Nem gosta, nem desgosta.
+203288|Ele está muito desconfiado. Tem uma maldade assustadora no olhar. Não gosta nem um pouco de você.
+2032df|É meio difícil dizer isso…\pO seu POKéMON simplesmente detesta você. Isso não incomoda?
+20334a|PIKACHU: Pika pika!
+203371|Bem longe, no fundo de EVER GRANDE CITY, fica a LIGA POKéMON.\pOs TREINADORES que se reúnem lá são bons de dar medo.
+2033ee|Na LIGA POKéMON, acho que a regra é batalhar com os ELITE FOUR, um depois do outro, sem nenhum descanso.\pSe você perder para qualquer um deles, tem que recomeçar o desafio desde o primeiro, tudo de novo.
+2034df|De que cor é o seu CARTÃO DE TREINADOR? O meu é de cobre!
+20350f|PACIFIDLOG TOWN flutua sobre uma colônia de CORSOLA.\pSe eu dissesse isso, você acreditaria?
+20356f|Dizem que os antepassados do povo de PACIFIDLOG nasciam em barcos, e neles viviam e morriam, sempre no mar.\pPelo que eu entendo, eles viviam assim porque estavam procurando alguma coisa. Mas ninguém sabe o quê.
+20366f|Em HOENN há três POKéMON que representam o poder da rocha, do gelo e do aço.\pDizem que cada um se esconde no fundo de uma caverna.\pÉ a história que eu ouvia quando era criança.
+20373a|“Seis pontos abrem três portas.”\pO vovô dizia isso, mas eu não sei o que significa.
+2038c7|A-ham!\pEu sou o irmão mais novo do PRESIDENTE, que é a pessoa mais importante de todo o FÃ-CLUBE POKéMON.\pEstou aqui aproveitando as férias com os POKéMON, sim, senhor.
+20395b|Ah! O seu POKéMON…
+20396d|Dá para ver que ele gosta muito de você.\pUm POKéMON tão querido merece uma TM como esta, não acha?
+2039ce|Hmm… Não está ruim, mas também não está bom.\pVocê, como TREINADOR, precisa se esforçar mais.
+203a2f|Ele tem uma cara de mau.\pUm POKéMON assustador assim merece uma TM como esta.
+203a85|Se um POKéMON gosta muito de você, o RETURN fica mais forte.\pSe não gosta, é a FRUSTRATION que fica mais forte.
+203af4|Ah, sim. Daqui a uns {V02} dias, devo receber uma ou duas TMs boas.\pVenha me ver nesse dia. Eu dou a você uma TM que combine direitinho com o seu POKéMON.
+203b8d|AZURILL: Rurii.
+203b9d|Parece ter uma grande amizade com o TREINADOR.
+203bce|AZURILL: Rururi!
+203bdf|Parece não gostar muito do TREINADOR.
+203cbe|Dê uma olhada neste {V03}!\pÉ o {V03} que eu peguei ontem para festejar o meu aniversário!\pAh, dá para ver que você quer! Afinal, ele não tem preço!\pOlhe só. Talvez eu aceite trocá-lo por um {V02}.
+203d87|Ah, então isto é um {V02}?\pÉ meio parecido com um {V03}, mas com algo diferente.\pObrigado!
+203dde|Não, não, não! Só aceito um {V02} de verdade!
+203e12|Ah, então você não vai trocar?\pTudo bem. Não estou desesperado para trocar, nem nada.
+203e7f|Sei que eu podia procurar um por minha conta, mas…\pEu queria tanto um BAGON que outro TREINADOR pegou…
+203ef1|Isso é uma POKéDEX?\pVocê já encontrou muitos POKéMON diferentes?\pQueria ser como você.
+203f93|Andam dizendo que viram um POKéMON voando alto sobre HOENN.\pEle voa o tempo todo? Não precisa descansar em algum lugar?
+204017|Um POKéMON do céu! Um POKéMON do céu!
+204035|De onde você veio?
+20404e|Sim? SIM TOWN?\pNunca ouvi falar desse lugar.
+204084|Não? Não faz sentido. Você tem que vir de algum lugar.\pAh! Espere! Não vai me dizer que nasceu no fundo do mar?
+204140|Não estou vendo a MIRAGE ISLAND hoje…
+204161|Oh! Minha nossa! Estou vendo a MIRAGE ISLAND hoje!
+20418b|MIRAGE ISLAND…\pEla deve aparecer e sumir por causa do tempo, como as miragens que surgem quando faz muito calor.\pOu será que ela aparece e some de verdade?
+20446e|{V01}{V05}! Desculpe arrastar você para cá deste jeito.\pMas o nosso WALLY ficou muito saudável em VERDANTURF TOWN.\pDevemos tudo a você!\pQuando o WALLY partiu, você o ajudou a pegar um POKéMON, não foi?\pAcho que aquilo deixou o WALLY muito feliz.\pNa verdade, não só o WALLY. Eu, o pai dele, também fiquei.\pFeliz por ele ter uma amizade tão boa quanto a sua.\pNão é suborno nem nada, mas quero muito que fique com isto.
+20461a|Se o seu POKéMON souber SURF, você vai poder ir a muitos lugares.
+204661|O WALLY volta para casa em breve. Mal posso esperar.
+204698|Oh? Você viu o WALLY em EVER GRANDE CITY?\pAh, {V01}{V05}, que bobagem.\pEle pode ter ficado saudável, mas não conseguiria ir tão longe assim sem ajuda de ninguém.
+2047a7|Quero que isto fique em segredo do meu marido…\pMas o nosso WALLY saiu de VERDANTURF TOWN sem avisar ninguém.\pSabe, o WALLY é frágil, mas tem uma vontade muito forte.\pTenho certeza de que um dia ele volta são e salvo!
+205eae|PAI: Entendi… Então você venceu a LÍDER de RUSTBORO CITY.\pMas ainda há muitos TREINADORES mais fortes que você, {V01}.\pDo outro lado do mar, em DEWFORD TOWN, há um LÍDER chamado BRAWLY.\pVocê devia desafiá-lo.
+205f87|PAI: Hm… {V01}, você ficou mais forte.\pDá para ver pelo número de INSÍGNIAS que você já ganhou.
+205fe5|PAI: Hm… Então você conseguiu quatro INSÍGNIAS.\pMuito bem. Como prometi, vamos ter uma batalha POKéMON.\p{V01}…\pEstou tão feliz por poder batalhar de verdade com você.\pMas batalha é batalha!\pComo LÍDER DE GINÁSIO, vou fazer de tudo para vencer.\p{V01}, é bom você dar tudo de si também!
+206107|…\pEu… Não pode ser…\pNão acredito. {V01}…\pEu perdi para {V01}?\pMas regras são regras! Tome, leve isto.
+206162|{V01} recebeu a BALANCE BADGE do PAI!
+20618a|PAI: Com essa INSÍGNIA, a DEFESA dos seus POKéMON vai aumentar.\pPOKéMON que sabem o golpe de HM SURF vão poder andar sobre a água.\pEste é o meu presente. {V01}, sei que você vai usá-lo bem.
+206254|PAI: A TM42 contém FACADE.\pEla dobra de força se o POKéMON estiver envenenado, paralisado ou queimado, em vez de atrapalhar.\pPode transformar uma situação ruim em vantagem.
+2062fb|PAI: Como LÍDER DE GINÁSIO, nem sei dizer como estou chateado…\pMas, como pai, fico feliz e um pouco triste. É estranho…
+206377|Ah, aí está você, {V01}{V05}!\pVenha comigo, por favor. Quero dar uma coisa a você.
+2063ca|NORMAN, você não se importa, não é?\pDeixe {V01}{V05} vir comigo um minutinho.
+206417|PAI: {V01}, visite a sua mãe de vez em quando.\pEu vou ficar aqui e treinar em dobro.\pComo TREINADOR, preciso da minha revanche, {V01}!
+2064c3|PAI: {V01}, como vão as coisas?\pO mundo dos POKéMON é profundo.\pAcho, de verdade, que nenhum treino é o bastante.
+206542|Ei, como vai, futuro CAMPEÃO {V01}?\pAs portas deste GINÁSIO se abrem quando você vence os TREINADORES.\pOpa! As portas desta sala já estão abertas, não me ataque!\pOs TREINADORES daqui usam todo tipo de item.\pA porta da esquerda leva à SALA DA VELOCIDADE.\pA porta da direita leva à SALA DA PRECISÃO.\pO nome da sala está na porta, então escolha com cuidado.\pDepois de escolher a porta… Bom, ei, vá com tudo!
+2066f3|{V01}! Uau! Você venceu até o seu próprio pai!\pTipo, uau! Que reviravolta incrível!
+20674f|Poder atacar antes do oponente…\pSó isso já me dá uma bela vantagem, não acha?
+2067b9|Foi uma batalha magnífica!
+2067d8|Vá para a próxima sala, onde há um novo desafio.\pÀ esquerda fica a SALA DA CONFUSÃO.\pA porta da direita leva à SALA DA DEFESA.
+20685e|Seja quem for que você vença, e mesmo se perder, nunca deixe de treinar a si e aos seus POKéMON.\pPara mim, é isso que é ser LÍDER DE GINÁSIO.
+2068fd|Esta é a SALA DA CONFUSÃO.\pQuero ver como é a sua união com os seus POKéMON!
+20694f|Não confundi a sua equipe o bastante… Vocês têm uma união forte.
+206996|A próxima é a SALA DA FORÇA. Você aguenta a força bruta?
+2069d9|Depois que você venceu o nosso LÍDER, o treino ficou bem mais duro.
+206a1b|Bem quando você acha que vai vencer, o oponente recupera HP…\pJá imaginou que sensação horrível?\pVou mostrar exatamente como ela é!
+206ab8|Não recuperei HP o bastante… Que poder de ATAQUE…
+206ae9|Eu não devia esperar menos da família do nosso LÍDER.\pNão, espere! A habilidade de um TREINADOR só vem do esforço.\pPerdi porque o meu esforço não foi o bastante.\pVá! A próxima é a SALA DO GOLPE ÚNICO.
+206bb1|Vou continuar treinando nos GINÁSIOS. Um dia serei LÍDER.
+206bf4|Não vou pegar leve só porque você é da família do nosso LÍDER.\pVou mostrar como um golpe crítico é terrível para um POKéMON!
+206c7d|Que força… Você é mesmo para valer.
+206c9f|Seu pai é forte mesmo. Um TREINADOR que merece o meu respeito.\pE sinto em você o mesmo brilho do seu pai.\pEspero que você faça uma bela batalha com o seu pai!
+206d56|Desde que o seu pai virou LÍDER, os TREINADORES de PETALBURG CITY ficaram muito, muito mais fortes.
+206db2|Hihihi… Esta é a SALA DA PRECISÃO.\pÉ bem cruel quando todo ataque acerta sem falta.
+206e0d|Você está um nível acima de mim…
+206e26|Há TREINADORES ainda mais fortes esperando você.\pÀ esquerda é a SALA DA DEFESA, e à direita, a da RECUPERAÇÃO.\pNas duas, o ATAQUE dos seus POKéMON vai ser posto à prova.
+206ed8|Sabe o que tentamos alcançar como TREINADORES?\pQueremos ser almas gêmeas dos nossos POKéMON.
+206f44|Quanto maior a DEFESA, mais ousado é o meu ataque.
+206f82|Nossa defesa não foi o bastante…
+206f9f|Acho que você me ensinou uma lição valiosa.\pAgora vá! A porta da esquerda leva à SALA DA FORÇA.\pA da direita dá para a SALA DO GOLPE ÚNICO.\pNas duas há TREINADORES muito bons de ataque.
+207069|Oi! Já tentou usar SURF?
+207088|Nosso LÍDER mandou dar tudo para vencer você.\pMesmo que você seja da família do LÍDER!
+2070e6|Mas… Eu dei tudo de mim!
+2070fb|O jeito que você usa os seus POKéMON… Parece o estilo do seu pai.\pPode passar! O LÍDER, seu pai, está esperando!
+207170|Claro, é bom deixar o seu POKéMON mais forte.\pMas o que decide quem vence?\pOra, é o que os TREINADORES sentem pelos seus POKéMON.
+2071f4|Parece que esta porta está trancada agora…
+20721e|A placa diz “SALA DA VELOCIDADE”.\pQuer entrar?
+207280|A placa diz “SALA DA PRECISÃO”.\pQuer entrar?
+2072bb|A placa diz “SALA DA CONFUSÃO”.\pQuer entrar?
+2072f7|A placa diz “SALA DA DEFESA”.\pQuer entrar?
+207331|A placa diz “SALA DA RECUPERAÇÃO”.\pQuer entrar?
+20736c|A placa diz “SALA DA FORÇA”.\pQuer entrar?
+2073a7|A placa diz “SALA DO GOLPE ÚNICO”.\pQuer entrar?
+2073e4|A placa diz: “SALA DO LÍDER.\p“Veja com os próprios olhos os POKéMON que esperam você!”\pQuer entrar?
+20744c|GINÁSIO DE PETALBURG CITY
+207467|GINÁSIO DE PETALBURG CITY\pTREINADORES APROVADOS POR NORMAN: {V01}
+2074a2|PAI: {V01}… Eu tinha o pressentimento de que você viria.\pEu nunca recusaria um desafio seu.\pVocê entende, não é?\pDentro de um GINÁSIO, não importa que sejamos da mesma família.\p…Não, justamente porque somos, devemos dar o melhor de nós um ao outro. Não é verdade, {V01}? Então vamos lá.
+2075ce|Hã… Haha… Talvez eu tenha exagerado…
+2075f7|PAI: {V01}… Qual é o seu sonho?\pO meu sonho… Hahaha… Na verdade, o meu sonho já se realizou. Foi agora há pouco.
+20764a|PAI: {V01}… Eu tinha o pressentimento de que você viria.\pEu nunca recusaria um desafio seu.\pVocê entende, não é?\pDentro de um GINÁSIO, não importa que sejamos da mesma família.\pHm? Espere um pouco, {V01}.\pVocê só tem um POKéMON que pode batalhar?\pDesculpe, mas volte com pelo menos dois POKéMON.
+2077ac|Viajar é maravilhoso!\pNa minha juventude, andei por mares e montanhas!
+2077fb|Ai, ai…\pQueria sair numa aventura com uns POKéMON…\pRastejar pela grama molhada… Escalar montanhas de pedra…\pCruzar mares bravios… Andar por cavernas escuras…\pE, às vezes, até sentir um pouco de saudade de casa…\pViajar deve ser fabuloso!
+207905|O NORMAN virou o novo LÍDER DE GINÁSIO da nossa cidade.\pAcho que ele chamou a família, que morava bem longe.
+207969|Batalhei com o NORMAN uma vez, mas, ufa, ele era forte demais.\pComo posso dizer?\pTive a sensação de que ele vive para os POKéMON.
+207a76|Aquele Sistema de Armazenamento de POKéMON no PC…\pQuem o criou só pode ser um gênio da ciência!
+207ad6|Quando o meu POKéMON comeu uma ORAN BERRY, ele recuperou HP!
+207b09|Existem muitos tipos de POKéMON.\pTodo tipo é forte contra uns e fraco contra outros.\pConforme os tipos dos POKéMON, a batalha pode ser fácil ou difícil.
+207bb0|Por exemplo, o seu TREECKO é do tipo GRASS.\pEle é forte contra os tipos WATER e GROUND.\pMas é fraco contra POKéMON do tipo FIRE.
+207c35|Por exemplo, o seu TORCHIC é do tipo FIRE.\pEle é forte contra os tipos GRASS e BUG.\pMas é fraco contra POKéMON do tipo WATER.
+207cb7|Por exemplo, o seu MUDKIP é do tipo WATER.\pEle é forte contra o tipo FIRE.\pMas é fraco contra os tipos GRASS e ELECTRIC.
+207df1|Mesmo que um POKéMON seja fraco agora, ele vai ficar mais forte.\pO mais importante é o amor! O amor pelo seu POKéMON!
+207e60|Você usa REPEL? Ele afasta os POKéMON, então é ótimo para quando você está com pressa.
+207eb0|Você tem ANTIDOTES aí?\pSe andar com um POKéMON envenenado, ele vai perdendo HP até desmaiar. Por isso, leve sempre uns ANTIDOTES.
+208008|Hmm… Se isto vai aqui, e aquilo vai lá…\pEntão para onde vai esta coisa? E aquela geringonça?\pAaargh! Não entendo mais nada disto!
+2080a5|Hm? Oi, eu sou o DOCK.\pO CAP. STERN me contratou para projetar uma balsa.\pOh! Isso aí… São os DEVON GOODS?\pMas, hmm… Assim não dá…\pO CAP. STERN saiu. Disse que tinha um trabalho a fazer.\pVocê pode procurar o CAP. STERN e entregar isso a ele?
+2081a5|DOCK: Aonde será que o CAP. STERN foi?\pVocê pode procurar o CAP. STERN e entregar esse pacote a ele?
+208213|DOCK: Construir navios é uma arte.\pMuita coisa não dá para descobrir só com cálculos.\pEu bem que queria o conselho de um veterano do mar…
+2082a8|DOCK: Oi! O MR. BRINEY veio nos dar uma mão.\pGraças ao velho marujo, a balsa está tomando forma.
+208323|DOCK: A balsa está pronta, enfim!\pO novo S.S. TIDAL é uma maravilha da tecnologia!\pMas sinto que podemos fazer algo ainda melhor.\pSabe, a tecnologia nunca para de avançar.
+2083ee|MR. BRINEY: Ah, {V01}{V05}! Há quanto tempo!\pDesde que conheci você, este velho lobo do mar se sente um garoto!\pEntão resolvi ajudar o DOCK a fazer uma balsa.\pÉ, afinal, uma balsa pode levar muita gente.\pMas, sabe, aquele DOCK é mesmo especial.\pCom o jeito dele para a tecnologia e a minha experiência, tenho certeza de que vamos fazer um grande navio!
+208558|As estações, o tempo, o lugar da lua no céu…\pTudo isso muda a cara do mar.\pIsso mesmo! O mar é como um ser vivo!
+2085ff|Eu enjoo muito fácil no mar. Por isso ajudo por aqui.
+208650|Projetar um navio grande é mais parecido com construir um prédio do que com montar um veículo de transporte.
+2086ba|Não é estranho que um navio feito de ferro pesado flutue?\pEle flutua por causa de um princípio chamado empuxo.
+208b4e|Então, tipo, eu não achei nenhum POKéMON que fosse, tipo, para mim.\pAí pensei, tipo, ei, vou reclamar com aquele cara ali, né?\pE ele nem quis me ouvir, tipo, ei! Que droga, cara!\pEi, tipo, você! Bico calado, sacou? Só, sabe, leve isto!
+208c5c|Essa é, tipo, a TM41, sacou? Ei, é TORMENT, está ouvindo?\pTipo, o outro cara não pode usar o mesmo golpe duas vezes seguidas.\pEi, escute aqui, tipo, não estou atormentando você!
+208d27|Não gosto muito de POKéMON BUG, mas talvez eu experimente usar alguns deles, só para variar um pouco.\pQuem sabe? Pode ser que eu até acabe gostando deles!
+208da6|Aqui você batalha o quanto quiser, mesmo sem POKéMON fortes.
+208df1|Não seria bom se houvesse mais opções?
+209b8e|Oi, oi! Sou o AVALIADOR DE NOMES! Eu leio a sorte dos nomes!\pVai ser um prazer avaliar o apelido do seu POKéMON.
+209bff|O apelido de qual POKéMON devo avaliar?
+209c2b|Hmmm… {V02}, não é? Você escolheu um nome muito bom.\pMas! O que me diz de eu sugerir um nome um pouco melhor?
+209ca4|Ah, que bom. Então, qual vai ser o novo apelido?
+209cd4|Pronto! A partir de agora, este POKéMON se chama {V02}!\pÉ um nome melhor do que o anterior! Que sorte a sua!
+209d42|Entendo. Venha me visitar de novo.
+209d5e|Pronto! A partir de agora, este POKéMON se chama {V02}!\pParece igual ao anterior, mas é imensamente superior!\pQue sorte a sua!
+209df0|Hmmm… {V02}!\pQue apelido magnífico! Não há nada a criticar!\pCuide com carinho de {V02}, agora e sempre.
+209e74|Ora, ora. Isso é só um EGG!
+20a233|A-ham! Eu sou o PRESIDENTE do FÃ-CLUBE POKéMON!\pComo PRESIDENTE, sou, claro, a pessoa mais importante!\pNinguém me supera quando o assunto é criar POKéMON. Ninguém!\pBom, deixe eu falar dos CONCURSOS POKéMON.\pSão eventos em que você mostra os seus POKéMON ao mundo!\pMas eles acontecem em cidades longe daqui, e não posso ir sempre.\pPor isso nos reunimos aqui para mostrar os nossos POKéMON e para ver, com muito gosto, os POKéMON dos outros.
+20a3ee|O POKéMON de um TREINADOR que já esteve num CONCURSO POKéMON… Isso, sim, eu gostaria muito de ver um dia.
+20a445|A-ham! Vejo que você já esteve num CONCURSO POKéMON!\pPor favor! Deixe eu examinar como você criou o seu POKéMON.\pAdoro ver os POKéMON criados por outros TREINADORES.\pA carinha feliz dos POKéMON bem cuidados…\pO olhar bondoso do TREINADOR que os criou com amor…\pSó de pensar, o meu coração transborda de alegria.\pOh! Mil perdões! Desculpe eu falar tanto assim!\pPor favor! Deixe eu ver o quanto o seu POKéMON cresceu!
+20a62a|Como vai o seu POKéMON? Deixe eu examiná-lo.
+20a65f|Hm, hm… Entendo…
+20a719|Minha nossa…\pO seu POKéMON está crescendo muito bem e merece um prêmio.\pInfelizmente, não há espaço para isto na sua BOLSA.
+20a795|O seu {V02} está crescendo de um jeito muito impressionante! É um belo exemplar, sem dúvida nenhuma!\pMas! Se você der isto a ele, vai crescer ainda melhor! Ah, vai!
+20a827|Faça um POKéMON segurar esse RED SCARF.\pTodos vão notar o ESTILO desse POKéMON!
+20a880|Faça um POKéMON segurar esse BLUE SCARF.\pA BELEZA dele vai se destacar muito mais!
+20a8d7|Faça um POKéMON segurar esse PINK SCARF.\pEle vai ficar ainda mais FOFO!
+20a933|Faça um POKéMON segurar esse GREEN SCARF.\pVai realçar a ESPERTEZA do POKéMON!
+20a984|Faça um POKéMON segurar esse YELLOW SCARF.\pVai reforçar muito a DUREZA do seu POKéMON!
+20a9e1|Desculpe, mas não tenho mais nada para dar! Nada mesmo!\pAfinal, você tem o dom de criar POKéMON sem precisar de item nenhum! É uma coisa rara de se ver, acredite em mim!
+20aa77|Adoro ver POKéMON que amam os seus TREINADORES.\pOs POKéMON sentem muito bem o que os TREINADORES sentem.\pSe você tratar o seu POKéMON com amor, ele vai amar você.\pQuando o seu POKéMON amar você, venha me mostrar.
+20ab63|O seu POKéMON adora você de verdade.\pPara você, TREINADOR de bom coração, um presente do FÃ-CLUBE!
+20abc4|Os POKéMON sentem muito bem o que os TREINADORES sentem.\pSe você tratar o seu POKéMON com amor, ele vai amar você.
+20ac47|Se você deixar um POKéMON desmaiar sempre, ele fica magoado.\pLogo passa a confiar menos no TREINADOR.\pOu seja, ele não vai gostar muito de você.
+20acf9|Será que os POKéMON gostam quando usamos itens neles?\pO meu pareceu muito feliz quando dei uma PROTEIN.
+20ad5a|SKITTY: Fffnyaaaah…
+20ad6e|ZIGZAGOON: Kyuuu…
+20ad80|AZUMARILL: Marimari?
+20afd5|Boas-vindas ao MUSEU OCEÂNICO.\pA entrada custa ¥50. Quer entrar?
+20b026|Aproveite a visita.
+20b03d|Oh? Desculpe, mas parece que o seu dinheiro não dá.
+20b075|Oh? Você é daquele grupo que entrou agora há pouco?\pSó falta você. É melhor correr para alcançar o pessoal!
+20b0e8|Nós, da TEAM AQUA, existimos para o bem de todos!
+20b112|Mandaram a gente se reunir aqui, e viemos, mas…\pO CHEFE, que é o principal, não está aqui.
+20b165|Se eu roubasse as coisas daqui, será que eu ficaria rico?
+20b19c|O que eu aprender aqui, posso usar para fazer maldades…
+20b1d4|Se os nossos não tivessem falhado em RUSTBORO, nem estaríamos aqui!
+20b218|Eu não tinha ¥50, então demorei para passar pela recepção.
+20b25f|Quero aprender sobre o mar e usar isso nas batalhas.
+20b2a2|Fico todo bobo quando vejo o mar!\pPara mim, o CAP. STERN é o maior exemplo de todos!
+20b302|O mar é imenso, sem fim, e de uma profundeza infinita…\pDeve haver muitos POKéMON que ainda não conhecemos.
+20b369|Eu quero um POKéMON do mar.\pDeve ser fresquinho e gostoso de abraçar.
+20b3ab|Aiêêê! O que você faz aqui?\pEu? Sou aquele da TEAM AQUA que você surrou antes, lembra? Lá no RUSTURF TUNNEL, não faz muito tempo, não?\pTome, leve isto! Você tem que me perdoar!
+20b449|Essa TM combina mais com você do que comigo.\pEspero nunca mais ver você! Uahahaha!
+20b49b|Ah, qual é! Leve isto logo e me deixe ir embora!
+20b4cf|Um líquido azul gira em espiral num recipiente de vidro.\p“Uma experiência que cria um WHIRLPOOL usando o vento.”
+20b547|Uma bola vermelha sobe e desce num recipiente de vidro.\p“Uma experiência que imita uma WATERFALL com uma bola.”
+20b5ca|É uma amostra de solo do fundo do mar.\p“Ao longo de muitos anos, restos de seres vivos se acumulam no fundo do mar e formam camadas de sedimentos.\p“Ao estudar essas camadas, o passado distante se revela.”
+20b699|É uma amostra de areia da praia.\p“As pedras das montanhas são levadas pelos rios, onde vão se quebrando e se desgastando no caminho.\p“Elas viram grãos e acabam como a areia das praias.”
+20b74b|“CURIOSIDADE DO MAR 1|Por que a água do mar é azul?\p“A luz é feita de muitas cores.\p“Ao passar pela água, quase todas perdem a cor.\p“Mas a luz azul mantém a dela, e assim o mar parece azul.”
+20b81f|“CURIOSIDADE DO MAR 2|Por que o mar é salgado?\p“A água do mar tem sal dissolvido, na forma de sódio e cloro.\p“Eles saem das rochas e são levados ao mar pela chuva.\p“É essa concentração de sal que deixa o mar salgado.”
+20b9c0|É um fóssil com marcas de ondas.\p“O solo do fundo do mar é raspado pela maré.\p“A água que passa deixa no solo pequenas ondas e vales.\p“Quando esse solo vira fóssil, chama-se marca de ondulação.”
+20ba9c|Uma máquina estranha gira sob uma cúpula de vidro.\pTalvez sirva para medir a profundidade de algo…
+20bd8d|Sim? Se está procurando o STERN, sou eu.\pAh! Devem ser as peças que encomendei ao MR. STONE, da DEVON.\pObrigado! Que ótimo! Agora podemos preparar a expedição.
+20be40|Hehehe, parados aí! Essas peças são nossas!
+20be69|CAP. STERN: O q-quê? Quem são vocês?
+20be93|Somos a TEAM AQUA!\pO nosso CHEFE quer essas peças! Cale a boca e passe para cá!
+20bee2|Uaaaah! Perdi para uma criança!
+20befa|Ai, cara, que desastre… O CHEFE vai ficar furioso…
+20bf35|Humpf, seu chorão! Deixe comigo!
+20bf66|O quê?! Eu também perdi!
+20bf7a|E agora? Sem as peças, estamos fritos!\pArrgh, eu não contava com uma criança intrometida se metendo!
+20bff2|Vim ver por que demoravam tanto com umas peças, e vocês, molengas, perdem para uma criança?
+20c059|Nós somos a TEAM AQUA, e nós amamos o mar!\pE eu sou o líder da TEAM AQUA, ARCHIE!\pPor que você se mete conosco?\p…Não! Não pode ser! Você não é da TEAM MAGMA, é?\pEspere, não deve ser. Você não está com a roupa deles.\p… … … … … … … … … … … …\pPOKéMON, pessoas… Toda a vida depende do mar.\pPor isso a TEAM AQUA se dedica a expandir o mar.\pNão concorda? O que fazemos é uma obra magnífica.\pAh, tudo bem… Você ainda é criança demais para entender o nosso nobre objetivo. Um dia talvez entenda.\pMas aviso: nem pense em atrapalhar os nossos planos de novo.\pVocê vai pagar caro por isso!\pE não se esqueça!
+20c2be|CAP. STERN: Você é… Ah, certo, você é {V01}{V05}…\pEnfim, que situação tensa! Obrigado por nos salvar!\pAh, sim, quase esqueci que você até trouxe as peças da DEVON!
+20c36c|CAP. STERN: Opa! Não há tempo a perder!\pTemos que partir logo na expedição ao fundo do mar.\pObrigado mais uma vez, mas agora preciso ir!\pMas fique à vontade para conhecer as nossas instalações.
+20c43f|Vi uma maquete de navio aqui.\pEla me lembrou o ABANDONED SHIP, perto de DEWFORD TOWN…
+20c495|Nem pense em correr dentro do MUSEU!
+20c4c2|Uau, o submarino é demais! Quero dar uma volta nele!
+20c4f9|A etiqueta diz “AMOSTRA DE ÁGUA 1”.\pO mar é todo ligado, mas a água parece mudar de região para região.
+20c566|A etiqueta diz “AMOSTRA DE ÁGUA 2”.\pSerá que o sal do mar também muda de região para região?
+20c5c6|Uma bola de borracha incha e encolhe.\p“No mar, o próprio peso da água faz pressão.\p“Em água rasa, a pressão não é muito forte.\p“Mas, em água muito funda, ela pode chegar a dezenas de milhares de toneladas.”
+20c6c7|“MAQUETE DA REGIÃO DE HOENN”\pÉ uma miniatura da região de HOENN.\pOnde será que fica LITTLEROOT TOWN?
+20c72f|Um painel sobre as correntes do mar.\p“Perto do fundo, a água se move por causa de diferenças em coisas como a temperatura e a quantidade de sal.”
+20c7c1|Um painel sobre as correntes do mar.\p“Perto da superfície, a água se move em correntes feitas pelo vento.”
+20c82f|“A BALSA S.S. TIDAL\p“Maquete do navio em construção no ESTALEIRO DO STERN.”
+20c88b|“EXPLORADOR SUBMARINO 1\p“Réplica do submarino de alto desempenho.”
+20c8e8|“CÁPSULA SUBMERSÍVEL\p“Réplica de uma cápsula sem tripulação.”
+20c93a|“S.S. ANNE\p“Réplica do transatlântico de luxo que dá a volta ao mundo.”
+20ce20|Como disse? Procura um navio?\pDesculpe, a balsa não está funcionando no momento…
+20ce87|Olá, veio pegar a balsa? Posso ver a sua PASSAGEM?
+20cec1|{V01} não tem a PASSAGEM…\pSinto muito mesmo.\pÉ preciso ter a PASSAGEM para embarcar na balsa.
+20cf1c|{V01} mostrou a PASSAGEM.\pPerfeito! É só disso que precisa!\pE para onde quer ir?
+20cf71|Navegue conosco em outra ocasião!
+20cf93|LILYCOVE CITY, então!
+20cfae|BATTLE FRONTIER, então!
+20cfcb|Embarque na balsa e espere a partida.
+20cffa|Então, para onde quer ir?
+20d01c|Uma viagem ao fundo do mar… Como será que é?\pEu adoraria ir bem fundo na água assim um dia.
+20d08e|Para um navio navegar em segurança, é preciso saber do tempo!\pPor falar em tempo, ouvi algo de um homem do INSTITUTO DO TEMPO.\pEle disse que há relatos de tempo anormal por toda parte!\pVocê devia ir ao INSTITUTO DO TEMPO e perguntar!
+20d194|Eu queria ir com o CAP. STERN explorar o fundo do mar.\pMas o submarino é pequeno demais para mim.\pSe eu me espremesse lá, não sobraria lugar para o CAPITÃO…
+20d232|CAP. STERN: Aqueles bandidos…\pSão os mesmos que tentaram roubar os DEVON GOODS no MUSEU.
+20d291|ARCHIE: Oh? Você de novo…\pReconheço: que persistência, nos seguir até aqui.\pMas agora… Ninguém pode nos deter! Ninguém!\pOu vai nos seguir até o nosso ESCONDERIJO, em LILYCOVE CITY?\pFuahahahaha…
+20d35a|CAP. STERN: Por quê…\pPor que a TEAM AQUA roubaria o meu EXPLORADOR SUBMARINO 1?\pNão podem estar atrás do POKéMON que dorme no fundo do mar…\pMas, mesmo que eu fosse atrás, não teria chance contra eles…
+20d42b|CAP. STERN: Ah, {V01}{V05}…\pCerto… Então a TEAM AQUA partiu antes que você a detivesse…\pAh, não, não se culpe. A responsabilidade não é sua.\pAlcançar um submarino… É impossível para quase todo mundo.\pVocê precisaria de um POKéMON que saiba usar DIVE…\pTalvez, se você fosse a MOSSDEEP CITY…\pMuitos mergulhadores vivem lá. Alguém pode ensinar você…
+20d58a|CAP. STERN: Alcançar um submarino… É impossível.\pVocê precisaria de um POKéMON que saiba usar DIVE…\pTalvez, se você fosse a MOSSDEEP CITY…\pMuitos mergulhadores vivem lá. Alguém pode ensinar você…
+20d65c|CAP. STERN: Ah, sim. O MR. BRINEY veio ao nosso ESTALEIRO.\pAgora falta pouco para terminarmos a balsa!
+20d6cb|CAP. STERN: {V01}{V05}!\pEnfim terminamos a balsa, o S.S. TIDAL!\pNão teríamos conseguido sem o seu amigo, o MR. BRINEY.\pPor favor, dê um passeio nela!
+20d76c|CAP. STERN: Oh? {V01}{V05}, esse item que você tem…\pÉ um SCANNER! Ele ajudaria muito nas nossas explorações.\p{V01}{V05}, você trocaria o seu SCANNER por alguma coisa?\pPor exemplo, pelo meu DEEPSEATOOTH ou DEEPSEASCALE?
+20d841|CAP. STERN: Tem certeza? Ele não serve para você, {V01}{V05}…\pBom, tudo bem. Se quiser trocar o seu SCANNER, me avise.
+20d8bc|CAP. STERN: Então quer trocar pelo meu DEEPSEATOOTH?
+20d8f1|CAP. STERN: Então quer trocar pelo meu DEEPSEASCALE?
+20d926|CAP. STERN: Qual dos dois você quer?
+20d94a|{V01} entregou o SCANNER ao CAP. STERN.
+20d970|CAP. STERN: Obrigado, {V01}{V05}! Vai ajudar muito a nossa pesquisa!
+20d9c1|Meu POKéMON tem natureza HASTY.\pA VELOC. dele é maior que a dos meus outros POKéMON.\pTalvez a natureza influencie nos atributos que os POKéMON ganham.
+20da59|Você é TREINADOR, não é?\pSe veio a SLATEPORT CITY, deve estar indo à BATTLE TENT.
+20daf3|Quer uma dica de batalha?\pCrie tipos diferentes de POKéMON, com equilíbrio.\pNão adianta deixar só um POKéMON forte.\pSe o tipo dele estiver em desvantagem, ele não terá chance.
+20dbbc|Eu troco POKéMON com os meus amigos.\pSe o POKéMON vem segurando um item, fico feliz em dobro!
+20dc88|A FEIRA tem mesmo umas coisas interessantes.\pMas certos itens só se acham num POKéMON MART.
+20dcf8|Uma GREAT BALL pega POKéMON melhor que uma POKé BALL.\pCom ela, devo conseguir aquele POKéMON arisco…
+20e17f|Ei, como vai, futuro CAMPEÃO {V01}?\pWATTSON, o LÍDER de MAUVILLE, usa POKéMON do tipo ELECTRIC.\pSe você for com o tipo WATER, ele dá um choque! Bzzt!\pE ele encheu o GINÁSIO de portas com botões! Que esquisito!\pEi, vá com tudo!
+20e283|Uau, você é de arrepiar! Abriu a porta com tanta energia!
+20e2bc|Minha alma elétrica vai quebrar os seus sonhos, ôô iééé!
+20e2fc|Isso foi ligado na tomada, no volume máximo, cara!
+20e336|POKéMON e rock: o que vale é o coração, ôô ié!
+20e369|Eu treinei com o WATTSON! Não vou perder fácil, de jeito nenhum!
+20e3a7|Me tiraram da tomada…
+20e3c1|O WATTSON, nosso LÍDER, está aqui há muito, muito tempo.\pEle já batalhava antes de o seu pai nascer, aquele velho durão.
+20e443|Este GINÁSIO tem enigmas! Não é divertido?
+20e469|Perder não é divertido…
+20e47e|O WATTSON diz que gosta de armar umas surpresas com botões.
+20e4bb|Com o meu charme e os golpes dos meus POKéMON, você vai levar um choque!
+20e4f4|Sua força me deu um choque!
+20e50f|Dizem que MAUVILLE foi fundada pelo WATTSON.\pEle já era TREINADOR muito antes de nós. Deve saber de tudo um pouco, sobre qualquer coisa!
+20e593|Adoro coisas brilhantes!
+20e5a8|Ah… Meus olhos estão cansados…
+20e5c2|O WATTSON, do GINÁSIO de MAUVILLE, tem a testa brilhante. Fico feliz!
+20e602|Desisti dos meus planos de reformar a cidade, desisti sim.\pPor isso passo o tempo fazendo armadilhas nas portas do GINÁSIO.\pOh? Mas o que você faz aqui?\pO quê? Você diz que passou por todas as minhas portas?\pUahahahah! Essa é boa!\pEntão eu, WATTSON, LÍDER do GINÁSIO de MAUVILLE, vou eletrizar você!
+20e734|Uahahahah! Tudo bem, perdi!\pVocê me fez vibrar! Leve esta INSÍGNIA!
+20e77f|{V01} recebeu a DYNAMO BADGE do WATTSON.
+20e7aa|Com a DYNAMO BADGE, os POKéMON usam ROCK SMASH fora das batalhas.\pE os seus POKéMON também ficam um pouco mais rápidos.\pHmm… Leve isto também!
+20e844|Essa TM34 contém SHOCK WAVE.\pÉ um golpe de confiança, que nunca erra! Pode contar com ele!\p… … … … … …
+20e8b5|WATTSON, LÍDER DE GINÁSIO, foi registrado no POKéNAV.
+20e8e3|Ver um TREINADOR jovem e promissor como você me enche de otimismo!
+20e925|Uahahahah! Siga em frente e se esforce!
+20e952|GINÁSIO DE MAUVILLE CITY
+20e96c|GINÁSIO DE MAUVILLE CITY\pTREINADORES APROVADOS POR WATTSON: {V01}
+20e9a7|WATTSON: A-há! Até que enfim! Eu sei o que você quer. Você quer é batalhar com os meus queridos POKéMON!\pUahahahaha!\pVou fazer você soltar faíscas! Depois não diga que não avisei!
+20ea42|Uf… Nossa bateria acabou…
+20ea5e|WATTSON: Vamos ter que recarregar as baterias de novo.\pQuando estivermos com carga total, aceitamos o seu desafio.\pEntão volte outro dia, está bem?
+20eafd|WATTSON: A-há! Até que enfim! Eu sei o que você quer. Você quer é batalhar com os meus queridos POKéMON!\pUahahahaha!\pOpa! Espere! Você só tem um POKéMON aí!\pVenha me ver com dois ou mais POKéMON, está bem?
+20ee22|Ora, ora, o que temos aqui? Um cliente cheio de energia!\pEu? Pode me chamar de RYDEL. Sou o dono desta loja de bicicletas.
+20ee99|RYDEL: Seus RUNNING SHOES… Estão imundos.\pVocê veio de longe?
+20eee8|RYDEL: É mesmo?\pEntão acho que você não precisa de uma das minhas BIKES.
+20ef32|RYDEL: Hm, hm… … … … …\pEstá me dizendo que veio lá de LITTLEROOT?\pMinha nossa! É longe demais!\pCom uma das minhas BIKES, você iria a qualquer lugar sem esforço, sentindo o carinho suave do vento no rosto!\pSabe de uma coisa? Vou dar uma BIKE a você!\pAh, espere um segundo!\pEsqueci de dizer que há dois tipos de BIKE!\pA MACH BIKE e a ACRO BIKE!\pA MACH BIKE é para quem quer sentir o vento no corpo!\pE a ACRO BIKE é para quem prefere manobras!\pComo sou um amor de pessoa, você pode escolher qualquer uma!\pQual das duas você quer?
+20f18d|{V01} escolheu a MACH BIKE.
+20f1a5|{V01} escolheu a ACRO BIKE.
+20f1bd|RYDEL: Se der vontade de trocar de BIKE, é só vir me ver!
+20f1fb|RYDEL: Oh? Está pensando em trocar de BIKE?
+20f22f|RYDEL: Certo, sem problema! Eu troco a BIKE para você!
+20f263|{V01} trocou a MACH BIKE pela ACRO BIKE.
+20f294|{V01} trocou a ACRO BIKE pela MACH BIKE.
+20f2c4|RYDEL: Que bom, que bom! Fico feliz que você goste dela!
+20f2f3|Oh? O que houve com a BIKE que eu dei?\pAh, entendi, você a guardou no PC.\pBom, tire a BIKE do PC, e eu troco com prazer!\pQue o vento sempre sopre a favor da sua aventura!
+20f3c3|Trabalho aqui e aprendo sobre BIKES.\pSe precisar de conselhos para andar de BIKE, há uns manuais lá nos fundos. Pode ler à vontade.
+20f445|É um manual da MACH BIKE.\pQual página você quer ler?
+20f61a|Há pequenas ladeiras de areia por toda HOENN.\pA areia solta não deixa ninguém subir normalmente.\pMas, com uma MACH BIKE, você sobe a toda.\pQuer ler outra página?
+20f6ed|É um manual da ACRO BIKE.\pQual página você quer ler?
+20f7f5|Segure o Botão B, e a BIKE pula no lugar.\pEssa manobra se chama pulo do coelho.\pTambém dá para andar pulando.\pQuer ler outra página?
+20f9af|Iuhuu!\pDizem que eu sou o CARA DO ROCK SMASH, mas não gosto muito.\pMereço mais respeito, tipo CHEFÃO DO ROCK SMASH.\pIuhuu!\pEnfim, os seus POKéMON parecem bem fortes.\pGostei! Tome, leve esta HIDDEN MACHINE!
+20faa9|Essa HM contém ROCK SMASH.\pSe uma rocha grande bloquear o seu caminho…\pUse esse golpe de HM e quebre tudo!\pSim, senhor! Quebre as rochas! Iuhuu!
+20fb67|Ah, sim, se você quebrar uma rocha, pode sair um POKéMON.\pIuhuu!
+210460|Este é o GAME CORNER de MAUVILLE.
+21047e|Certo, você quer FICHAS para os jogos?\pMas você não tem um COIN CASE para guardar as FICHAS.
+2104df|Você quer FICHAS?\pSão ¥1000 por 50 FICHAS. Vai querer?
+210529|Muito obrigado! Aqui estão as suas FICHAS!
+210553|Hã… Parece que o seu dinheiro não dá…
+21057e|Oh? Seu COIN CASE está cheio.
+21059a|Ah… Então não precisa de FICHAS? Boa sorte na aventura!
+2105d7|Boas-vindas.\pAqui você troca FICHAS por prêmios.
+21060d|Qual prêmio você quer?
+210629|Então a sua escolha é {V02} {V03}?
+210646|Obrigado! Vamos mandar para o PC da sua casa.
+210673|Você não tem FICHAS suficientes.
+2106bf|Ah, é mesmo? Então junte mais umas FICHAS antes de voltar aqui. Vamos estar esperando por você.
+210705|Então a sua escolha é {V02}?
+21071b|Aqui está!
+210750|Eu me enganei e peguei dois BONECOS iguais.\pVocê quer um deles?
+21079c|Aqui está!
+2107a9|Hã? Você quer, mas não agora?
+2107ce|Ah, não faça cara feia! Pode ficar com este!
+2107fb|Eu quero um prêmio, mas não consigo ganhar a bolada.
+210830|Ei, para jogar aqui você precisa de um COIN CASE.\pAcho que a moça da casa ao lado tinha um. Vá falar com ela!
+2108a0|Minha sorte não dura para sempre. Isto é demais para mim. Tome, fique com umas FICHAS!
+2108ef|MAUVILLE tem algo para todo mundo.\pPara mim, é o GAME CORNER.
+210932|As mesas de ROLETA têm preços diferentes.\pConfira as suas FICHAS antes de escolher.
+21098e|Aqui é fácil perder a hora. Eu devia voltar ao trabalho.
+2109d3|É preciso ter FICHAS para jogar aqui no GAME CORNER.
+210a05|Essa tal de ROLETA… Como cansa.\pGanhar ou perder é só sorte.
+210a51|Dá para usar até três FICHAS nas MÁQUINAS.
+210a82|É muito difícil fazer parar bem no “7”.\pSe parar no “7” durante o REEL TIME, você ganha FICHAS extras.
+210b04|Umas dicas sobre as MÁQUINAS.\pQuanto mais raios você junta, mais chances de REEL TIME tem.\pNum jogo com o máximo de cinco chances de REEL TIME…\pDá para ganhar quatro bônus normais e depois um grande.\pSeriam 660 FICHAS ao todo, mas é muito difícil.
+210c2e|Sem um COIN CASE, você não pode jogar.
+210cee|Se eu tivesse uma BIKE, seria fácil ir a SLATEPORT fazer compras.\pEu compraria HARBOR MAIL no POKéMON MART de lá…
+210d76|Oh! Você tem HARBOR MAIL? Troca por um COIN CASE?
+210db3|Ah, que alegria! Certo, eu dou um COIN CASE em troca!
+210de7|Esse COIN CASE serve para o GAME CORNER.
+210e16|Ah, que pena.\pÉ preciso ter um COIN CASE no GAME CORNER.
+210ea1|Aquele homem ali fala umas coisas estranhas!\pEle é engraçado, de um jeito estranho. Não vou esquecê-lo!
+210f06|Quando usei o RECORD CORNER, a moda de DEWFORD foi atualizada na hora. Achei isso muito interessante.\pAgora ela está igual à do meu amigo!
+210f8a|Abriu um RECORD CORNER no andar de cima do CENTRO POKéMON.\pNão sei o que é, mas parece divertido. Vou lá ver!
+211038|Sabia que dá para batalhar com outras pessoas no COLOSSEUM?\pEles põem o seu resultado na parede para todos verem.\pDá vergonha perder mais do que ganhar…
+21112e|Há itens que aumentam por um tempo os atributos dos POKéMON.\pOs que eu conheço são X ATTACK e X DEFEND…\pAcho que existem outros parecidos.
+2111d8|Usar um certo golpe, ou usar um item…\pAcho que são as decisões do TREINADOR que definem a batalha.
+21131b|Olá, boas-vindas à DEVON CORPORATION.\pTemos orgulho de fazer itens e remédios que melhoram a sua vida.
+21138b|Um dos nossos pesquisadores foi bobo e deixou roubarem um pacote importante.
+2113d1|Ei, esses RUNNING SHOES! São um dos nossos produtos!\pFico feliz quando vejo alguém usando algo que fizemos.
+211446|Aquele pacote roubado…\pClaro que é importante, mas não serve para qualquer um.\pNa minha opinião, o ladrão não era muito esperto.
+2114de|Parece que recuperaram os DEVON GOODS roubados.
+21151b|Desculpe, só pessoas autorizadas podem entrar aqui.
+211558|É uma bobeira sem tamanho. Como fomos roubados?
+211585|Olá! Você pode vir aqui sempre que quiser!
+2115ac|Há amostras de rochas e metais na vitrine.\pHá um painel com algo escrito…\p“A DEVON CORPORATION começou extraindo pedras de pedreiras.\p“Também produzia ferro a partir da areia.\p“Foi desse começo humilde que a DEVON cresceu.\p“Hoje a DEVON fabrica muitos tipos de produtos industriais.”
+211722|A vitrine está cheia de protótipos e produtos de teste.\pHá um painel que explica…\p“Além de produtos industriais, a DEVON vende hoje artigos variados e remédios para melhorar a sua vida.\p“Há pouco, começou a vender também produtos para TREINADORES POKéMON, como POKé BALLS e o POKéNAV.”
+211bfb|Estamos criando um aparelho para conversar com os POKéMON.\pMas ainda não deu muito certo…
+211c50|Estou criando novos tipos de POKé BALLS…\pMas não avancei muito…
+211c99|Enfim criamos novos tipos de POKé BALLS!\pA REPEAT BALL é melhor com POKéMON que você já pegou antes.\pA TIMER BALL melhora conforme a batalha se alonga.\pAs duas são criações da DEVON CORPORATION, com orgulho.\pPor favor, experimente!
+211d9f|Eu fiz o POKéNAV!\pComo engenheiro, me sinto abençoado por criar algo tão bom!
+211df3|Oh, uau! Isso é um POKéNAV!\pEle nasceu do desejo do nosso PRESIDENTE de saber o que os POKéMON sentem. Foi um belo desafio.\pQuer que eu explique as funções em detalhes?\pNão, não. Acho melhor você descobrir usando o POKéNAV.
+211ee0|Tento criar um aparelho que mostre em imagens os sonhos dos POKéMON, como se fosse um filme de verdade…\pMas não vai nada bem.
+211f48|Tento criar um aparelho que traga POKéMON de volta à vida a partir de fósseis…\pE está funcionando!
+211fa6|Espere! Isso que você tem aí… É um fóssil de POKéMON?\pQuer trazer esse POKéMON de volta à vida?\pEu consigo, com o meu novo REGENERADOR DE FÓSSEIS.
+212046|Ah, é mesmo?\pA tecnologia da DEVON é excelente, eu garanto.
+212092|Oh, que surpresa! Você tem não um, mas dois fósseis?\pInfelizmente, a máquina só regenera um POKéMON por vez.\pQuer escolher um dos seus fósseis para regenerar?
+212153|Excelente! Vamos começar já.\p{V01} entregou {V02} ao PESQUISADOR DA DEVON.
+2121a2|O REGENERADOR DE FÓSSEIS que eu fiz é incrível.\pMas ele tem um defeito: demora muito.\pEntão, hã… Que tal dar uma volta por aí?
+212251|Obrigado por esperar!\pO seu POKéMON fossilizado voltou à vida!\pO fóssil era de um POKéMON antigo. Era um {V03}!
+2122cb|{V01} recebeu {V03} do PESQUISADOR DA DEVON.
+212338|Estou tentando criar uma função nova para o POKéNAV…\pMas não vai nada bem.
+212386|Bom, o que vou criar agora?\pNossa empresa nos deixa tornar reais as nossas ideias.\pPara um engenheiro, não há lugar melhor.
+212609|Eu sou o MR. STONE, PRESIDENTE da DEVON CORPORATION.\pAcabaram de me falar de você!\pVocê salvou a nossa equipe não uma, mas duas vezes!\pQuero pedir um favor a alguém tão incrível.\pSei que você vai levar um pacote ao ESTALEIRO de SLATEPORT.\pBom, no caminho, pode passar em DEWFORD TOWN?\pEu queria que você entregasse uma CARTA ao STEVEN, em DEWFORD.
+21277c|MR. STONE: Saiba que eu sou um grande PRESIDENTE.\pEntão nunca pediria um favor sem dar nada em troca.\pPor isso quero que fique com isto!
+212820|{V01} recebeu um POKéNAV.
+212837|MR. STONE: Esse aparelho…\pÉ um POKéMON NAVIGATOR, ou POKéNAV.\pÉ indispensável para todo TREINADOR em viagem.\pEle tem um mapa da região de HOENN.\pFica fácil ver onde estão DEWFORD e SLATEPORT!\pAliás, ouvi dizer que criminosos perigosos, MAGMA e AQUA, creio eu, andam causando problemas por aí.\pAcho melhor você descansar antes de seguir viagem.
+2129d2|MR. STONE: Bom, então, {V01}{V05}, vá com cuidado!
+212a09|MR. STONE: Conto com você!
+212a29|MR. STONE: Você entregou a minha CARTA? Muito obrigado!\pEste é o meu agradecimento. Deve ajudar um TREINADOR como você.
+212a9e|MR. STONE: Um POKéMON que segura esse EXP. SHARE ganha uma parte dos pontos de EXP da batalha.\pEle ganha os pontos mesmo sem ter batalhado.\pO EXP. SHARE é muito útil para treinar POKéMON fracos.
+212b78|MR. STONE: Desde a juventude, eu vivo mergulhado no trabalho.\pPor isso não entendo muito de modas e coisas assim.\pMas será que todos os jovens querem ir à LIGA POKéMON?
+212c37|Este é o terceiro andar da DEVON CORPORATION.\pA SALA DO PRESIDENTE fica neste andar.\pEnfim, nem sei como agradecer pelo que você fez.\pHã… Aliás, aquele pacote que você recuperou…\pVocê pode entregá-lo no ESTALEIRO de SLATEPORT?\pSeria horrível se aqueles ladrões o levassem de novo.\pHã… Hehehe, então, posso contar com você?\pAh, é mesmo. Pode esperar aqui um segundo?
+212de8|Nosso PRESIDENTE quer falar com você.\pVenha comigo, por favor.
+212e2f|Pode entrar, por favor.
+212e41|Se for ao ESTALEIRO de SLATEPORT, procure o CAP. STERN.
+212e88|Os novos produtos da DEVON, a REPEAT BALL e a TIMER BALL, são um sucesso enorme entre os TREINADORES.
+212ee9|É a coleção de rochas e pedras raras do PRESIDENTE.
+21309d|Opa, como vai?\pEscute! Você quer chegar a CAMPEÃO?\pEu não sou TREINADOR, mas posso dar dicas para você vencer.\pEntão está combinado! Vamos juntos rumo ao CAMPEONATO!\pSua tarefa é juntar INSÍGNIAS, certo?\pMas os LÍDERES DE GINÁSIO não são moleza!\pÉ aí que eu entro! Estou aqui para dar dicas de especialista!\pROXANNE, a LÍDER, usa POKéMON do tipo ROCK.\pO tipo ROCK é muito resistente, mas não aguenta golpes dos tipos WATER e GRASS. Lembre bem disso.\pSe vencer a LÍDER, venha me ver depois.\pBom, vá com tudo!
+2132e2|Uau! Que vitória de tirar o fôlego! Minha torcida funcionou!\pÓtimo! Veja o seu CARTÃO DE TREINADOR.\pA STONE BADGE que você ganhou deve estar registrada nele.\pOu seja…\pVocê subiu o primeiro degrau rumo ao CAMPEONATO!\pDeve ser uma sensação incrível!
+2133e9|Não subestime os TREINADORES DE GINÁSIO! Vou mostrar por quê!
+21342d|Você foi demais para mim…
+213447|Você ainda não viu nada do poder terrível do tipo ROCK!
+213486|Se não consegue me vencer, não tem chance contra a ROXANNE!
+2134c6|Uau! Você tem potencial!
+2134e6|A ROXANNE é muitas vezes mais forte do que eu.\pÉ melhor ficar de guarda!
+213533|Estamos no meio da cidade, mas e daí?\pMeus POKéMON ROCK precisam de espaço para correr!
+213589|Ai, ai, ai! Que desafiante mais valente!
+2135c0|Tenho que admirar a nossa LÍDER.\pTão jovem, e já teve a esperteza de escolher o tipo ROCK.
+21362a|Olá, eu sou ROXANNE, LÍDER DO GINÁSIO POKéMON de RUSTBORO.\pVirei LÍDER para usar nas batalhas o que aprendi na ESCOLA DE TREINADORES POKéMON. É assim que eu estudo.\pPode me mostrar como você batalha, e com quais POKéMON?
+21370b|Então… eu perdi…\pParece que ainda tenho muito a aprender…\pEu entendo.\pPelas regras da LIGA POKéMON, os TREINADORES recebem isto quando vencem um LÍDER DE GINÁSIO. É um direito seu.\pPor favor, aceite a STONE BADGE, a INSÍGNIA oficial da LIGA.
+2137ec|{V01} recebeu a STONE BADGE da ROXANNE.
+213816|A STONE BADGE aumenta o ATAQUE dos seus POKéMON.\pE permite que eles usem o golpe de HM CUT fora das batalhas.\pPor favor, leve isto também.
+2138b1|Essa TECHNICAL MACHINE, a TM39, contém ROCK TOMB.\pAlém de ferir com a queda de rochas, ele reduz a VELOC.\pAo usar uma TM, o POKéMON aprende o golpe na hora.\pLembre: a TM só serve uma vez, então pense antes de usar.
+2139a7|Você é tão forte que devia desafiar outros LÍDERES DE GINÁSIO.\pBatalhando com muitos TREINADORES, você vai aprender muito.
+213a21|GINÁSIO DE RUSTBORO CITY
+213a3b|GINÁSIO DE RUSTBORO CITY\pTREINADORES APROVADOS POR ROXANNE: {V01}
+213c01|ROXANNE, LÍDER DE GINÁSIO, foi registrada no POKéNAV.
+213c2f|ROXANNE: Que bom rever você. Sou a ROXANNE, LÍDER deste GINÁSIO.\pJá vivemos muitas batalhas desde aquele dia.\pQuero ver o quanto melhoramos. Vamos batalhar!
+213cf9|Grr… Perdi de novo…
+213d12|ROXANNE: Ainda tenho muito a aprender sobre batalhas.\pSaber disso me faz gostar ainda mais de batalhar!
+213d93|ROXANNE: Que bom rever você. Sou a ROXANNE, LÍDER deste GINÁSIO.\pJá vivemos muitas batalhas desde aquele dia.\pQuero ver o quanto melhoramos…\pAh, não… Você só tem um POKéMON aí?\pPor favor, volte com pelo menos mais um POKéMON.
+2140b2|O quadro-negro lista as condições que afetam os POKéMON em batalha.
+2140f9|Qual assunto você quer ler?
+21411a|Um POKéMON envenenado perde HP aos poucos.\pO veneno continua depois da batalha.\pO HP dele também cai enquanto vocês viajam.\pCure o veneno com um ANTIDOTE.
+2141d8|Um POKéMON paralisado perde VELOC.\pEle também pode não conseguir se mexer na batalha.\pA paralisia continua depois da batalha. Cure com PARLYZ HEAL.
+21427d|Um POKéMON que dorme não pode atacar.\pEle pode acordar sozinho, mas, se a batalha acabar antes disso, ele vai continuar dormindo do mesmo jeito.\pAcorde-o com AWAKENING.
+214336|A queimadura reduz o ATAQUE e vai tirando HP.\pEla continua depois da batalha. Cure com BURN HEAL.
+2143b8|Um POKéMON congelado fica totalmente indefeso.\pEle continua assim depois da batalha. Descongele com ICE HEAL.
+214433|Alunos que não estudam provam um pouco da minha QUICK CLAW.\pDá para saber se você é bom aluno ou não pelo jeito como usa este item. Então pense bem antes de usar.
+2144c8|Um POKéMON com a QUICK CLAW às vezes acelera e consegue agir antes do oponente, mesmo que seja mais lento.\pHá muitos outros itens feitos para os POKéMON segurarem.\pSó eles já dão muito assunto para estudar!
+21459f|Estou trocando POKéMON com meu amigo agora.
+2145cd|Eu sempre quis um SEEDOT, e enfim vou ter um!
+214604|Os POKéMON seguram itens, mas não sabem usar os itens feitos por humanos, como POTION e ANTIDOTE.
+214669|Sabe que alguns golpes deixam um POKéMON confuso?\pUm POKéMON confuso às vezes ataca a si mesmo sem querer.\pMas, quando a batalha acaba, ele volta ao normal.
+214719|Um POKéMON que segura uma FRUTA se cura sozinho…\pHá muitos tipos de itens que os POKéMON podem segurar…\pPuxa, como é difícil anotar tudo…
+2147a2|É o caderno deste aluno…\pOs POKéMON são pegos com POKé BALLS.\pUm TREINADOR pode levar até seis POKéMON.\pTREINADOR é quem pega POKéMON, cuida deles e batalha junto com eles.\pA missão do TREINADOR é vencer os TREINADORES fortes que esperam desafiantes nos GINÁSIOS POKéMON.
+2148c0|Olá? Já não nos vimos antes? Acho que em PETALBURG CITY.\pDeixe eu me apresentar. Meu nome é SCOTT.\pViajo por toda parte em busca de TREINADORES excelentes.\pMais exatamente, procuro especialistas em batalhas.\pE o que traz você a esta ESCOLA? Também é TREINADOR?\pA primeira coisa a fazer é ensinar o golpe CUT a um POKéMON.\pSe bem me lembro, alguém nesta cidade tem o CUT.
+214a5f|SCOTT: Hmm…\pNão sei o nível dos alunos daqui. Mas eles têm potencial.
+214ab6|SCOTT: Oh, o que é isso?\pÉ uma STONE BADGE, não é? Impressionante, eu diria.\pMas, sabe, eu adoraria ter visto você batalhar.\pÉ difícil conhecer um TREINADOR só pela INSÍGNIA.
+214b8a|Olá? Já não nos vimos antes? Acho que em PETALBURG CITY.\pDeixe eu me apresentar. Meu nome é SCOTT.\pViajo por toda parte em busca de TREINADORES excelentes.\pMais exatamente, procuro especialistas em batalhas.\pOh, o que é isso? É uma STONE BADGE, não é?\pImpressionante, para um TREINADOR iniciante como você.\pMas, sabe, eu adoraria ter visto você batalhar.\pÉ difícil conhecer um TREINADOR só pela INSÍGNIA.
+214d9f|Meu POKéMON tem natureza NAIVE, e o da minha amiga, JOLLY.\pÉ fascinante que os POKéMON tenham personalidade!
+214e13|Assim como as pessoas, há POKéMON machos e fêmeas.\pMas parece que ninguém sabe qual é a diferença.
+214e81|O vizinho me deu uma HM!\pCom ela ensinei o meu POKéMON a usar CUT em árvores finas.
+214f8f|Vou comprar uns PARLYZ HEALS e ANTIDOTES.\pVai que eu topo com um SHROOMISH em PETALBURG WOODS.
+214ff1|Meu POKéMON evoluiu. Agora ele tem bastante HP.\pDevo comprar SUPER POTIONS em vez de POTIONS comuns.
+21505c|Vou levar uma ESCAPE ROPE para o caso de me perder na caverna.\pÉ só usá-la para voltar à entrada.
+2150e0|Todo POKéMON tem uma habilidade especial que sabe usar.
+215115|Os POKéMON são criaturas tão estranhas.
+21524f|Ah, todo dia é tão difícil…\pO que é difícil? Precisa perguntar?\pÉ decidir o que fazer de comida todo dia.\pNão é nada fácil inventar um prato novo todo dia.
+2152fa|Ah, olá! Boas-vindas à casa da família PEPPER.\pTenho uma pergunta. Você já cuidou de um bebê?\pSabe, sou pai há pouco tempo, e tudo é novo para mim.\pE tenho um problema. Minha filha WALDA quase não ri.\pAcho que ela riria se eu dissesse algo engraçado.\pVocê conhece uma palavra ou frase engraçada?
+215448|Eu tenho dito “{V02}” para diverti-la.\pVocê conhece algo melhor que possa funcionar?
+2154ad|Ah, que maravilha. Então vamos ouvir a sua sugestão.
+2154e7|Ah, é mesmo?\pBom, se tiver uma boa sugestão, sou todo ouvidos.
+215535|Ah, entendi. Bom, vamos tentar?
+215565|{V02}. {V02}.\pAh, sim! Ela está rindo! Ah, estou tão feliz quanto ela!
+2155a4|Ah, entendi. Bom, vamos tentar?
+2155d4|{V02}. {V02}.\pHmmm… Ela nem sorriu. Talvez a WALDA seja séria mesmo…
+21561e|Ah, então você não conhece nenhuma boa. Vou ter que pensar.\pHmm… Que tal “{V02}”? Vamos ver se funciona desta vez. Tomara que sim.
+215699|{V02}. {V02}.\pHmmm… Ela nem sorriu. Talvez a WALDA seja séria mesmo…
+2156e3|Ah, então você não conhece nenhuma boa. Acho que vou usar a que eu já usava antes e ver se ela gosta.\pEnfim, se tiver uma boa sugestão, me conte sem medo, está bem?
+215792|Obrigado!\pGraças a você, a minha querida WALDA riu para mim!\pPosso não parecer grande coisa, mas sou um dos melhores pesquisadores da DEVON CORPORATION, pode acreditar.\pQue tal eu fazer algo por você em troca?\pJá sei, vou pôr novos papéis de parede nas CAIXAS do Sistema de Armazenamento de POKéMON do seu PC.\pNo menu de papéis de parede, escolha “FRIENDS”.\pAli você vai encontrar os novos papéis de parede.
+215923|É um BONECO POKéMON de pelúcia!
+2159e8|Hã? Meu POKéMON é fofo? Claro, eu já sabia.\pMas, se quiser muito, posso trocá-lo com você.\pTroco o meu {V03} por um {V02}, se você quiser.
+215a77|Eheheh… Cuide bem do meu POKéMON.
+215a9d|Hã? Isso não parece nem um pouco com um {V02}.
+215ace|Ah, se não quer, tudo bem. Mas o meu POKéMON é fofo, sabe…
+215b17|Qualquer POKéMON fica fofo se for criado com carinho.
+215b57|Em todo lugar há todo tipo de POKéMON e de pessoas.\pAcho isso fascinante, então vou a todo tipo de lugar.
+215c13|Esse olhar decidido… Esse jeito ágil de andar… E esses POKéMON tão bem treinados…\pÉ claro que você é um TREINADOR de talento!\pNão, espere, não diga nada. Sei só de olhar para você.\pTenho certeza de que você vai usar bem esta HIDDEN MACHINE.\pNão precisa de modéstia nem vergonha. Vamos, leve!
+215d33|Essa HIDDEN MACHINE, ou HM, é o CUT.\pOs golpes de HM podem ser usados fora das batalhas.\pTodo POKéMON que aprendeu CUT pode derrubar árvores finas se o TREINADOR tiver ganhado a STONE BADGE.\pE, diferente da TM, a HM pode ser usada mais de uma vez.
+215e39|Quando RUSTBORO estava crescendo, o meu pai ajudou.\pEle usou o CUT do POKéMON dele para tirar as árvores.
+215ec6|A ESCOLA DE TREINADORES é excelente.\pEstudando lá, você pode até virar LÍDER DE GINÁSIO.
+215f21|A ROXANNE, a LÍDER DO GINÁSIO, sabe muito sobre POKéMON.\pE ela é muito forte também!
+215f93|Os funcionários da DEVON CORPORATION moram neste prédio.
+215fc6|SKITTY: Gyaaaah!
+21601a|Muito tempo atrás, a DEVON era só uma empresinha de nada.
+21605a|Meu papai trabalha na CORPORATION.\pFoi ele que fez isto! Mas eu não posso usar, então fique com ele.
+2160bd|Meu papai trabalha na CORPORATION.\pQuando eu crescer, também vou trabalhar na DEVON.
+216129|O PRESIDENTE da DEVON gosta de colecionar pedras raras.
+216159|Acho que o filho do PRESIDENTE também coleciona pedras raras.
+2161b6|Eu dou aos meus POKéMON apelidos que combinam perfeitamente!\pÉ o meu jeito de mostrar, hã… originalidade, isso!
+21622a|Mas chamar um PIKACHU de PEKACHU? Parece sem sentido.\pAcho bom usar um nome fácil de entender, mas…
+2162ab|PEKACHU: Peka!
+21637b|Uaaaaah! Eu preciso! Tenho que conseguir um {V02}! Faço qualquer coisa por ele!\p…Hã… Você ouviu? O meu grito do fundo do coração?\pDepois de ouvir isso, você troca o seu {V02} pelo meu {V03}, não troca? Por favor, eu imploro!
+216440|Oh, isso aí!\p{V02}, seja bem-vindo! {V03}, cuide-se!
+216474|Hã, não, acho que não. Isso não é um {V02}.
+21649f|Não? Não quer trocar? Mesmo depois de eu abrir o coração?
+2164db|Vou deixar o VOLBEAT superforte a partir de agora!\pEspero que você faça o mesmo com o PLUSLE!
+21653b|Trocar POKéMON com outras pessoas…\pÉ como trocar as suas lembranças com elas.
+216597|ZIGZAGOON: Gumomoh?
+216785|Opa, como vai, futuro CAMPEÃO {V01}?\pWINONA, a LÍDER de FORTREE, é mestra do tipo FLYING.\pEla espera no fundo do GINÁSIO, atrás das portas giratórias.\pEla espera novos desafiantes que queiram voar alto!\pCerto, vá com tudo!
+21687d|Você conseguiu! Decolou!
+2168a2|Contemple o estilo elegante dos POKéMON BIRD!
+2168d3|Você… Você é forte…
+2168e7|Um TREINADOR precisa ser esperto para lidar com surpresas.\pVocê é esperto o bastante para chegar à nossa LÍDER?
+21695a|Quem ama POKéMON BIRD sonha em entrar neste GINÁSIO.\pComo membro do GINÁSIO de FORTREE, não posso perder!
+2169c7|Foi um peso grande demais para mim…
+2169f1|O mundo é enorme, e há incontáveis TREINADORES fortes.\pVou continuar treinando para ficar ainda mais forte.
+216a66|Nossa LÍDER, a WINONA, nem precisa lidar com você!\pEu basto para vencer você!
+216ac4|WINONA, eu… Eu perdi!
+216ad7|A WINONA é linda e é forte. Ela é a LÍDER perfeita!\pAi, que vergonha…
+216b1a|A própria WINONA me ensinou! Você não vai me vencer fácil!
+216b51|Fui derrotado…
+216b5f|Graças à WINONA, o povo de FORTREE vive sem medo.
+216b9e|Quando a WINONA batalha, o rosto dela brilha de determinação…\pNão vou deixar você ver essa cena linda!
+216c18|Urk! Não consegui parar você.
+216c32|É melhor tomar cuidado! Se você se distrair olhando para a WINONA, vai acabar caindo de cara no chão!
+216c96|Saiba que há todo tipo de POKéMON FLYING.\pVocê sabe disso, não é?
+216cf2|Parece que você entende do assunto!
+216d0f|Certo, você me venceu. Mas tome cuidado! Os POKéMON da WINONA, a nossa LÍDER, não estão para brincadeira.
+216d75|Eu sou WINONA. Sou a LÍDER do GINÁSIO POKéMON de FORTREE.\pEu me tornei uma só com os POKéMON BIRD e voei pelos céus…\pPor mais dura que fosse a batalha, vencemos com graça…\pContemple a dança elegante dos POKéMON BIRD e minha!
+216e60|Nunca vi um TREINADOR comandar os POKéMON com mais graça do que eu… Isso é algo que eu não esperava ver…\pEm reconhecimento ao seu talento, entrego a você esta INSÍGNIA.
+216eec|{V01} recebeu a FEATHER BADGE da WINONA.
+216f17|Com a FEATHER BADGE, todo POKéMON até o nível 70 obedece você, mesmo os que vieram de trocas.\pVocê também vai poder usar o golpe de HM FLY fora das batalhas.\pE isto… Este é um presente meu.
+216fec|A TM40 contém AERIAL ACE.\pA velocidade dele… Nenhum POKéMON deve conseguir escapar.\p… … … … … …
+217044|WINONA, LÍDER DE GINÁSIO, foi registrada no POKéNAV.
+217071|Mesmo derrotada por você, continuo fiel aos POKéMON BIRD.
+2170ae|GINÁSIO DE FORTREE CITY
+2170c7|GINÁSIO DE FORTREE CITY\pTREINADORES APROVADOS POR WINONA: {V01}
+217100|WINONA: Nós, humanos, nunca escapamos da gravidade.\pMas, buscando a excelência, temos a força para voar!\pVocê chegou ao topo como o CAMPEÃO atual.\pPor favor, mostre a sua força em pleno voo!
+2171e6|De novo não alcancei a sua altura…
+21720b|WINONA: Mesmo na derrota, as asas do meu coração não se quebraram.\pPosso me erguer e voar de novo, e de novo.\pTenho certeza disso!
+217292|WINONA: Nós, humanos, nunca escapamos da gravidade.\pMas, buscando a excelência, temos a força para voar!\pVocê chegou ao topo como o CAMPEÃO atual.\pPor favor, mostre a sua força em pleno voo!\pAh, não… Você só tem um POKéMON aí?\pPor favor, volte com pelo menos dois POKéMON.
+217410|Escute, você está fazendo uma POKéDEX?\pHmm… Vá à SAFARI ZONE. É a minha sugestão.
+21746d|Você já usou o RECORD CORNER?\pÉ bem legal. Ele mistura os registros dos TREINADORES.\pNão sei bem como funciona, mas é demais. Até emociona!
+21751f|Oh, uau, você tem um POKéNAV! É igualzinho ao meu!\pConhece o MATCH CALL do POKéNAV?\pCom ele você conversa com os TREINADORES registrados.\pEle também mostra quem quer uma revanche com você.\pÉ muito prático! O pessoal da DEVON sabe o que faz!
+2176b3|O SUPER REPEL dura bastante e resolve.\pÉ muito melhor que um REPEL comum.
+217715|Sempre levo mais itens do que acho que vou precisar.\pNunca se sabe. Melhor prevenir do que remediar!
+21778e|Um RARE CANDY faz o POKéMON subir um nível na hora.
+217882|Pessoas… POKéMON…\pViver na natureza desperta os seus poderes ocultos…
+2178d6|Deixe esta velha ver se o seu poder oculto já despertou…\pTenho uma moeda na mão.\pAgora me diga: ela está na mão direita? Ou na esquerda?
+21796a|Oh! Sim, acertou!\pVamos tentar de novo.\pEm que mão está a moeda? Direita ou esquerda?
+2179c9|Oh! Sim, acertou!\pVamos tentar de novo.\pEm que mão está a moeda? Direita ou esquerda?
+217a28|Oh! Esplêndido! Seu poder oculto despertou!\pTome, leve isto e desperte o poder oculto do seu POKéMON.
+217a91|HIDDEN POWER é um golpe que muda conforme o POKéMON.
+217ac7|Não, que pena. Você errou.
+217afa|Falando em POKéDEX, eu me lembrei de uma coisa.\pConheci um TREINADOR, o STEVEN, quando procurava pedras raras.\pPuxa, ele tinha uns POKéMON incríveis.\pNão eram só raros, eram treinados de um jeito assustador!\pTalvez ele seja até mais forte que a LÍDER desta cidade…
+217c22|O que é isso aí com você?\p… … … … … …\pAh, chama-se POKéDEX? Que incrível!
+217d33|Andando com os POKéMON, as pessoas fazem cada vez mais amigos.\pE isso aproxima o mundo todo. Acho maravilhoso!
+217db9|Pronto! Vá, POKéMON BIRD!
+217dd2|Heheh, pedi ao meu WINGULL que fizesse um favor para mim.
+217e05|Muito bem! Boas-vindas de volta, WINGULL!\pHã? O que é isto? O que ele está segurando?\pUma MENTAL HERB? Deve ter achado em algum lugar.\pMas eu não sou TREINADOR, então pode ficar com ela.
+217ea8|Graças ao meu WINGULL, tenho amigos que moram longe.
+217ee0|WINGULL: Pihyoh!
+217f17|As casas nas árvores de FORTREE são ótimas!\pÉ a melhor cidade para viver junto com os POKéMON.
+217f80|POKéMON e pessoas se adaptaram à natureza para sobreviver.\pNão é preciso fazer a natureza se adaptar a nós.
+217ffb|ZIGZAGOON: Bufuu!
+218078|O que você compra aqui vai direto para o seu PC.\pQue fantástico! Queria que me entregassem em casa assim também.
+2180ed|Vou comprar uma mesa bonita e pôr os meus BONECOS fofos nela.\pSenão, quando eu decorar a minha BASE SECRETA, os BONECOS vão se sujar ou encher de farpas.
+218264|Hm, então dobraram os hóspedes com os POKéMON como atração?\pHm, bom, talvez eu deva arrumar um POKéMON fofo como mascote.\pSerá que isso atrairia mais hóspedes para cá?
+21831e|Ah, desculpe, desculpe! Eu estava vendo TV!\pDesde que a TEAM AQUA chegou, os turistas sumiram.
+21839b|Ei, saia da frente! Não consigo ver a TV!
+2183c3|Incrível! Quer dizer que um POKéMON achou um objeto perdido?\pImpressionante. Se tivéssemos um POKéMON esperto assim…\pPoderíamos achar tudo o que os hóspedes perdem…
+218470|Ah, desculpe, desculpe! Eu estava vendo TV!\pOuvi dizer que alguém acabou com o ESCONDERIJO DA TEAM AQUA.\pGraças a isso, um grupo grande fez reserva aqui.\pEra uma empresa chamada… Hã… GAME alguma coisa…
+218544|Incrível! Um POKéMON que tomava conta da casa pegou um ladrão?\pImpressionante. Se tivéssemos um POKéMON forte como guarda…\pNossos hóspedes ficariam muito mais seguros.
+2185f4|Ah, desculpe, desculpe! Eu estava vendo TV.\pAh, sim. Chegou um grupo grande há pouco.\pReservaram como GAME FREAK, então devem fazer jogos.\pOpa, é melhor eu preparar o jantar deles!
+218774|Eu sou o GAME DESIGNER.\pAh, é mesmo? Você está fazendo uma POKéDEX?\pÉ difícil completá-la, mas não desista.\pSe completar, venha me mostrar.
+21881c|Uau! Que incrível! É, é totalmente incrível!\pEsta POKéDEX está completa! Você deve amar muito os POKéMON!\pEstou tão impressionado!\pDeixe eu dar algo a você pela sua façanha!
+2188d6|Eu? Está falando comigo? Eu sou o PROGRAMADOR.\pComo será que são as MÁQUINAS daqui?
+21892b|Eu sou o ARTISTA GRÁFICO! Os POKéMON de HOENN não são interessantes?
+21896c|As TUBERS são fofas, né? Batalhar com uma TUBER fofa…\pUhu, é demais!\pE as TWINS! Não são fofas? Uma batalha 2 contra 2 com as TWINS…\pUhu, é divertido demais!
+218a21|A brisa do mar mexe com o meu coração. É maravilhoso aqui!
+218a5b|Nunca se sabe quando e onde alguém vai desafiar você.\pPor isso nunca saio de casa sem o meu GAME BOY ADVANCE.
+218acf|SCOTT: … … … … … … … … … … Zzz…\p… … … … … Hã?! Ah, desculpe, desculpe! Cochilei!\pVim dar uma olhada nesse tal de CONCURSO POKéMON.\pConfesso que parece bem divertido, mas…\pSou tradicional: prefiro batalhas e TREINADORES fortes.\pMas isso sou eu.\p{V01}{V05}, aproveite tudo: GINÁSIOS, CONCURSOS, BATTLE TENT, tudo a que você tem direito!
+218c33|SCOTT: Acho que é preciso estratégia para vencer um CONCURSO.\pBolar estratégias para CONCURSOS também ajuda um TREINADOR.
+218e4b|Boas-vindas ao MUSEU DE LILYCOVE.\pAproveite com calma a nossa coleção de obras de arte fantásticas sobre POKéMON.
+218ebc|Eu sou o CURADOR deste MUSEU de belas-artes.\pÉ animador ver alguém tão jovem no nosso MUSEU.\pVocê já viu a nossa coleção de pinturas?
+218f5c|Ah, então não quero incomodar. Por favor, fique à vontade.
+218f98|Oh? Parece que você é TREINADOR POKéMON.\pTambém se interessa por pinturas?
+218ff8|Entendo…\pFico honrado que nos visite mesmo assim.
+219035|Ah, excelente! Você gosta de pinturas!\pEntão pode vir comigo, por favor?
+219080|É uma pintura muito antiga. A tinta está descascando.
+2190bf|É uma paisagem estranha, com um cenário fantástico.
+2190f9|É a pintura de uma bela mulher sorrindo, com um POKéMON no colo.
+219142|É a pintura de um POKéMON lendário de muito tempo atrás.\pO artista a pintou com a imaginação.
+2191a2|É a pintura de POKéMON GRASS balançando na brisa.\pEles parecem gostar do carinho do vento.
+21920d|É uma pintura de FRUTAS de dar água na boca.\pEsta pintura dá fome!
+219260|É a réplica de uma escultura famosa.\pEla mostra um POKéMON BIRD antigo.
+2192aa|É uma POKé BALL grande, esculpida em pedra negra.\pParece que era usada nas festas de antigamente.
+219311|É uma enorme placa de pedra com POKéMON e um texto denso, nas letrinhas de uma língua antiga que ninguém lê.
+2193b4|Batalhar com POKéMON é divertido, eu admito.\pMas não podemos esquecer o amor pelas belas-artes.
+21941a|Este MUSEU DE ARTE… Dá para ver muitas pinturas fantásticas.\pE o CURADOR é uma pessoa maravilhosa.\pPara artistas como eu, este MUSEU é uma inspiração.
+2194ba|Esta moça é bonita! Parece a mamãe!
+2194e1|Este POKéMON é adorável! Igualzinho ao nosso menininho!
+219515|Ouvi dizer que este MUSEU DE ARTE tem pinturas novas.\pEntão, claro, vim correndo.\pAs pinturas novas estão no segundo andar?
+21959b|O CURADOR anda mais alegre do que o normal.\pAposto que aconteceu algo bom. Com certeza.
+2195ff|Quero ver muitas pinturas boas aqui e aprender com elas.\pMeu sonho é um dia expor as minhas obras aqui.
+21967a|O MUSEU DE ARTE virou um dos lugares favoritos dos turistas.\pIsso é ótimo para LILYCOVE… Não, para toda HOENN!\pDizem que um único TREINADOR trouxe todas as pinturas lá de cima.
+2199eb|Esta é a nossa sala de exposições especiais.
+219a0d|Como você pode ver, não há uma única pintura em exibição.\pAqui não quero expor obras da chamada arte clássica.\pEssas você pode ver no térreo.\pQuero expor obras bem diferentes das clássicas.\pAfinal, a arte não se limita a obras velhas e famosas!\pEsta sala, eu quero encher com…\pObras modernas e vibrantes de POKéMON que parecem prestes a saltar para fora, cheios de vida!
+219bc4|Perdão. Eu não queria falar sem parar.\pBem, você é jovem, mas dá para ver que viaja muito…\pDeve encontrar POKéMON cheios de vida e obras sobre eles.\pSe achar uma pintura assim, pode pedir ao artista que nos deixe expor a obra aqui? Eu ficaria muito grato a você!
+219cf3|Quero encher esta sala com pinturas modernas e vibrantes de POKéMON.
+219d42|Graças a você, temos mais uma pintura na coleção!\pSoube que ela retrata o seu POKéMON. Magnífica!\pMuito, muito obrigado!
+219dd4|Ah! É você! {V01}!
+219de6|Não é maravilhosa esta coleção de pinturas?\pCada uma é perfeita! Nenhuma é melhor que a outra!\pElas trouxeram mais visitantes ao nosso MUSEU DE ARTE.\pDe coração, eu agradeço, {V01}. Meu sonho se realizou!
+219ec5|Isto é só um sinal da minha gratidão.
+219eed|Vou guardar isto até nos vermos de novo.
+219f1b|Ah, que bom ver você, {V01}!\pÉ uma honra receber você em meio a tantas viagens.\pPor favor, relaxe e aproveite a visita.
+219fa0|É uma moldura com enfeites cor-de-rosa.
+219fd3|É uma moldura com enfeites amarelos.
+21a008|É uma moldura com enfeites azuis.
+21a03b|É uma moldura com enfeites vermelhos.
+21a06d|É uma moldura com enfeites verdes.
+21a0a1|É uma pintura de POKéMON.
+21a0bd|Fiquei um tempo fora, então as pinturas novas me surpreenderam.\pQueria que alguém pintasse o meu POKéMON bonito assim.
+21a132|Bom… Então é aqui que ficam as famosas pinturas de POKéMON.\pÉ, essas pinturas novas são mesmo divertidas.
+21a1a8|Uau, é mesmo? Estas pinturas são dos seus POKéMON.\pNão é a maior alegria para um TREINADOR?
+21adb9|Parabéns!\pFiz uma pintura do seu POKéMON para festejar a vitória…\pAs apresentações dele foram tão fantásticas que pintei melhor do que costumo pintar. Olhe só, está vendo?
+21ae78|O que acha? Confio no meu trabalho, mas você gostou?\pUma obra deste nível ficaria bem num museu de arte.\pHã? Um museu de arte está mesmo procurando pinturas?\pVocê acha que devo levar esta para lá?
+21af63|Mesmo? Então, claro, vou levar a pintura para lá agora.\pE vou dar um título digno a ela.\pTomara que gostem e queiram expô-la.\pVeja depois se aceitaram. Obrigado!
+21b030|Ah, é mesmo!\pComo lembrança da pintura, fique com isto.
+21b07e|{V01} recebeu uma FITA.
+21b094|{V01} pôs a FITA em {V02}.
+21b0ad|Certo, até mais!
+21b0bc|Ah… Então acho que vou levar isto para casa…\pMas, sabe, eu queria levar ao museu de arte… Posso?
+21b132|Ah, tudo bem, paciência. Vou pendurar na minha casa.\pDa próxima vez eu me esforço mais. Bom, até logo.
+21b1b1|Puxa vida… CONCURSOS Master, aí vou eu.\pO mundo vai saber que o meu querido POKéMON é a coisa mais fofa que existe. Chegou a hora! Uheheheh.
+21b24d|Aqui dá para ver todo tipo de POKéMON.\pPor isso sempre passo aqui no meu passeio diário.
+21b2ba|Uau, vir a um CONCURSO é um banquete para os olhos!\pOlhe só quantos POKéMON pedindo para ser pintados!
+21b334|O CONCURSO DE DUREZA é, tipo, radical, cara!\pAqueles músculos… O suor escorrendo… Eu desmaio!
+21b392|Cuidei deste POKéMON com carinho, dia após dia.\pEle está no auge. Hoje a vitória é minha!
+21b74e|Este POKéMON já venceu o CONCURSO DE BELEZA daqui.\pPois adivinhe! Hoje ele venceu um CONCURSO DE ESPERTEZA!\pMeu talento assusta até a mim…
+21b7d7|Já participei de vários CONCURSOS, então estou pegando o jeito.\pNum CONCURSO DE ESTILO, golpes estilosos agradam.\pMas golpes espertos e fofos, por exemplo, não agradam.
+21b911|Uau, este lugar não é gigantesco?\pA tensão no ar… Nem parece um salão do interior.
+21b977|MC: Certo, POKéMON ESPERTOS e TREINADORES, estão prontos?!\pDeem o seu melhor! Hora da apresentação!
+21b9dc|JURADO: Está gostando do CONCURSO?\pVolte com três amigos, e todos podem participar!
+21ba44|Aiaiaiai… Entrei no CONCURSO errado.\pPus este POKéMON durão no CONCURSO DE ESPERTEZA…\pVamos lá, impressione com um ROCK SMASH com cara de esperto.
+21bad5|Passei muitos anos, com toda a minha sabedoria, criando este POKéMON para ser esperto. Ele é o meu orgulho.\pO POKéMON de um fedelho não vai vencê-lo fácil.\pMinha querida esposa, está vendo isto?
+21bb84|É agora!\pSe o meu POKéMON fizer um golpe esperto, a plateia vai delirar!
+21bbdd|Ah, não, puxa!\pO LEECH LIFE do meu querido ZUBAT é tão fofo que usei sem parar!\pMas essa gente malvada não gostou nem um pouco!
+21bc65|Kiyaaah! Você é lindo, vovô!
+21bc89|Mesmo com POKéMON iguais, cada TREINADOR usa golpes diferentes para impressionar a plateia e os jurados.\pÉ como os estilos diferentes de batalhar.
+21bd30|Acho os POKéMON mais espertos que os TREINADORES. Muito mais.
+21bd70|No fim das contas, ainda amo os CONCURSOS DE ESPERTEZA.\pAquela cor verde, de intelectual… É tão… Tão… Legal.
+21bddd|MC: Também vai entrar no CONCURSO DE BELEZA? Boa sorte!
+21be16|JURADO: Ah, cada POKéMON aqui é um modelo de pura beleza!\pOra, quase esqueci de dar as notas!
+21be77|Um POKéMON tão lindo… Não existe outro igual.\pTodos os olhos vão ficar grudados na minha beleza.
+21bede|Buááá!\pEscovei o meu POKéMON com todo o cuidado para o CONCURSO…\pMas exagerei… O pelo dele ficou todo arrepiado…\pO que eu faço?
+21bf6e|Este AURORA BEAM brilha tanto que o JURADO nem vai enxergar.\pHã, espere aí… Então não vai adiantar nada!
+21bfe3|Este POKéMON bonito é igualzinho a mim quando eu era jovem.\pBem quando eu disse isso, meu marido cuspiu o café.\pEu disse algo engraçado?
+21c07f|Sabe, se eu vencer um CONCURSO DE BELEZA, claro que vou ficar feliz. Mais do que o normal, pelo menos.
+21c0d8|Uahahahah!\pOlhe só para todos esses POKéMON bonitos! Eu adoro esse tipo de brilho, de luxo e de glamour!
+21c137|Nem sempre dá para vencer só com beleza.\pÉ preciso escovar o POKéMON até ele ficar brilhante como o meu.
+21c1a4|MC: Opa! Olá! Estamos no meio de um CONCURSO!\pInscreva-se no balcão antes de entrar, está bem?
+21c215|JURADO: Ah, que apresentações fofas e encantadoras!\pMinha nossa! Que WATER SPORT mais adorável!
+21c27f|Ah, não… Meu doce AZURILL se distraiu com outro POKéMON.
+21c2bb|Meu POKéMON nunca venceu uma batalha, mas num CONCURSO, sai de baixo!
+21c307|O PETAL DANCE do meu POKéMON é uma maravilha de elegância.\pNão vou deixar ninguém atrapalhar.
+21c365|Os POKéMON de todos são muito fofos.\pMas, se o meu POKéMON fizer uma apresentação fofa…\pTenho certeza de que vai ser muito mais fofa que as outras.
+21c3f4|Minha filha está neste CONCURSO.
+21c411|Vamos, querida. Vai! Seu POKéMON é o melhor!
+21c445|Acho que aquela menina ali é a mais fofa de todas.\pO quê? Estão julgando a aparência dos POKéMON?
+21c4b1|Ohh, ver tantos POKéMON fofos me dá vontade de ter um!\pVou pegar alguns!
+21c512|PALCO DO CONCURSO DE BELEZA|ENCANTE-SE COM BELOS POKéMON!
+21c548|PALCO DO CONCURSO DE FOFURA|DERRETA-SE COM POKéMON FOFOS!
+21c57b|PALCO DO CONCURSO DE ESPERTEZA|VEJA POKéMON BEM ESPERTOS!
+21c61e|Quantos tipos de POKéMON será que há no mundo?\pSeria ótimo cruzar mares e trocar POKéMON com gente de longe.
+21c69d|Ouvi falar de uns canalhas que roubam POKéMON e levam METEORITES embora.
+21c6f6|Aqueles canalhas que roubam POKéMON e METEORITES…\pFaz tempo que não os vejo.
+21cf00|Oh, uau! É {V01}!
+21cf12|Fiquei sabendo! Você é muito forte, não é?\pAqui a gente sempre discute quem é o TREINADOR mais forte.\pQuando ouvi falar de você, virei seu fã!\pEspero que continue enfrentando TREINADORES fortes.\pAssim vamos ver mais das suas batalhas quentes.\pE o pessoal daqui vai ver como você é bom.\pLembre, estou torcendo por você, {V01}!
+21d094|Opa, {V01}! É por você que a gente torce!
+21d0bb|Os outros não sabem que você é o melhor dos melhores!\pNão é mesmo, {V01}? Mostre a eles a sua garra!
+21d12a|Detesto dizer isso, mas o TREINADOR de quem todos falam é {V02}, sem dúvida! Não há como negar isso!\pA força daquele TREINADOR… É fora do comum.
+21d1b5|Droga… Vivo dizendo que {V02} é o melhor agora…\pMas ninguém quer ouvir…
+21d20c|Andam falando de um TREINADOR novo bem forte.\pDizem que ele vence até LÍDERES DE GINÁSIO.\pVocê sabe alguma coisa sobre ele?
+21d2a6|Oh! {V01}!\pVai com tudo! Estou torcendo por você!
+21d2ce|Ai, ai… BRAWLY…\pAh, não! Espere! Não é isso! Não, não, não!\pSou sua fã de corpo e alma!\pEntão me dê orgulho! Vai com tudo!
+21d347|Não tem jeito, eu só consigo gostar do BRAWLY…
+21d377|Ninguém entende o charme do BRAWLY…\pNão me importo!\pMesmo que só eu faça isso, vou continuar torcendo pelo BRAWLY!
+21d3ee|Digam o que disserem, meu TREINADOR favorito é o BRAWLY, o LÍDER DO GINÁSIO de DEWFORD!
+21d438|Você superou o seu pai em tudo!\pSou eu que estou dizendo, então não há dúvida nenhuma!
+21d4a3|Mesmo nos piores momentos, o seu pai nunca desistiu.\pDisso eu tenho certeza.\pVocê também não desiste, mesmo perdendo! Continue batalhando!
+21d52e|O NORMAN batalhava com mais força, carisma e estilo que você.\pMesmo que digam por aí que você é forte…\pAinda falta muito para você chegar aos pés do seu pai.
+21d5dc|Você começa a ter o mesmo ar imponente do NORMAN.\pMas há uma diferença clara entre você e o NORMAN.\pNão posso dizer o que é. Você vai ter que descobrir.
+21d69c|Aqui todos somos grandes fãs de batalhas POKéMON.\pA gente discute quem é o TREINADOR mais forte de todos.\pSe você ficar famoso, a gente pode até virar seu fã!
+21d751|Oh, uaaau! É {V01}! De verdade!\pPor favor, aperte a minha mão, aperte a minha mão!
+21d79b|Vou torcer por você para sempre, {V01}! Para sempre!\pNunca quero ver você perder, {V01}.\pPorque sei que você é muito, muito forte, {V01}!
+21d822|{V02} é tão legal…\pTodo mundo acha, não é, não é?
+21d857|{V02} é mesmo legal, não acha?\pMesmo que seja só eu, vou continuar torcendo por esse TREINADOR.
+21d8c4|Meu TREINADOR favorito é…\pLegal…\pForte…\pE muito gentil…\pQueria que existisse um TREINADOR assim…
+21d921|Uau! É {V01}! Demais!\pQuando eu crescer, quero ser forte como você, {V01}!
+21d96a|Mesmo que seja só eu…\pSó vou torcer por você, para sempre, {V01}!\pPorque eu acredito em você, {V01}!
+21d9d1|{V02} é demais… Quero apertar a mão do meu herói.
+21da0d|Mesmo que seja só eu…\pNunca vou deixar de ser fã de {V02}!\pPorque ouvi dizer que {V02} nunca perde!
+21da73|{V01}! Você é incrível mesmo!\pDesde que vi você, eu sabia que era o máximo.\pParece que os meus olhos não me enganaram.
+21daf5|Não ligo para os outros. Estou do seu lado!\pNão se preocupe. É só ir lá e batalhar como sempre.
+21db69|Você é um TREINADOR bem razoável, eu acho.\pMas também acho que {V02} é o número um agora.\pÉ só a minha opinião. Não ligue muito para isso.
+21dbfb|Uau, você é forte mesmo. Talvez mais do que {V02}.\pMas {V02} precisa de mim.\pSe eu não torcer por {V02}, quem vai torcer?
+21dc68|Você me fez mudar de ideia! Você é forte, não é?\pConte para mim como ficou forte assim!
+21dcd6|Quanto pior a situação, mais bonita é a sua batalha.\pMal posso esperar pela próxima!
+21dd36|Entre os TREINADORES do momento, {V02} é o destaque.\pAquela força simplesmente não é normal.\pVocê vai bem, mas não está no nível de {V02}.
+21ddce|Você é muito popular…\pÉ forte e cuida bem dos POKéMON. Ninguém pode criticar você.\pMas, sabe, eu acredito em {V02}.\p{V02} é mais forte, com certeza! Não tenho dúvida!
+21de72|Você…\pImpressionante!
+21de83|Se só eu reconheço o seu verdadeiro valor, tudo bem.\pDuvido que os outros entendam a força oculta que há em você.
+21deff|Sim, vejo força nos seus olhos.\pMas!\pVocê ainda não atingiu todo o seu potencial.
+21df51|É verdade que você tem uma força tremenda.\pMas! Dá para ver…\pEssa ainda não é a verdadeira força!\pA verdadeira força é…! … …\pNa verdade, também não faço ideia.
+21e6f1|Como disse? Procura um navio?\pDesculpe, a balsa não está funcionando no momento…
+21e758|Olá, veio pegar a balsa? Posso ver a sua PASSAGEM?
+21e792|{V01} não tem a PASSAGEM…\pSinto muito mesmo.\pÉ preciso ter a PASSAGEM para embarcar na balsa.
+21e7ed|{V01} mostrou a PASSAGEM.\pPerfeito! É só disso que precisa!\pE para onde quer ir?
+21e842|Navegue conosco em outra ocasião!
+21e864|SLATEPORT CITY, então!
+21e880|BATTLE FRONTIER, então!
+21e89d|Embarque na balsa e espere a partida.
+21e8cc|Então, para onde quer ir?
+21e8ee|Até a balsa ficar pronta, nós, marujos, não temos o que fazer…\pQueria que o pessoal do ESTALEIRO de SLATEPORT se apressasse.
+21e976|A balsa S.S. TIDAL enfim está funcionando.\pO pessoal do ESTALEIRO de SLATEPORT deve ter se esforçado muito.\pBom, agora é a minha vez de trabalhar!
+21eafd|Hã… Ah, sim, eu sou o APAGADOR DE GOLPES.\pEu faço os POKéMON esquecerem os golpes.\pQuer que eu faça isso?
+21eb65|Qual POKéMON deve esquecer um golpe?
+21eb89|Qual golpe deve ser esquecido?
+21eba9|{V02} só sabe um golpe, então não pode esquecê-lo…
+21ebda|Hm! O {V03} de {V02}? É esse que devo apagar?
+21ec06|Funcionou perfeitamente!\p{V02} esqueceu {V03} por completo.
+21ec3f|Volte se houver mais golpes para esquecer.
+21ec78|O quê? Um EGG não sabe golpe nenhum.
+21ec9c|Hm!\pParece que {V02} não quer esquecer SURF.
+21ecea|Os POKéMON são parceiros das pessoas. Não são ferramentas.\pInfelizmente, há pessoas que não entendem isso…
+21ed63|KECLEON: Ruroro?
+21edb6|Hã? O quê? O que é isso?\pAinda não acordei direito… Pode ficar com isto…
+21edf9|Uaaah…\pDormir é essencial para a saúde… Durma e recupere a saúde…
+21f0a9|Oh? Tem certeza?\pNem sempre dá para fazer tudo sem ajuda, querida!
+21f430|Quando a minha mulher teve quadrigêmeos, levei um baita susto.\pMas, hoje, ver os quatro brincando juntos me deixa feliz.
+21f4a7|Estamos fazendo MULTI BATTLES, mas sei que vou ganhar.
+21f4e0|A gente gosta de misturar coisas no RECORD CORNER.\pMas o que é que mistura?
+21f55a|Quero exibir como o meu POKéMON é durão, então vamos entrar juntos num CONCURSO.
+21f5c7|Os maiores mistérios deste planeta estão no fundo do mar.\pAlguém disse isso, mas eu não sei…
+21f62b|Há uma fossa bem funda entre MOSSDEEP e SOOTOPOLIS.\pPelo menos foi o que me contaram.
+21f866|Boas-vindas à LOJA DE DEPARTAMENTOS DE LILYCOVE.
+21f88c|Sempre que venho à LOJA DE DEPARTAMENTOS, acabo comprando um monte de coisas, de tão divertido que é.
+21f8f5|Hoje a minha mãe vai comprar uns móveis bonitos para mim.
+21f92b|Vou comprar algo para o meu AZUMARILL, que venceu um CONCURSO.
+21f974|AZUMARILL: Maririroo!
+21f98a|1F: ATENDIMENTO|    SORTEIO\p2F: ANDAR DO TREINADOR\p3F: COLEÇÃO DE BATALHA\p4F: CANTO DAS TMs\p5F: ANDAR DOS BONECOS\pTERRAÇO: PRAÇA DO TERRAÇO
+21fbac|Aprenda a usar bem os itens. É o básico, na verdade.
+21fbdf|Meu marido está me esperando em casa. Que presente levo para ele?
+21fc23|Logo vou sair numa longa viagem. Preciso estocar itens.
+21fcd1|Para fortalecer os POKéMON depressa, nada como os itens.\pPROTEIN aumenta o ATAQUE, e CALCIUM aumenta o AT. ESP.
+21fd3b|Quero que o meu POKéMON fique mais resistente.\pEstou em dúvida: aumento a DEFESA com IRON ou a DF. ESP com ZINC?
+21fdb4|Dei um CARBOS ao meu POKéMON, e a VELOC. dele aumentou.
+21fe50|Hmm…\pUm golpe de ataque… Ou um de defesa…\pNão é fácil decidir quais TMs ensinar aos POKéMON…
+21fec7|Existem tantos golpes de TM.\pLi num catálogo que são cinquenta tipos diferentes.
+21ff2d|Queria ter todas as TMs, mas um POKéMON só aprende quatro golpes.
+2200c5|Este lugar é cheio de BONECOS fofos.\pEu devia comprar uns para mim, não só para os meus filhos.
+220122|Ainda sou criança para criar POKéMON, então vou levar um BONECO fofo.
+22016b|Aqui vendem muitos TAPETES fofos.\pQual será que eu levo? Talvez leve todos…
+2201c4|Acho que fecharam o terraço porque o tempo está uma loucura hoje.
+220463|Não tem data marcada para a liquidação?\pEu vejo TV, mas nunca passa nenhum anúncio.
+2204c9|Oba! Esperei muito tempo por esta liquidação.\pTem itens que só dá para comprar aqui. Vou encher a sacola, ah, se vou!
+220552|Ohh… Estou morrendo de sede!
+22056d|É uma MÁQUINA DE BEBIDAS. O que você quer beber?
+2205a1|Clang!\pCaiu uma lata de {V02}.
+2205c2|Clang!\pQue sorte! Caiu mais uma lata de {V02}!
+2205f1|O dinheiro não dá…
+220603|Desistiu de comprar a bebida.
+220cd5|Opa, como vai, futuro CAMPEÃO {V01}?\pOs LÍDERES daqui usam POKéMON do tipo PSYCHIC.\pSe você for com os tipos FIGHTING ou POISON, eles vão causar um estrago horrível nos seus POKéMON!\pAlém disso, eles atacam com combinações excelentes.\pPara vencer, você vai ter que mostrar como é a união entre você e os seus POKéMON. Vá com tudo!
+220e2a|Uau, você é de espantar! Que grande TREINADOR!
+220e5c|A batalha depende da força do espírito! Os fracos nunca vencem!
+220eac|Perdi! Preciso fortalecer o meu espírito!
+220ed3|Quem hesita perde. É o meu aviso para você.
+220f02|Mostre o seu talento!
+220f1a|Você tem um talento espetacular!
+220f3a|Se existem gênios no mundo, são os nossos LÍDERES!\pMas talvez você tenha ainda mais talento do que eles…
+220fb0|Fufufufu… Veja eu erguer uma POKé BALL com a mente!\pUaaaaaaaaaah! … … … … … … …\pÀs vezes eu saio de sintonia…
+221024|Meu talento para batalhas também saiu de sintonia!
+221055|A POKé BALL era pesada demais para a mente. Mas esta poeirinha…\pUuuuuuuuuuuh! … … … … … …\pNão, não estou roubando! Não soprei! Juro!
+2210ee|Quando perder para mim, não se culpe demais.\pNão é que você seja fraco: eu é que sou forte demais!
+221152|Você é simplesmente forte demais!
+22116a|Não vou ficar triste por perder. Só preciso treinar mais.\pPensar positivo é o meu ponto forte!
+2211e2|Estou vendo… Vejo o seu futuro…\pSe você me vencer, eu conto o seu futuro!
+221230|Eu me rendo!
+22123d|Você terá uma batalha intensa com os nossos LÍDERES…\pO resultado… Isso você não vai ouvir de mim!
+2212a6|Os caminhos que percorreu… Tudo o que viveu…\pVenha com tudo o que aprendeu!
+221309|Você percorreu um caminho grandioso!
+22132e|Um futuro brilhante espera quem se esforçou.\pPara quem foi preguiçoso, só há desespero no fim.\pAqui se faz, aqui se paga…
+2213c2|Mesmo arriscando a vida, vou vencer esta batalha!
+2213f4|O que você faz… me dá horror…
+221412|Como ousa me vencer…\pDepois não me culpe se algo horrível acontecer a você…
+221460|Hohoho.\pVocê precisa ver como o tipo PSYCHIC é persistente.
+2214a7|Oh! Minha nossa! Seu estilo de batalha é fantástico!
+2214d3|E… Eu não me abalo com a d-derrota, por p-pior que seja.
+221507|Vou dar a você uns momentos de puro horror!
+22153b|N-nãooooo!
+221545|Sua energia é contagiosa! Afaste-se de mim, depressa!
+22157c|Posso já ter passado do auge, mas não me trate como velho.
+2215b8|Ah, você transborda a força da juventude!
+2215e2|Parece que não consegui vencer a sua energia de jovem.
+22161b|Você não vai chegar ao fim! Não se eu puder impedir!
+221658|Como você pode ser tão absurdamente forte?
+221680|Humpf! Você pode ser forte, mas não combina com o tipo PSYCHIC!\pSeu jeito de batalhar é meio bruto!
+2216ee|Uaaah! Prove a força bruta dos meus superpoderes POKéMON!
+22172d|Oh! Acabou comigo!
+22173a|Certo! Agora vou criar um poder POKéMON invencível.
+221783|TATE: Hehehe… Ficou surpreso?|LIZA: Fufufu… Ficou surpreso?\pTATE: De haver dois LÍDERES?|LIZA: De haver dois LÍDERES?\pTATE: Somos gêmeos!|LIZA: Somos gêmeos!\pTATE: Nem precisamos falar…|LIZA: Pois cada um sabe o que…\pTATE: O outro está pensando…|LIZA: Tudo na nossa mente!\pTATE: Esta nossa combinação…|LIZA: Você consegue vencer?
+2218ec|TATE: O quê?! Nossa combinação…|LIZA: Foi desfeita!\pTATE: Não tem jeito. Você venceu…|LIZA: Então, leve isto.
+22196a|{V01} recebeu a MIND BADGE de TATE e LIZA.
+221999|TATE: A MIND BADGE aumenta o AT. ESP e a DF. ESP dos POKéMON.\pLIZA: E deixa usar o golpe de HM DIVE fora das batalhas.\pTATE: Leve isto também.
+221a40|TATE: Essa TM04 contém…|LIZA: CALM MIND!\pTATE: Ela aumenta o AT. ESP e…|LIZA: Ela aumenta a DF. ESP!\pTATE: É um golpe perfeito…|LIZA: Para POKéMON PSYCHIC!\p… … … … … …
+221aea|TATE & LIZA, LÍDERES DE GINÁSIO, foram registrados no POKéNAV.
+221b1d|TATE: Parece que a sua união com os POKéMON é bem mais forte que a nossa, que somos gêmeos. Isso nos espanta.\pLIZA: Você vai ficar ainda mais forte! Batalhamos, então sabemos.
+221bce|TATE: Hehehe… Ficou surpreso?\pLIZA: De haver dois LÍDERES?\pTATE: Opa, você só tem um…|LIZA: POKéMON que pode batalhar.\pTATE: Assim não dá para batalhar!\pLIZA: Se quiser nos desafiar, traga mais POKéMON.
+221cb0|GINÁSIO DE MOSSDEEP CITY
+221cca|GINÁSIO DE MOSSDEEP CITY\pTREINADORES APROVADOS POR LIZA E TATE: {V01}
+221d0b|TATE: POKéMON…|LIZA: POKéMON…\pTATE: Mudando a equipe…|LIZA: Muda o jeito de batalhar.\pTATE: Mas eu…|LIZA: Mas eu…\pTATE: Sempre estarei com a LIZA!|LIZA: Sempre estarei com o TATE!\pTATE: Nossa combinação…|LIZA: Vai aparecer sem parar!
+221e05|TATE: Você e os seus POKéMON…|LIZA: Até parecem irmãos!
+221e45|TATE: Você pode nos derrubar, mas sempre nos levantamos!\pLIZA: Porque nós dois sempre apoiamos um ao outro!
+221eb8|TATE: Você voltou…|LIZA: Você voltou…\pTATE: Para uma revanche.|LIZA: Para uma revanche.\pTATE: Mas…|LIZA: Para a batalha…\pTATE: Você só trouxe um POKéMON!|LIZA: Você só trouxe um POKéMON!\pTATE: Você precisa trazer pelo menos…|LIZA: Dois POKéMON quando voltar.
+22200f|Hmm! O seu {V02}…
+22201d|Ele gosta de {V02}, não é?\pNão, tenho certeza! Ele gosta de {V02}, com certeza!
+222146|Minha irmãzinha troca cartas com o namorado dela, de FORTREE.\pEu não tenho nem um pouco de inveja.
+2221a6|Não posso ver o meu amigo de FORTREE, mas o meu POKéMON leva e traz as nossas cartas.\pNão sinto solidão, mesmo de longe.
+22222e|WINGULL: Pihyoh!
+22226e|Os LÍDERES desta cidade são uma dupla formidável.\pAs combinações deles são, tipo, excelentes, uau!
+2222d9|Conforme a habilidade dos POKéMON, alguns golpes podem mudar ou nem funcionar.
+222364|Se eu vencer muitas batalhas e mostrar a todos como sou bom, posso ganhar um fã-clube!
+222411|REVIVE é fantástico!\pDê a um POKéMON desmaiado, e ele se levanta.\pMas cuidado: REVIVE não recupera o PP dos golpes.
+2224a0|MAX REPEL afasta todos os POKéMON fracos.\pDe todos os REPEL, é o que dura mais.
+2224fa|A NET BALL e a DIVE BALL são raras, feitas só em MOSSDEEP.\pA NET BALL funciona bem com os tipos BUG e WATER.\pA DIVE BALL é melhor com POKéMON do fundo do mar.
+222616|Ei, TREINADOR! Uma SUPER ROD é super mesmo!\pDiga o que quiser, mas esta belezinha pega POKéMON do fundo do mar!\pO que acha? Você quer, não quer?
+2226b6|Claro que sim! Afinal, uma SUPER ROD é super mesmo!
+2226f0|Onde houver água, jogue a VARA e veja o que morde!
+222733|Hã? Você não gosta de pescar?
+222751|Vá atrás dos POKéMON do fundo do mar com a sua SUPER ROD.
+222936|STEVEN: {V01}{V05}…\pComo vê, não há muita coisa aqui, mas esta é a minha casa.\pObrigado por tudo o que você fez.\pEste é o meu agradecimento. É a HIDDEN MACHINE DIVE.\pNão precisa de vergonha: você mereceu esta HM.
+222a0e|STEVEN: Ao usar SURF, você vai notar manchas escuras na água.\pUse DIVE nessas águas fundas, e você vai descer até o fundo.\pPara voltar à superfície, use DIVE de novo.\pMas em alguns lugares não dá para subir.
+222b11|STEVEN: Parece que há uma caverna submarina entre MOSSDEEP e SOOTOPOLIS.\pSabe, aquela que o CAP. STERN achou com o submarino.
+222b9e|{V01} olhou a POKé BALL.\pDentro dela havia o POKéMON BELDUM.\pPegar a POKé BALL?
+222bed|{V01} ficou com um BELDUM.
+222c2a|{V01} deixou a POKé BALL onde estava.
+222c4e|É uma carta.\p… … … … … …\pPara {V01}{V05}…\pDecidi viajar para treinar e pensar um pouco na vida.\pNão pretendo voltar para casa tão cedo.\pTenho um favor a pedir.\pQuero que pegue a POKé BALL que está na mesa.\pDentro dela há um BELDUM, o meu POKéMON favorito.\pConto com você.\pQue os nossos caminhos se cruzem um dia.\pSTEVEN STONE
+222d97|É a coleção de rochas e pedras raras do STEVEN.
+222e31|Meu irmãozinho gosta de procurar as BASES SECRETAS dos outros.
+222e73|Meu irmãozinho gosta de visitar as BASES SECRETAS dos outros e batalhar lá.
+222ecc|Foi você que fez uma BASE SECRETA perto de {V02}?
+222ef7|Faça uma BASE SECRETA em algum lugar. Eu vou achá-la!
+222f31|SKITTY: Miyaan?
+2232a7|O foguete está prestes a ser lançado!
+2232c8|O foguete subiu em segurança! É o lançamento de número {V02}!
+223305|Sei que as coisas andam meio malucas, mas…\pO foguete está prestes a ser lançado!
+22335e|Sei que as coisas andam meio malucas, mas…\pO foguete subiu em segurança! É o lançamento de número {V02}!
+2234b7|Aqueles bandidos da MAGMA estão de olho no nosso CENTRO ESPACIAL.\pMas não vamos deixar que isso atrapalhe o lançamento!
+223540|Achei isto quando passeava pela praia.\pNão preciso dele, então pode ficar.
+2235a6|HOENN é famosa há muito tempo pelas suas chuvas de meteoros.
+2235f0|Não podemos deixar a TEAM MAGMA roubar o combustível.\pAh, aliás, pode ficar com esta pedra que achei na praia.
+223664|Com a TEAM MAGMA por aí, não é seguro passear na praia.
+2236a6|Há quem diga que os POKéMON vieram do espaço. Será verdade?
+2236e8|A TEAM AQUA devia dar um jeito na TEAM MAGMA!\pMas aí a TEAM AQUA ia ficar ainda mais atrevida, não ia?
+22375b|Um pedação de metal rasga o céu e voa para o espaço…\pÉ de cair o queixo!
+2237b5|Um pedação de metal rasga o céu e voa para o espaço…\pMas a TEAM MAGMA quer estragar esse meu sonho!\pNão vou aceitar isso!
+223849|STEVEN: {V01}{V05}, você já leu aquele aviso?\pA TEAM MAGMA vem atrás do combustível desta ilha.\pNão sei para que eles querem, mas não podem levá-lo.\pVou ficar de olho mais um pouco.\pEnquanto isso, que tal conhecer a cidade?
+22396c|Como prometido, viemos buscar o combustível!
+223999|Fiquei sem combustível…
+2239aa|Não fique se achando só porque me venceu!
+2239e6|Nós avisamos antes! Não fizemos nada escondido!
+223a21|Grrr… Devíamos ter feito escondido…
+223a4b|Certo, já entendi! Da próxima vez, viremos sem avisar.
+223a8a|Viemos atrás do combustível guardado no CENTRO ESPACIAL.\pVamos levar até a última gota!
+223afa|Por favor, tem um pouco de combustível? Um copinho já serve!
+223b37|O que vamos fazer com o combustível?\pComo eu vou saber? Pergunte ao nosso líder, lá em cima!
+223b90|Nosso líder disse que ninguém, mas ninguém, passa por mim!
+223bc2|Ack! Ack! Aaack!
+223bd3|Por favor, diga ao nosso líder que não abandonei o posto. Que fiquei aqui até o fim…
+223c2c|Isto é… Um aviso de roubo?\p“Ao pessoal do CENTRO ESPACIAL: Como vão? Nós vamos bem.\p“Em breve faremos uma visita para levar o combustível.\p“Por favor, não tentem impedir. Vamos levá-lo de todo jeito.\p“Que haja mais terra!|  TEAM MAGMA”
+2241a1|Em MOSSDEEP quase sempre faz sol, e os ventos são estáveis.\pÉ o lugar ideal para lançar foguetes.
+22420c|Afinal, por que a TEAM MAGMA quer roubar o nosso combustível?
+224253|Se eu fosse um pouco mais jovem, ia querer ser astronauta…\pNão… Não é tarde demais! Eu posso e vou tentar!
+2242c5|Se a TEAM MAGMA levar o combustível, não vou poder ir ao espaço!\pEles não podem fazer um absurdo desses!
+224342|Queria que gente comum também pudesse ir ao espaço um dia…
+224376|TEAM MAGMA… Será que eles também querem ir ao espaço?
+2243a4|Qual é o seu problema?\pSomos três contra um, e ainda quer nos enfrentar?
+2243fe|Boa resposta! É o que gente esperta faz!
+22442d|Que valentia, hein? Certo, eu vou primeiro!
+224461|Perdi! Mas!
+22446e|É cedo demais para se aliviar! Agora sou eu!
+224499|Também perdi! Mas!
+2244ab|Aposto que você quer um descanso. Mas não vou deixar!
+2244f1|Devíamos ter descansado… Era o que devíamos ter feito…
+22452c|Três de nós aqui, e olhe só a confusão em que nos metemos.
+224570|Três de nós perdendo assim… A vergonha é três vezes maior!
+2245af|Será que servimos para alguma coisa?
+2245d9|Hehehe!\pViemos até aqui pegar combustível, e nos atrapalham de novo!\pSe você também vai se meter, cuidamos de você ao mesmo tempo!
+22467b|MAXIE: Saia da frente! Não ouse se intrometer!
+2246b2|STEVEN: TEAM MAGMA…\pPara que roubar combustível de foguete?
+2246f0|MAXIE: Fufufu… Já que está tão curioso, eu explico.\pVamos despejar toda a carga dentro do MT. CHIMNEY!\pSem o GROUDON, não precisamos mais daquela montanha inútil!\pCom a força do combustível, o vulcão vai entrar em erupção!\pVai ser brutal!
+2247ff|STEVEN: {V01}{V05}! Você vai me ajudar?\pVamos batalhar juntos! Tudo pronto?
+224854|STEVEN: Então corra! Prepare-se depressa!
+22487c|Eu só queria… Só queria aumentar a terra…
+2248ad|Estou com o nosso líder…
+2248c2|MAXIE: Falhamos em fazer o vulcão entrar em erupção…\pFalhamos em controlar o GROUDON depois de acordá-lo…\pSerá que o nosso objetivo de aumentar a terra está errado?\p… … … … … … … … … … … …\pSe… Se nós, da TEAM MAGMA, estamos errados, então tudo o que fizemos… … … … … …\pEntão será que a TEAM AQUA, que quer aumentar o mar, também está errada?
+2249dc|MAXIE: Muito bem… Vamos desistir do combustível…\pParece que há coisas mais importantes que eu preciso examinar…
+224a4a|STEVEN: Ufa, que tensão. {V01}{V05}, obrigado.\pTenho algo para dar a você como agradecimento.\pPor favor, venha à minha casa depois disto.\pAh, sim, eu não moro em RUSTBORO CITY. Moro aqui nesta ilha.
+224bfd|Parece que a porta está trancada.
+225093|Opa! Como vai, futuro CAMPEÃO {V01}?\pJUAN, o LÍDER de SOOTOPOLIS, é mestre do tipo WATER.\pE, para chegar ao JUAN, um chão de gelo vai atrapalhar você…\pEscute, desculpe, mas é só esse conselho que eu tenho.\pO resto do caminho é por sua conta. Vá com tudo!
+2251af|Uau! Você venceu até o JUAN, que diziam ser o melhor de HOENN!\pCerto! Confira o seu CARTÃO DE TREINADOR.\pSe você tem todas as INSÍGNIAS, já pode desafiar a LIGA POKéMON!
+225268|Deixe eu perguntar. Você sabia? Ah, eu não devia fazer tanto mistério assim com você.\pFui eu que ensinei ao WALLACE tudo sobre os POKéMON.\pUm dia, deixei o meu posto de LÍDER DE GINÁSIO.\pNo meu lugar, confiei o GINÁSIO ao WALLACE.\pMas surgiu um motivo muito forte para eu voltar.\pAh, mas chega de conversa. Vamos começar a nossa batalha?\pPor favor, seja testemunha da nossa arte.\pUma grande ilusão de água, esculpida pelos POKéMON e por mim!
+225432|Ahahaha, excelente! Muito bem, a vitória é sua.\pSinto em você o brilho de um talento que supera tudo.\pMas, perto de mim ou do WALLACE, falta elegância a você.\pTalvez eu deva emprestar a minha roupa?\p… … … … … … … … … … … …\pHahaha, é só brincadeira!\pEm vez da roupa, o seu prêmio é esta RAIN BADGE!
+225598|{V01} recebeu a RAIN BADGE do JUAN.
+2255be|Com a RAIN BADGE, todos os seus POKéMON vão obedecer a todas as suas ordens, sem nenhuma exceção.\pEla também permite usar o golpe de HM WATERFALL para subir paredes de água corrente.\pE, para nunca esquecer a nossa batalha, leve isto…
+2256c1|A TECHNICAL MACHINE que entreguei contém WATER PULSE.\pÀs vezes ele confunde o alvo com ondas ultrassônicas.\p… … … … … …
+22574d|JUAN, LÍDER DE GINÁSIO, foi registrado no POKéNAV.
+225778|Os TREINADORES que juntaram todas as INSÍGNIAS de HOENN devem ir ao destino final, aquele com que todos sonham.\pA LIGA POKéMON.\pVá ao extremo leste de HOENN, até a ilha EVER GRANDE.\pLá você encontrará a LIGA POKéMON.
+225865|Falta apenas uma INSÍGNIA em HOENN.\pSe quer desafiar a LIGA POKéMON, precisa ganhar a última INSÍGNIA, a do GINÁSIO de FORTREE.
+2258fa|GINÁSIO DE SOOTOPOLIS CITY
+225916|GINÁSIO DE SOOTOPOLIS CITY\pTREINADORES APROVADOS POR JUAN: {V01}
+225950|JUAN: Ah, este GINÁSIO tinha voltado à calma de sempre…\pMas o nosso jovem furacão voltou para nos pôr à prova!\pOra, meu amigo, mas é claro!\pTerei prazer em dançar com você quantas vezes quiser!
+225a2e|Ahahaha, a vitória é sua! Você me venceu de novo!
+225a67|JUAN: Se eu chamasse você para ser meu aprendiz, sei que não aceitaria.\pEu gostaria de dar o meu casaco a você.\pMas você também não aceitaria. Imagino que seja assim.\pE isso, meu amigo, é um sinal certo de nobreza!
+225b48|JUAN: Ah, este GINÁSIO tinha voltado à calma de sempre…\pMas o nosso jovem furacão voltou para nos pôr à prova!\pOra, meu amigo, mas é claro! Terei prazer em dançar com você…\pAh, não, não, não. Você só tem um POKéMON aí.\pPeço que volte com dois ou mais POKéMON, por favor.
+225d71|Vou mostrar as técnicas sublimes que aprendi com o JUAN!
+225db6|Por favor, me perdoe, JUAN…
+225dcf|Veja o que acontece quando você racha todos os pisos.
+225e04|Você veio até aqui, mas não vai conseguir ver o JUAN.\pNão se perder para mim!
+225e60|Você é forte! Essa carinha fofa me enganou!
+225e90|Talvez você não caia com um só golpe do JUAN.
+225ed6|Ver o JUAN conduzir uma batalha…\pFoi aquela beleza que me fez virar TREINADORA.
+225f35|Você batalhou com mais beleza do que eu consegui…
+225f67|A graça com que você batalha é fabulosa.\pAh… Que sorte a minha ter conhecido os POKéMON.
+225fbe|Vou ensinar como as batalhas podem ser duras.
+225feb|Oh. Você é forte.
+225ffe|Vou contar uma coisa boa.\pPara chegar ao JUAN, pise em cada piso uma vez só.
+226061|O GINÁSIO POKéMON de nível mais alto de HOENN…\pÉ o GINÁSIO de SOOTOPOLIS.
+2260b6|Que nível alto você tem!
+2260d1|Em vez de me contentar com um GINÁSIO forte, acho que treinar em outros lugares me deixaria mais forte ainda. E, acima de tudo, parece mais divertido.
+226164|Eu treino os meus POKéMON junto com o JUAN.\pNão pense que sou moleza.
+2261a7|Fui derrotada…
+2261b5|Acho que você tem potencial. Por que não fica e treina conosco?
+2261f7|Deslizar com graça pelo gelo, sem cruzar nenhuma linha…\pUm TREINADOR fazendo isso seria de uma beleza elegante!
+226274|Ora, como é?!
+226286|É óbvio, mas a força de um TREINADOR não tem nada a ver com a idade dele.
+2262f3|Com os meus POKéMON, o tempo voa antes que eu diga “Opa!”
+22633b|Opa!
+226341|Queria esquecer as causas perdidas antes de dizer “Opa!”
+226388|Se você quiser, posso batalhar com POKéMON bem raros.
+2263bd|Pronto! Deu para ver bem os meus POKéMON?
+2263f4|Vim para este GINÁSIO porque o JUAN elogiou os meus POKéMON.\pAh, se eu tivesse conhecido o JUAN quando era mais jovem…
+22646e|Hihihi… Essa sua cara séria é um charme.
+226495|Ah, puxa. Peguei leve demais com você.
+2264bc|Aposto que você não encosta nem um dedo no JUAN. Hihihi…
+226562|Dizem que o WALLACE é o TREINADOR mais forte de HOENN.\pO GINÁSIO daqui é do TREINADOR que ensinou o WALLACE.\pMas dizem que os ELITE FOUR são ainda mais fortes do que ele.\pO quanto será que eles são fortes?
+22664b|Todos na cidade se abrigaram e não saem de casa.\pNem eu quero me arriscar lá fora.
+2266b9|Quando for, onde for, aconteça o que acontecer, sempre serei amigo dos POKéMON.\pPorque é divertido estar com os POKéMON!
+22672f|Os POKéMON não são nossos amigos?\pPor que eles estão tão furiosos?
+226816|PP UP é ótimo!\pEle aumenta o PP, os PONTOS DE PODER, de um golpe.
+22685d|O que… O que está acontecendo?\pQuero muito saber, mas dá medo demais sair.
+2268af|Conhece o FULL RESTORE?\pRecupera todo o HP! Acaba com todos os problemas!\pÉ mesmo um item dos sonhos!
+226928|Este tempo… Será que algo despertou?
+2269a1|Fiquei trinta anos em SOOTOPOLIS aperfeiçoando a minha técnica.\pCriei uma TM demolidora. Ela é sua!
+226a13|A TM31 contém BRICK BREAK! É um golpe tão terrível que nem sei descrever.
+226a60|KECLEON: Puu puhyaah.
+226aab|MT. PYRE…\pNo topo há duas esferas, lado a lado. Você sabia?
+226af1|Sim, duas esferas lado a lado…\pVer as duas juntas… De algum modo, acalma…
+226b41|É mesmo? Talvez você deva ir lá ver…
+226ba4|Você é TREINADOR POKéMON, não é?\pO JUAN tem muitos fãs. Até mais que o aluno dele, o WALLACE!\pVocê tem algum?
+226c20|Ah, então você deve ser bem forte.
+226c44|Puxa… Que solidão.\pEsforce-se um pouco mais para ganhar uns fãs.
+226c9c|Vêm fãs fiéis até de fora de HOENN.\pFoi uma loucura quando fui ao FÃ-CLUBE DE TREINADORES, em LILYCOVE.
+226d3b|Escute só, vou contar uma coisa boa.\pDizem que há uma ruína antiga no mar aqui perto.\pPode haver tesouros só esperando alguém lá embaixo.
+226dea|Tesouros antigos…\pSeria bom se existissem, mas, mesmo que não, seria tão lindo passear debaixo d'água com o meu POKéMON.
+226e7f|AZUMARILL: Marurii.
+226ea6|Parece haver uma ligação entre SOOTOPOLIS e o MT. PYRE.\pPesquisei isso com uns amigos no laboratório onde eu trabalhava.
+226f35|Meu irmão mais velho estudava o mar.
+226fc3|Olá! Faz tempo que não recebemos visitas.\pVocê alegrou o meu dia, então tome um BONECO grande do WAILMER.
+227034|Cuide bem dele!
+22704a|Ah, você quer, mas não agora? Certo, então eu guardo.
+22708f|Tem certeza? Não quer este BONECO?
+2270b7|Adoro BONECOS de pelúcia!
+2270de|Um vulcão submarino entrou em erupção e subiu das profundezas.\pA cratera saiu do mar e se encheu de água da chuva.\pFoi assim que nasceu SOOTOPOLIS CITY.
+227190|A caverna que liga SOOTOPOLIS ao mundo lá fora…\pParece que foi feita para impedir que algo saísse.\pOu será só a minha imaginação?
+227369|Conhece o POKéMON SEEDOT? Quase não há deles em SOOTOPOLIS.\pEnfim, eu adoro SEEDOT grandes. Quanto maior, melhor.\pMas o meu irmão mais novo diz que o LOTAD é maior.\pQue bobagem. O SEEDOT só pode ser maior!\pHã? Você tem um SEEDOT aí? P-p-por favor, me mostre!
+227480|{V03} polegadas! Minha nossa, como ele é grande!\pTalvez vença até o LOTAD grandão que o meu irmão viu!\pObrigado por mostrar. Isto é um agradecimento!
+227524|Hã? Sua BOLSA está lotada.
+227544|{V03} polegadas, é?\pHmm… Já vi um SEEDOT maior que este.
+227584|Oh, isto é mesmo impressionante… Mas não é um SEEDOT!
+2275bc|Você não tem um SEEDOT grande? Que pena…\pSe pegar um SEEDOT grande, venha me mostrar.
+227617|O maior SEEDOT da história! {V03}: {V04} polegadas!\pProcura-se um SEEDOT maior que um LOTAD!
+227676|Conhece o POKéMON LOTAD? É raro em SOOTOPOLIS.\pEu adoro, mas adoro mesmo, LOTAD grandes!\pMeu irmão mais velho diz que o SEEDOT é maior.\pMas está errado! Todo mundo sabe que o LOTAD é bem maior.\pHã? Você tem um LOTAD? P-p-por favor, me mostre!
+22776c|{V03} polegadas! Uau, que grande!\pTalvez seja maior até que o SEEDOT enorme que o meu irmão viu.\pObrigado por mostrar! Isto é um agradecimento!
+22780a|Hã? Sua BOLSA está lotada.
+22782a|{V03} polegadas?\pHmm… Já vi um LOTAD maior que este.
+227867|Ora, isto é mesmo impressionante! Mas não é um LOTAD!
+227896|Você não tem um LOTAD grande? Que decepção…\pSe pegar um LOTAD grande, venha me mostrar!
+2278f2|O maior LOTAD da história! {V03}: {V04} polegadas!\pProcura-se um LOTAD maior que um SEEDOT!
+227b46|Quando era jovem, viajei o mundo como TREINADOR POKéMON.\pAgora sou um velho, e a minha única diversão é ver os jovens TREINADORES batalharem uns com os outros.
+227bfc|Um TREINADOR chamado {V02} está me visitando.\pQuer desafiar {V02}?
+227c44|Não vai batalhar? Que pena, eu queria tanto ver…
+227c84|Ah, que bom, que bom!\pMas a minha casa não é muito resistente.\pPode ser uma batalha só de 3 contra 3?
+227ceb|Antes de batalhar, é melhor salvar o seu progresso.
+227d21|Espero ver uma bela batalha!
+227d40|A batalha terminou empatada.
+227d5b|Então ninguém venceu.\pFoi uma batalha brilhante, em que nenhum lado cedeu!
+227db8|Foi magnífico!\pOra, foi como me ver na juventude de novo!
+227e03|Ah, que pena! Mas foi uma boa batalha.\pEspero que você vença da próxima vez.
+227fa7|Boas-vindas, desafiante! Sou SIDNEY, dos ELITE FOUR.\pGostei desse seu olhar. Acho que vai me dar uma boa batalha. Ótimo! Isso está ficando muito bom!\pMuito bem! Vamos aproveitar uma batalha que só existe aqui, na LIGA POKéMON, e em mais lugar nenhum!
+2280a2|Ora, veja só! Eu perdi! Ah, foi divertido, então não importa.
+2280ec|Bom, escute o que este perdedor tem a dizer.\pVocê tem o que é preciso para ir longe. Agora vá para a próxima sala e aproveite a batalha que espera você!
+22820e|Ahahaha!\pSou PHOEBE, dos ELITE FOUR. Treinei no MT. PYRE.\pLá aprendi a me comunicar com os POKéMON do tipo GHOST.\pSim, a minha união com os POKéMON é muito forte.\pEntão venha, tente pelo menos arranhar os meus POKéMON!
+228325|Ah, droga. Perdi mesmo.
+228343|Você também tem uma união forte com os seus POKéMON.\pEu não percebi, então é natural que eu tenha perdido.\pÉ, quero ver até onde essa união leva você.\pVá em frente, siga para a próxima sala.
+2284ac|Boas-vindas, meu nome é GLACIA, dos ELITE FOUR.\pVim de longe até HOENN para aperfeiçoar a minha arte do gelo.\pMas só encontrei TREINADORES fracos com POKéMON fracos.\pE você?\pEu adoraria poder usar toda a minha força contra você!
+2285b4|Você e os seus POKéMON… Como arde o espírito de vocês!\pEsse calor consome tudo.\pNão é de espantar que o meu gelo não tenha ferido você.
+228640|Siga para a próxima sala.\pE lá conheça o lado assustador da LIGA POKéMON.
+22873e|Sou o último dos ELITE FOUR da LIGA POKéMON: DRAKE, o mestre dos DRAGON!\pNa natureza, os POKéMON são seres selvagens. São livres.\pÀs vezes eles nos atrapalham. Às vezes nos ajudam.\pPara batalhar tendo os POKéMON como parceiros, sabe o que é preciso?\pSabe o que é necessário?\pSe não souber, nunca vai me vencer!
+228895|Esplêndido, é preciso dizer.
+2288b0|Você merece todo o crédito por chegar tão longe.\pParece que você sabe o que é preciso.\pSim, um TREINADOR precisa ter um coração virtuoso.\pCom TREINADORES de bom coração, os POKéMON aprendem o certo e o errado.\pCom TREINADORES de bom coração, eles ficam fortes.\pVá! Siga em frente! O CAMPEÃO está esperando!
+228c4c|WALLACE: Boas-vindas, {V01}{V05}.\pAquele incidente em SOOTOPOLIS CITY… Foi um trabalho excelente acabar com a crise por conta própria.\pOpa!\pNão seria justo dizer que foi só você.\pVocê superou tudo unindo forças com os seus POKéMON.\pNós, TREINADORES, criamos os POKéMON, damos itens a eles e ensinamos golpes novos para as batalhas.\pMas nós também aprendemos muito com os POKéMON.\pE é aqui que tudo o que você conquistou é comparado ao que outros como você conquistaram.\pAgora!\pQuem dança com os POKéMON com mais elegância em HOENN?\pMostre para mim, aqui e agora!
+228eac|Eu, o CAMPEÃO, caio derrotado…\pFoi maravilhoso. Você foi de uma elegância que dá até raiva. E, mesmo assim, foi glorioso de ver!\pMeus parabéns, {V01}{V05}!\pVocê é mesmo um nobre TREINADOR POKéMON!
+228f66|WALLACE: Os POKéMON que você usou na batalha…\pÀs vezes dançavam como a brisa da primavera, às vezes atacavam como um raio em plena tempestade.\pFoi com leveza e firmeza que você conduziu os seus POKéMON.\pAté eu fiquei encantado com a sua apresentação!\pAgora você está no topo glorioso da LIGA POKéMON.\pDeclaro que você é o novo…
+2290ca|MAY: {V01}{V05}!\pUm conselho antes de você desafiar o CAMPEÃO…
+22910b|MAY: Hã? O quê, o quê, o quê?\p{V01}{V05}… Será que… Já acabou? Não me diga que já acabou tudo!
+229152|BRENDAN: {V01}!\pQuer um conselho antes de desafiar o CAMPEÃO?…
+2291a2|BRENDAN: {V01}…\pEstá me dizendo que… já venceu o CAMPEÃO?
+2291e6|PROF. BIRCH: Viu? O que eu disse, {V06}?\pNão falei que não precisava se preocupar com {V01}{V05}?\p… … … … … … … … {V01}{V05}, você enfim conseguiu.\pQuando soube que você venceu o seu próprio pai no GINÁSIO de PETALBURG, pensei que talvez tivesse chance…\pMas pensar que você chegou mesmo a CAMPEÃO!\pAh, sim!\pE a sua POKéDEX? Vamos, deixe eu ver.
+22934d|PROF. BIRCH: Enfim, parabéns!\pAgora entre com orgulho na última sala!
+229399|WALLACE: {V01}{V05}…\pNão, deixe eu dizer direito.\pO novo CAMPEÃO!\pVenha comigo.
+2293eb|WALLACE: Desculpe, mas…\pDaqui em diante, só podem entrar os TREINADORES que se tornaram CAMPEÕES.\pVocê vai ter que esperar lá fora com o PROF. BIRCH.
+229479|MAY: Aaah…\p… … … … … … … … … … … … … … … …\pBrincadeira! Tudo bem! Regra é regra!\p{V01}{V05}! De verdade, parabéns!
+2294f5|BRENDAN: O quêêê?! … … … … … … … … … … … … …\pSe é a regra, fazer o quê?\p{V01}, mandou bem! Parabéns!
+2296e8|Daqui em diante, só podem entrar os TREINADORES que juntaram todas as INSÍGNIAS de GINÁSIO. Sem exceção.\pTREINADOR, vamos conferir se você tem todas elas.
+229787|Você não tem todas as INSÍGNIAS.\pSe quer ir à LIGA POKéMON, volte com todas elas.
+2297ef|TREINADOR! Acredite em si e nos seus POKéMON, e vá!
+22990e|WALLACE: Esta sala…\pÉ aqui que guardamos os registros dos POKéMON que venceram as batalhas mais duras de todas.\pÉ aqui que os CAMPEÕES da LIGA são homenageados.
+2299a3|WALLACE: Vamos registrar o seu nome como vencedor da LIGA POKéMON, junto com o nome dos parceiros que batalharam ao seu lado.
+229ada|A LIGA POKéMON fica logo depois da VICTORY ROAD.\pSe você veio até aqui, só resta seguir em frente.
+229b62|A longa e terrível VICTORY ROAD…\pÉ como reviver todo o caminho da sua vida…\pAcredite nos seus POKéMON e dê o melhor de si!
+229bf1|SCOTT: {V01}{V05}, você chegou com garra à LIGA POKéMON!\pQue alegria! Valeu a pena torcer por você!\p{V01}{V05}, se você virar CAMPEÃO da LIGA POKéMON…\pEu entro em contato com você.\pCerto, {V01}{V05}. Rumo à grandeza!
+229e70|MR. BRINEY: Calma, menina! Espere, PEEKO!
+229e9b|Hm? Você é {V01}{V05}! Você salvou a minha querida PEEKO! Devemos tanto a você, tanto, tanto!\pO que foi? Quer navegar comigo?\pHmhm…\pEntão você tem uma CARTA para DEWFORD e um pacote para SLATEPORT?\pQue vida agitada a sua!\pMas é claro, o que você pede não é problema nenhum.\pVocê falou com a pessoa certa! Vamos zarpar para DEWFORD.
+229fe9|MR. BRINEY: DEWFORD, então!\pLevantar âncora! PEEKO, vamos zarpar, minha querida!
+22a041|MR. BRINEY: É mesmo? Suas entregas podem esperar?\pÉ só me dizer quando quiser zarpar!
+22a0ad|MR. BRINEY: Ahoy! Sei direitinho o que você quer dizer!\pVocê leva uma CARTA a DEWFORD e um pacote a SLATEPORT.\pIsso não é problema nenhum: sou a pessoa certa para o trabalho!\pPrimeiro, vamos zarpar para DEWFORD.
+22a18f|MR. BRINEY: Ahoy! Sei direitinho o que você quer dizer!\pVocê leva um pacote ao CAP. STERN, em SLATEPORT.\pIsso não é problema nenhum: sou a pessoa certa para o trabalho!\pPrimeiro, vamos zarpar para DEWFORD.
+22a268|MR. BRINEY: Ahoy! Por você, vou ao mar a qualquer hora!\pE então, para onde vamos?
+22a2c3|MR. BRINEY: É mesmo? Bom, a PEEKO deve a vida a você.\pÉ só me dizer quando quiser zarpar!
+22a337|PEEKO: Pii piihyoro!
+22a539|Nunca vi um TREINADOR usar os POKéMON com tanta maestria.\pMas saiba: o meu filho é mais forte que você.\pEle até foi desafiar a LIGA POKéMON, fique sabendo.
+22a5f4|Usamos este MACHO BRACE para fortalecer melhor os nossos POKéMON nos treinos.\pVocê venceu todos nós, então não sei se precisa dele, mas queremos que fique com o nosso MACHO BRACE.
+22a6b4|Quando o assunto é batalha POKéMON, a gente se empolga demais.
+22a6f7|A mamãe é mais forte que o papai.\pEu sou mais forte que a mamãe.\pE a vovó é mais forte que eu!\pMas o meu irmão mais velho é ainda mais forte que a vovó.
+22a780|Não há dúvida de que você é forte.\pMas, contra o meu neto, você acabaria chorando de raiva.\pEle é muito mais forte que qualquer TREINADOR que conhecemos.\pA esta hora deve estar desafiando o CAMPEÃO da LIGA POKéMON.\pDo jeito que ele é, talvez já seja o CAMPEÃO!
+22a89b|Meu neto deve estar desafiando o CAMPEÃO da LIGA POKéMON agora.\pDo jeito que ele é, talvez já seja o CAMPEÃO!
+22a978|Ah, puxa, puxa. Seus POKéMON não estão exaustos?\pSe quiser, descanse aqui. Que bela ideia! Faça isso.
+22a9ec|Isso mesmo. Descanse com calma!
+22aa16|Ah, puxa, puxa. Seus POKéMON ainda estão cansados?\pDescanse aqui mais uma vez. Que bela ideia. Faça isso.
+22aa8f|É mesmo? Não precisa de vergonha.
+22ab85|O TELEFÉRICO está pronto para subir. Quer embarcar?
+22abc2|Por aqui, por favor.
+22abd8|Venha conosco em outra ocasião.
+22acb9|O TELEFÉRICO está pronto para descer. Quer embarcar?
+22acf8|Por aqui, por favor.
+22ad0e|Venha conosco em outra ocasião.
+22ad85|Meu irmão mais velho é o MANÍACO POR FÓSSEIS… Ele é legal e ama FÓSSEIS…\pEle também ama cavar buracos… Ele mesmo cavou este aqui…\pPode ficar com isto, para cavar com DIG igual ao meu irmão…
+22ae48|Se um POKéMON usar DIG numa caverna, você volta para a entrada…
+22ae92|A vitrine está cheia de rochas de formas estranhas…
+22aec2|A COMPOSIÇÃO DAS CAMADAS… COMO A CHUVA MUDA A TERRA… PEDRAS, SOLO E ROCHAS, TODAS ELAS…\pEstá abarrotada de livros.
+22afd0|Eu sou o MANÍACO POR FÓSSEIS… Sou legal e amo FÓSSEIS…\pVocê quer um FÓSSIL?\pMas os FÓSSEIS daqui são todos meus… Nenhum para você…\pSe não aguenta ficar sem um FÓSSIL, procure num deserto com rochas e areia. Eles podem estar escondidos por lá, debaixo de tudo…
+22b0d6|Você achou um FÓSSIL, não foi? Que legal… É um sonho…\pO que vai fazer com esse FÓSSIL?\pOuvi dizer que a DEVON pesquisa como trazer POKéMON de volta à vida a partir de FÓSSEIS como o seu…\pEu amo os meus FÓSSEIS, então nunca faria uma coisa dessas…
+22b1cc|FÓSSEIS são tão… Maravilhosos… É um sonho…
+22b1f7|Ah… Por aí não é seguro…\pEu estava cavando, sabe… Aí a parede toda desabou…\pAcho que agora tem uma caverna gigante lá embaixo…\pMas não mexi nela, porque acho que não tem FÓSSEIS lá…
+22b34e|LANETTE: Ah! {V01}{V05}!\pDesculpe a bagunça… Quando mergulho na pesquisa, acaba ficando tudo assim, de pernas para o ar…\pQue vergonha… Guarde segredo, em troca disto.
+22b407|Posso dar um conselho sobre o meu Sistema de Armazenamento?\pOrganize as suas CAIXAS para saber quais POKéMON estão em cada uma.
+22b485|São as anotações da LANETTE. Falam sobre as CAIXAS.\pCada CAIXA deve guardar 30 POKéMON.\pCada TREINADOR deve poder guardar 420 POKéMON no PC.\pContinuar lendo?
+22b53c|Criar um sistema de marcas para organizar melhor os POKéMON.\pO nome e o papel de parede de cada CAIXA vão poder ser mudados, para agradar aos POKéMON guardados nela.\pContinuar lendo?
+22b5ef|Um POKéMON guardado deve ir para a última CAIXA aberta.\pSe ela estiver cheia, ele vai para a CAIXA seguinte.\pOu seja, ao abrir uma CAIXA, ela passa a ser a que vai receber os próximos POKéMON.
+22b6e4|{V01} fechou o caderno.
+22b6fc|Há um e-mail de alguém no PC.\p“… … … … … … …\p“O seu Sistema é mais prático do que o meu.\p“Tem muitas funções fáceis, divertidas e úteis.\p“Tenho orgulho de ter participado da criação dele.\p“Espero que você continue essa pesquisa.\p“De: BILL … … … … … … … …”
+22b88b|Aquele RUSTURF TUNNEL ali…\pNo começo, uma equipe enorme furava a rocha com as máquinas mais modernas. Mas tivemos que parar.\pDescobrimos que aquilo ia fazer mal aos POKéMON selvagens que vivem aqui na região.\pEntão só nos resta ficar por aqui, à toa.
+22b99f|Um homem está cavando sem ajuda até VERDANTURF. Ele está desesperado para chegar lá.\pEle diz que, cavando aos poucos, sem máquinas, não incomoda os POKéMON e não faz mal à natureza. É um trabalho de muita paciência, sem dúvida.\pSerá que ele já conseguiu?
+22baaf|Sem usar este TÚNEL, você teria que cruzar o mar até DEWFORD, ir a SLATEPORT e ainda passar por MAUVILLE.
+22bb3b|Ficou sabendo? O TÚNEL para VERDANTURF está aberto!\pÀs vezes, com muita esperança, os sonhos se realizam.
+22bf47|Hehehe!\pCom este METEORITE, aquela coisa no MT. CHIMNEY vai…
+22bf84|Heh?\pNão sei quem é você, mas, se atrapalhar a TEAM MAGMA, não espere piedade!
+22bfe4|Parem aí, TEAM MAGMA!\pEstão muito enganados se acham que o mundo é de vocês!
+22c04e|Hehehe! Até a TEAM AQUA apareceu!\pMas dá muito trabalho lidar com todos vocês…\pHeh, não importa!\pTemos o METEORITE, então vamos para o MT. CHIMNEY!\pHehehe! Até mais, bobões da TEAM AQUA!
+22c11c|ARCHIE: Já não vi você antes? No MUSEU de SLATEPORT?\pAh, então o seu nome é {V01}.\pNaquele dia, achei que você fosse da TEAM MAGMA.\pHumpf… Que criança esquisita.\pA TEAM MAGMA é um grupo perigoso de fanáticos.\pEles destroem tudo, dizendo que querem aumentar a terra.\pSão rivais da nossa TEAM AQUA, que ama o mar!
+22c268|CHEFE, temos que ir atrás da TEAM MAGMA…
+22c292|ARCHIE: Sim, sim, temos mesmo! Precisamos correr.\pSabe-se lá o que a TEAM MAGMA vai fazer no MT. CHIMNEY!
+22c2fc|ARCHIE: {V01}, fique de olho na TEAM MAGMA também.\pAdeus!
+22c342|Eu… Eu sou COZMO… Sou PROFESSOR…\pA TEAM MAGMA me pediu para guiá-los até METEOR FALLS…\pMas eles me enganaram. E ainda levaram o meu METEORITE…\pAí apareceu outro bando parecido, a TEAM AQUA.\pDepois disso… Não entendo mais nada.\pMas aquela TEAM MAGMA…\pO que vão fazer com o METEORITE no MT. CHIMNEY?
+22c47d|PROF. COZMO: Mas aquela TEAM MAGMA…\pO que vão fazer com o METEORITE no MT. CHIMNEY?
+22c608|É aqui que nós, usuários de DRAGON, treinamos.\pAté o CAMPEÃO vem aqui. Viu como este lugar é especial?
+22c678|Urgh! Eu não esperava tanta força!
+22c6a3|O caminho ainda é longo e duro.\pQuando será que os meus POKéMON e eu vamos ser os melhores?
+22c6f6|Quero saber mais da sua força. Deixe eu registrar você no POKéNAV.
+22c73f|Desde aquele dia, treinamos muito para sermos o número um.\pAjude-nos a ver o quanto ficamos mais fortes!
+22c7ad|Urgh! Eu não esperava tanta força!
+22c7d8|Dá para ver que você continuou treinando.\pEnquanto você for forte, eu também posso ficar mais forte!
+22c843|JOHN: Sempre batalhamos juntos, nós dois e os POKéMON. Por isso temos tanta confiança em nós mesmos.
+22c89c|JOHN: Minha nossa. Perdemos, querida esposa.
+22c8c1|JOHN: Somos casados há cinquenta anos.\pPensando bem, nunca venci a minha querida esposa numa batalha.
+22c92b|JOHN: Ora, ora, que TREINADOR mais jovem!\pQuer batalhar conosco? Então volte com mais POKéMON.
+22c99c|JOHN: Jovem TREINADOR, se der, batalha conosco de novo?
+22c9e6|JAY: Somos casados há cinquenta anos.\pNossa união de casal nunca vai se quebrar.
+22ca44|JAY: Ah, puxa. Perdemos, querido marido.
+22ca70|JAY: Cinquenta anos de casamento…\pSempre que brigamos, resolvemos com uma batalha POKéMON…
+22cacd|JAY: Ora, ora, que TREINADOR mais jovem!\pSe quiser batalhar conosco, volte com mais POKéMON.
+22cb47|JOHN: Sempre batalhamos juntos, nós dois e os POKéMON. Por isso temos tanta confiança em nós mesmos.
+22cba0|JOHN: Minha nossa. Perdemos, querida esposa.
+22cbc5|JOHN: Cinquenta anos de casados…\pPensando bem, minha esposa e eu batalhamos todo santo dia…
+22cc27|JOHN: Ora, ora, que TREINADOR mais jovem!\pQuer batalhar conosco? Então volte com mais POKéMON.
+22cc98|JAY: Somos casados há cinquenta anos.\pSempre apoiamos um ao outro. Foi assim que ficamos fortes.
+22cd08|JAY: Ah, puxa. Perdemos, querido marido.
+22cd34|JAY: Cinquenta anos de casamento… Muita coisa aconteceu.\pEspero que ainda façamos muitas lembranças felizes juntos.
+22cdab|JAY: Ora, ora, que TREINADOR mais jovem!\pSe quiser batalhar conosco, volte com mais POKéMON.
+22d1c8|O quê, está vindo? Então venha levar a sua!
+22d1f7|PEEKO: Pii pihyoh!
+22d20a|Grah, que tudo vá para o fundo do mar!\pAquele POKéMON refém não serviu para nada!\pE pensar que eu fugi… para um túnel sem saída!\pEi! Você! Então quer batalhar comigo?
+22d2b0|Urrrggh! Minha carreira no crime chegou ao fim da linha!
+22d2e1|Isto não está certo…\pO CHEFE me disse que seria um trabalho moleza.\pEra só roubar um pacote da DEVON.\pTsc! Se você quer tanto assim, tome de volta!
+22d395|PEEKO! Que alívio ver você bem!
+22d3ba|A PEEKO deve a vida a você!\pMe chamam de MR. BRINEY. E você, quem é?\p… … … … … … … … … … … … … … … …\pAh, então você é {V01}{V05}! Agradeço do fundo do coração!\pSe algo incomodar você, é só me dizer!\pEu fico na casinha à beira-mar, perto de PETALBURG WOODS.\pVenha, PEEKO, vamos para casa.\pPEEKO: Pihyoh!
+22d510|… …\pPor que não podem continuar cavando? A rocha é dura demais?\pMinha amada me espera em VERDANTURF TOWN, logo ali…\pSe este túnel ligasse RUSTBORO a VERDANTURF, eu poderia visitá-la todos os dias, sem falta…\pMas assim… O que eu faço?
+22d5f3|Para ir de RUSTBORO a VERDANTURF, é preciso passar por DEWFORD, SLATEPORT e MAUVILLE…
+22d65c|Uau! Você quebrou a rocha que bloqueava o caminho.\pPara mostrar a minha gratidão, quero que fique com esta HM.
+22d6d2|Essa HM contém STRENGTH.\pSe um POKéMON musculoso aprender esse golpe, vai conseguir empurrar até as rochas mais pesadas.
+22d745|WANDA! Agora posso ver você sempre!\pWANDA: Que… maravilha.\pPor favor, descanse um pouco na minha casa.
+22d7a3|Do outro lado desta rocha… está o meu namorado.\pEle… Ele não cava o túnel só para me ver.\pEle machuca as mãos pelo bem de todo mundo.
+22d84d|Quem vive na montanha é montanhês, certo?\pEntão por que não chamam o POKéMON da montanha de POKéMON montanhês?
+22d8db|Meu POKéMON… ficou sem forças…
+22d8f9|Pararam a obra daqui para proteger os POKéMON, não foi? Essa história aquece o coração de qualquer um!
+22da94|Ei, você. Lá na frente é muito escuro. Vai ser difícil explorar sem nenhuma luz, pode acreditar em mim.\pAquele rapaz que passou antes… STEVEN, acho que era.\pEle sabia usar FLASH, então deve estar bem, mas…\pBom, nós, HIKERS, ajudamos quem encontramos. É o nosso lema.\pTome, vou passar isto para você.
+22dbb7|Ensine o golpe FLASH a um POKéMON e use-o.\pEle ilumina até as cavernas mais escuras.\pMas, para usá-lo, você precisa da INSÍGNIA do GINÁSIO de DEWFORD.
+22dd5a|Meu nome é STEVEN.\pTenho interesse em pedras raras, então viajo por aí.\pOh? Uma CARTA para mim?
+22ddbd|STEVEN: Certo, obrigado.\pVocê teve todo este trabalho para entregá-la. Preciso agradecer.\pVejamos… Vou dar esta TM a você.\pEla contém o meu golpe favorito, STEEL WING.
+22de6b|STEVEN: Seus POKéMON parecem muito capazes.\pSe continuar treinando, um dia você pode até chegar a CAMPEÃO da LIGA POKéMON. É o que eu acho, de verdade.\pJá sei. Já que nos conhecemos, vamos registrar um ao outro no POKéNAV. Assim podemos conversar sempre que quisermos.\p… … … … … …
+22df6a|STEVEN foi registrado no POKéNAV.
+22df8c|Agora preciso ir andando.
+22dfaa|Ah, a sua BOLSA está cheia… Que pena, então.
+22e332|Hmmm… Não acho nenhum…
+22e34f|Olá, você viu algum POKéMON chamado SHROOMISH por aqui?\pEu adoro aquele POKéMON.
+22e3aa|Eu ia pegar você numa emboscada, mas você não parava de enrolar aqui em PETALBURG WOODS, não é?\pCansei de esperar, então aqui estou!
+22e428|Você! PESQUISADOR DA DEVON!\pPasse esses papéis para cá!
+22e457|Aiêêê!\pVocê é TREINADOR POKéMON, não é? Me ajude, por favor!
+22e4a5|Hã? O que pensa que está fazendo? Vai protegê-lo, é?\pQuem atrapalha a TEAM AQUA não tem perdão, nem criança!\pVenha, batalhe comigo!
+22e542|Não brinca! Você é forte!
+22e563|Grrr… Que coragem a sua, se meter com a TEAM AQUA! Venha, batalhe comigo de novo, agora mesmo!\pQueria dizer isso, mas não tenho mais POKéMON…\pE nós, da TEAM AQUA, também queremos algo em RUSTBORO.\pPor hoje deixo você ir!
+22e63d|Ufa… Essa foi por pouco!\pGraças a você, ele não roubou estes papéis importantes.\pJá sei, vou dar uma GREAT BALL como agradecimento!
+22e6c7|Aquele bandido da TEAM AQUA não disse que queriam algo em RUSTBORO também?
+22e712|Opa! É uma crise! Não posso perder tempo!
+22e741|Você está com itens demais. Não posso dar esta GREAT BALL.
+22e77d|Peguei um monte de POKéMON!\pVai, vai, vai! Meu time de POKéMON BUG!
+22e7c1|Com tantos POKéMON, e mesmo assim não venci…
+22e7ef|Peguei um monte de POKéMON. Agora acabaram as minhas POKé BALLS.
+22e827|Levar POKéMON BUG para a escola deixa você popular na hora!
+22e86b|Não dá para ser popular perdendo.
+22e889|Quem tem um POKéMON BUG grandão ganha o respeito de todos.
+22e8c3|Quero uma revanche quando os meus POKéMON BUG crescerem!\pVou registrar você no POKéNAV!
+22e914|Quero uma revanche quando os meus POKéMON BUG crescerem!\pVou registrar você no POKéNAV!
+22e966|Meus POKéMON BUG cresceram. Vou ser popular de novo.
+22e998|Não dá para ser popular perdendo.
+22e9b6|Quem tem POKéMON fortes fica popular, certo? Por isso eu tenho treinado muito, todos os dias.
+22ea0c|Opa! Seus POKéMON estão bem?\pSe eles estão fracos e você quer evitar batalhas, fique longe do mato alto. É de lá que eles saem.
+22ea8b|Às vezes há coisas no chão que você não vê.\pPor isso sempre olho por onde ando.
+22eafe|Oh, legal! É a INSÍGNIA do GINÁSIO de RUSTBORO!\pVocê deve ser TREINADOR. Experimente usar este item.
+22eb63|É uma MIRACLE SEED. Com ela, os golpes do tipo GRASS do POKéMON ficam mais fortes. É só deixar que ele a segure.\pAlém da MIRACLE SEED, acho que há outros itens úteis para os POKéMON segurarem durante as batalhas.
+22ec10|DICAS PARA TREINADORES\pTodo POKéMON que aparece numa batalha ganha pontos de EXP.\pPara treinar um POKéMON fraco, ponha-o em primeiro lugar.\pAssim que a batalha começar, troque-o. Ele ganha os pontos de EXP sem correr nenhum perigo. É um truque muito útil.
+22ed07|DICAS PARA TREINADORES\pAlém de Pontos de Vida (HP), os POKéMON têm Pontos de Poder (PP), que eles gastam ao usar golpes nas batalhas.\pSe o PP de um POKéMON acabar, leve-o a um CENTRO POKéMON.
+22f26a|O poder contido no METEORITE…\pSe esta máquina aumentar esse poder, a atividade do vulcão do MT. CHIMNEY vai crescer num instante…\pA energia vai se acumular no fundo da cratera e… Fufufu… Ninguém vai conseguir nos deter…
+22f32e|MAXIE: Hm? Quem é você?\p… … … … … … … … … … … …\pSoube que o ARCHIE andava reclamando de uma criança que vivia se metendo nos assuntos da TEAM AQUA.\pDeve ser você.\pHumpf! Então pretende atrapalhar a nossa TEAM MAGMA?\pPois escute. Há muito tempo, os seres vivos usavam a terra para viver e crescer. Foi nela que tudo começou.\pPor isso a terra é o mais importante! É o berço de tudo!\pPor isso a TEAM MAGMA se dedica a aumentar a terra.\pÉ para o progresso da humanidade e dos POKéMON!\pE, para isso, precisamos do que dorme nesta montanha…\pOh! Você não precisava saber tanto.\pMas não importa! Vou mostrar o que acontece com quem se mete no nosso grande plano! Prepare-se!
+22f5cf|O quê?!\pEu, MAXIE, fui pego de surpresa?!
+22f5f7|MAXIE: Mas chega. Desta vez eu recuo.\pMas não pense que nunca mais vai ver a TEAM MAGMA.\pFufufu…\pMesmo sem o METEORITE, se conseguirmos aquela ORB… Fufufu…
+22f6aa|Hehehe!\pEntão você veio até aqui!\pMas é tarde demais! Já entreguei ao CHEFE o METEORITE que pegamos em METEOR FALLS, sabia?
+22f72c|Hehehe…\pMesmo que eu tenha perdido, se o líder acordar aquela coisa…
+22f76d|CHEFE, depressa! Dê a energia do METEORITE!\pHehehe…
+22f7a2|Nós, da TEAM MAGMA, trabalhamos duro pelo bem de todos.\pSe aquela coisa criasse mais terra, haveria mais lugar para morar.\pTodo mundo ia ser feliz!
+22f83a|Hã? Como assim, eu perdi?
+22f859|Nosso CHEFE diz que isso vai deixar todo mundo feliz.\pMas por que vivem nos atrapalhando?
+22f8b6|Com mais terra, eu poderia ter uma casa bem grande!\pVou construí-la em cima da lava endurecida!
+22f921|Meu sonho da casa grande…
+22f93a|Uma criança como você devia estar brincando nas ondas!
+22f978|Essa TEAM AQUA irritante… Sempre estragam os nossos planos!
+22f9b2|Os METEORITES têm um poder incrível!
+22f9d1|É melhor não se meter conosco!\pVamos acordar aquela coisa pelo bem de todos!
+22fa2f|Nós somos a TEAM MAGMA!\pEles são a TEAM AQUA!\pDá raiva que usem um nome parecido com o nosso!
+22fa8b|Isso! Afogue todos em fogo!
+22faa5|Vamos continuar criando mais terra!
+22facb|Bufoh!
+22fad2|ARCHIE: Grr, {V01}! Eu devia imaginar que você viria!\pVeja o que os fanáticos da TEAM MAGMA estão fazendo!\pQuerem injetar no vulcão o poder do METEORITE roubado!\pSe fizerem isso, o vulcão vai entrar em erupção!
+22fbc7|ARCHIE: Grrr…\pQuero deter o MAXIE, mas não consigo!\pNão enquanto batalho com três de uma vez!
+22fc3d|ARCHIE: {V01}! Obrigado!\pCom a sua ajuda, acabamos com o plano da TEAM MAGMA!\pMas… Você… De que lado está?\pAh, não importa.\pVamos continuar de olho na TEAM MAGMA e atrás deles.\p{V01}, ainda vamos nos ver!
+22fd1f|Droga… A TEAM MAGMA tem mais gente! Não damos conta deles!
+22fd5b|Se aumentarem a terra, os POKéMON WATER vão ter menos lugar!
+22fda1|Nós somos a TEAM AQUA!\pEles são a TEAM MAGMA!\pDá raiva que usem um nome tão parecido!
+22fdfc|Bushaa!
+22fe04|As LAVA COOKIES são a especialidade do MT. CHIMNEY.\pExperimente uma. Só ¥200.
+22fe4d|Obrigada, querida criança!
+22fe5e|Ah, puxa. Sem dinheiro, não dá para comprar.
+22fe9b|Ah, tudo bem então.
+22feaa|Há um METEORITE encaixado numa máquina misteriosa…\pParece que a máquina guarda energia no METEORITE.
+22ff12|Há um METEORITE encaixado numa máquina misteriosa…\pQuer tirar o METEORITE?
+22ff66|{V01} tirou o METEORITE da máquina misteriosa.
+22ff9c|{V01} deixou o METEORITE onde estava.
+22ffc0|Esta máquina misteriosa… Ela não reage a nada.
+23001d|Fui às termas e descansei os meus ossos velhos. Agora estou me sentindo muito forte, como nos bons tempos!
+230076|Minha nossa. Você é mesmo impressionante!
+2300a2|Ora, ora, perdi. Não posso mais dizer que sou EXPERT, posso?
+2300e3|Obrigada, criança. Foi divertido, como batalhar com um neto.\pPor favor, venha me ver para uma revanche.
+230153|Se o seu coração bater junto com o dos seus POKéMON, você vai conseguir fazer grandes coisas nesta vida.
+2301bb|Minha nossa. Você é mesmo impressionante!
+2301e7|Talvez o seu coração já bata junto com o dos seus POKéMON.
+23022a|O fogo está em mim, baby. Não aguento! Tenho que batalhar!
+23026d|Ooh, que batalha escaldante!
+230292|O calor do MT. CHIMNEY me aquece, baby!
+2302bd|Enfim cheguei ao MT. CHIMNEY. Quero batalhar com o meu POKéMON!
+230304|Seu jeito de batalhar… parece uma erupção do MT. CHIMNEY!
+23033a|Como eu disse, enfim cheguei ao MT. CHIMNEY. Seria uma pena só ficar olhando a paisagem e ir embora…\pQuero fazer umas batalhas e comprar COOKIES de lembrança.
+2303df|Desde que entrei nas termas, eu me sinto ótima! Hoje eu não perco para ninguém, tenho certeza absoluta!

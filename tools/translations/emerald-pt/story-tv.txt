@@ -1,0 +1,196 @@
+# Emerald (English, USA/Europe): the television, first part.
+27f275|Isso aí! Está no ar o TREINADOR NOTA DEZ!\pHoje, vamos conhecer um POKéMON de {V02}.\pEsse POKéMON tem o nível {V04} na categoria {V03}!
+27f304|Apresentamos {V03}, o {V02}!\pO apelido {V03}…\pAté o apelido parece gritar “{V04}”!
+27f361|Enfim, quando {V02} inscreveu o POKéMON num CONCURSO, conseguimos umas frases emocionadas sobre esse grande parceiro.
+27f3e4|Depois do CONCURSO, {V02} respondeu com um sorriso enorme: “{V03}!” Estava na cara a alegria.\pClaro, o POKéMON de {V02} ficou em {V04}º lugar.\pEssa frase combina perfeitamente com {V02} agora!
+27f49f|Depois do CONCURSO, {V02} respondeu com uma pontinha de amargura: “{V03}.” Que momento…\pClaro, o POKéMON de {V02} ficou em {V04}º lugar.\pDá para sentir bem a decepção de {V02}!
+27f565|Você também não quer saber como {V02} imagina {V03}?\pMas é claro que sim! Então perguntamos!\pA resposta resume tudo: “{V04}!”\pÉ isso que {V03} significa para {V02}!
+27f624|O último golpe do {V02} foi {V03}, e ele tem tudo a ver com uma coisa só: “{V04}”!
+27f65c|Parabéns, {V02}! Parabéns, {V03}!\pEsperamos ver {V02} chegar ainda mais longe!\pNosso tempo acabou! Até a próxima!
+27f6e6|Apresentamos o {V02} deste TREINADOR!
+27fb20|Isso aí! Está no ar o TREINADOR NOTA DEZ!\pHoje, vamos conhecer {V02}, que encarou a BATTLE TOWER!\pPara o desafio, {V02} levou um incrível {V03}.
+27fbb3|A dupla bateu um novo recorde: {V03} vitórias seguidas em {V02}! Parabéns, TREINADOR!
+27fc04|A dupla só caiu diante de {V02}, na batalha número {V03}. Bela tentativa, TREINADOR!\pMas, ei, foi azar encontrar {V02} tão cedo no desafio.\pPedimos ao TREINADOR as suas impressões da batalha com {V02}.
+27fcd1|A dupla venceu tudo ao derrotar o {V03} de {V02}. Parabéns, TREINADOR!\pDerrubar até {V02}… Inacreditável! Espantoso!\pPedimos ao TREINADOR as suas impressões do momento de glória.
+27fd91|Depois de muitas vitórias, a dupla enfim caiu diante do {V03} de {V02}, o último obstáculo de todos.\pBela tentativa, TREINADOR!\pMas é preciso reconhecer. Não se veem muitas combinações famosas como {V02} e {V03}.\pPedimos ao TREINADOR as suas impressões da dupla famosa.
+27fe93|Foi isto que o TREINADOR disse: “Estou satisfeito!”\pQue bela resposta! Parabéns, TREINADOR!\pNão é demais poder batalhar até ficar satisfeito?\pDescobri o tamanho da satisfação quando ouvi o TREINADOR dizer isto:
+27ff89|Foi isto que o TREINADOR disse: “Não estou satisfeito…”\pO nosso TREINADOR estava meio triste ao dizer isso.\pMas não é fácil batalhar com total satisfação, é?\pEnfim, descobri o tamanho da insatisfação quando ouvi isto:
+28009c|Nada
+2800a1|Nada
+2800a6|Nada
+2800ab|Nada
+2800b6|“{V02}.” Não é ótimo?\pIsso mostra bem a alegria de {V03}.\pAquela batalha final com {V04}… Foi mesmo o que se pode chamar de “{V02}”!
+28013d|“{V02}.” Não combina bem?\pAquela batalha final com {V04}… Não dá para descrever de outro jeito: “{V02}”!\pDá para sentir bem a decepção de {V03}!
+2801e6|=27f65c
+280886|SOMOS O FÃ-CLUBE DE POKéMON!\pEstamos no ar!\pNeste programa, pegamos as opiniões de vocês, e eu as grito em alto e bom som! Não é uma ideia fantástica para um programa?\pHoje, trazemos o trabalho do nosso repórter, que mandamos ao FÃ-CLUBE DE POKéMON. Vamos ver o que ele achou por lá.\pEntão, quem é o fã de POKéMON de hoje?\p… … … … … … … …\p{V02}!\pVamos ouvir o que {V02} tem a dizer sobre {V04}, o {V03}.\pE eu vou gritar essas palavras de amor na TV!\pHuuu-rá!\pVamos gritar!
+280a44|Perguntamos a {V02}: “Quando você viu o seu {V03} pela primeira vez, o que foi que pensou?”\p“{V04}!”\pIsso aí! Que belo grito!\pNão traz lembranças de dias que já se foram?
+280afc|Perguntamos a {V02}: “Se fosse comparar o seu {V03} com alguma coisa, com o que ele se pareceria?”\p… … … … … … … …\p“{V04}!”\pOpa, essa sim é uma ideia original!\pDá para sentir a força do sentimento que esse TREINADOR tem pelo seu {V03}. Que bonito!
+280bc4|E vamos ver… O que foi que atraiu {V02} naquele {V03}? É isso que queremos saber!\p… … … … … … … …\p“{V04}!”\pUau! Que declaração espetacular!\pDá para sentir bem o amor do TREINADOR pelo {V03}!
+280c7a|Hm? Ah, ainda tem mais. Vamos ver!\pDeixe eu ver, agora…\pPerguntamos a {V02}: “O que os POKéMON significam para você?”\p… … … … … …\p“{V04}!”\pBravo!\pFoi o melhor grito do dia!\p“{V04}!”\pDá vontade de gritar isso muitas e muitas vezes!\pDepois de um grito desses, é hora de dizer até a próxima!\pEntão, vamos dar um último grito! Todos juntos, agora…\p“{V04}!”
+280dee|SOMOS O FÃ-CLUBE DE POKéMON!\pEstamos no ar!\pHoje, vamos começar com o CANTINHO DA PESQUISA POKéMON.\pEntre tantas histórias de POKéMON e TREINADORES, qual novo drama vai chamar a nossa atenção hoje? Estou curioso!\pDeixe eu ver…\pEsta aqui!\pVamos começar com esta carta!\pÉ uma carta de {V02} sobre o seu querido {V03}.\pVamos ver com quanta paixão a carta fala do amor por {V03}! Preparem o coração! Hmhm…
+280f69|Uau! Que carta incrível!
+280f88|Adorei, então lá vai de novo!
+280fa9|Uma ótima carta merece ser lida muitas vezes!
+280fd5|O trecho “{V04}” aumenta muito a emoção!\pÉ uma ótima carta, com muita profundidade!
+281040|Ainda mais o trecho “{V04}”!\pAdorei o uso de “{V04}”!
+281073|Aliás, não é importante, mas “{V04}” é uma ótima frase.\pTenho usado “{V04}” em muitas conversas.
+2810e7|Se eu fosse dar nota para esta carta, daria {V04} pontos.\pDa próxima vez, espero uma carta ainda melhor, {V02}!\pOpa, já viram que horas são? Hora de dizer até a próxima!
+28149e|Olá, está na hora do ACONTECEU HÁ POUCO.\pPara um TREINADOR POKéMON, todo dia dá uma história.\pQueremos apresentar a você algumas dessas histórias.\pHoje, trazemos a história do TREINADOR {V02}.\pO que aconteceu com {V02}? Vamos descobrir.\pVejamos…
+2815af|Não foi esclarecedor?\pA história dá uma boa ideia do que {V02} viveu nos últimos dias. Parece até que a gente estava lá para ver!
+281636|“{V04}.” Isso dá profundidade à história.
+281666|“{V04}.” Isso dá à história uma noção de lugar. Conseguimos até imaginar o cenário de tudo.
+2816ba|O trecho “{V04}” da história é muito expressivo.
+2816eb|{V02} nos contou uma história maravilhosa com POKéMON.\pE agora ela está gravada para sempre na sua alma também.\pPor hoje é só. Até o próximo programa.
+28178a|Saudações! Está na hora das NOTÍCIAS POKéMON.\pAcabamos de saber de um acontecimento muito raro.\pHá relatos de uma grande aparição de {V03} nos arredores de {V02}. Todos só falam disso.\pComo você deve saber, {V03} é um POKéMON raro e muito difícil de encontrar por aí.\pParece uma chance única de ver de perto essa misteriosa aparição de {V03} na natureza.\pEssas foram as NOTÍCIAS POKéMON.
+2819c7|GULPIN: Gubi! Gubii!\pAPRESENTADOR: E o veredito: muito {V02}! O GULPIN achou “{V03}!”\pMuito obrigado, {V04}!
+281aac|GULPIN: Gubi! Gubii!\pAPRESENTADOR: Hmm… {V02} demais. O GULPIN achou “{V03}!”\pParece que os erros de {V04} atrapalharam a mistura…
+281b28|Que pena que o esforço de {V02} foi em vão.\pVamos torcer para {V03} ir melhor da próxima vez!
+281dfb|FÃ-CLUBE DE TREINADORES: ESPECIAL {V02}!\pEste é um programa especial para os fãs de {V02} em toda HOENN!\pHoje, a pergunta é: “O que as pessoas acham de {V02}?”\pFizemos a pergunta a {V03}, em nome dos TREINADORES.\pPerguntamos: “Numa palavra, como você descreve {V02}?”\pA resposta: “{V04}.”\pParabéns, {V03}! Que opinião esperta!\p“{V04} {V02}.” Soa tão bem!\p{V03} também deu uma nota de 0 a 100 para a força de {V02}.
+281f90|A nota foi {V04}! É uma nota altíssima!\p{V03} deve admirar muito {V02}.
+281ffa|A nota foi {V04}! É uma nota bem boa.\p{V03} deve ver {V02} como rival.
+282052|A nota foi {V04}! É uma nota meio fraca.\p{V03} deve ver {V02} como um mero ajudante.
+2820b2|A nota foi {V04}! Que nota horrível.\p{V03} deve ver {V02} como um subalterno.
+28210e|É isso aí, pessoal!\pAcho que todos aprendemos algo novo sobre {V02}.\pPara encerrar, fiquem com as palavras de {V03}.\p{V04} {V02}!
+28218a|E agora, está na hora do… SHOW DO AVALIADOR DE NOMES.\pLeio a sorte do seu POKéMON pelo apelido que você lhe deu.\pDou conselhos, e são conselhos muito úteis.\pHoje, vou ler o apelido {V04}, que {V02} deu ao seu {V03}. Prestem bastante atenção!\pHmhm…\pHmm… Este apelido é…
+28229e|Um apelido que indica talento em muitas coisas.\pPeço ao TREINADOR que tenha coragem e encare muitos desafios.
+282317|Um apelido que combina perfeitamente com {V02}, o nome do TREINADOR.\pEle indica uma bela parceria, feita no momento certo.
+28239d|Um apelido digno de um POKéMON único!\pSe for bem criado, esse jeito único vai florescer demais!
+282418|Um apelido que desperta o lado carinhoso do POKéMON.\pSe for bem criado, ele vai mostrar muita ternura!
+2824a6|Um ótimo apelido, que indica um futuro grandioso.\pEstou curioso para saber o que espera este POKéMON.
+282522|Um bom apelido, que deve dar muita saúde ao POKéMON!\pEle deve continuar forte e saudável por muito tempo.
+2825a1|Um bom apelido, que deve deixar o POKéMON bem ativo!\pImagino que ele vá se sair muito bem nas batalhas.
+282623|Um apelido simpático, que deve deixar o POKéMON um charme!\pNão duvido que ele vá encantar todos nos CONCURSOS POKéMON.
+2826b4|O apelido {V02} tem raízes na letra “{V04}.”\pEssa letra se apoia na primeira, “{V03}”, e isso dá ao apelido uma presença bem firme. Muito interessante.
+28274d|O apelido {V02} tem uma forma muito agradável.\pA presença das letras “{V03}” e “{V04}” é mesmo notável!
+2827cb|O apelido {V02} tem uma fluidez sublime.\pO caminho da letra “{V03}” até a “{V04}” é maravilhoso.
+282849|Vamos ver outros exemplos de bons apelidos?
+282883|Experimente isto. Pegue uma parte do nome do TREINADOR, {V02}, e forme o belo apelido {V03}{V04}.
+2828e4|O apelido {V03}{V04} também ficaria muito bom.
+282912|O nome da espécie, {V03}, poderia servir de base para o apelido {V02}{V04}. Que tal?
+28296c|{V02}{V04} também seria um bom apelido.
+282996|O que se deve evitar é usar o nome de outra espécie.\pPor exemplo: não use o nome {V03} para formar o apelido {V02}{V04}. É inaceitável.
+282a36|Devo dizer que {V02} é um apelido muito bom.\pEspero que o TREINADOR continue a tratar {V02} com amor.\pPor hoje é só. Que a gente se encontre de novo.
+282acf|PESCADOR DE {V03}\pAPRESENTADOR: Olá! Hoje temos dicas para pescar {V03}.\pGURU, que conselho você dá para pegar {V03}?\pGURU: Hm? Pegar {V03}? Bom, vou dizer uma coisa: tenha paciência e espere. É só isso.\pEstá vendo {V02} ali? Esse TREINADOR é um bom exemplo.\pEsse TREINADOR já deixou escapar {V04} POKéMON.\pMas {V02} espera e não desiste. Essa é a lei de {V03}.\pAPRESENTADOR: Entendo…\pOh! {V02} enfim pegou um {V03}, tão difícil de achar!\pO TREINADOR está quase chorando de pura alegria!\pVendo essa cara feliz, também me deu vontade de pescar!\pEspectadores, que tal aproveitar e ir pescar {V03}?\pAté o próximo programa, e boa pesca para todos vocês!
+282d7c|PESCADOR DE {V03}\pAPRESENTADOR: Olá! Hoje temos dicas para pescar {V03}.\pGURU, que conselho você dá para pegar {V03}?\pGURU: Hm? Pegar {V03}? Bom, vou dizer uma coisa: use a sua VARA com vontade!\pEstá vendo {V02} ali? Veja só como segura a VARA.\pEsse TREINADOR já pegou {V04} seguidos.\pAPRESENTADOR: Incrível! Parece até uma tempestade…\pVendo uma técnica dessas, também me deu vontade de pescar.\pEspectadores, que tal aproveitar e ir pescar {V03}?\pAté o próximo programa, e boa pesca para todos vocês!
+282f9b|Olá!\pEstá na hora do POKéMON HOJE!\pMANA: Oi! Todo mundo alegre e animado hoje?\pHoje, vamos ver {V03}, o POKéMON de {V02}!\pMANO: É! É isso que nós vamos fazer!
+28304d|Ah! Por falar em {V02}…\pMANA, eu vi esse TREINADOR com os meus próprios olhos!\pMANA: Ah, o que você viu?\pMANO: Bom, eu tive que viajar para {V03}.\pFoi lá que eu encontrei {V02} tentando pegar o POKéMON {V04} com todas as forças que tinha, mas…
+283135|O POKéMON conseguiu fugir!\pForam desperdiçadas tantas POKé BALLS: {V03}!\pVocê devia ter visto a cara de frustração de {V02} quando o POKéMON foi embora!
+2831df|Mas {V02} errou e fez o POKéMON desmaiar!\pForam desperdiçadas tantas POKé BALLS: {V03}!\pVocê devia ter visto a cara de espanto de {V02} quando o POKéMON desmaiou!
+283294|MANA: Ei! Isso não é legal!\pNão se ri do azar dos outros!\pAh, coitado de {V02}. Que pena!\pMANO: É verdade! Desculpe por rir.
+283337|MANA: Bufufu…\pMANO: Ei! Você também riu!\pMANA: Hã?!\pEu não ri! É sério, não ri!\pAh, coitado de {V02}. Que pena!\pMANO: …
+2833c6|MANA: Chega de bobagem! Vamos ver o POKéMON de hoje…\pHã? O nosso tempo já acabou?\pAhh! Não conseguimos mostrar um POKéMON hoje!\pMANO: Até a próxima!\pMANA: Ei, não termine o programa sem mim!
+2834a0|=282f9b
+283552|MANA: {V02} deu o apelido {V04} ao {V03}!\pParece que {V04} está recebendo muito carinho!
+2835ae|MANO: O TREINADOR teve que usar tantas POKé BALLS: {V04}!\pNo fim, foi com uma {V03} que conseguiu!
+28361f|MANA: Se foi tão fácil de pegar, deve ter sido o destino que uniu {V02} e o {V03} para sempre!
+283685|MANA: Uau! Que legal!\pMas sabe o que dizem? Um POKéMON que dá trabalho para pegar aprende a amar o seu TREINADOR!
+28370c|MANA: O {V03} de {V02} é inesquecível, porque foi preciso usar uma preciosa MASTER BALL para pegá-lo!\pMANO: Uau! Isso é superdemais!\pMANA: {V02} devia querer mesmo esse {V03}!
+2837c2|MANO: E dar o apelido {V04} a esse {V03}…\pIsso diz muito sobre o bom gosto de {V02}.\pMANA: Concordo plenamente!
+283848|Se fosse eu, daria esse apelido a um {V04} ou algo assim!\pMANO: Uau! Pode ser o começo de uma nova moda!
+2838c2|{V03}, o {V02}? Não soa perfeito?\pAs letras e tudo mais: elas combinam muito bem com um POKéMON como o {V02}!\pMANO: É, isso é verdade!
+28394a|Até onde eu sei, nenhum TREINADOR jamais deu o apelido {V03} a um {V02}! É a primeira vez!\pMANO: Isso só mostra que esse TREINADOR tem um ótimo gosto para apelidos!
+2839ea|Da próxima vez que eu pegar um POKéMON, ele vai ser {V03}.\pMANO: Hã? Eu também! Vou usar o apelido {V03} também!
+283a5f|MANA: Ah, não! Olhe a hora!\pBom, turma, por hoje é só. Até a próxima!\pMANO: Lembre-se: o próximo destaque pode ser o seu POKéMON!
+283b05|Olá!\pEstá na hora do COMPRADOR ESPERTO DE HOJE.\pREPÓRTER: Como vão, espectadores?\pHoje estamos numa loja em {V03}.\pVamos ver o que tem vendido mais nos últimos tempos.
+283baf|Vamos perguntar ao balconista.\pOi, como vão os negócios?\pBALCONISTA: Ah, vão muito bem.\pO item {V03} tem vendido muito bem.\pOutro dia mesmo, um TREINADOR chamado {V02} levou {V04}.
+283c81|REPÓRTER: O TREINADOR levou {V04} de {V03}? Quanta coisa!\pAcho que {V02} se preparava para uma longa viagem a um lugar distante.\pPara viajar, {V03} é muito importante!
+283d32|REPÓRTER: Por falar em {V03}, eu mesmo comprei {V04} há pouco tempo. Não dá para viver sem eles.\pAfinal, é um ótimo item!
+283d99|REPÓRTER: {V03}?! Mas {V04} unidades?!\pNão achei que alguém comprasse tantas.\pPuxa, eu só consigo comprar uma ou duas por vez…
+283e28|REPÓRTER: Uma vez, comprei um monte de {V03}.\pMas era coisa demais. Acabei me arrependendo…\pDesde então, só compro o que é mesmo necessário…\pOpa!\pNão adianta ficar falando de mim!
+283f01|BALCONISTA: {V02} também levou {V04} unidades de {V03}.\pREPÓRTER: Ah, que esperteza. {V03} também é um ótimo item.
+283f72|BALCONISTA: E o TREINADOR também levou {V04} unidades de {V03}.
+283fa9|BALCONISTA: E foi na promoção. Isso é comprar bem.
+283fe7|REPÓRTER: Hmm… {V02} parece saber achar uma boa oferta!\pNo total, as compras de {V02} deram…\p¥{V03}?! Que valor incrível!\pOpa! Nosso tempo acabou! Até o próximo programa!
+28409e|BALCONISTA: {V02} é cliente VIP, sem dúvida nenhuma.
+2840ce|Vamos perguntar ao balconista.\pOi, como vão os negócios?\pBALCONISTA: Ah, vendemos como nunca. Quase não damos conta.\pHá pouco, {V02} levou um monte de {V03}.\pO TREINADOR quase acabou com o nosso estoque de {V03}.\pNunca imaginei que um cliente fosse precisar de tantas unidades de {V03}. Nunca ouvi falar disso!\pREPÓRTER: Então foram umas 100 ou 200 unidades?\pBALCONISTA: Ah, não, muito mais que isso!\pREPÓRTER: Minha nossa! {V02} deve ser um cliente especial!\pBALCONISTA: {V02} é cliente VIP, sem dúvida nenhuma.
+2842e6|REPÓRTER: Hmm… Isso é incrível.\pMas por que o TREINADOR precisaria de tantas?\p… …\pO mistério só aumenta, mas o nosso tempo por hoje acabou. Vejo vocês no próximo programa, pessoal!\pMesmo assim, {V02} é mesmo um enigma…
+2843ba|O MUNDO DOS MESTRES\pOlá, espectadores.\pTalvez conheçam um TREINADOR chamado {V02}.\p{V02} tem fama de mestre em pegar POKéMON.\pA busca de {V02} depende de andar a pé com muita atenção.\pNum dia memorável, o TREINADOR andou uns {V03} passos.\pO total de POKéMON pegos nesse dia chegou a {V04}!
+2844fd|Essa façanha só deve ter sido possível por causa da confiança que há entre o TREINADOR e {V02}.
+28455b|O mestre pegou o último {V04} do dia perto de {V03}.\pParece que esse POKéMON é especial por ser dono do recorde.\pQue os bons TREINADORES tentem superar essa marca.\pPor hoje é só. Até o próximo programa.
+284641|O TREINADOR RIVAL DE HOJE!\pOlá, colegas TREINADORES! Como estamos todos hoje?\pHoje, como todo dia, vamos examinar um dos nossos rivais!
+2846d2|O rival de hoje é {V02}, que está perto de {V04}.\pAté agora, {V02} registrou {V03} POKéMON na POKéDEX.
+284738|O rival de hoje é {V02}, que está numa BASE SECRETA.\pAté agora, {V02} registrou {V03} POKéMON na POKéDEX.
+2847a5|O TREINADOR rival de hoje é {V02}.\pAté agora, {V02} registrou {V03} POKéMON na POKéDEX.
+2847f7|O rival de hoje é {V02}, que está numa balsa.\pAté agora, {V02} registrou {V03} POKéMON na POKéDEX.
+28485f|E quantas INSÍGNIAS esse rival tem? São {V02}!
+28489a|Mas esse rival ainda não tem nenhuma INSÍGNIA!
+2848cc|Esse rival ainda não tem nenhum Símbolo da BATTLE FRONTIER.
+28490b|Vamos ver quantos Símbolos da BATTLE FRONTIER esse rival tem.\pSímbolos de ouro: {V02}! Símbolos de prata: {V03}!
+28496b|Esse rival juntou {V02} Ponto(s) de Batalha na BATTLE FRONTIER.
+2849ae|E então, como você se sai comparado a {V02}?\pA aventura continua!\pColegas TREINADORES!\pVamos sempre em frente, e à frente dos rivais!
+284a3e|REDE DE OLHO NA MODA DE DEWFORD!\pAPRESENTADOR: E aí? Vamos contar sem rodeios o que há de mais novo e mais quente em DEWFORD.\pO convidado de hoje é um velho famoso por ser a maior autoridade em tudo o que acontece em DEWFORD.\pVelho: É um prazer estar aqui.\pAPRESENTADOR: Vamos direto ao ponto.\pO que anda animando o pessoal de DEWFORD?\pVelho: {V02} {V03}.\pAPRESENTADOR: {V02} {V03}, é isso?\pVelho: Não.\p{V02} {V03} nunca virou moda, de jeito nenhum.\pQuer saber como foi?\pAPRESENTADOR: Hã, não. Quero saber o que está na moda agora…
+284c55|Velho: {V02} {V03} foi o que {V04}, de LITTLEROOT, me ensinou, dizendo que era a última moda…
+284c9b|=284c55
+284ce1|Mas não teve jeito nenhum.\pO festival {V02} {V03}!\pO concurso {V02} {V03}!\pTentei ensinar a todos da melhor forma, mas…\pTalvez a parte {V02} não fosse boa…\pAPRESENTADOR: Hã, com licença, amigo, e a moda de agora…
+284db6|Velho: {V04}! Por favor, me conte alguma coisa maior do que esse {V02} {V03}!
+284df5|=284db6
+284e34|APRESENTADOR: …Hã… É isso aí, pessoal antenado!\p{V02} {V03}… hã… não pegou em DEWFORD!\pMeu tempo acabou. Até mais!\pVelho: {V02} {V03}!
+284edf|CAÇADORES DE TESOUROS DE HOENN!\pOi, turma! Acharam algum item escondido?\pComo sempre, vamos ver relatos de segredos de toda parte!\pComeçamos com uma carta. Ela diz: “{V02} encontrado!”
+284fa1|Uau, temos que ver esta carta! Vou ler para vocês.\p…Caros CAÇADORES, espero que estejam bem.\pVi {V03} há pouco perto de {V04}.\pO TREINADOR achou o item {V02}. Fiquei com inveja.\p…Muito bem, {V03}!\pEspectadores, liguem os ITEMFINDERS e vão procurar!\pVou esperar notícias emocionantes de todos vocês!
+2850f5|Uau, temos que ver esta carta! Vou ler para vocês.\p…Caros CAÇADORES, espero que estejam bem.\pVi {V03} há pouco numa balsa.\pO TREINADOR achou o item {V02}. Fiquei com inveja.\p…Muito bem, {V03}!\pEspectadores, liguem os ITEMFINDERS e vão procurar!\pVou esperar notícias emocionantes de todos vocês!
+285240|ACHE ESSE JOGADOR!\pEi, todos vocês que gostam de jogar! Como anda o seu {V03}?\pComo sempre, vamos mostrar um TREINADOR raro que esteve no GAME CORNER! Será que vocês conhecem?\pHoje, o nosso jogador nº 1 é… {V02}!
+2852f4|{V02} jogou {V03} e ganhou a rara quantia de {V04} FICHAS.\p“Quando {V02} chega, temos que ver se há FICHAS bastantes.”\pÉ o que cochicham os atendentes do GAME CORNER!\pEspectadores, cuidem das FICHAS como {V02} se forem jogar {V03} no GAME CORNER. Não percam a cabeça.\pAo vivo do GAME CORNER, onde a emoção está no ar!\pPor hoje é só!
+285463|{V02} jogou {V03} e perdeu {V04} FICHAS.\p“Quando {V02} chega, parece que vendemos mais FICHAS.”\pÉ o que dizem os atendentes do GAME CORNER!
+285500|Espectadores, cuidem das FICHAS como {V02} se forem jogar {V03} no GAME CORNER. Não percam a cabeça.\pAo vivo do GAME CORNER, onde a emoção está no ar!\pPor hoje é só!
+2855bf|TV ÚLTIMA HORA!
+2855d1|O raro {V03} foi pego por {V02}!\pEstamos ao vivo dos arredores de {V04}!\pFoi aqui que {V02} conseguiu pegar um raro {V03}!
+28563c|Quando {V02} encontrou o raro {V03}, mandou para a batalha o seu POKéMON {V04}.
+285682|Na batalha, o TREINADOR usou {V02} POKé BALLS.\pNo fim, o raro POKéMON foi pego com a última, uma {V03}.
+285705|Nesse instante, {V03} foi tomada pelos gritos de alegria de {V02}, que pareciam trovões.\pConfesso que estou com inveja de {V02}. Quero gritar também.\p…E assim termina a transmissão deste lugar feliz!
+2857b0|{V02} não consegue pegar um raro {V03}!\pEstamos ao vivo dos arredores de {V04}!\pFoi aqui que {V02} não conseguiu pegar um raro {V03}!
+285824|=28563c
+28586a|O TREINADOR mandou o {V03} usar o golpe {V02}.\pSem querer, fez o raro POKéMON desmaiar…
+2858d0|Mas {V02} entrou em pânico ao ver o raro {V03}.\pNa confusão, o TREINADOR mandou {V04} atacar.\pSem querer, fez o raro POKéMON desmaiar.
+28596f|Nesse instante, {V03} foi tomada pelos gritos de frustração de {V02}, que se ouviam de longe…
+2859ac|Mas parece que as POKé BALLS de {V02} acabaram.\pO TREINADOR teve que largar a batalha com o raro {V03}.\pNesse instante, {V04} foi tomada pelos gritos de frustração de {V02}, que se ouviam de longe…
+285a50|Mas o {V03} fugiu sem aviso.\pNesse instante, {V04} foi tomada pelos gritos de frustração de {V02}, que se ouviam de longe…
+285ab3|Confesso que sinto muito por {V02}. Também quero gritar.\p…E assim termina a transmissão deste lugar triste!
+285b27|Olá, pessoal! Está na hora de mais uma VISITA À BASE SECRETA. Que bom ter vocês aqui com a gente!\pHoje, visitamos a BASE SECRETA de {V02}.\pComo será que {V02} arrumou o lugar?\pVamos descobrir! … … … … … …
+285bca|Oh! Que maravilha!\pEste {V03}… Ninguém esperaria encontrar algo assim aqui dentro, não é mesmo?
+285c13|Oh! Que notável!\pNão há um único móvel nem enfeite!\pMeros mortais não conseguiriam imitar tanta ousadia!\pÉ simples, mas cheio, sim, cheio de um ar selvagem!\pTiro o chapéu, {V02}. Só podia ser você!
+285cff|Oh! Entendi! Entendi com perfeita clareza!\pEste {V03} aqui… Ele passa bem a mensagem!
+285d5d|Oh! Entendi! Entendi com perfeita clareza!\pEste espaço foi deixado sem enfeites de propósito!\pEle passa bem a mensagem!
+285de0|Uiiiu!\pO {V03} ao lado do {V04}!\pÉ uma combinação dos sonhos, sem dúvida nenhuma!
+285e3b|Uiiiu!\pEste {V03} bem aqui…\pA presença dele enche a BASE SECRETA inteira!
+285e9d|Uiiiu!\pNão há nada neste lugar.\pO vazio muda toda a BASE SECRETA.
+285f46|Ai, ai… Tenho que tirar o chapéu para {V02}.\pOs POKéMON dele eram dignos do título de CAMPEÃO.\pEles provaram bem a força de {V02} como TREINADOR.\pO {V03} até sabia o golpe {V04}…\pIsso mostra que tipo de TREINADOR é {V02}.\pFoi mesmo uma bela lição!
+286049|Aiêêê! Tenho que tirar o chapéu para {V02}.\pOs POKéMON dele eram monstruosamente fortes!\pEles provaram bem a garra de {V02} como TREINADOR.\pO {V03} até sabia o golpe {V04}…\pIsso mostra que tipo de TREINADOR é {V02}.\pFoi mesmo uma bela lição!
+28613a|Uiiiu! Tenho que tirar o chapéu para {V02}.\pOs POKéMON dele foram criados com muito equilíbrio.\pEles provaram bem o cuidado de {V02} como TREINADOR.\pO {V03} até sabia o golpe {V04}…\pIsso mostra que tipo de TREINADOR é {V02}.\pFoi mesmo uma bela lição!
+286248|Ora, ora! Tenho que tirar o chapéu para {V02}.\pOs POKéMON dele têm muito para crescer.\pEles eram as esperanças e os sonhos de {V02}.\pO {V03} até sabia o golpe {V04}…\pIsso mostra que tipo de TREINADOR é {V02}.\pFoi mesmo uma bela lição!
+286340|Devo dizer: que bela BASE SECRETA!\pEspectadores, se puderem, visitem a BASE SECRETA de {V02}.\pAté a próxima, e adeus a todos!
+2863cc|É emocionante! É dramático!\pÉ o PLANTÃO DOS VENCEDORES DA LOTERIA POKéMON!\pOlá! Falamos ao vivo do BALCÃO DA LOTERIA POKéMON, que fica no térreo da LOJA DE DEPARTAMENTOS DE LILYCOVE, a maior loja da região inteira de HOENN!\pComo sempre, mais um TREINADOR de sorte apareceu hoje!\pO nome desse TREINADOR… {V02}!\p{V02} ganhou o {V03} prêmio e levou para casa o {V04}!\p{V02}! Parabéns!\pEspectadores, não fiquem só olhando, venham participar!\pTodos nós da LOJA DE DEPARTAMENTOS esperamos a sua visita!\pEsta foi uma transmissão ao vivo da LOJA DE DEPARTAMENTOS DE LILYCOVE, com a maior variedade de produtos de toda a região de HOENN! Até!
+286616|O SEMINÁRIO DE BATALHAS POKéMON!\pExaminamos batalhas para aprender com os outros.\pO estudo de hoje é a batalha de {V02}.\pO {V03} de {V02} enfrentava um {V04}…
+2866b6|E usou o golpe {V04} no {V03}…\pHmm… {V02}! Não é isso que se faz!
+286700|Além desse golpe infeliz, {V02} também sabia
+28673b|os golpes {V02}, {V03} e {V04}.
+286755|os golpes {V02} e {V03}.
+28676a|o golpe {V03}.
+286777|E então, o que o TREINADOR devia ter usado?\p… … … … … … O golpe {V02}!\pO golpe {V02} seria muito melhor que {V03}.\pEspectadores, aprendam com isto e batalhem com a cabeça!\pAté a próxima, e adeus!
+286866|Todos juntos! FÃ-CLUBE DE TREINADORES!\pAPRESENTADOR: Como está todo mundo? Hoje reunimos os fãs do TREINADOR superpopular {V02}! Que alegria!\pFÃS: Uuuuuoooaaaaah!\pFÃS: {V02}!\pAPRESENTADOR: Pessoal! O que vocês acham de {V02}?!\pFÃS: Nós amamos {V02}!\pAPRESENTADOR: O que vocês mais amam em {V02}?!
+28695e|FÃS: O jeito legal de jogar as POKé BALLS!
+28698b|FÃS: O jeito fofo de correr!
+2869b0|FÃS: Como fica forte quando a coisa aperta!
+2869ed|FÃS: O quanto entende de POKéMON!
+286a17|FÃS: O carinho com todos os POKéMON!
+286a48|FÃS: As manobras incríveis de BICICLETA!
+286a7c|FÃS: O jeito impressionante de comprar itens!
+286aae|FÃS: O charme dos apelidos que dá aos POKéMON!
+286ae6|FÃS: O bom gosto para enfeitar a BASE SECRETA!
+286b23|FÃS: A ousadia ao usar as TMs!
+286b4f|APRESENTADOR: Como viram, {V02} é um sucesso!\pOs FÃS de {V02} têm até um lema especial!\pAPRESENTADOR: Quando eu digo {V02}, vocês dizem…\pFÃS: {V03}!\pFÃS: {V04}!\pFÃS: {V03}!\pFÃS: {V04}!\pAPRESENTADOR: Isso, se alguém disser “{V02}”…\pResponda “{V03} {V04}!”\pSoa de um jeito tão especial! Dá para entender por que tanta gente vira fã de {V02}! Eu também virei!\pCerto, você aí na frente da TV, junte-se a nós!\pAPRESENTADOR: Quando eu digo {V02}, vocês dizem…\pFÃS: {V03}!\pFÃS: {V04}!\pFÃS: {V03}!\pFÃS: {V04}!\pAPRESENTADOR: Obrigado por participarem, fãs animados de {V02}! Foi este o programa! Até a próxima!\pAPRESENTADOR: Quando eu digo {V02}, vocês dizem…\pFÃS: {V03}!\pFÃS: {V04}!
+286d8f|ACHEI QUE FOFURA! POKéMON COM FITAS!\pOlá, meus queridos espectadores!\pVocês vão concordar: um POKéMON com FITAS é divino!\pHoje quero mostrar um lindo POKéMON que vi enquanto dava um passeio pela cidade. Vocês vão amar!\pO lindo POKéMON de hoje é o {V03} de {V02}.
+286e9d|{V03} tem {V04} FITA(S).\pIsso diz muito sobre o carinho de {V02} por ele.
+286efc|{V03} tem incríveis {V04} FITAS!\pIsso mostra bem a dedicação de {V02} ao POKéMON!
+286f54|{V03} tem fabulosas {V04} FITAS!\pIsso mostra que {V02} coleciona FITAS com toda a dedicação!
+286faa|Vamos ver mais de perto as muitas FITAS de {V03}.
+286fe4|A FITA DE CAMPEÃO é especialmente linda.\p{V03} a recebeu ao entrar no HALL DA FAMA.\pEla realça bem a bravura de {V03}.\p{V03} e a FITA DE CAMPEÃO! A combinação é supereficaz!
+2870a3|A FITA DE ESTILO é especialmente linda.\p{V03} a recebeu ao vencer um CONCURSO DE ESTILO.\pEla realça bem o estilo de {V03}.\p{V03} e a FITA DE ESTILO! A combinação é supereficaz!
+28715a|A FITA DE BELEZA é especialmente linda.\p{V03} a recebeu ao vencer um CONCURSO DE BELEZA.\pEla realça bem a beleza de {V03}.\p{V03} e a FITA DE BELEZA! A combinação é supereficaz!
+287215|A FITA DE FOFURA é especialmente linda.\p{V03} a recebeu ao vencer um CONCURSO DE FOFURA.\pEla realça bem a fofura de {V03}.\p{V03} e a FITA DE FOFURA! A combinação é supereficaz!
+2872cc|A FITA DE ESPERTEZA é especialmente linda.\p{V03} a recebeu ao vencer um CONCURSO DE ESPERTEZA.\pEla realça bem a esperteza de {V03}.\p{V03} e a FITA DE ESPERTEZA! A combinação é supereficaz!
+287387|A FITA DE DUREZA é especialmente linda.\p{V03} a recebeu ao vencer um CONCURSO DE DUREZA.\pEla realça bem a dureza de {V03}.\p{V03} e a FITA DE DUREZA! A combinação é supereficaz!
+287442|A FITA DE VENCEDOR é especialmente linda.\p{V03} a recebeu pelas suas façanhas na BATTLE TOWER.\pEla realça bem o poder de {V03}.\p{V03} e a FITA DE VENCEDOR! A combinação é supereficaz!
+287508|A FITA DA VITÓRIA é especialmente linda.\p{V03} a recebeu pelas suas façanhas na BATTLE TOWER.\pEla realça bem o poder incrível de {V03}.\p{V03} e a FITA DA VITÓRIA! A combinação é supereficaz!
+2875d9|A FITA DE ARTISTA é especialmente linda.\p{V03} a recebeu por ser modelo de um artista.\pEla realça bem o charme de estrela de {V03}.\p{V03} e a FITA DE ARTISTA! A combinação é supereficaz!
+2876a1|A FITA DO ESFORÇO é especialmente linda.\p{V03} a recebeu por ser muito esforçado.\pEla realça bem a determinação de {V03}.\p{V03} e a FITA DO ESFORÇO! A combinação é supereficaz!
+287779|…Ai, ai…\pFITAS e POKéMON… Combinam tão bem!\pAntes que eu desmaie, me despeço de todos!

@@ -1,0 +1,101 @@
+# Emerald (English, USA/Europe): the hints of the BATTLE PYRAMID's TRAINERS.
+2530fd|Está procurando itens?\pAinda há oito itens para achar.
+253140|Está procurando itens?\pAinda há sete itens para achar.
+253183|Está procurando itens?\pAinda há seis itens para achar.
+2531c4|Está procurando itens?\pAinda há cinco itens para achar.
+253206|Está procurando itens?\pAinda há quatro itens para achar.
+253248|Está procurando itens?\pAinda há três itens para achar.
+25328b|Está procurando itens?\pAinda há dois itens para achar.
+2532cc|Está procurando itens?\pAinda há um item para achar.
+25330b|Está procurando itens?\pNão sobrou nada para achar!
+25334d|Como você venceu, vou contar um segredinho!\pHá oito itens por aqui.
+2533a6|Como você venceu, vou contar um segredinho!\pHá sete itens por aqui.
+253404|Como você venceu, vou contar um segredinho!\pHá seis itens por aqui.
+253460|Como você venceu, vou contar um segredinho!\pHá cinco itens por aqui.
+2534bd|Como você venceu, vou contar um segredinho!\pHá quatro itens por aqui.
+25351a|Como você venceu, vou contar um segredinho!\pHá três itens por aqui.
+253578|Como você venceu, vou contar um segredinho!\pHá dois itens por aqui.
+2535d4|Como você venceu, vou contar um segredinho!\pHá só um item por aqui.
+25362e|Como você venceu, vou contar um segredinho!\pNão sobrou nada por aqui.
+25368b|Como anda o seu estoque de itens?\pAcho que há oito itens à espera neste andar.
+2536f8|Como anda o seu estoque de itens?\pAcho que há sete itens à espera neste andar.
+253765|Como anda o seu estoque de itens?\pAcho que há seis itens à espera neste andar.
+2537d0|Como anda o seu estoque de itens?\pAcho que há cinco itens à espera neste andar.
+25383c|Como anda o seu estoque de itens?\pAcho que há quatro itens à espera neste andar.
+2538a8|Como anda o seu estoque de itens?\pAcho que há três itens à espera neste andar.
+253915|Como anda o seu estoque de itens?\pAcho que há dois itens à espera neste andar.
+253980|Como anda o seu estoque de itens?\pAcho que só há um item à espera neste andar.
+2539ec|Como anda o seu estoque de itens?\pAcho que não há mais itens à espera neste andar. Se cuide, hein!
+253a69|Você é forte, então merece uma dica!\pParece que há mais oito itens no chão.
+253ac4|Você é forte, então merece uma dica!\pParece que há mais sete itens no chão.
+253b1f|Você é forte, então merece uma dica!\pParece que há mais seis itens no chão.
+253b78|Você é forte, então merece uma dica!\pParece que há mais cinco itens no chão.
+253bd2|Você é forte, então merece uma dica!\pParece que há mais quatro itens no chão.
+253c2c|Você é forte, então merece uma dica!\pParece que há mais três itens no chão.
+253c87|Você é forte, então merece uma dica!\pParece que há mais dois itens no chão.
+253ce0|Você é forte, então merece uma dica!\pParece que só há mais um item no chão.
+253d3e|Você é forte, então merece uma dica!\pParece que não há mais itens no chão.
+253d96|Neste andar da PYRAMID, soube que há oito itens…
+253dd2|Neste andar da PYRAMID, soube que há sete itens…
+253e0e|Neste andar da PYRAMID, soube que há seis itens…
+253e48|Neste andar da PYRAMID, soube que há cinco itens…
+253e83|Neste andar da PYRAMID, soube que há quatro itens…
+253ebe|Neste andar da PYRAMID, soube que há três itens…
+253efa|Neste andar da PYRAMID, soube que há dois itens…
+253f34|Neste andar da PYRAMID, soube que há um item…
+253f6c|Neste andar da PYRAMID, soube que não há itens…
+253fa5|Você juntou algum item?\pCreio que há mais oito itens neste andar.
+253ff7|Você juntou algum item?\pCreio que há mais sete itens neste andar.
+254049|Você juntou algum item?\pCreio que há mais seis itens neste andar.
+254099|Você juntou algum item?\pCreio que há mais cinco itens neste andar.
+2540ea|Você juntou algum item?\pCreio que há mais quatro itens neste andar.
+25413b|Você juntou algum item?\pCreio que há mais três itens neste andar.
+25418d|Você juntou algum item?\pCreio que há mais dois itens neste andar.
+2541dd|Você juntou algum item?\pCreio que há mais um item neste andar.
+25422b|Você juntou algum item?\pCreio que não há mais itens neste andar.
+25427a|Você foi mesmo incrível!\pMas ainda há sete TREINADORES fortes além de mim!
+2542cb|Você foi mesmo incrível!\pMas ainda há seis TREINADORES fortes além de mim!
+25431a|Você foi mesmo incrível!\pMas ainda há cinco TREINADORES fortes além de mim!
+25436a|Você foi mesmo incrível!\pMas ainda há quatro TREINADORES fortes além de mim!
+2543ba|Você foi mesmo incrível!\pMas ainda há três TREINADORES fortes além de mim!
+25440b|Você foi mesmo incrível!\pMas ainda há dois TREINADORES fortes além de mim!
+25445a|Você foi mesmo incrível!\pMas ainda há um TREINADOR forte além de mim!
+2544a6|Você foi mesmo incrível!\pNão sobrou ninguém que possa vencer você!
+2544e6|Que raiva!\pMas ainda há sete TREINADORES! Alguém vai acabar com a sua pose!
+254538|Que raiva!\pMas ainda há seis TREINADORES! Alguém vai acabar com a sua pose!
+254588|Que raiva!\pMas ainda há cinco TREINADORES! Alguém vai acabar com a sua pose!
+2545d9|Que raiva!\pMas ainda há quatro TREINADORES! Alguém vai acabar com a sua pose!
+25462a|Que raiva!\pMas ainda há três TREINADORES! Alguém vai acabar com a sua pose!
+25467c|Que raiva!\pMas ainda há dois TREINADORES! Alguém vai acabar com a sua pose!
+2546cc|Que raiva!\pMas ainda há um TREINADOR! Ele vai acabar com a sua pose!
+25471e|Que raiva!\pMas não há mais TREINADORES que possam enfrentar você!
+254767|Nada mau mesmo!\pMas há mais sete TREINADORES neste andar. Consegue vencer todos?
+2547c9|Nada mau mesmo!\pMas há mais seis TREINADORES neste andar. Consegue vencer todos?
+254829|Nada mau mesmo!\pMas há mais cinco TREINADORES neste andar. Consegue vencer todos?
+25488a|Nada mau mesmo!\pMas há mais quatro TREINADORES neste andar. Consegue vencer todos?
+2548eb|Nada mau mesmo!\pMas há mais três TREINADORES neste andar. Consegue vencer todos?
+25494d|Nada mau mesmo!\pMas há mais dois TREINADORES neste andar. Consegue vencer todos?
+2549ae|Nada mau mesmo!\pMas ainda há mais um TREINADOR neste andar. Consegue vencer?
+254a0b|Nada mau mesmo!\pVocê passou por todos os TREINADORES deste andar.
+254a59|Talvez você vença os sete TREINADORES que restam neste andar.
+254a9e|Talvez você vença os seis TREINADORES que restam neste andar.
+254ae1|Talvez você vença os cinco TREINADORES que restam neste andar.
+254b25|Talvez você vença os quatro TREINADORES que restam neste andar.
+254b69|Talvez você vença os três TREINADORES que restam neste andar.
+254bae|Talvez você vença os dois TREINADORES que restam neste andar.
+254bf1|Talvez você vença o único TREINADOR que resta neste andar.
+254c3e|Não sobrou ninguém que possa vencer você agora…
+254c77|Talvez você consiga vencer os sete TREINADORES experientes que restam.
+254cc0|Talvez você consiga vencer os seis TREINADORES experientes que restam.
+254d07|Talvez você consiga vencer os cinco TREINADORES experientes que restam.
+254d4f|Talvez você consiga vencer os quatro TREINADORES experientes que restam.
+254d97|Talvez você consiga vencer os três TREINADORES experientes que restam.
+254de0|Talvez você consiga vencer os dois TREINADORES experientes que restam.
+254e27|Talvez você consiga vencer o único TREINADOR experiente que resta.
+254e6e|A sua habilidade é indiscutível.\pNão há mais TREINADORES aqui com alguma chance de vencer você.
+254ed3|Consegue continuar vencendo os sete TREINADORES que restam?
+254f0e|Consegue continuar vencendo os seis TREINADORES que restam?
+254f47|Consegue continuar vencendo os cinco TREINADORES que restam?
+254f81|Consegue continuar vencendo os quatro TREINADORES que restam?
+254fbb|Consegue continuar vencendo os três TREINADORES que restam?
+254ff6|Consegue continuar vencendo os dois TREINADORES que restam?

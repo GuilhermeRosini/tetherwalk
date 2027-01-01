@@ -1,0 +1,45 @@
+# Emerald (English, USA/Europe): the television, second part: the news, and the tales of the old man of LILYCOVE.
+28d2a1|Saudações! Está na hora das NOTÍCIAS POKéMON.\pEsta é a notícia que todos vocês esperavam!\pO GURU DA ENERGIA de SLATEPORT está com tudo na FEIRA!\pEle promete preços imbatíveis em CALCIUM e PROTEIN!\pVale a pena ir a SLATEPORT CITY. Que tal uma visita, para comprar até cansar?\pEssas foram as NOTÍCIAS POKéMON.
+28d3f5|Saudações! Está na hora das NOTÍCIAS POKéMON.\pEsta é a notícia que todos vocês esperavam!\pO GURU DA ENERGIA de SLATEPORT está com tudo na FEIRA!\pEle promete preços imbatíveis em CALCIUM e PROTEIN!\pSegundo o GURU DA ENERGIA, ainda há muita mercadoria.\pQue tal visitar SLATEPORT CITY para um ótimo dia de compras?\pEssas foram as NOTÍCIAS POKéMON.
+28d571|Saudações! Está na hora das NOTÍCIAS POKéMON.\pEstá chegando! Enfim está chegando!\pFaltam só estes dias para o dia especial do GAME CORNER: {V02}!\pAté quem costuma ter azar pode ter sorte nesse dia!\pEssas foram as NOTÍCIAS POKéMON.
+28d66f|Saudações! Está na hora das NOTÍCIAS POKéMON.\pChegou! Enfim chegou!\pO dia especial do GAME CORNER enfim chegou!\pSerá que você vai ter sorte nas MÁQUINAS e na ROLETA?\pÉ em MAUVILLE CITY. Esse é o lugar!\pEssas foram as NOTÍCIAS POKéMON.
+28d768|Saudações! Está na hora das NOTÍCIAS POKéMON.\pChegou! Enfim chegou!\pO dia especial do GAME CORNER enfim chegou!\pSerá que você vai ter sorte nas MÁQUINAS e na ROLETA?\pO tempo está quase no fim. É em MAUVILLE CITY.\pEssas foram as NOTÍCIAS POKéMON.
+28d875|Saudações! Está na hora das NOTÍCIAS POKéMON.\pTemos uma ótima notícia da LOJA DE DEPARTAMENTOS DE LILYCOVE.\pFaltam só estes dias para a liquidação da loja: {V02}!\pAquele treco ou aquela coisinha que você sempre quis podem ser seus!\pEssas foram as NOTÍCIAS POKéMON.
+28d994|Saudações! Está na hora das NOTÍCIAS POKéMON.\pEsta é a notícia que todos vocês esperavam!\pA liquidação da LOJA DE DEPARTAMENTOS DE LILYCOVE chegou!\pTodos os trecos e coisinhas com que você sempre sonhou…\pPode ser o dia de encontrar todos eles!\pEssas foram as NOTÍCIAS POKéMON.
+28dac0|=28d994
+28df05|Saudações! Está na hora das NOTÍCIAS POKéMON.\pÉ incrível! Até incrível demais!\pO BERRY BLENDER está girando a toda a velocidade!\pO MESTRE DA MISTURA fez jus à fama!\pO MESTRE DA MISTURA logo vai deixar LILYCOVE.\pSe ainda não viu o MESTRE em ação, não perca esta chance! Vá já para LILYCOVE!\pEssas foram as NOTÍCIAS POKéMON.
+28e956|Esta é a história de {V04}.\pEsse TREINADOR salvou o jogo {V02} vezes!\pNinguém vai achar TREINADOR mais prudente que {V04}!
+28e9fe|Esta é a história de {V04}.\pEsse TREINADOR lançou novas modas {V02} vezes!\p{V04} dita a moda em toda a região de HOENN!
+28eaa8|Esta é a história de {V04}.\pEsse TREINADOR plantou FRUTAS {V02} vezes!\p{V04} é uma lenda no amor às FRUTAS!
+28eb3e|Esta é a história de {V04}.\pEsse TREINADOR trocou de BICICLETA {V02} vezes!\p{V04} deve amar BICICLETAS com toda a paixão!
+28ebdd|Esta é a história de {V04}.\pEsse TREINADOR deu entrevistas {V02} vezes!\p{V04} deve chamar muita atenção!
+28ec81|Esta é a história de {V04}.\pEsse TREINADOR batalhou {V02} vezes!\p{V04} não deve recusar nunca uma batalha!
+28ed30|Esta é a história de {V04}.\pEsse TREINADOR pegou {V02} POKéMON!\p{V04} é uma lenda em pegar POKéMON selvagens!
+28edcf|Esta é a história de {V04}.\pEsse TREINADOR pegou {V02} POKéMON pescando!\p{V04} é uma lenda da pesca!
+28ee6a|Esta é a história de {V04}.\pEsse TREINADOR fez {V02} POKéMON saírem de OVOS!\p{V04} é uma lenda em chocar OVOS!
+28ef01|Esta é a história de {V04}.\pEsse TREINADOR fez {V02} POKéMON evoluírem!\pNinguém faz POKéMON evoluírem como {V04}!
+28efaa|Esta é a história de {V04}.\pEsse TREINADOR curou POKéMON {V02} vezes em CENTROS POKéMON!\pNinguém ama os CENTROS POKéMON como {V04}!
+28f071|Esta é a história de {V04}.\pEsse TREINADOR curou POKéMON {V02} vezes em casa!\pNinguém gosta tanto de ficar em casa como {V04}!
+28f125|Esta é a história de {V04}.\pEsse TREINADOR entrou na SAFARI ZONE {V02} vezes!\pO lado selvagem de {V04} deve aparecer na SAFARI ZONE!
+28f1de|Esta é a história de {V04}.\pEsse TREINADOR usou CUT {V02} vezes!\p{V04} deve simplesmente amar cortar coisas!
+28f277|Esta é a história de {V04}.\pEsse TREINADOR usou ROCK SMASH {V02} vezes!\p{V04} não deve deixar pedra sobre pedra!
+28f32a|Esta é a história de {V04}.\pEsse TREINADOR mudou a BASE SECRETA {V02} vezes!\p{V04} adora mudar de casa!
+28f3d2|Esta é a história de {V04}.\pEsse TREINADOR usou SPLASH {V02} vezes!\p{V04} deve adorar espirrar água por aí!
+28f47c|Esta é a história de {V04}.\pEsse TREINADOR teve que recorrer ao STRUGGLE {V02} vezes!\p{V04} nunca se entrega diante das dificuldades!
+28f538|Esta é a história de {V04}.\pEsse TREINADOR ganhou o prêmio máximo nas MÁQUINAS {V02} vezes.\p{V04} teve muita sorte nas MÁQUINAS!
+28f5f2|Esta é a história de {V04}.\pEsse TREINADOR ganhou na ROLETA {V02} vezes seguidas.\p{V04} teve sorte com a bola da ROLETA!
+28f6b4|Esta é a história de {V04}.\pEsse TREINADOR encarou a BATTLE TOWER {V02} vezes!\p{V04} busca a excelência na BATTLE TOWER!
+28f822|Esta é a história de {V04}.\pEsse TREINADOR participou de CONCURSOS {V02} vezes!\p{V04} deve adorar exibir os POKéMON aos outros!
+28f8bc|Esta é a história de {V04}.\pEsse TREINADOR venceu CONCURSOS {V02} vezes!\p{V04} deve ser um incrível mestre dos CONCURSOS!
+28f949|Esta é a história de {V04}.\pEsse TREINADOR comprou itens em lojas {V02} vezes!\p{V04} deve ter nascido para fazer compras.
+28f9fd|Esta é a história de {V04}.\pEsse TREINADOR usou o ITEMFINDER {V02} vezes!\p{V04} deve adorar procurar itens escondidos no chão!
+28faa7|Esta é a história de {V04}.\pEsse TREINADOR tomou chuva {V02} vezes!\pO carisma de {V04} deve atrair até a chuva!
+28fb47|Esta é a história de {V04}.\pEsse TREINADOR consultou uma POKéDEX {V02} vezes!\p{V04} deve adorar ver os POKéMON na POKéDEX!
+28fbea|Esta é a história de {V04}.\pEsse TREINADOR recebeu FITAS {V02} vezes!\p{V04} deve adorar colecionar FITAS!
+28fc98|Esta é a história de {V04}.\pEsse TREINADOR pulou barrancos {V02} vezes!\pSe há um barranco para pular, {V04} não resiste!
+28fd40|Esta é a história de {V04}.\pEsse TREINADOR viu TV {V02} vezes!\p{V04} deve adorar ver TV!
+28fdce|Esta é a história de {V04}.\pEsse TREINADOR olhou as horas {V02} vezes!\p{V04} deve ser um TREINADOR pontual, que cuida bem do tempo.
+28fe88|Esta é a história de {V04}.\pEsse TREINADOR ganhou na LOTERIA POKéMON {V02} vezes!\p{V04} deve ter muitos amigos com quem trocar POKéMON!
+28ff44|Esta é a história de {V04}.\pEsse TREINADOR deixou POKéMON na CRECHE {V02} vezes!\p{V04} deve criar POKéMON com muita garra!
+29000d|Esta é a história de {V04}.\pEsse TREINADOR andou de BONDINHO {V02} vezes!\p{V04} deve viver subindo e descendo o tempo todo!
+2900cb|Esta é a história de {V04}.\pEsse TREINADOR tomou banho de águas termais {V02} vezes!\p{V04} deve ter uma pele de bebê!

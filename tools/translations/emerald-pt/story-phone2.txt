@@ -1,0 +1,156 @@
+# Emerald (English, USA/Europe): the POKéNAV's calls, second part: the BATTLE FRONTIER and the people of the story.
+2b00b5|Oh, {V01}, oi! Aqui é {V02}!\pEu soube! São {V04} vitórias seguidas em {V03}!\pQue demais! Tenho que tentar mais também!
+2b0129|Oh, {V01}, alô… Aqui é {V02}.\pVocê ganhou {V04} batalhas seguidas em {V03}?\pÉ uma bela façanha. Preciso me esforçar mais.
+2b01a5|Ah, {V01}. Aqui é {V02}.\pSoube que você é o terror de {V03}?\pGanhou quantas, {V04} lutas seguidas?\pVocê é bom mesmo, hein? Quantas será que eu ganho?
+2b0232|Alô, {V01}. Sou eu, {V02}. Tudo bem com você?\pMe falaram de você. Que ganhou {V04} batalhas seguidas num lugar chamado {V03}?\pQue bela história. Até mais!
+2b02d9|Ah, alô, {V01}! Aqui é {V02}! Espero que esteja bem.\pDizem que você ganhou {V04} batalhas seguidas em {V03}.\pAdmiro a sua energia! Até logo.
+2b0366|Ah, oi, {V01}. Aqui é {V02}.\pSoube de você! Não ganhou {V04} batalhas seguidas em {V03}?\pVocê é uma inspiração! Tchauzinho!
+2b03e6|=2afc07
+2b0457|=2afc78
+2b04de|=2afcff
+2b0586|=2afda7
+2b061c|Oi, {V01}! É {V02}.\pVocê ganhou {V04} batalhas seguidas em {V03}? Que demais!\pEu? Eu diria que estou melhorando. Até já!
+2b06a3|Ei, {V01}. É {V02}. Como vai?\pAliás, soube da façanha: {V04} vitórias seguidas em {V03}.\pTenho que me esforçar mais também! Até já!
+2b073b|=2aff64
+2b07c7|Oh, {V01}, como vai? Aqui quem fala é {V02}. Espero que esteja bem.\pMas está, sim. Soube que ganhou {V04} seguidas em {V03}.\pÉ impressionante! Vou treinar os meus POKéMON também!
+2b0894|=2b00b5
+2b0908|=2b0129
+2b0984|=2b01a5
+2b0a11|=2b0232
+2b0ab8|=2b02d9
+2b0b45|Ah, oi, {V01}. Aqui é {V02}. Ouvi falar de você!\pNão ganhou {V04} batalhas seguidas em {V03}?\pVocê é uma inspiração! Tchauzinho!
+2b0bc5|Oi! {V01}? Alô, aqui é {V02}! Ouvi a notícia!\pVocê foi CAMPEÃO do {V03} {V04} vezes?\pQue demais! Tenho que melhorar! Até!
+2b0c4a|Alô, é {V02}! Ouvi falar de você!\pDizem que ganhou {V04} títulos no {V03}.\pQue máximo! Será que eu também posso chegar lá?
+2b0cc7|E aí, {V01}! Sou eu, {V02}. Como está indo?\pSoube que você venceu {V04} vezes no {V03}!\pDa próxima vez, ganhe mais uma! Até já!
+2b0d4a|Ei, {V01}. Aqui é {V02}.\pSoube que você venceu o torneio do {V03} {V04} vezes.\pParece que tem dado duro. Vou tentar acompanhar!
+2b0dc8|Oi, {V01}! É {V02}.\pSoube que você venceu tudo {V04} vezes no {V03}.\pTenho que correr atrás também! Até já!
+2b0e35|Ei, {V01}? É {V02}. Como vai?\pAliás, soube que você venceu o torneio {V04} vezes no {V03}.\pVou criar os meus POKéMON antes que você dispare na frente.
+2b0ed1|{V01}? Aqui é {V02}.\pVocê foi ao {V03} e venceu {V04} vezes?\pLegal. Aliás, tem pegado algum POKéMON raro?\pAh, é mesmo? Tá bom, tchau.
+2b0f72|Oh, {V01}, como vai? Aqui quem fala é {V02}. Espero que esteja bem. Mas está, sim.\pSoube que ganhou {V04} títulos no {V03}.\pTenho que criar os meus POKéMON como você. Até.
+2b102a|Oh, {V01}, oi! Aqui é {V02}!\pEu soube! Ganhou o título {V04} vezes no {V03}!\pQue demais! Tenho que tentar mais também!
+2b10a7|Oh, {V01}, alô. Aqui é {V02}.\pVocê ganhou {V04} vezes seguidas no {V03}?\pÉ uma bela façanha. Preciso me esforçar mais.
+2b1121|Ah, {V01}. Aqui é {V02}.\pSoube que você é o terror do {V03}?\pJá ganhou quantas, {V04} vezes seguidas?\pSerá que um dia eu ganho um título?\p…Quase impossível? Bom, até mais!
+2b11d3|Alô, {V01}. Sou eu, {V02}. Tudo bem com você?\pGanhou {V04} torneios num lugar chamado {V03}?\pQue bela história. Até mais!
+2b124d|Ah, alô, {V01}! Aqui é {V02}! Espero que esteja bem.\pDizem que você ganhou {V04} torneios no {V03}?\pAdmiro a sua energia! Até logo.
+2b12d0|Ah, oi, {V01}. Aqui é {V02}. Ouvi falar de você!\pNão ganhou {V04} títulos no {V03}?\pVocê é uma inspiração! Até a próxima!
+2b1347|Oi! {V01}? Alô, aqui é {V02}! Ouvi a notícia!\pVocê passou por {V04} salas no {V03}!\pQue demais! Até!
+2b13b1|Alô, é {V02}! Ouvi falar de você!\pDizem que passou por {V04} salas no {V03}.\pTenho que me esforçar bem mais! Tchau!
+2b142b|E aí, {V01}! Sou eu, {V02}. Como está indo?\pSoube que passou por {V04} salas no {V03}!\pTente ir ainda melhor na próxima! Até já!
+2b14b4|Ei, {V01}. Aqui é {V02}.\pSoube que você atravessou {V04} salas no {V03}.\pVou treinar os meus POKéMON para acompanhar!
+2b1525|Oi, {V01}! É {V02}.\pSoube que você passou por {V04} salas no {V03}.\pTenho que correr atrás também! Até já!
+2b158e|Ei, {V01}? É {V02}. Como vai?\pAliás, soube que passou por {V04} salas no {V03}.\pVou criar os meus POKéMON antes que você dispare na frente.
+2b1622|{V01}? Aqui é {V02}.\pVocê foi ao {V03} e passou por {V04} salas?\pQue irado.\pAh, um POKéMON raro! Tá bom, tchau.
+2b169d|Oh, {V01}, como vai? Aqui quem fala é {V02}. Espero que esteja bem. Mas está, sim.\pSoube que passou por {V04} salas no {V03}.\pÉ impressionante! Tenho que criar os meus POKéMON como você. Até a próxima.
+2b1775|Oh, {V01}, oi! Aqui é {V02}!\pEu soube! Você passou por {V04} salas no {V03}!\pQue demais! Tenho que tentar mais também!
+2b17f8|Oh, {V01}, alô. Aqui é {V02}.\pVocê passou por {V04} salas no {V03}?\pÉ uma bela façanha. Preciso me esforçar mais.
+2b1877|Ah, {V01}. Aqui é {V02}.\pSoube que você é o terror do {V03}?\pPassou por quantas, {V04} salas? Isso não é pouco.\pSerá que um dia eu chego lá?\p…Quase impossível? Bom, até mais!
+2b1946|Alô, {V01}. Sou eu, {V02}. Tudo bem com você?\pPassou por {V04} salas num lugar chamado {V03}?\pQue bela história. Até mais!
+2b19c7|Ah, alô, {V01}! Aqui é {V02}! Espero que esteja bem.\pDizem que você venceu {V04} salas no {V03}?\pAdmiro a sua energia! Até logo.
+2b1a4c|Ah, oi, {V01}. Aqui é {V02}. Ouvi falar de você!\pNão passou por {V04} salas no {V03}?\pVocê é uma inspiração! Até a próxima!
+2b1aca|Oi! {V01}? Alô, aqui é {V02}! Ouvi a notícia!\pVocê subiu {V04} andares na {V03}, né?\pQue demais! Eu devia encarar esse desafio.
+2b1b50|Alô, é {V02}! Ouvi falar de você!\pDizem que passou por {V04} andares na {V03}.\pUau, fantástico! Vou criar mais os meus POKéMON!
+2b1be4|E aí, {V01}! Sou eu, {V02}. Como está indo?\pSoube que subiu {V04} andares na {V03}!\pTente ir ainda melhor na próxima! Até já!
+2b1c6a|Ei, {V01}. Aqui é {V02}.\pSoube que você escalou {V04} andares na {V03}.\pVou dar duro para tentar acompanhar!
+2b1ccf|Oi, {V01}! É {V02}.\pSoube que você subiu {V04} andares na {V03}.\pTenho que correr atrás também! Até já!
+2b1d38|Ei, {V01}? É {V02}. Como vai?\pSoube que passou por {V04} andares na {V03}.\pVou criar os meus POKéMON antes que você dispare na frente.
+2b1dcd|{V01}? Aqui é {V02}.\pVocê foi à {V03} e subiu {V04} andares?\pLegal. Tinha algum POKéMON raro lá?\pNão? Tá bom, tchau.
+2b1e4b|Oh, {V01}, como vai? Aqui quem fala é {V02}. Espero que esteja bem. Mas está, sim.\pSoube que passou por {V04} andares na {V03}.\pÉ impressionante! Tenho que criar os meus POKéMON como você. Até a próxima.
+2b1f24|Oh, {V01}, oi! Aqui é {V02}!\pSoube que passou por {V04} andares na {V03}!\pQue demais! Tenho que tentar mais também!
+2b1fa8|Oh, {V01}, alô. Aqui é {V02}.\pVocê subiu {V04} andares na {V03}?\pÉ uma bela façanha. Preciso me esforçar mais.
+2b2022|Ah, {V01}. Aqui é {V02}.\pSoube que você é o terror da {V03}?\pSubiu quantos, {V04} andares? Isso não é pouco.\pSerá que um dia eu chego lá?\p…Quase impossível? Bom, até mais!
+2b20f3|Alô, {V01}. Sou eu, {V02}. Tudo bem com você?\pPassou por {V04} andares num lugar chamado {V03}?\pQue bela história. Até mais!
+2b2175|Ah, alô, {V01}! Aqui é {V02}! Espero que esteja bem.\pDizem que você subiu {V04} andares na {V03}?\pAdmiro a sua energia! Até logo.
+2b21fc|Ah, oi, {V01}. Aqui é {V02}. Ouvi falar de você!\pNão passou por {V04} andares na {V03}?\pVocê é uma inspiração! Até a próxima!
+2b227b|MÃE: O seu pai e você… Todos se encantam com os POKéMON.\pQual é o encanto dos POKéMON?\pEu? Adoro os POKéMON que me ajudam nas tarefas de casa.
+2b2310|MÃE: Oi, {V01}! O seu pai vive trancado no GINÁSIO de PETALBURG.\pDe vez em quando ele vem. Mas volta para o GINÁSIO assim que come tudo o que pode.\pAcho que perder para você feriu muito o orgulho dele!
+2b23f3|MÃE: {V01}… Não se preocupe comigo nem com a casa.\pUse esses RUNNING SHOES até gastar a sola!
+2b2456|ROXANNE: Ah, alô, {V01}!\pTenho treinado muito desde que nos vimos.\pAinda preciso de um tempo para reabrir o GINÁSIO.\pQuando abrir, venha ao meu GINÁSIO para uma revanche!
+2b250e|ROXANNE: É {V01}? Parabéns! Tenho ouvido falar de você!\pEu ainda preciso de um tempo para reabrir o GINÁSIO.\pQuando abrir, venha ao meu GINÁSIO para uma revanche!
+2b25c1|ROXANNE: {V01}! O meu GINÁSIO está pronto!\pVenha a RUSTBORO quando puder!
+2b2607|ROXANNE: No GINÁSIO de RUSTBORO, ter batalhado com você, {V01}, é motivo de orgulho.
+2b2659|BRAWLY: E aí, {V01}!\pAprendi muito com a batalha que tivemos.\pVou refazer o meu treino e depois reabrir o GINÁSIO.\pVai levar um tempo até eu poder tocar o GINÁSIO de novo.\pMas, quando reabrir, quero que você nos desafie outra vez.
+2b275d|BRAWLY: Ei, {V01}! Parabéns!\pA notícia das suas façanhas chegou com o vento do mar!\pParece que tenho que treinar mais um pouco.\pVai levar um tempo até eu poder tocar o GINÁSIO de novo.\pMas, quando reabrir, quero que você nos desafie outra vez.
+2b286f|BRAWLY: Ei, {V01}! O meu GINÁSIO está pronto!\pVolte a DEWFORD quando quiser para outro desafio!
+2b28d1|BRAWLY: {V01}, nunca vou me cansar de batalhar com você!
+2b2912|WATTSON: Ah, é você!\pDesde que você saiu, refaço o meu treino do zero.\pPreciso de mais um tempinho para reabrir o GINÁSIO.\pAté lá, vai ter que esperar! Uahahahaha!
+2b29ca|WATTSON: Uahahahaha!\pVocê conseguiu mesmo, hein? Tenho ouvido falar de você!\pParece que preciso treinar mais um pouco.\pPreciso de mais um tempinho para reabrir o GINÁSIO.\pAté lá, vai ter que esperar! Uahahahaha!
+2b2ab6|WATTSON: Ah, é você! O meu GINÁSIO está pronto!\pVenha a MAUVILLE quando quiser! Uahahahaha!
+2b2b01|WATTSON: Uahahaha!\pBatalhar com você sempre dá um choque de energia!
+2b2b4d|FLANNERY: {V01}…\pNa nossa batalha, vi bem como eu ainda era imatura.\pMas não acabou!\pVou refazer o meu treino e reabrir o GINÁSIO.\pQuando chegar a hora, {V01}, desafie a gente de novo.
+2b2c0e|FLANNERY: Alô, {V01}? Parabéns!\pA notícia do seu sucesso chegou como o calor de um vulcão!\pO nosso treino está indo muito bem.\pQuando o GINÁSIO estiver pronto, uma marca vai aparecer ao lado do meu nome no MATCH CALL.
+2b2cf1|FLANNERY: Ah, {V01}? O nosso GINÁSIO está pronto!\pVenha a LAVARIDGE para um banho termal e um desafio!
+2b2d54|FLANNERY: {V01}… Tenho certeza de que você treina cada vez melhor.
+2b2da4|WINONA: Alô, {V01}!\pGraças à nossa batalha, entendi os meus pontos fracos!\pQuando o GINÁSIO reabrir, não vou cair de novo!
+2b2e2d|WINONA: Você conseguiu, {V01}!\pA notícia do novo CAMPEÃO chegou até FORTREE!\pMas… Na nossa próxima batalha, o final vai ser outro.
+2b2ec2|WINONA: É {V01}? O nosso GINÁSIO voltou a funcionar!\pEsperamos você em FORTREE!
+2b2f16|WINONA: {V01}… Mesmo tendo perdido, as minhas asas nunca vão se quebrar.\pSim, assim como você nunca perdeu de vista o seu sonho.
+2b2f97|TATE: Oh! É… LIZA: {V01}!\pTATE: Voltamos a treinar… LIZA: Para reabrir o GINÁSIO!\pTATE: Quando abrir… LIZA: Quando abrir…\pTATE: Surge uma marca… LIZA: No MATCH CALL.
+2b306e|TATE: {V01}, parabéns! LIZA: {V01}, parabéns!\pTATE: Nós dois… LIZA: Ainda estamos em treino!\pTATE: Falta um pouco… LIZA: Mas, quando abrir…\pTATE: Surge uma marca… LIZA: No MATCH CALL.
+2b3158|TATE: {V01}!|LIZA: {V01}!\pTATE: O GINÁSIO abriu!|LIZA: O GINÁSIO abriu!\pTATE: Venha visitar…|LIZA: MOSSDEEP!
+2b31cd|TATE: {V01}, a nossa batalha…|LIZA: Foi muito valiosa.\pTATE: Seria tão bom…|LIZA: Batalhar de novo!
+2b3249|JUAN: Hmm… {V01}… Não é?\pA nossa batalha me fez lembrar de quando conheci WALLACE.\pTalvez você seja um gênio e um dia supere até WALLACE!
+2b32ec|JUAN: Fufu… {V01}… Enfim alcançou a sua meta.\pO meu olho para o talento não errou…\pDesejo outra chance de ver você, que escalou o pico do poder e do prestígio.
+2b33aa|JUAN: Hoho… {V01}…\pO nosso GINÁSIO de SOOTOPOLIS enfim reabriu.\pSe quiser me ver, será uma honra, a qualquer hora.
+2b341e|JUAN: {V01}…\pComo a melhor das músicas, as nossas batalhas tocam o meu coração com inspiração…\pQuando fecho os olhos, vejo você voar com a melodia…
+2b34cc|SIDNEY: Ei, {V01}!\pSe quiser batalhar comigo de novo, volte quando quiser à LIGA POKéMON.\pEstou sempre aqui! Espero você!
+2b3561|PHOEBE: Oi, {V01}!\pQue tal voltar aqui um dia desses?\pQueria ver como cresceu o laço entre você e os seus POKéMON.
+2b35e4|GLACIA: Alô, {V01}.\pEspero que o seu poder não tenha feito você relaxar.\pSe quiser esfriar um pouco essas emoções quentes, venha à LIGA POKéMON…
+2b368b|DRAKE: Essa voz… É {V01}? Parece bem…\pSoube que agora existe um lugar chamado BATTLE FRONTIER, que testa os TREINADORES.\pMas, se quiser batalhas de verdade, nada substitui a LIGA POKéMON!\pNão acha, {V01}?
+2b3790|WALLACE: Alô, {V01}. Já conhece o STEVEN?\pEle… Na verdade, é incrivelmente bom.\pMas é uma alma estranha, que raramente batalha.\pEm vez disso, prefere procurar pedras raras.\pDeve estar cavando em alguma caverna ou montanha.\pMas o que é uma pedra rara? Só me vem à cabeça um METEORITE…
+2b38c1|… … … … … …|… … … … … Bip!\pMAY: Oi, {V01}!\pEu estava em PACIFIDLOG agora há pouco.\pVi um POKéMON verde gigante voando lá no alto.\pEu… Nunca vi nada igual.\pO que será que era? Será uma grande descoberta?\p… … … … … …|… … … … … Clique!
+2b39c6|… … … … … …|… … … … … Bip!\pBRENDAN: Ei, {V01}! Eu estava em PACIFIDLOG agora.\pVi um POKéMON verde enorme atravessando o céu.\pNunca vi nada tão incrível antes.\pQueria que você tivesse visto, {V01}.\p… … … … … …|… … … … … Clique!
+2b3ab3|MAY: Oi, {V01}!\pO SR. BRINEY não é mais MARINHEIRO, mas às vezes ainda o vejo no mar com o PEEKO.\pEle ainda deve amar o mar.
+2b3b3f|MAY: Oi, {V01}!\pSabe como PETALBURG e DEWFORD, tão pequenas, têm GINÁSIO?\pNão sei por quê, mas o grande porto de SLATEPORT não tem.\pQuando enfim fizerem um lá, eu devia tentar ser a LÍDER.
+2b3c13|MAY: Oi, {V01}!\pLembra do CORTADOR, de RUSTBORO? Ele tinha uma casa lá, lembra?\pPois descobri que o irmão mais novo dele mora em MAUVILLE.\pAdivinha o nome dele?\p… … … … … …|… … … … … …\pO CARA DO ROCK SMASH!
+2b3cf3|MAY: {V01}?\pRUSTURF TUNNEL… O nome vem de juntar RUSTBORO e VERDANTURF.
+2b3d4b|MAY: {V01}, como vai?\pEstou na ROUTE 111 agora.\pVou descansar na casa de uma velhinha.\pEla mora logo ao norte do deserto.
+2b3dd1|MAY: Oi, {V01}!\pSabia da MIRAGE TOWER, no deserto?\pDizem que, como uma miragem, ela aparece e some.\pEu queria tanto ver.
+2b3e69|MAY: {V01}, uhul! Estou na ROUTE 119.\pTem um rio grande aqui, e sempre chove.\pFiquei ensopada!
+2b3ecd|MAY: {V01}, oi.\pO MT. PYRE é um memorial aos POKéMON que já se foram.\pTalvez por isso esteja cheio de POKéMON do tipo GHOST!
+2b3f55|MAY: Oi, {V01}!\pEu estava pensando em ir às águas termais de LAVARIDGE.\pMas no caminho, perto do JAGGED PASS, topei com uns tipos mal-encarados. Que clima ruim!
+2b3ffb|MAY: Oi, {V01}! Viu a notícia?\pDizem que o CAP. STERN achou a SEAFLOOR CAVERN numa expedição de submarino.
+2b4077|MAY: Oi, {V01}! Não acha isso legal?\pMesmo sem barco, dá para cruzar o mar usando um golpe de POKéMON.\pE sabia que tem mais?\pUm golpe de POKéMON leva você até o fundo do mar.
+2b414b|MAY: Oi, {V01}! Espero que esteja tudo bem!\pJá esteve no mar e viu que o caminho para o outro lado estava fechado?\pTente mergulhar fundo e seguir as fendas.\pQuando chegar ao outro lado, suba à superfície. Fácil!
+2b4228|MAY: Oi, {V01}!\pComo está indo? Está enchendo a POKéDEX?\pDizem que há POKéMON muito, muito antigos por aí. E são três!\pEu adoraria ver ao menos um…
+2b42e0|MAY: {V01}! Ouvi os boatos!\pVocê venceu o GINÁSIO de SOOTOPOLIS?\pEntão agora falta pouco, não é?
+2b4350|MAY: Não há um TREINADOR em HOENN que não conheça você, {V01}!\pQuando digo que sou sua amiga, {V01}, todos ficam de queixo caído!
+2b43ef|BRENDAN: Ei, {V01}!\pO SR. BRINEY não é mais MARINHEIRO, mas às vezes ainda o vejo no mar com o PEEKO.\pAcho que ele ainda deve amar o mar.
+2b4486|BRENDAN: Ei, {V01}!\pNão entendo como PETALBURG e DEWFORD têm GINÁSIO.\pQuer dizer, se o grande porto de SLATEPORT não tem.\pQuando enfim fizerem um lá, eu devia tentar ser o LÍDER.
+2b4560|BRENDAN: Ei, {V01}!\pLembra do CORTADOR, de RUSTBORO? Ele tinha uma casa lá, né?\pPois o irmão mais novo dele mora em MAUVILLE.\pAdivinha o nome dele?\p… … … … … …|… … … … … …\pO CARA DO ROCK SMASH!
+2b463f|BRENDAN: Essa voz… {V01}?\pO RUSTURF TUNNEL tem esse nome porque junta RUSTBORO e VERDANTURF.\pVocê sabia?
+2b46b7|BRENDAN: {V01}, beleza?\pEi, estou na ROUTE 111 agora.\pVou descansar na casa de uma velhinha ao norte do deserto.\pSe estiver por perto, visite-a também.
+2b4761|BRENDAN: Ei, {V01}!\pSabia da MIRAGE TOWER, no deserto?\pDizem que, como uma miragem, só às vezes dá para ver.\pEu queria ver isso!
+2b47f4|BRENDAN: Quem é? Ah, {V01}? Adivinha? Estou na ROUTE 119.\pTem um rio grande aqui, e chove o tempo todo.\pEstou ensopado até os ossos!
+2b4882|BRENDAN: {V01}!\pO MT. PYRE é um memorial aos POKéMON que já se foram.\pDeve ser por isso que está cheio de POKéMON do tipo GHOST!
+2b4909|BRENDAN: E aí, {V01}.\pEu voltava para as águas termais de LAVARIDGE.\pMas perto do JAGGED PASS topei com uns tipos mal-encarados.\pAqueles caras… Acho que eram da TEAM MAGMA.
+2b49c4|BRENDAN: Oi, {V01}! Viu a notícia?\pDizem que o CAP. STERN achou a SEAFLOOR CAVERN numa expedição de submarino.
+2b4a44|BRENDAN: E aí, {V01}! Não acha isso demais?\pMesmo sem barco, dá para cruzar o mar usando um golpe de POKéMON.\pE tem um golpe que leva você até o fundo do mar.\pCara, os POKéMON conseguem tudo!
+2b4b28|BRENDAN: Oi, {V01}! Como você está?\pJá viu o caminho para o outro lado fechado no mar?\pTente mergulhar fundo e seguir as fendas lá embaixo.\pQuando chegar ao outro lado, suba à superfície. Simples!
+2b4c15|BRENDAN: E aí, {V01}!\pComo está indo? Está enchendo a POKéDEX?\pDizem que há POKéMON muito, muito antigos por aí. E não é um, são três!\pEu adoraria pegar ao menos um…
+2b4cd8|BRENDAN: {V01}! Ouvi os boatos!\pVenceu o GINÁSIO de SOOTOPOLIS? Que demais!\pAgora falta muito pouco!
+2b4d46|BRENDAN: Não há TREINADOR em toda HOENN que não conheça você, {V01}!\pQuando digo que sou seu amigo, {V01}, todos ficam com inveja!
+2b4de2|WALLY: Ah, {V01}!\pEstou com mais saúde e em melhor forma.\pEspero virar logo um TREINADOR como você, {V01}!
+2b4e57|WALLY: {V01}, alô!\pDesde que o RUSTURF TUNNEL abriu, a WANDA anda muito feliz!
+2b4ea5|WALLY: Ah, {V01}!\pEu… Saí da casa do meu tio, em VERDANTURF, sem avisar ninguém.\pSerá que ele está furioso comigo…\p{V01}, você me entende, não entende?
+2b4f41|WALLY: {V01}? Sou eu, o WALLY!\pO mundo dos TREINADORES é incrível!\pCom os meus POKéMON comigo, todo tipo de gente me dá oi!\pÉ como se os POKéMON ligassem todo mundo!
+2b4ff3|WALLY: {V01}? É demais! Sabe o RALTS que pegamos juntos? Ele evoluiu, {V01}!\pTalvez eu tenha talento…\pAh, mas não posso ficar me achando assim!\pAfinal, quem merece os elogios é o POKéMON!
+2b5100|WALLY: Ah, {V01}!\pAntes de conhecer você, eu quase não saía de casa…\pMas agora vivo uma aventura com os meus próprios POKéMON…\p{V01}… Obrigado…
+2b5184|SCOTT: Oi, {V01}!\pSabe que há POKéMON em todo lugar?\pNas montanhas, no mar, em qualquer grama alta?\pAssim como os POKéMON, há TREINADORES em todo lugar.\pPor isso tenho que correr para todo lado. Que correria!
+2b5275|SCOTT: Estou na ROUTE 119. Está cheia de TREINADORES!\pE tem grama alta por toda parte, pelo visto.\pAndar de short por aqui me dá cócegas!
+2b5323|SCOTT: Oi, oi, {V01}!\pJá teve a chance de subir o MT. PYRE?\pO lugar é um memorial aos POKéMON que se foram.\pTodo TREINADOR devia subir até o topo ao menos uma vez.
+2b53db|SCOTT: Oi, {V01}!\pTenho ouvido falar de umas gangues que incomodam.\pTEAM MAGMA e TEAM AQUA, se não me engano.\pImagino que haja bons TREINADORES entre eles.\p…Mas, se são bandidos…
+2b54a5|SCOTT: Ah, oi, {V01}.\pSerá que há TREINADORES fortes no fundo do mar?\pNão posso ir ver. Para começar, não sei nadar. E não crio POKéMON…
+2b5541|SCOTT: Oi, oi, {V01}!\pSabia que dá para desafiar a LIGA POKéMON com todas as INSÍGNIAS de GINÁSIO?\pCom o seu talento, virar CAMPEÃO não é só um sonho.\pMas sabia? Existe um lugar ainda melhor.\pPor enquanto, é tudo o que vou dizer.\pÉ algo para você esperar com vontade.\pPara quando vencer a LIGA POKéMON e entrar no HALL DA FAMA!
+2b5719|PAI: Em RUSTBORO, há um homem com o nome curioso de CORTADOR.\pSe passar por lá, faça uma visita a ele.
+2b5795|PAI: Hm… Aos poucos, mas com firmeza, você está ficando mais forte, {V01}.\pQuanto mais forte fica, mais alto voa para longe da sua mãe e de mim…\pÉ difícil explicar este sentimento.
+2b584d|PAI: Entendo… Você juntou quatro INSÍGNIAS…\pAgora não há como evitar. Vamos batalhar, como prometi.\pVenha quando quiser. Todos nós esperamos você!
+2b58e3|PAI: {V01}! Devia visitar a sua mãe de vez em quando.\pVou ficar aqui e treinar em dobro.\pO caminho das batalhas é profundo e não perdoa!
+2b5979|PAI: Ah, oi, {V01}!\pO quê? MAGMA EMBLEM? Não sei o que é isso.\pMas, com esse nome, talvez tenha a ver com um vulcão!
+2b5a07|PAI: Hiah! Haah! Duah!\p…Oh? {V01}!\pVocê me pegou bem no meio de um treino POKéMON!
+2b5a69|PAI: {V01}!\pQuem diria que você se tornaria CAMPEÃO da LIGA POKéMON…\pMuito bem! Não vou ficar para trás!
+2b5acf|PAI: Hm? {V01}? Em boa hora!\pDesta vez, sou eu que desafio você para uma batalha.\pEspero no GINÁSIO de PETALBURG. Aceite quando quiser!
+2b5b5e|PAI: …Você me espanta, {V01}. Até onde vai voar?
+2b5b95|STEVEN: Oi, {V01}!\pJá esteve em MAUVILLE?\pVá à loja de BICICLETAS e consiga uma MACH BIKE.\pDepois, explore bem a GRANITE CAVE.\pTalvez faça uma nova descoberta lá.
+2b5c53|STEVEN: Oi, {V01}!\pJá conheci muitos TREINADORES diferentes.\pMas igual a você, só você. Ninguém mais é assim.
+2b5cc9|STEVEN: Oi, {V01}!\pNuma aventura com os seus POKéMON, o que você pensa?\pQue são parceiros fortes?\pQue são companheiros divertidos?\pO sentido da sua aventura muda conforme você pensa.
+2b5db4|STEVEN: Alô? {V01}?\pEstou com um probleminha no SPACE CENTER.\pDesculpe, mas não posso falar agora. Tchau!

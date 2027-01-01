@@ -53,6 +53,21 @@ function T.pointers_turn_to_the_translation_and_back()
   end)
 end
 
+function T.whole_words_are_written_at_once()
+  with_rom("bpee", function()
+    local env, at = rom()
+    local words, put8 = 0, env.rom_write8
+    env.rom_write32 = function(a, v)
+      assert(a % 4 == 0)
+      words = words + 1
+      for i, c in ipairs({ string.pack("<I4", v):byte(1, 4) }) do put8(a + i - 1, c) end
+    end
+    assert(Translation.new(env, DATA, {}):set("pt") and words > 0)
+    assert(at(0x20) == 0x9000 and at(0x31) == 0x9000 and at(0x40) == 0x9003)
+    assert(env.mem.readRange(BASE + 0x9000, 6) == "\xAA\xBB\xFF\xCC\xFF\xFF")
+  end)
+end
+
 function T.the_missing_letters_are_drawn()
   with_rom("bpee", function()
     local env = rom()

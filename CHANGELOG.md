@@ -6,9 +6,9 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
-- **Emerald in Brazilian Portuguese, first part** (English Emerald): with the app in Portuguese, the game's own texts are translated while it
-  runs: the everyday menus, the battle, and the story from the introduction to Petalburg. The rest is still in English. Names of Pokémon,
-  moves, items and places stay in English. The ROM file never changes, and partners may each use their own language.
+- **Emerald in Brazilian Portuguese** (English Emerald): with the app in Portuguese, the game's own texts are translated while it
+  runs: the everyday menus, the battle, everything people say, the television, the POKéNAV's calls, the contests and the Battle Frontier.
+  The descriptions, the Pokédex and some screens are still in English. Names of Pokémon, moves, items and places stay in English. The ROM file never changes, and partners may each use their own language.
 - **The mouse in the game's menus** (English Emerald): point at an option to choose it, left button to accept, right button to go back, the
   wheel for up and down. The start menu, choices, the bag, the party, the battle and its targets, and the title menu; elsewhere the left
   button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is a

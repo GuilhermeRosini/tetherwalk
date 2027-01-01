@@ -1,0 +1,138 @@
+# Emerald (English, USA/Europe): the BATTLE DOME's cards and the calls from its stands.
+2c3188|O maior candidato a CAMPEÃO!
+2c31aa|Time certo na final.
+2c31c0|Deve ficar entre os três.
+2c31dd|Candidato ao primeiro lugar.
+2c31fa|Time com potencial de elite.
+2c321b|O azarão deste torneio.
+2c3240|Time acima da média.
+2c325c|O time médio deste torneio.
+2c327c|Time de potencial médio.
+2c329b|Time abaixo da média.
+2c32b7|Time em busca da 1ª vitória.
+2c32d9|Uma vitória já será motivo de orgulho.
+2c32fc|No geral, um time fraco.
+2c3312|Time de baixíssimo potencial.
+2c3332|Time que não deve vencer o torneio.
+2c3359|O time com menos chances.
+2c3378|O astro perfeito e invencível!
+2c339b|Às vezes, arrisca um desastre total.
+2c33c4|Bom em aguentar lutas longas.
+2c33e6|Muda a tática conforme o rival.
+2c340b|Tem um padrão forte de vitória.
+2c3428|Às vezes usa um golpe muito raro.
+2c344c|Usa golpes que assustam e atrapalham.
+2c3471|Vigia o HP o tempo todo.
+2c3492|Bom em guardar e soltar energia.
+2c34b6|Bom em enfraquecer rivais.
+2c34d2|Prefere táticas de pura sorte.
+2c34f5|Ataca com um ar de realeza.
+2c3516|Ataca com golpes fortes e de pouco PP.
+2c353b|Enfraquece primeiro e depois ataca.
+2c3562|Luta aguentando todos os ataques.
+2c3586|Bom em abalar a emoção do rival.
+2c35ad|Usa golpes fortes e diretos.
+2c35d4|Abusa dos golpes fortes.
+2c35f4|Luta desviando bem dos ataques.
+2c361c|Bom em usar golpes que abalam.
+2c3640|Usa golpes bem comuns.
+2c3659|Tem golpes que se combinam bem.
+2c367e|Usa ataques que quase não erram.
+2c369d|Abusa dos golpes espetaculares.
+2c36c2|Prefere atacar a defender.
+2c36e3|Prefere defender a atacar.
+2c3704|Ataca rápido com golpes fortes.
+2c3727|Usa golpes com efeitos extras.
+2c374c|Usa uma boa mistura de golpes.
+2c376f|Mensagem de exemplo 1.
+2c3789|Mensagem de exemplo 2.
+2c37a3|Mensagem de exemplo 3.
+2c37bd|Mensagem de exemplo 4.
+2c3c51|Cria os POKéMON com equilíbrio.
+2c3c78|Que comece a batalha!
+2c3c8e|{V02} venceu com {V03}!
+2c3c9f|{V02} é CAMPEÃO!
+2c3cb4|{V02} venceu por W.O.!
+2c3cc7|{V02} venceu tudo por W.O.!
+2c3ce3|{V02} venceu sem usar golpes!
+2c3d00|{V02} venceu tudo sem golpes!
+2c3e0f|Final
+2c8458|Tá, entendi…
+2c846c|Desculpe mesmo…
+2c8480|Agradeço…
+2c848b|Ahahaha! Não tem vergonha?|Todo mundo está vendo!
+2c84c1|Grr…|Mas o quê…
+2c84d0|Não sou DOME ACE só no nome!
+2c84f7|Ahahaha!|Você me inspira!
+2c8512|Muito bem!|Foi uma boa lição, hein?
+2c853b|Bom trabalho!|Você sabe o que faz!
+2c8561|Ei, ei, ei!|Mas já acabou?
+2c8589|O que houve aqui?
+2c85a9|Hah!
+2c85ae|Droga!
+2c85b4|Ah, vamos!|Tem que se esforçar mais!
+2c85e3|Uau!|Muito bem!
+2c85f5|Heheh!|O que esperava?
+2c8611|Hã?|Está falando sério?!
+2c8628|Os seus POKéMON são fracos porque|você é fraco como TREINADOR!
+2c8662|Ah…|Isso sim é outra coisa…
+2c8682|Uahahaha!|Irmãos, não há nada a temer!
+2c86b3|Gwah!|Hahahaha!
+2c86c3|Ei! O que há com você!|Mais garra! Levante-se!
+2c86fe|É isso! Você foi muito bem!|Deu duro para chegar aqui!
+2c37d7|Foco em HP e ATAQUE.
+2c37f1|Foco em HP e DEFESA.
+2c380c|Foco em HP e VELOC.
+2c3825|Foco em HP e AT. ESP.
+2c3843|Foco em HP e DF. ESP.
+2c3862|Foco em ATAQUE e DEFESA.
+2c3881|Foco em ATAQUE e VELOC.
+2c389e|Foco em ATAQUE e AT. ESP.
+2c38c0|Foco em ATAQUE e DF. ESP.
+2c38e3|Foco em DEFESA e VELOC.
+2c3901|Foco em DEFESA e AT. ESP.
+2c3924|Foco em DEFESA e DF. ESP.
+2c3948|Foco em VELOC. e AT. ESP.
+2c3969|Foco em VELOC. e DF. ESP.
+2c398b|Foco em AT. ESP e DF. ESP.
+2c39b2|Foco em HP.
+2c39c1|Foco em ATAQUE.
+2c39d4|Foco em DEFESA.
+2c39e8|Foco em VELOC.
+2c39fa|Foco em AT. ESP.
+2c3a11|Foco em DF. ESP.
+2c3a29|Descuida de HP e ATAQUE.
+2c3a41|Descuida de HP e DEFESA.
+2c3a5a|Descuida de HP e VELOC.
+2c3a71|Descuida de HP e AT. ESP.
+2c3a8d|Descuida de HP e DF. ESP.
+2c3aaa|Descuida de ATAQUE e DEFESA.
+2c3ac7|Descuida de ATAQUE e VELOC.
+2c3ae2|Descuida de ATAQUE e AT. ESP.
+2c3b02|Descuida de ATAQUE e DF. ESP.
+2c3b23|Descuida de DEFESA e VELOC.
+2c3b3f|Descuida de DEFESA e AT. ESP.
+2c3b60|Descuida de DEFESA e DF. ESP.
+2c3b82|Descuida de VELOC. e AT. ESP.
+2c3ba1|Descuida de VELOC. e DF. ESP.
+2c3bc1|Descuida de AT. ESP e DF. ESP.
+2c3be6|Descuida de HP.
+2c3bf3|Descuida de ATAQUE.
+2c3c04|Descuida de DEFESA.
+2c3c16|Descuida de VELOC.
+2c3c26|Descuida de AT. ESP.
+2c3c3b|Descuida de DF. ESP.
+2c3d1f|1ª fase, luta 1
+2c3d30|1ª fase, luta 2
+2c3d41|1ª fase, luta 3
+2c3d52|1ª fase, luta 4
+2c3d63|1ª fase, luta 5
+2c3d74|1ª fase, luta 6
+2c3d85|1ª fase, luta 7
+2c3d96|1ª fase, luta 8
+2c3da7|2ª fase, luta 1
+2c3db8|2ª fase, luta 2
+2c3dc9|2ª fase, luta 3
+2c3dda|2ª fase, luta 4
+2c3deb|Semifinal, luta 1
+2c3dfd|Semifinal, luta 2

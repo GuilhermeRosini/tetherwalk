@@ -1,0 +1,143 @@
+# Emerald (English, USA/Europe): what only tables point at: the POKéNAV calls of the story, BATTLE FRONTIER hints, secret base owners.
+1dfdfb|… … … … … … … … … … … Bip!\pWALLY: Ah, oi, {V01}!\pSó queria contar que o meu tio comprou um POKéNAV para mim!\pAgora posso falar com você quando eu quiser, {V01}!\p… … … … … … … … … … … Clique!
+1f4fba|… … … … … … … … … … … Bip!\pSCOTT: Oi, {V01}{V05}, sou eu!\pComo eu pensava, você venceu no GINÁSIO de FORTREE.\pA sua força… Talvez você seja mesmo o TREINADOR que eu procurei por tanto tempo.\pLembre-se: você tem um fã em mim. Vou torcer de longe por você. Continue com esse ótimo trabalho!\p… … … … … … … … … … … Clique!
+1fbd1a|… … … … … … … … … … … Bip!\pSCOTT: Oi, oi, {V01}! Sou eu, SCOTT.\pEstou a bordo do S.S. TIDAL. Como é bom estar no mar!\pAliás…\pHá um lugar que eu gostaria que você visitasse.\pSe interessar, pegue uma balsa em SLATEPORT ou LILYCOVE.\pConto os detalhes quando a gente se encontrar. Vou esperar!\p… … … … … … … … … … … Clique!
+20ef41|… … … …\pEstá dizendo que veio lá de LITTLEROOT até aqui?\pMinha nossa! É longe demais!\pSe tivesse uma das minhas BICICLETAS, você iria a qualquer lugar com facilidade, sentindo o carinho do vento!\pVamos fazer assim! Vou dar uma BICICLETA a você!\pAh, espere um segundo!\pEsqueci de dizer que há dois tipos de BICICLETA!\pSão a MACH BIKE e a ACRO BIKE!\pA MACH BIKE é para quem quer sentir o vento no corpo!\pE a ACRO BIKE é para quem prefere manobras técnicas!\pEu sou um amor de pessoa, então pode ficar com a que quiser!\pQual você vai escolher?
+213a76|… … … … … … … … … … … Bip!\pROXANNE: Ah, olá, {V01}? Aqui é a ROXANNE, de RUSTBORO CITY.\pO BRAWLY me contou que você está subindo muito depressa.\pBom, prefiro não pensar que não consigo vencer você.\pPrometo que vou preparar o GINÁSIO para um novo desafio.\pEspero que você aguarde esse dia com a mesma ansiedade que eu!\p… … … … … … … … … … … Clique!
+24979b|O seu parceiro desistiu.\pO desafio da SALA DE BATALHA será cancelado.
+252ca7|A sua jornada na BATTLE PYRAMID será salva para você parar por agora. Tudo bem para você?
+252cfb|Quer mesmo desistir da jornada na PYRAMID?
+25502f|Consegue continuar vencendo até o último TREINADOR?
+255068|Não resta nenhum TREINADOR que possa enfrentar você…
+2601aa|Um pôster grande com um SMOOCHUM.
+2601d0|Uma almofada de SMOOCHUM. Ponha num tapete ou numa mesa.
+260201|Um BONECO de SMOOCHUM. Ponha num tapete ou numa mesa.
+26022f|Um BONECO de TOGEPI. Ponha num tapete ou numa mesa.
+26025b|Um BONECO de MEOWTH. Ponha num tapete ou numa mesa.
+260287|Um BONECO de CLEFAIRY. Ponha num tapete ou numa mesa.
+2602b5|Um BONECO de DITTO. Ponha num tapete ou numa mesa.
+2602e0|Um BONECO de CYNDAQUIL. Ponha num tapete ou numa mesa.
+26030f|Um BONECO de CHIKORITA. Ponha num tapete ou numa mesa.
+26033e|Um BONECO de TOTODILE. Ponha num tapete ou numa mesa.
+26036c|Um BONECO grande. Ponha num tapete ou numa mesa.
+260397|Aumenta o ATAQUE de um POKéMON.
+2603be|Aumenta o AT. ESP de um POKéMON.
+2603e6|Aumenta a DEFESA de um POKéMON.
+26040e|Aumenta a DF. ESP de um POKéMON.
+260436|Aumenta a VELOC. de um POKéMON.
+26045c|Aumenta o HP de um POKéMON.
+26047a|Quem segura recupera HP aos poucos na batalha.
+2604ac|Quem segura recupera um atributo reduzido.
+2604d8|Quem segura às vezes ataca primeiro.
+26050f|Livra da paixão o POKéMON que o segura.
+260542|Um brilho ofuscante que reduz a precisão.
+260575|Aumenta o poder de um golpe, mas só permite usar esse.
+2605a8|Quem segura pode fazer o inimigo recuar.
+2605e2|Quem segura às vezes escapa de desmaiar.
+260613|Quem segura acerta mais golpes críticos.
+260971|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ uma TREINADORA misteriosa, a SALON MAIDEN, que comanda o lugar.
+260a1e|Você já enfrentou a SALON MAIDEN?\pQuando ela está testando o oponente, parece que usa estes POKéMON:\pUm PSI POKéMON do tipo PSYCHIC, um VOLCANO POKéMON do tipo FIRE e um SLEEPING POKéMON do tipo NORMAL.
+260ae7|Já enfrentou a SALON MAIDEN lutando a sério?\pQuando ela dá tudo de si, parece que usa estes POKéMON:\pUm EON POKéMON DRAGON e PSYCHIC, um THUNDER POKéMON do tipo ELECTRIC e um SLEEPING POKéMON do tipo NORMAL.
+260bc4|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ um TREINADOR cheio de estilo, o DOME ACE, que comanda o lugar.
+260c6d|Você já enfrentou o DOME ACE?\pQuando pega leve com o oponente, ele usa estes três POKéMON:\pUm DRAGON POKéMON DRAGON e FLYING, um MUD FISH POKéMON WATER e GROUND e um FLAME POKéMON FIRE e FLYING.
+260d3a|Já enfrentou o DOME ACE lutando a sério?\pQuando mostra toda a sua estratégia, ele usa estes três POKéMON:\pUm EON POKéMON DRAGON e FLYING, um MUD FISH POKéMON WATER e GROUND e um IRON LEG POKéMON dos tipos STEEL e PSYCHIC.
+260e1e|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ um TREINADOR esquisito, o FACTORY HEAD, que comanda o lugar.
+260ec7|Você já enfrentou o FACTORY HEAD?\pDeixe eu pensar… Quando batalha, ele só recebe três POKéMON alugados.\pEle luta nas mesmas condições que você, mais ou menos.
+260f74|Já enfrentou o FACTORY HEAD lutando a sério?\pMesmo batalhando a sério, ele só recebe três POKéMON alugados.\pEle luta praticamente nas mesmas condições que você.
+261026|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ uma TREINADORA assustadora, a PIKE QUEEN, que comanda o lugar.
+2610cc|Você já enfrentou a PIKE QUEEN?\pDizem que, de bom humor, ela usa estes três POKéMON:\pUm FANG SNAKE POKéMON do tipo POISON, um MOLD POKéMON BUG e ROCK e um TENDER POKéMON do tipo WATER.
+261194|Já enfrentou a PIKE QUEEN lutando a sério?\pDizem que, irritada de verdade, ela usa estes três POKéMON:\pUm FANG SNAKE POKéMON do tipo POISON, um IRON SNAKE POKéMON STEEL e GROUND e um ATROCIOUS POKéMON dos tipos WATER e FLYING.
+261282|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ uma TREINADORA fofa, a ARENA TYCOON, que comanda o lugar.
+261329|Você já enfrentou a ARENA TYCOON?\pDizem que, quando avalia o oponente, ela usa estes POKéMON:\pUm SINGLE HORN POKéMON BUG e FIGHTING, um MOONLIGHT POKéMON do tipo DARK e um SHED POKéMON BUG e GHOST.
+261403|Já enfrentou a ARENA TYCOON lutando a sério?\pDizem que, quando é para valer, ela usa estes POKéMON:\pUm MOONLIGHT POKéMON do tipo DARK, um SHADOW POKéMON GHOST e POISON e um MUSHROOM POKéMON dos tipos GRASS e FIGHTING.
+2614e6|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ um TREINADOR sinistro, o PALACE MAVEN, que comanda o lugar.
+261591|Você já enfrentou o PALACE MAVEN?\pDizem que, quando testa o espírito do oponente, ele usa estes:\pUm BAT POKéMON POISON e FLYING, um LAZY POKéMON do tipo NORMAL e um TRANSPORT POKéMON WATER e ICE.
+26166f|Já enfrentou o PALACE MAVEN lutando a sério?\pDizem que, quando põe toda a força, ele usa estes POKéMON:\pUm LEGENDARY POKéMON do tipo FIRE, um LAZY POKéMON do tipo NORMAL e um AURORA POKéMON do tipo WATER.
+26174d|Aposto que você não sabia!\pUm dos grandes TREINADORES que o SCOTT chama de FRONTIER BRAINS está lá.\pÉ um TREINADOR fervoroso, o PYRAMID KING, que comanda o lugar.
+2617f9|Você já enfrentou o PYRAMID KING?\pQuando testa a força do oponente, parece que usa estes POKéMON:\pUm ROCK PEAK POKéMON do tipo ROCK, um ICEBERG POKéMON do tipo ICE e um IRON POKéMON do tipo STEEL.
+2618c4|Já enfrentou o PYRAMID KING lutando a sério?\pQuando ferve de poder, parece que usa estes POKéMON:\pUm FREEZE POKéMON ICE e FLYING, um ELECTRIC POKéMON ELECTRIC e FLYING e um FLAME POKéMON dos tipos FIRE e FLYING.
+2619ac|Claro, há vários lugares com BATALHAS EM DUPLA.\pMas as SALAS DE BATALHA EM DUPLA da BATTLE TOWER são, tipo, o básico!\pÉ lá que você deve aprender como são as BATALHAS EM DUPLA aqui na BATTLE FRONTIER. Pode acreditar em mim.
+261a91|Cuidado nas batalhas daqui.\pDizem que há TREINADORES com estratégias feitas só para BATALHAS EM DUPLA. Não baixe a guarda.
+261b0c|Quando tiver confiança nas BATALHAS EM DUPLA daqui, pense em desafiar os outros lugares que também têm BATALHAS EM DUPLA.
+261b95|Todo tipo de TREINADOR se reúne no BATTLE SALON.\pImagine só: você pode encontrar os seus amigos ou seguidores! Olhe com muita atenção!
+261c1a|Se estiver com um amigo, vá à SALA DE LINK MULTI BATTLE.\pCom um amigo forte, pode esperar oponentes fortes!
+262261|Procuro um TREINADOR que vá desafiar as SALAS DE BATALHA SIMPLES da BATTLE TOWER. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+26230d|Procuro um TREINADOR que vá desafiar as SALAS DE BATALHA EM DUPLA da BATTLE TOWER. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+2623b9|Procuro um TREINADOR que vá desafiar as SALAS DE MULTI BATTLE da BATTLE TOWER. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+262464|Procuro um TREINADOR que vá entrar no Torneio de BATALHA SIMPLES do BATTLE DOME. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+26250e|Procuro um TREINADOR que vá entrar no Torneio de BATALHA EM DUPLA do BATTLE DOME. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+2625b8|Procuro um TREINADOR que vá entrar no Torneio Simples de Troca de Batalha da BATTLE FACTORY. É muito importante.\pMas até agora não vi nenhum com jeito de vencedor.
+26266a|Procuro um TREINADOR que vá entrar no Torneio em Dupla de Troca de Batalha da BATTLE FACTORY. É muito importante.\pMas até agora não vi nenhum com jeito de vencedor.
+26271c|Procuro um TREINADOR que vá desafiar os SALÕES DE BATALHA SIMPLES do BATTLE PALACE.\pMas até agora não vi nenhum com jeito de vencedor.
+2627c9|Procuro um TREINADOR que vá desafiar os SALÕES DE BATALHA EM DUPLA do BATTLE PALACE.\pMas até agora não vi nenhum com jeito de vencedor.
+262876|Procuro um TREINADOR que vá entrar no Torneio de Nocaute da BATTLE ARENA. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+26291a|Procuro um TREINADOR que vá encarar a Escolha de Batalha do BATTLE PIKE. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+2629bc|Procuro um TREINADOR que vá encarar a Jornada de Batalha da BATTLE PYRAMID. É muito importante para mim.\pMas até agora não vi nenhum com jeito de vencedor.
+262c04|Corra para as SALAS DE BATALHA SIMPLES da BATTLE TOWER!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262c90|Corra para as SALAS DE BATALHA EM DUPLA da BATTLE TOWER!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262d1c|Corra para as SALAS DE MULTI BATTLE da BATTLE TOWER!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262da7|Corra para o Torneio de BATALHA SIMPLES do BATTLE DOME!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262e34|Corra para o Torneio de BATALHA EM DUPLA do BATTLE DOME!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262ec1|Corra para o Torneio Simples da BATTLE FACTORY!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262f56|Corra para o Torneio em Dupla da BATTLE FACTORY!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+262feb|Corra para os SALÕES DE BATALHA SIMPLES do BATTLE PALACE!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+263078|Corra para os SALÕES DE BATALHA EM DUPLA do BATTLE PALACE!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+263105|Corra para o Torneio de Nocaute da BATTLE ARENA!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+26318c|Corra para a Escolha de Batalha do BATTLE PIKE!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+263211|Corra para a Jornada de Batalha da BATTLE PYRAMID!\pVocê tem que vencer! Não desperdice essa chance! O futuro de nós dois depende de você!
+26468d|Hmhm…\pEste diz que gosta de batalhar! Vai batalhar mesmo que esteja com um monte de dodóis!
+2646e5|Hmhm…\pEste diz que gosta de ser malandro! Mas, se ficar com muitos dodóis, ele parte para cima!
+264741|Hmhm…\pEste diz que gosta de batalhar! Mas, se ficar com muitos dodóis, vai cuidar de si mesmo!
+2647a4|=26468d
+2647fc|Hmhm…\pEste diz que cuida de si mesmo! Mas, se ficar com muitos dodóis, ele parte para cima!
+264858|Hmhm…\pEste diz que gosta de ser malandro! Mas, se ficar com muitos dodóis, vai cuidar de si mesmo!
+2648be|=26468d
+264916|=2646e5
+264972|=264741
+2649d5|Hmhm…\pEste diz que gosta de ser malandro! Vai ser malandro mesmo que esteja com um monte de dodóis!
+264a3f|Hmhm…\pEste diz que gosta de batalhar! Mas, se ficar com muitos dodóis, vai dar uma de malandro!
+264a9b|=26468d
+264af3|=2649d5
+264b5d|=264858
+264bc3|Hmhm…\pEste diz que cuida de si mesmo! Vai cuidar só de si mesmo, com muitos dodóis ou sem nenhum!
+264c36|Hmhm…\pEste diz que cuida de si mesmo! Mas, se ficar com muitos dodóis, vai dar uma de malandro!
+264c95|=264bc3
+264d01|=2649d5
+264d6b|=264bc3
+264dd7|=2647fc
+264e33|=264a3f
+264e8f|=264c36
+274966|Aaargh! Você é forte demais! Sobre a minha derrota… Segredo!
+274b24|Hmmm… Nós perdemos… Mas não conte a ninguém! Isso é um segredo absolutamente confidencial!
+274d13|Não consigo continuar! Eu me rendo!
+274e75|Hmm… Ainda tenho muito que aprender. Preciso estudar mais.
+274ffe|Ahh! Acabaram comigo! Mas batalhar é sempre divertido!
+2751e1|Admito a derrota…
+275367|Eu caí…
+2754f6|Hã? Eu acabei de perder?
+2756c7|Agora sei exatamente do que você é capaz.
+2758cc|Que talento supremo! A sua força parece não ter limites…
+277f1b|Troque POKéMON com outro jogador usando um cabo Game Link.
+277f5a|Batalhe com outro TREINADOR usando um cabo Game Link.
+277f96|Use o RECORD CORNER com outros usando um cabo Game Link.
+278197|Entre, por favor.
+2781a5|Vou levar você até a sua sala.
+2783e9|Encerrando a conexão… Vou acompanhar você até a saída da sala. Aguarde um momento, por favor.
+27879f|Aqui você troca POKéMON com outro TREINADOR.
+2787d5|Aqui você batalha com os seus amigos.
+2787fc|De dois a cinco TREINADORES fazem BERRY POWDER juntos.
+278831|Misture os recordes de dois a quatro jogadores.
+27889c|Cancela o item escolhido do MENU.
+278e00|Certo, está tudo pronto. Não deixe os outros vencerem!
+27b78f|APRESENTADOR: Olá! Vai começar um {V03} POKéMON com 4 jogadores conectados!\pEstes são os TREINADORES que vão participar e os POKéMON deles:
+27beec|Transmitindo…
+27bff8|O seu POKéMON será inscrito no CONCURSO.\pEle é o participante nº {V03}.
+27c043|O CONCURSO já vai começar.
+27c929|APRESENTADOR: Olá! Vai começar um {V03} POKéMON com 4 jogadores conectados!
+27c972|Estes são os TREINADORES e os POKéMON que vão participar:
+27c9af|APRESENTADOR: Acabamos de ver os quatro POKéMON.\pAgora é hora da primeira fase!
+27ca04|A plateia vai votar nos seus POKéMON favoritos.
+27ca42|Sem mais demora, que comece a votação!
+27ca71|A votação terminou!\pEnquanto os votos são contados, vamos para a segunda fase!
+27cad0|A segunda fase é a esperada hora das apresentações!\pQue os participantes nos encantem com golpes deslumbrantes!
+27cb55|Quero ver animação! Vamos às apresentações!

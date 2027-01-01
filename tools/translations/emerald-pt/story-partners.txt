@@ -1,0 +1,331 @@
+# Emerald (English, USA/Europe): the partners offered in the BATTLE TOWER's MULTI BATTLE lounge.
+244383|Hã, o meu nome é {V04}, e sou aprendiz nº {V03} de {V02}.\pSnif…\pDesculpe! Esta tensão me faz chorar…
+2443e7|{V04} me aconselhou, então tenho um {V03} com {V02} e
+244413|um {V03} com {V02}.\pSnif… Por favor, por favor, forme um time comigo!
+24444b|Ah, é mesmo? Você topa? Que demais! Uhuuul!\pAh… Desculpe… Estou chorando de alegria…\pVou já fazer o registro. Não vá embora, por favor!
+2444d6|Ah, m-mas… Snif… Buááááá!
+2444ef|Oi! Sou {V04}! Aprendiz nº {V03} de {V02}!
+24451e|{V04} recomendou a minha turma. Um {V03} com {V02} e
+244549|um {V03} com {V02}, é isso que eu tenho! Legal, né?\pEntão vamos! Vamos formar um time!
+24459b|Oba! Que ótimo! Tá, vou fazer o registro, tá?
+2445c5|Ah, por quê? Eu queria um time com você, {V01}!
+2445e8|Sou {V04}, aprendiz nº {V03} da celebridade {V02}!
+244618|Pedi conselhos a {V04}. Um {V03} com {V02}
+244643|e um {V03} com {V02}, é essa a minha dupla.\pPor favor, quer formar um time comigo?
+24468f|Que bom! Vou já fazer o registro!
+2446b4|{V01}, eu esperava formar um time com você…
+2446e5|Hã… Fico muito feliz que você pare para falar comigo.\pSou {V04}. Aprendiz nº {V03} de {V02}…
+24474d|{V04} me deu conselhos. Fico muito feliz por isso.\pTenho um time com um {V03} com {V02} e
+24479e|um {V03} com {V02}. Sei que estou pedindo muito…\pAcho que você não vai querer, mas posso fazer parte do seu time?
+24480c|É mesmo? Não acredito! Você vai me deixar entrar! Eu… Não vou decepcionar!\pHã… Se está mesmo tudo bem, vou fazer o registro agora mesmo!
+2448a7|Ah… Eu já achava que não estava à altura…
+2448cd|Oi, sou {V04}. Aprendiz nº {V03} de {V02}!
+2448f5|{V04} me disse que seria bom montar este time: um {V03} com {V02}
+244939|e um {V03} que sabe usar {V02}.\pNada mau, né? Quer formar um time comigo?
+244989|Tá, será um prazer! Espero que você não atrapalhe! Vou fazer o meu registro agora.
+2449e6|Hã? Por que me recusou? Você não sabe julgar as pessoas!
+244a23|Sou {V04} e faço TRIATLO. Vivo sem tempo, com corrida, treino e rap.\pTambém sou aprendiz nº {V03} de {V02}.
+244aa9|{V04} recomendou isto. Um {V03} com {V02}
+244ad6|e um {V03} com {V02}.\pMe esforço muito para criá-los, mesmo sem tempo.\pVamos formar um time e tentar a sorte!
+244b52|Valeu, assim é que se fala! Espere aí enquanto faço o registro, tá?
+244b93|Arranjei tempo na agenda para vir aqui! Ah, não faça isso!
+244bd2|Oi! Como vai?\pSou {V04}, aprendiz nº {V03} de {V02}. Muito prazer!
+244c18|Escute, escute! Ouça que POKéMON {V04} recomendou. Um {V03} com {V02} e
+244c6e|um {V03} com {V02}. Claro que os criei muito bem!\pE aí, quer formar um time? Com certeza vai ser uma ótima dupla!
+244cd6|Oba, acho que vai ser divertido! Vou fazer o registro!
+244d07|Ah, que maldade! Eu fui bem recomendado, sabia?
+244d36|Permita que eu me apresente. Sou {V04}.\pSou aprendiz nº {V03} de {V02}.
+244d82|Segui o sábio conselho de {V04} e criei o meu time: um {V03} com {V02}
+244dc6|e um {V03} com {V02}.\pPor favor, aceite formar um time comigo!
+244dfe|Oh… Que alegria! Prometo dar o melhor de mim!\pClaro que vou fazer o registro! Espere, por favor!
+244e5b|Eu esperava ir com você, {V01}…
+244e7e|Ai! Você falou comigo! Que… Que alegria!\pSou {V04}! Aprendiz nº {V03} de {V02}!
+244eca|Com o conselho de {V04}, treinei um {V03} com {V02}
+244ef4|e um {V03} com {V02}.\pPor favor, realize o meu desejo! Quero formar um time com você!
+244f4f|Ai! Que… Que tontura! Agradeço muito! Vou já fazer o registro!
+244f98|Buááá! Você não tem pena? Mas assim fica mais legal ainda…
+244fd3|Iihaa! Sou aprendiz nº {V03} de {V02}!\p{V04} é o meu nome, alô, alô!
+245013|{V04}, meu mentor, recomendou um {V03}, mestre de {V02},
+24503d|e um {V03}, mestre de {V02}.\pCoisa boa, né? Vai formar um time comigo, não vai?
+245087|Tá, excelente! Vou fazer o registro bem rápido!
+2450c0|Gwaaah! Você é mesmo calculista, {V01}!
+2450e6|Ei! É um problemão! Hoje é o último dia da BATTLE TOWER!\p… … … … … … Brincadeira!\pTodos me chamam de {V04}, e eu também! Sou aprendiz nº 1.000 de {V02}! Na verdade, nº {V03}!
+245196|{V04} me deu conselhos. Um {V03} com {V02} e
+2451bd|um {V03} com {V02}. Tenho dez de cada! Na verdade, só um de cada!\pQue tal? Quer batalhar num time comigo?
+24522f|Uhul! Vou dar um POKéMON para você por isso!\pBrincadeira! Mas o registro eu vou mesmo fazer, tá?
+24529a|Ah, que frieza! Vou ter que destruir a BATTLE TOWER por isso!\pClaro que não vou!
+2452ef|Ei, ei, aqui a batida vai! Com POKéMON ninguém me distrai!\pSou {V04}, o MARINHEIRO do rap. Rimo até com ketchup!\pAprendiz nº {V03} de {V02}, oi! Não me dispense depois!
+2453b4|Com o conselho de {V04} eu segui, e o time do meu orgulho está aqui! Um {V03} com {V02}
+245406|e um {V03} com {V02}!\pEste encontro é para comemorar, com uma vitória em time para celebrar!
+245464|Ei, ei, gostei de você! O registro já vou fazer!
+2454a3|Ah, ei, {V01}, que frieza é essa! Assim a conversa nem começa!
+2454d6|Uhul! Ah, não fuja! Eu só estava brincando!\pOi! Sou {V04}! Aprendiz nº {V03} de {V02}!
+245535|{V04} me disse o que fazer. Então um {V03} com {V02}
+24555f|e um {V03} com {V02} fui escolher.\pE aí, o que me diz? Vamos, me faça feliz!\pPor favor, eu imploro! Me deixe ir com você, ou eu choro!
+2455ec|Yeah! A sorte está comigo! Que bom ir com você, amigo!\pAntes de ir para a ação, vou fazer a inscrição!
+245656|Está me dizendo não? {V01}, partiu meu coração!
+24568a|Cof!\pAh, desculpe, peguei uma gripe. Mas os meus POKéMON estão bem.\pMeu nome é {V04}, aprendiz nº {V03} de {V02}. Cof!
+2456f5|Segui à risca o conselho de {V04} e montei o meu time com um {V03} com {V02} e
+245740|um {V03} com {V02}.\pTreinei com eles todo dia, até com vento e chuva.\pAcho que é por isso que peguei esta gripe.\pÉ assim que eu sou. Quer formar um time comigo?
+2457d9|Valeu, fico feliz! Cof, cof! Espere enquanto faço o registro.
+24581f|Ah, não quer? {V01}, acho que a gente daria uma boa dupla.
+245851|Ah, alô! Que nervoso.\pSou {V04}. Aprendiz nº {V03} de {V02}.
+24589c|{V04} disse que este time é bom: um {V03} com {V02} e
+2458ce|um {V03} com {V02}.\pFico sem jeito de pedir, mas me deixa ir com você?
+245923|Puxa, que bom! Tenho vergonha, mas vou dar o melhor de mim!\pVou fazer o registro.
+24597f|Ah, não diga não, por favor! Já fico sem jeito o bastante…
+2459be|Sou {V04}, é verdade. Sou aprendiz nº {V03} de {V02}.
+2459f7|{V04} recomendou o meu time.\pO conselho pareceu sincero, então trouxe o meu {V03} com {V02} e
+245a5f|o meu {V03} com {V02}.\pSe for possível, gostaria que me aceitasse no seu time.
+245ab4|Vai mesmo me aceitar? Seria terrível se não fosse verdade.\pMas, se você topou, tudo bem. Vou fazer o nosso registro.
+245b3e|Hm? Mas por que recusaria? Isso é alguma piada sua?
+245b79|Sou {V02}, e sou uma LASS!
+245b91|O que eu tenho é um {V03} com {V02} e
+245bbd|um {V03} com {V02}. São esses que estão comigo.\pQuer formar um time comigo?
+245c05|Obrigada! Vou fazer o registro!
+245c2d|Não quer formar um time comigo? Vai se arrepender!
+245c66|Alô!\pSou {V02}, um YOUNGSTER!
+245c7f|Quer saber o que eu tenho? Um {V03} com {V02} e
+245cac|um {V03} com {V02}!\pVai formar um time comigo, não vai?
+245ce6|Oba! Vou fazer o registro, tá?
+245d07|Ah! Com os meus POKéMON, ninguém ia parar a gente!
+245d4b|Uhul! Sou {V02}, um HIKER!
+245d60|Sabe o que trago comigo? O meu {V03} com {V02} e
+245d8d|o meu {V03} com {V02}!\pParece bom, hein? Quer formar um time?
+245dc7|Uhul! Então vou fazer o registro.
+245df0|Eu queria ter batalhado com você ao meu lado.
+245e20|Alô! Sou {V02}, e sou uma BEAUTY!
+245e41|Sabe o que eu tenho criado? Um {V03} com {V02} e
+245e78|um {V03} com {V02}!\pO que acha? Quer formar um time comigo?
+245ebd|Que maravilha! Vou já fazer o registro!
+245eec|Que decepção!\pNós dois, lado a lado, seríamos os melhores!
+245f2b|Ei!\pSabe quem eu sou? Sou {V02}, o FISHERMAN!
+245f58|Trago comigo um time com um {V03} com {V02} e
+245f87|um {V03} com {V02}.\pE aí, que tal? Quer batalhar ao meu lado?
+245fc6|Bom, bom! Deixe comigo!\pVou fazer o nosso registro agora.
+246002|E a gente combinava tão bem…
+246020|É um prazer conhecer você. Sou {V02}, uma LADY.
+246051|Estou acompanhada de um time com um {V03} com {V02} e
+246082|um {V03} com {V02}.\pEspero ter a sua aprovação. Gostaria de formar um time com você.
+2460d5|Agradeço de coração. Vou cuidar do registro.
+24610d|Tenho certeza de que vai se arrepender de não me ter no seu time.
+24614a|Sou {V02}, do TRIATLO!
+24615d|O que eu tenho… Um {V03} com {V02} e
+24617d|um {V03} com {V02}! É essa a minha dupla!\pPor favor? Quer formar um time comigo?
+2461c7|Puxa, valeu! Vou fazer o registro no balcão.
+2461f5|Nós dois, lado a lado, seríamos muito fortes, com certeza!
+24622a|Oi! Sou {V02}, um BUG CATCHER!
+246244|Olhe só o que eu tenho! Um {V03} com {V02} e
+24626e|um {V03} com {V02}!\pEntão, escute! Quer formar um time?
+2462aa|Entendi!\pVou fazer o registro lá no balcão.
+2462e4|Ah, os meus POKéMON são demais. Espero que não se arrependa!
+24631f|Bom dia! Sou {V02}, um SCHOOL KID!
+24633c|O que eu tenho criado é um {V03} com {V02}
+24636b|e um {V03} com {V02}.\pNada mau, não acha? Gostaria de formar um time?
+2463c5|Muito obrigado! Vou resolver o registro.
+2463ff|Que pena…\pEu esperava aprender com você no mesmo time…
+246449|Ei! Vou dizer quem eu sou! Sou {V02}, um RICH BOY!
+246478|Adivinhe o que eu tenho! Um {V03} com {V02} e
+24649d|um {V03} com {V02}!\pOfereço a você a chance de estar num time comigo.
+2464ee|Jogada esperta!\pVou terminar o registro bem rápido!
+246529|Você recusa logo a mim? Vai se arrepender, com certeza!
+246571|Hiah! Sou {V02}, um BLACK BELT.
+24658c|Meus companheiros são um {V03} com {V02}
+2465b5|e um {V03} com {V02}.\pPor favor, realize o meu desejo! Permita que eu forme um time com você!
+246605|Hiah! Vou fazer o registro já, já!
+24662a|Entendo… Espero uma chance no nosso próximo encontro…
+246662|Oi! Sou {V02}, e sou um TUBER!
+246686|Vou contar o que eu tenho. Um {V03} com {V02} e
+2466b4|um {V03} com {V02}! Posso entrar no seu time, por favor?
+2466e6|Oba! Vou fazer o nosso registro agora!
+24670a|Se a gente formasse um time, seria tão forte!
+246741|Saudações… Sou {V02}, uma HEX MANIAC…
+246760|Trago comigo um {V03} com {V02} junto com
+246791|um {V03} com {V02}…\pEu suplico… Junte-se a mim num time…
+2467c4|Agradeço… Vou fazer o registro…
+2467e6|Eu queria tanto ir com você…
+2467ff|Como vai? Sou {V02}, e crio POKéMON, pois sou BREEDER!
+246831|Estou criando uns bem bons! Um {V03} com {V02} e
+246864|um {V03} com {V02}!\pQue tal? Quer formar um time comigo?
+2468a7|Muita bondade sua!\pVou cuidar do registro, então espere bem aqui!
+2468fe|Eu queria tanto formar um time com você…
+24692b|Ora, alô! Sou {V02}, do TRIATLO!
+24694b|Quer saber com quem eu corro? Um {V03} com {V02} e
+24697c|um {V03} com {V02}!\pE então? Quer formar um time comigo?
+2469b4|Muito bem!\pVou ser rápido e resolver todo o registro!
+2469f1|Você e eu, a gente seria o máximo. Que pena…
+246a22|Ei, olá! O meu nome é {V02}! Faço TRIATLO!
+246a4e|Corro com o meu time resistente: um {V03} com {V02} e
+246a85|um {V03} com {V02}!\pNada mau, hein? A gente devia formar um time!
+246acf|Muito bem! Vou fazer o registro num instante!
+246af7|Eu queria muito batalhar ao seu lado…
+246b2b|Sou {V02}, uma BATTLE GIRL!
+246b3f|Tenho treinado um {V03} com {V02} e
+246b6b|um {V03} com {V02}!\pGosta dessa dupla? Que tal a gente formar um time?
+246bb2|Ora, obrigada!\pVou fazer o registro agora mesmo!
+246be9|Com você, achei que dava para formar o melhor time de todos…
+246c22|Sou {V02}, do TRIATLO!
+246c35|Tenho corrido com um {V03} que sabe usar {V02}
+246c6c|e um {V03} com {V02}!\pA gente podia formar um time. Não seria ótimo?
+246cb3|Valeu!\pVou fazer o nosso registro, e é agora mesmo!
+246ce9|Ah, que pena. A gente seria o time mais forte de todos!
+246d2d|Eu? Sou {V02}, um TUBER!
+246d3f|O que eu tenho aqui? Um {V03} com {V02} e
+246d6a|um {V03} com {V02}!\pEi? Vai formar um time comigo, né?
+246d9e|Tá!\pVou fazer o registro! Vamos arrasar!
+246dd3|Os meus POKéMON são fortes mesmo… Que pena que você não quer.
+246e1a|Yeah! Pode me chamar de {V02}, GUITARIST!
+246e39|Olhe só a minha turma! Um {V03} com {V02} e
+246e64|um {V03} com {V02}!\pYeah! Que loucura, né? Temos que fazer um dueto em time!
+246eb6|Yeah! É isso aí! Vou já fazer esse tal registro!
+246eee|Os meus POKéMON são do rock! Vai se arrepender, ouviu?
+246f21|É um prazer. Sou {V02}, um GENTLEMAN.
+246f4c|Estou acompanhado do meu fiel {V03} com {V02} e
+246f7b|de um {V03} com {V02}.\pPosso convidar você a formar um time comigo?
+246fcc|Ah, agradeço a confiança. Vou resolver o registro.
+247013|Que infelicidade…\pVou aguardar com vontade a próxima chance…
+24705b|Alô, sou {V02}, e sou POKéFAN.
+24707d|Trago comigo agora um {V03} que sabe o golpe {V02} e
+2470b2|um {V03} com {V02}.\pGosta do que vê? Por que não forma um time comigo?
+2470fd|Que bom! Vou cuidar do registro!
+24712a|Os meus POKéMON são de primeira… Que pena que não percebe isso.
+24716c|Hm! Sou {V02}, e sou EXPERT, sim!
+24718d|Os POKéMON que eu fortaleci são um {V03} com {V02} e
+2471c7|um {V03} com {V02}!\pO que me diz de um time comigo?
+2471fb|Hm! Vou já fazer o registro! Vamos os dois dar o melhor!
+247238|Espero que a sua escolha seja mesmo a certa…
+247268|Alô, alô. Sou {V02}, e sou EXPERT.
+247291|Criei os meus POKéMON com cuidado. Um {V03} com {V02} e
+2472c7|um {V03} com {V02}: é o que eu tenho.\pNão gostaria de formar um time comigo?
+247313|Bom, bom. Vou já cuidar do registro.
+247348|Talvez a gente forme um time no próximo encontro.
+24737a|Sou {V02}, um DRAGON TAMER!
+24738f|O time que eu venho fortalecendo é um {V03} com {V02} e
+2473c6|um {V03} com {V02}!\pQue tal? Quer formar um time comigo?
+2473fb|Tá, vou dar tudo de mim! Vou fazer o registro agora, certo?
+247438|Você não vai achar muita gente mais forte que eu!
+247470|Sou {V02}, um BIRD KEEPER!
+247484|Que POKéMON eu tenho? Um {V03} com {V02} e
+2474af|um {V03} com {V02}.\pNão acha que daríamos um time decente?
+2474ec|Ótimo, valeu! Vou cuidar do registro!
+24751d|Os meus POKéMON e eu somos fortes. Que decepção.
+24754a|Sou {V02}, um NINJA BOY!
+24755c|O meu time POKéMON tem um {V03} com {V02} e
+24758b|um {V03} com {V02}!\pVamos formar um time!
+2475bc|Oba! Deixe eu fazer o registro!
+2475d5|Vai se arrepender de não ter os meus POKéMON fortes do seu lado!
+24760d|Alô! Sou {V02}, uma PARASOL LADY!
+247629|Estão comigo agora o meu {V03} com {V02} e
+247655|um {V03} com {V02}.\pNão são uns amores? Quer formar um time com a gente?
+24769b|Muito obrigada!\pVou fazer o registro no balcão. Não vamos nos decepcionar!
+2476ed|Os meus POKéMON são fortíssimos. Que decepção…
+247724|Alô. Sou {V02}, e sou um BUG MANIAC!
+247749|Achei os meus POKéMON, sim. Um {V03} com {V02} e
+24777a|um {V03} com {V02}: foi o que achei.\pTeria interesse em formar um time?
+2477ce|Tá! Entendido!\pO registro não vai demorar!
+247807|Com os POKéMON que achei, a gente não perderia…
+247838|Ahoy! Sou {V02}, um MARINHEIRO!
+247854|Veja o meu orgulho e a minha alegria! Um {V03} com {V02} e
+247889|um {V03} com {V02}!\pClaro que você não vai recusar. Vamos formar um time, certo?
+2478dd|Eu não esperava menos! Vou fazer o registro agora.
+24790d|A gente passaria como um furacão pelos rivais! Que pena!
+247942|Oi, sou {V02}. Sou COLLECTOR.
+24795f|As joias da minha coleção são o meu {V03} com {V02} e
+247991|um {V03} com {V02}!\pBacana, né? A gente devia formar um time.
+2479ce|Ah, é!\pBom, não vamos perder tempo. Vou fazer o registro de nós dois.
+247a18|Puxa, que chato. Você não dá valor aos meus POKéMON.
+247a51|Oi, sou {V02}. Sou POKéMON RANGER.
+247a76|Quem me faz companhia é um {V03} com {V02} e
+247aa1|um {V03} com {V02}!\pNão acha que daríamos um time impressionante?
+247ae3|Que ótimo! Vou cuidar do registro agora.
+247b16|Da próxima vez, escolha os meus POKéMON, tá?
+247b3e|O meu nome é {V02}. Sou POKéMON RANGER!
+247b62|Vou falar do meu time. Tenho um {V03} com {V02} e
+247b9b|um {V03} com {V02}!\pQue tal formar um time com a minha turminha?
+247be7|Vamos dar o nosso melhor! Vou fazer o registro rapidinho!
+247c23|Espero que da próxima vez escolha os meus POKéMON.
+247c4e|É um prazer. Sou {V02}. Considero-me uma AROMA LADY.
+247c8c|Viajo com um {V03} com {V02} e
+247cb2|um {V03} com {V02}.\pEspero que sejam do seu agrado. Gostaria de formar um time comigo?
+247d07|É uma honra. Vou já fazer o registro.
+247d4e|Seria maravilhoso formar um time no nosso próximo encontro.
+247d97|Quer saber quem eu sou? Sou {V02}, o RUIN MANIAC!
+247dc7|Os POKéMON que trago comigo são um {V03} com {V02} e
+247dfe|um {V03} com {V02}!\pIntrigante, hein? Que tal a gente formar um time?
+247e3e|É uma decisão sensata! Vou cuidar da papelada do registro.
+247e7e|Hmm… Eu acho que os meus POKéMON são fortes…
+247ea1|Sou {V02}, um COOLTRAINER!
+247eb5|Os POKéMON que tenho agora são um {V03} com {V02} e
+247ee9|um {V03} com {V02}. Legal, né?\pNão acha que seria bem legal a gente formar um time?
+247f3f|Legal! Vou fazer o registro num instante!
+247f6d|Achei que a gente ia formar o melhor time do mundo.
+247fa3|Sou {V02}, COOLTRAINER!
+247fb7|O time que tenho criado tem um {V03} com {V02} e
+247fe9|um {V03} com {V02}.\pParece bom? Que tal a gente formar um time?
+248031|Beleza! É melhor eu fazer o registro.
+24805e|Eu já pensava em como seríamos um time forte…
+24808d|Eeei! Sou {V02}, o POKéMANIAC!
+2480ab|O que um cara como eu tem? Um {V03} com {V02} e
+2480dc|um {V03} com {V02}, é isso!\pVamos nessa! Vamos sair pisando forte num time!
+248128|Boa escolha! Vou fazer o registro de nós dois!
+248151|Os meus POKéMON são brutais! Se você se arrepender, a culpa não é minha!
+24818e|Ei, olá! Sou {V02}, um KINDLER!
+2481a9|Sabe o que o meu treino cozinhou? Um {V03} com {V02} e
+2481e1|um {V03} com {V02}!\pE aí, o que me diz? Quer formar um time?
+248221|Muito bem! Vou cuidar do registro.
+24824f|Prometa formar um time comigo da próxima vez que a gente se encontrar.
+248297|Sou {V02}, e sou um CAMPER!
+2482b1|Tenho criado um {V03} com {V02} e
+2482dc|um {V03} com {V02}.\pAcha que seria divertido formar um time? Aposto que sim!
+248321|Yeah! Lá vou eu fazer o registro!
+24833d|Da próxima vez, tá? Quero estar no seu time.
+248369|Alô! Sou {V02}, e sou uma PICNICKER!
+24838d|Os POKéMON que eu tenho levado são um {V03} com {V02} e
+2483c1|um {V03} com {V02}.\pTem interesse em formar um time comigo?
+248401|Ora, obrigada! Vou fazer o registro agora.
+248431|Seria bom se eu pudesse ir com você outra hora.
+248467|Sou {V02}, um PSYCHIC!
+248477|A dupla que eu tenho criado é um {V03} com {V02} e
+2484ac|um {V03} com {V02}.\pGostaria de formar um time comigo?
+2484e7|Claro! Vou cuidar do registro!
+248517|Se a gente se vir de novo, aí sim quero formar um time com você.
+248553|Sou {V02}. Sou PSYCHIC.
+24856a|Um {V03} com {V02} e
+24857d|um {V03} com {V02}: são os meus discípulos.\pA ideia de formar um time não deixa você com curiosidade?
+2485e5|Agradeço. Vou tratar do registro.
+248614|Espero que haja outra chance de formar uma aliança.
+24864e|Sou {V02}, SCHOOL KID!
+248661|Um {V03} com {V02}
+248671|e um {V03} com {V02} são a minha dupla POKéMON.\pPosso formar um time com você, por favor?
+2486c6|Oba, que bom! Vou já fazer o registro no balcão!
+2486ff|Por favor? Posso ir com você da próxima vez?
+248725|Oi! O nome é {V02}! Sou POKéMON BREEDER!
+248751|Os POKéMON que criei são um {V03} com {V02} e
+248781|um {V03} com {V02}.\pInteressante, né? Então, que tal formar um time?
+2487c9|Muito bem! Pode deixar o registro comigo!
+2487f7|Da próxima vez você tem que formar um time comigo, certo?
+248829|Sou {V02}, e digo com orgulho que sou POKéFAN.
+24885b|Os POKéMON queridos que criei são um {V03} com {V02} e
+248892|um {V03} com {V02}.\pNão são as coisas mais fofas? A gente devia formar um time!
+2488d8|Que gentileza! Já vou fazer o registro!
+248908|Saiba que os meus queridos POKéMON são os melhores. Que irritante!
+24894b|Oi, sou {V02}, SWIMMER.
+24895f|Um {V03} com {V02}
+24896f|e um {V03} com {V02}: foram esses que treinei.\pVocê e eu, vamos formar um time.
+2489bd|Que legal! Vou fazer o registro de nós dois.
+2489e7|Se a gente se vir de novo, você me deve um time!
+248a10|E aí, tudo certo? Sou {V02}, e faço TRIATLO.
+248a40|Tenho uns POKéMON decentes. Um {V03} com {V02} e
+248a72|um {V03} com {V02}!\pSeria legal formar um time com você, então que tal?
+248ac0|É isso aí! Espere enquanto faço o registro, tá?
+248aeb|Espero que me deixe ir com você da próxima vez, que tal?
+248b22|Sou {V02}, do TRIATLO!
+248b39|Um {V03} com {V02} e
+248b4c|outro {V03} que sabe usar {V02}. É essa a minha dupla.\pO que acha? Eu diria que daríamos um bom time.
+248bb4|Gostei da resposta! Vou fazer o registro bem rápido!
+248bee|Vai me dar outra chance de formar um time, não vai?
+248c2e|Oi! Alô! Sou {V02}, e sou SWIMMER!
+248c5b|Olhe só o que eu tenho criado! Um {V03} com {V02} e
+248c90|um {V03} com {V02}!\pBacana, né? Seria bacana formar um time também!
+248ccf|Fico feliz! Vou já resolver esse registro!
+248d04|Se a gente se vir de novo, tem que formar um time comigo. Combinado?

@@ -1,0 +1,564 @@
+# Emerald (English, USA/Europe): the towns and the routes, outdoors.
+1dd64a|Sou o GURU DA ENERGIA! Vou dar tudo de mim e vender o que você precisa!
+1dd68a|Oh? Seu {V02}…
+1dd697|Ele se esforçou de um jeito incrível!\pComo prêmio, dê a ele esta EFFORT RIBBON.
+1dd6e3|{V01} recebeu a EFFORT RIBBON.
+1dd702|{V01} pôs a EFFORT RIBBON em {V02}.
+1dd722|Vocês precisam se esforçar um pouco mais.\pSe fizerem isso, dou algo bem legal ao seu POKéMON.
+1dd77b|Oh! Essa EFFORT RIBBON ficou ótima em {V02}!
+1dd7ad|A luz do farol chega a dezenas de quilômetros.\pSerá que ela não assusta os POKéMON do mar?
+1dd81a|Ooh, olhe isto!\pAs algas daqui são frescas e cheias de vida.\pOra, parece até que elas vão se levantar e atacar!
+1dd8a6|Onde a água é limpa, há fartura de alimentos.\pE, onde as pessoas se juntam, logo nasce um mercado.\pÉ assim que uma cidade nasce e cresce.
+1dd93d|Fazer compras sentindo o cheiro do mar…\pSLATEPORT é um lugar maravilhoso!
+1dd999|Se você puser BONECOS ou ALMOFADAS no chão, eles sujam.\pVou comprar uns BRICKS para os meus BONECOS e ALMOFADAS não ficarem sujos quando eu deixá-los por aí.
+1dda34|Uaaah! Também vou competir na BATTLE TENT!\pMas, antes, preciso pegar uns POKéMON!
+1dda9a|Ufa… Estou só o pó…\pVim andando de MAUVILLE CITY. Mas, puxa, esta cidade é enorme.\pSe eu soubesse, teria vindo de BIKE.
+1ddb21|STERN, que construiu o MUSEU, também é o líder de uma equipe de exploração do fundo do mar.\pPor isso todos o chamam de CAP. STERN.
+1ddbac|O que é aquilo ali? Que fila comprida…
+1ddbd5|Quando eu era criança, ia muito ao MUSEU.\pDepois de ver tudo, eu sonhava com os mistérios do mar.
+1ddc4f|Ei! Não empurre! Isto aqui é uma fila, não está vendo?
+1ddc8a|A regra da TEAM AQUA é se reunir e se dispersar no próprio local da operação, entendeu bem?
+1ddcd5|Nosso CHEFE é brilhante.\pO que ele quer com um MUSEU?
+1ddd18|Qual será o novo plano?\pO CHEFE é assustador quando fica bravo. Melhor eu não errar nada…
+1ddd7d|Se tem algo no MUSEU que nos serve, temos que levar tudo!
+1dddc0|Ei, você aí! Não fure a fila!
+1ddddf|Uma fila comprida, é?\pLembra as vezes em que fiz fila para comprar jogos de sucesso…
+1dde2f|Por que estamos na fila e pagando? É só entrar à força!
+1dde6e|O quê? O que você quer?
+1dde86|Quer ler esta placa? Eu leio para você!
+1ddeb8|Vejamos…\pHã… Acho que diz algo como “a vida no mar não tem fim”.\pÉ, tenho quase certeza de que é isso.
+1ddf32|Grumble…\pEu devia ter trazido meu Game Boy Advance para não me entediar na fila…\pGrumble…
+1ddf8d|Quando a operação acabar, levo vocês a uma fonte termal!\pFoi o que o nosso líder disse. Mal posso esperar!
+1ddff7|O mar é tão imenso…\pSerá que ele foi feito das lágrimas dos POKéMON?
+1de04b|Sabe o que fazem com os navios velhos demais para navegar?\pEles são afundados no mar e viram casa para os POKéMON.
+1de0d2|Sempre que venho aqui, me empolgo e compro demais.
+1de10e|Para mudar o apelido do seu POKéMON, procure o AVALIADOR DE NOMES. Só ele pode ajudar você com isso.
+1de16c|Não dá para mudar o apelido de um POKéMON recebido em troca.\pO carinho do TREINADOR original está naquele apelido.
+1de1ec|Abriram há pouco uma BATTLE TENT em SLATEPORT.\pGINÁSIOS são legais, mas a BATTLE TENT é incrível do jeito dela.\pVocê devia achar POKéMON fortes para ir à BATTLE TENT!
+1de28e|Eu esperava que fosse alguém famoso, para pedir um autógrafo.\pMas quem estão entrevistando? Não é o CAP. STERN?
+1de30c|Aquela repórter é tão legal e bonita.\pQuando eu crescer, vou ser jornalista internacional!
+1de376|O CAP. STERN disse que acharam algo no fundo do mar.\pO que será? O que pode ser?
+1de3e2|O que está acontecendo?\pO bom CAPITÃO voltou do fundo do mar com um peixão?
+1de43d|Ei! Estão vendo? Eu estou na TV?
+1de460|Uma entrevista para a TV! Aqui! O CAPITÃO é uma celebridade!
+1de491|TY: Certo, CAP. STERN, um belo sorriso para a câmera!
+1de4c4|GABBY: Entendi, entendi. Que experiência valiosa a sua…
+1de502|CAP. STERN: Sim, de fato. Queremos seguir em frente com a exploração.
+1de54a|GABBY: Que maravilha, CAP. STERN! Obrigada por achar um tempo na sua agenda cheia para falar conosco.\pEsperamos entrevistar o senhor de novo, com mais descobertas!
+1de5f7|CAP. STERN: Ufa…\pFoi a minha primeira vez na TV. Que nervoso que dá.
+1de64f|Oh! {V01}{V05}! Você está com uma cara ótima!\pFizemos uma grande descoberta no fundo do mar.\pAchamos uma caverna submarina na ROUTE 128.\pAchamos que ali vive um POKéMON que diziam estar extinto há muito tempo.
+1de724|Fufufu… CAP. STERN, eu presumo.\pNós, da TEAM AQUA, vamos assumir o controle do seu submarino!\pNão adianta reclamar! Esperamos a sua total cooperação!\pFufufu… Apenas olhe e aprenda o que a TEAM AQUA planejou!
+1de7f7|CAP. STERN: O que foi isso?\pParecia alguém com um megafone…\pDe onde veio?
+1de860|Veio do PORTO!\pO submarino! Estão tentando levá-lo!
+1de8a0|{V01}{V05}! Por favor, venha comigo!
+1de8bc|BATTLE TENT, SLATEPORT|“Ache o POKéMON supremo!”
+1de8f8|ESTALEIRO DO STERN\p“Procura-se: marujo para qualquer corrente.”
+1de940|ESTALEIRO DO STERN\p“A balsa S.S. TIDAL está quase pronta para ligar os portos de SLATEPORT e LILYCOVE. Aguardem a grande estreia!”
+1de9aa|ESTALEIRO DO STERN\p“O embarque na balsa S.S. TIDAL, entre SLATEPORT e LILYCOVE, é feito aqui pertinho, no PORTO da cidade.”
+1dea0b|FÃ-CLUBE POKéMON|“Chamando todos os fãs!”
+1dea3b|“O mar sem fim sustenta toda a vida.”\pMUSEU OCEÂNICO
+1dea6f|SLATEPORT CITY\p“O porto onde pessoas e POKéMON se cruzam.”
+1deaaf|FEIRA DE SLATEPORT|“Itens que só existem aqui!”
+1deae3|PORTO DE SLATEPORT\p“A balsa S.S. TIDAL está em obras no ESTALEIRO.\p“O serviço deve começar em breve.”
+1deb5a|PORTO DE SLATEPORT\p“Faça um belo passeio na balsa S.S. TIDAL.”
+1deba0|CASA DO AVALIADOR DE NOMES|“Avaliamos apelidos.”
+1debce|Quando se fere, um POKéMON selvagem se cura mastigando FRUTAS.\pVocê sabia?\pAlguém viu isso e teve a ideia de fazer remédio de FRUTAS.\pVocê sabia?\pPara virar remédio, a FRUTA precisa ser moída até virar pó.\pVocê sabia?\pParece que você se interessa por FRUTAS!\pTenho algo bom para alguém assim.
+1ded27|Instalei há pouco máquinas de moer FRUTAS nos CENTROS POKéMON.\pAs máquinas de BERRY CRUSH ficam no segundo andar.\pVocê sabia?\pVocê pode fazer BERRY POWDER para mim com elas?\pFaço todo tipo de remédio se você trouxer bastante BERRY POWDER.
+1dee40|Trouxe BERRY POWDER para mim?
+1dee67|Quer trocar pelo quê?
+1dee90|Certo, quer trocar o seu BERRY POWDER por {V02}?
+1deec9|Ah, que pena. Seu BERRY POWDER não é suficiente.
+1deef7|Que belo BERRY POWDER! Vai dar um ótimo remédio.\pQuer trocar mais BERRY POWDER por outra coisa?
+1def79|Certo! Quando tiver mais BERRY POWDER, traga para mim!
+1defbc|Volte se quiser trocar BERRY POWDER por remédios.\pMinha barraca está sempre aqui.\pVocê sabia?
+1df032|SCOTT: Hã? Acho que já vi você em algum lugar.\pEu já me apresentei? Se não, meu nome é SCOTT.\pVi a TEAM AQUA sair correndo daqui como se fugisse de abelhas.\pDeixe eu adivinhar: foi você?
+1df0fe|SCOTT: Hmm… Talvez, só talvez, este TREINADOR…
+1df12b|SCOTT: Muito bem! Acho que vamos ter uma boa amizade.\pEntão, vamos registrar um ao outro no POKéNAV.\p… … … … … …
+1df1a6|Um tal de SCOTT foi registrado no POKéNAV.
+1df1d3|SCOTT: Eu queria ir junto com você, mas também quero ficar de olho no talento de outras pessoas por aí.\pEntão vou passear por outras cidades.\pAté mais, {V01}{V05}!
+1df28c|SCOTT: Oh, ei! Se não é {V01}{V05}!\p{V01}{V05}, deixe eu adivinhar: você vai encarar a BATTLE TENT?\pIsso! Boa ideia! É uma ideia excelente!\pAfinal, um TREINADOR forte combina com a BATTLE TENT!\pDê o melhor de si!
+1df7dc|TIO: Deve ser por causa dos POKéMON que este menino anda mais animado… Mas agora já está animado até demais…
+1df845|WALLY: Ah, TIO, por favor?\pQuero desafiar este GINÁSIO e ver o quanto melhorei.\pPor favor? Posso?
+1df8b9|TIO: Calma aí, WALLY.\pDesde que passou a viver com POKéMON, você ficou bem mais forte.\pMas não acha demais desafiar um GINÁSIO assim, de repente?
+1df963|WALLY: Não é demais.\pSe eu juntar forças com o RALTS, venço qualquer um!
+1df9b2|WALLY: Ah! Oi, {V01}!\pFiquei bem mais forte desde aquele dia.\p{V01}, quero que você e o meu TIO vejam isso.\p{V01}, por favor, quer batalhar comigo?
+1dfa4a|WALLY: Ah… Se você não batalhar, {V01}, meu TIO não vai saber que fiquei forte de verdade.
+1dfaa5|TIO: {V01}{V05}, não é? Pelo WALLY, posso pedir que você batalhe com ele, só desta vez, para ele sossegar?\pDo jeito que está, acho que ele não vai ouvir ninguém.
+1dfb42|WALLY: {V01}, por favor! Batalhe comigo.
+1dfb6d|WALLY: {V01}, obrigado.\pCerto… Lá vou eu!
+1dfb96|WALLY: … … … … … … …\p… … … … … … … …\pEu perdi…
+1dfbc3|WALLY: TIO… Vou voltar para VERDANTURF…
+1dfbed|{V01}, obrigado. Ser TREINADOR é difícil, não é?\pNão basta ter POKéMON e mandar batalhar. Ser um TREINADOR de verdade é muito mais do que isso, agora eu sei.
+1dfc8a|TIO: WALLY, não precisa ficar tão triste.\pOra, o que impede você de ficar cada vez mais forte?\pVamos, vamos para casa. Todos estão esperando.
+1dfd34|TIO: {V01}{V05}, agora caiu a ficha. Foi você que cuidou do WALLY quando ele pegou o POKéMON dele, lá em PETALBURG, não foi?\pVenha nos visitar em VERDANTURF um dia. O WALLY ia adorar a sua visita, tenho certeza.
+1dfeb4|WALLY foi registrado no POKéNAV.
+1dfed5|SCOTT: Hehe… Eu estava vendo a batalha!\pVocê é do grupo de amigos do WALLY, não é?\pMas não pegou leve e venceu de um jeito impressionante.\pIsso! Uma batalha POKéMON de verdade é assim!\pEu adoro TREINADORES como você!\p… … … … … … Vou torcer por você!
+1dffe4|WATTSON: Oh, {V01}{V05}! Você parece ter muita energia! Isso é bom, uahahahaha!\pMuito bem! Decidi! Preciso de um favor, {V01}{V05}!\pMAUVILLE CITY tem uma parte subterrânea, NEW MAUVILLE.\p{V01}{V05}, quero que vá até lá e desligue o GERADOR.\pO GERADOR anda meio maluco. Está ficando perigoso.\pTome, esta é a CHAVE de NEW MAUVILLE.
+1e0154|WATTSON: Não se preocupe. Não vai ser difícil para você.\pA entrada de NEW MAUVILLE fica na água, perto da ROUTE 110. Use SURF.\pÉ isso, então. Confio em você! Uahahahaha!
+1e020e|WATTSON: Uahahahaha!\pEu sabia, {V01}{V05}! Sabia que tinha escolhido a pessoa certa!\pEste é o meu agradecimento: uma TM com THUNDERBOLT!\pLeve, você merece!
+1e02aa|WATTSON: Uahahahaha!\pNada me alegra mais do que ver os jovens tomando a frente!
+1e0301|Sabe, é legal batalhar com os POKéMON e tal…\pMas, se o seu POKéMON se ferir, você tem que cuidar dele.
+1e037c|As ruas daqui vão do norte ao sul e do leste ao oeste.\pPor isso passa todo tipo de gente por aqui.
+1e03fb|Já foi à RYDEL'S CYCLES?\pO dono, o RYDEL, é uma pessoa muito generosa.
+1e044a|Mesmo de BIKE, POKéMON selvagens podem pular em você.
+1e0485|MAUVILLE CITY|“A cidade brilhante da diversão!”
+1e04b7|GINÁSIO DE MAUVILLE CITY|LÍDER: WATTSON|“Alegre e eletrizante!”
+1e0504|“Pedale no cascalho e sacuda a alma!”\pRYDEL'S CYCLES
+1e053c|“Diversão para todos!”|GAME CORNER DE MAUVILLE
+1e056a|Oi, você costuma ver TV?\pEntrou um monte de programas novos e legais.\pA TV é demais. Já vi meus amigos aparecerem lá do nada.\pE, às vezes, colocam você na TV sem nem avisar.\pEu queria aparecer na TV um dia.\pPor isso acho que você devia olhar as TVs sempre que puder.
+1e0699|Oi, tem olhado as TVs por aí?
+1e123f|A DEVON CORPORATION… Todos dizem só DEVON.\pEssa empresa faz todo tipo de produto útil.
+1e12ac|Hm? Um homem suspeito?\pPensando bem, um sujeito estranho virou a esquina, sim.
+1e130d|Já desafiou o GINÁSIO POKéMON?\pAcho que é ao ganhar aquela INSÍGNIA brilhante que os TREINADORES entendem o que se espera deles.
+1e139e|Ei, é a INSÍGNIA do GINÁSIO de RUSTBORO!\pDe todas as INSÍGNIAS, a de RUSTBORO é a mais legal, eu acho.
+1e1407|Oh? Quem é você? Nunca vi seu rosto por aqui.\pVocê acabou de entrar na ESCOLA DE TREINADORES?
+1e1480|Desafiei a LÍDER DE GINÁSIO, mas…\pNão vai ser fácil vencer com o meu POKéMON do tipo FIRE…\pO tipo FIRE não se dá bem contra o tipo ROCK…
+1e1520|O velho marujo MR. BRINEY mora numa casinha à beira-mar.\pDe vez em quando ele vai passear no túnel.
+1e1589|O velho marujo MR. BRINEY mora numa casinha à beira-mar.\pEle disse que ia a SLATEPORT comprar coisas para a PEEKO.\pAquele velho lobo do mar deve adorar a PEEKO.
+1e1633|Uau, você também anda com POKéMON.\pQuando eu crescer, também vou viajar com POKéMON.
+1e1695|ESCOLA DE TREINADORES POKéMON!\pSe eu estudar aqui, será que vou pegar POKéMON raros com facilidade?
+1e16f4|Quando um POKéMON ganha experiência em batalhas, às vezes ele muda de aparência. É uma coisa linda de se ver.
+1e174b|Um POKéMON muda de forma? Se eu visse isso, ia levar um susto!
+1e1789|Um POKéMON recebido em troca cresce rápido.\pMas, sem certas INSÍGNIAS, ele pode não obedecer você…
+1e17fe|Sai! Sai da frente!
+1e1817|Espere! Por favoooor!\pNão leve os meus PRODUTOS!
+1e183e|Ah, é você!\pVocê é o TREINADOR fantástico que me ajudou em PETALBURG WOODS!\pSocorro! A TEAM AQUA me roubou! Preciso recuperar os DEVON GOODS!\pSe eu não conseguir… vou me meter em uma encrenca séria.
+1e1904|Aquele sujeito suspeito… Acho que ele correu para o túnel ali.
+1e194d|Oh! Como foi? E os DEVON GOODS?\pVocê conseguiu! Você os recuperou!\pVocê é mesmo um grande TREINADOR!\pJá sei! Como agradecimento, vou dar outra GREAT BALL a você!
+1e19e5|Você está com itens demais. Não posso dar esta GREAT BALL.
+1e1a21|Com licença! Venha comigo, por favor!
+1e1a49|MAY: Ah, oi, {V01}{V05}!\pColocaram o MATCH CALL no seu POKéNAV!\pVamos registrar um ao outro para falar quando quiser!\p… … … … … …
+1e1adb|MAY foi registrada no POKéNAV.
+1e1afa|MAY: Ah, aliás, passei pelo MR. BRINEY em PETALBURG WOODS.\pAcho que ele ia para a casinha dele à beira-mar.\pComo vai a sua POKéDEX, {V01}{V05}? A minha está ficando boa!\pEntão… Que tal uma batalha?
+1e1bd3|MAY: Ué, o que foi?\pVocê não pegou nem treinou muitos POKéMON?\pIsso não é muito bom para um TREINADOR!
+1e1c48|MAY: E aí, o que acha? Que tal uma batalha aqui?
+1e1c84|MAY: Você acabou de virar TREINADOR, {V01}{V05}. Não vou perder!
+1e1cc1|Eita! Você é melhor do que eu esperava!
+1e1ce7|MAY: Ah, aliás, o MR. BRINEY, por quem acabei de passar…\p{V01}{V05}, você chegou há pouco, então talvez não saiba: ele já foi um navegador muito respeitado por aqui.
+1e1d7d|BRENDAN: Ah, ei, {V01}!\pColocaram o MATCH CALL no seu POKéNAV! Legal!\pVamos registrar um ao outro para falar quando quiser!\p… … … … … …
+1e1e11|BRENDAN foi registrado no POKéNAV.
+1e1e34|BRENDAN: Aliás, {V01}, passei pelo MR. BRINEY em PETALBURG WOODS.\pAposto que ele ia para a casinha dele à beira-mar.\p{V01}, e a sua POKéDEX? Já preencheu alguma página?\pA minha arrasa.\pQuer batalhar para ver o quanto você avançou?
+1e1f2f|BRENDAN: O que foi? Não confia nos seus POKéMON?
+1e1f76|BRENDAN: E aí? Quer batalhar comigo?
+1e1fa9|BRENDAN: Sei que você começou agora, mas não vou pegar leve!
+1e1fe9|Hmm… Você é muito boa.
+1e2002|BRENDAN: Aliás, conhece o MR. BRINEY, por quem acabei de passar?\pVocê chegou há pouco, {V01}, então não deve saber, mas ele já foi um grande marujo.
+1e20a6|“Túnel que poupa tempo quase pronto!”\p…É o que diz a placa, mas também há um grande “X” pintado de vermelho bem em cima das letras…
+1e2128|DEVON CORPORATION\p“Fazemos tudo de que você precisa no dia a dia.”
+1e2167|GINÁSIO DE RUSTBORO CITY|LÍDER: ROXANNE\p“A aluna nota dez que ama ROCK!”
+1e21b3|FILIAL DA DEVON CORP.\p“Entrada só para funcionários da DEVON.”
+1e220b|RUSTBORO CITY\p“A cidade que une a natureza e a ciência.”
+1e2253|ESCOLA DE TREINADORES\p“Ensinamos tudo sobre POKéMON!”
+1e2296|CASA DO CORTADOR
+1e22a5|Andei criando uma função nova para o POKéNAV…\pE ficou ótima!\p{V01}, posso ver esse POKéNAV? Aquele que o nosso PRESIDENTE deu?
+1e2331|Prontinho, {V01}!\pColoquei uma função nova no seu POKéNAV, o MATCH CALL.\pCom ele você conversa com quem está registrado no seu POKéNAV, de onde estiver, na hora que quiser.\p{V01}, o nosso PRESIDENTE STONE já deve estar registrado.\pTeste agora. Ligue para o nosso PRESIDENTE.
+1e2449|Escolha o POKéNAV.
+1e2464|Bom, vou voltar ao trabalho. Cuide-se, {V01}!
+1e249d|Você sabia?\pDá para ter uma batalha 2 contra 2 mesmo sem outro TREINADOR.\pSe dois TREINADORES virem você, e você tiver dois ou mais POKéMON, os dois vão desafiar você.\pNão seria legal vencer os dois por conta própria?
+1e2676|Ninguém acredita, mas eu vi um POKéMON gigante no céu.\pEle voava se contorcendo, rumo à ROUTE 131.\pAliás… Snif… Hã… Você está com cheiro de queimado.\pVocê passou por um vulcão?
+1e2738|Quero ir ao GINÁSIO POKéMON, mas algo bloqueia o caminho.\pDepois de tanto treino na ROUTE 120…
+1e27b6|Trouxe o POKéMON que é o meu orgulho. Desta vez venço a WINONA.
+1e27fe|O solo absorve a chuva, e as árvores crescem com essa água…\pFORTREE CITY existe porque há água e solo.
+1e2880|A cidade é feita de casas em cima das árvores.\pTalvez por isso todos aqui sejam saudáveis e animados.\pAté eu me sinto trinta anos mais jovem.
+1e292e|Viver em cima das árvores é bom.\pMas às vezes POKéMON BUG entram pela janela. Dá cada susto na gente, você nem imagina!
+1e299d|Ouvi dizer que há POKéMON que evoluem quando você os troca!
+1e29e5|Há algo invisível no caminho.
+1e2a08|Há algo invisível no caminho.\pUsar o DEVON SCOPE?
+1e2a48|{V01} usou o DEVON SCOPE.\pUm POKéMON invisível apareceu por completo!\pO POKéMON se assustou e fugiu!
+1e2aac|FORTREE CITY\p“A cidade nas árvores.”
+1e2ae6|GINÁSIO DE FORTREE CITY|LÍDER: WINONA\p“Aquela que voa com as aves pelo mundo.”
+1e3061|MAY: Ué, oi! {V01}{V05}, também veio fazer compras?\pComprei um monte de BONECOS e PÔSTERES.\pClaro, também peguei muitos POKéMON, e estou cuidando direitinho de todos eles, pode acreditar.\pNa verdade, queria saber se você cuida bem dos seus, {V01}{V05}.\pVamos batalhar, e você me mostra os seus POKéMON, {V01}{V05}.
+1e318d|MAY: Ah, por quê? {V01}{V05}, você não treinou os seus POKéMON?\pNão é uma boa atitude para um TREINADOR…
+1e31f5|MAY: Vamos, batalhe comigo para eu ver os seus POKéMON!
+1e3234|MAY: Os POKéMON que eu treinei não vão perder para os seus, {V01}{V05}!
+1e3275|… … … … … … … …\pEu me lembro da nossa batalha na ROUTE 103, {V01}{V05}.\pAquela batalha ajudou você a ficar forte assim, {V01}{V05}, não foi?
+1e32fb|MAY: Estou pensando em voltar para LITTLEROOT em breve.\pPeguei um bom grupo de POKéMON, e a minha POKéDEX está avançando, então vou para casa mostrar ao meu pai.
+1e3398|{V01}{V05}, o que você vai fazer?\pJuntar todas as INSÍGNIAS e desafiar a LIGA POKéMON?\pBom, enquanto você junta INSÍGNIAS, {V01}{V05}, eu cuido da minha POKéDEX. Vou completar a minha antes de você!\pAté mais!
+1e346d|{V01}{V05}, o que você vai fazer?\pVai desafiar a LIGA POKéMON?\pOu vai completar a sua POKéDEX?\pPosso ter perdido na batalha, mas termino a POKéDEX antes de você!\pAté mais!
+1e353a|{V01}{V05}, o que você vai fazer?\pVai desafiar a BATTLE FRONTIER?\pOu vai completar a sua POKéDEX?\pPosso ter perdido na batalha, mas termino a POKéDEX antes de você!\pAté mais!
+1e3608|BRENDAN: Ah, ei, é {V01}.\pVim resolver uma coisa para o meu pai. Não, não vim comprar BONECOS.\pEnfim, faz tempo, hein?\pQuer batalhar para ver quem anda treinando melhor?
+1e36bf|BRENDAN: Ué, o que foi? Está sem confiança?
+1e36fa|BRENDAN: Quer batalhar para ver quem anda treinando melhor?
+1e373c|BRENDAN: Ah, mas você sabe que eu não vou perder para {V01}.
+1e3777|Humpf… Você treinou bastante.\pDói um pouco: eu comecei como TREINADOR antes de você…
+1e37d7|BRENDAN: Eu… Vou voltar para casa, em LITTLEROOT.\pVocê sabe que ajudo meu pai com a POKéDEX. Ela está ficando bem boa, então é hora de mostrar para ele.
+1e3876|{V01}, o que você vai fazer?\pJuntar todas as INSÍGNIAS e desafiar a LIGA POKéMON?\pTalvez eu também faça isso…\pBom, de todo jeito, força aí!
+1e390c|{V01}, o que você vai fazer?\pForte desse jeito, vai desafiar a LIGA POKéMON?\pHeh, até eu: se treinar os meus POKéMON mais um pouco, devo ficar mais forte do que você, {V01}. Espere só para ver.\pBom, de todo jeito, força aí!
+1e39e3|{V01}, o que você vai fazer?\pVai desafiar a BATTLE FRONTIER?\pOu vai completar a sua POKéDEX?\pForte desse jeito, você devia pensar na BATTLE FRONTIER.\pHeh, se eu treinar mais um pouco, fico mais forte que você, {V01}.\pTalvez eu devesse ir à BATTLE FRONTIER.\pBom, de todo jeito, força aí!
+1e3b2c|Fufufu…\pHoje levamos mais coisas para o nosso ESCONDERIJO secreto…\pQ-quem é você?! Eu só estava falando com as paredes!
+1e3b95|Sou só um RECRUTA, então não sei o que o CHEFE pensa…\pMas, na TEAM AQUA, sei que vou ter a chance de fazer algo grande!\pQ-quem é você?! Eu só estava falando com as paredes!
+1e3c46|Ei, você!\pNão chegue perto da caverna da enseada!\pPor quê? Não precisa de motivo! Sou gente grande, então obedeça!
+1e3cbe|Se o mundo todo for da TEAM AQUA, ele vai ser mais feliz para os POKéMON também.
+1e3d1f|Agora! WAILMER! Salte para fora da água!
+1e3d4a|Hã? O que você quer?\pVocê está atrapalhando o treino. Dá para, tipo, sumir daqui?
+1e3d9e|Tem um SALÃO DE CONCURSOS POKéMON aqui nesta cidade.\pEntão vêm POKéMON bem cuidados do país inteiro.\pMeu coração bate forte de emoção!
+1e3e3c|Você viu a caverna estranha na enseada, na beira da cidade?
+1e3e7d|Vou ensinar golpes novos ao meu POKéMON para um CONCURSO.\pO APAGADOR DE GOLPES vai fazer com que ele esqueça os de HM.
+1e3f05|Eu vim de KANTO.\pA região de HOENN é linda, com tanta água e tanto verde.\pHã? Espere aí…\pSerá que há POKéMON raros que só vivem por aqui?
+1e3fab|A TEAM AQUA está treinando os WAILMER na enseada.\pCom eles no caminho, nós, MARUJOS, não podemos sair com os barcos!
+1e4020|Ei, você soube?\pAlguém botou a TEAM AQUA para correr!\pCom isso os WAILMER saíram da enseada, e os barcos já podem sair.
+1e40ad|Eu tirava um cochilo gostoso na pousada, ouvindo as ondas…\pQuando alguém roubou o meu POKéMON!\pQuem foi? A TEAM AQUA? Foi a TEAM AQUA?
+1e4145|Meu POKéMON sumido… Ele voltou sem que eu percebesse!
+1e417b|Sou NEGOCIANTE DE ARTE.\pCompro e vendo belas obras, sobretudo pinturas.\pOuvi dizer que o MUSEU daqui tem obras magníficas…
+1e420b|Nós ficamos velhos e enrugados, mas o mar continua jovem para sempre, com o brilho intenso da vida…\pFuohoho fuohohohoho…
+1e4283|Foi aqui, há sessenta anos, que o meu marido me pediu em casamento. E o mar continua tão lindo quanto naquele dia.\pMufufufu mufufufufufu…
+1e42fc|Hm, você conhece a caverna esquisita desta enseada?\pEra uma formação natural, mas aí veio aquela turma da TEAM AQUA e fez uma reforma do jeito que eles queriam.\pEles se chamam de “TEAM AQUA, a amiga da natureza”!\pMas o que dizem e o que fazem não combina nada!
+1e43ff|Aquela caverna da enseada…\pDemorei a perceber, mas agora ela está toda vazia.\pA turma da TEAM AQUA deve ter ido embora de vez.
+1e448b|LILYCOVE CITY\p“Onde a terra acaba e o mar começa.”
+1e44c3|SALÃO DE CONCURSOS POKéMON|“O ponto de encontro!”
+1e44fc|COVE LILY MOTEL\p“Lembre: COVE LILY, de LILYCOVE.”
+1e4534|MUSEU DE LILYCOVE\p“Coleção de Obras-Primas POKéMON em exibição!”
+1e4571|MUSEU DE LILYCOVE\p“Coleção POKéMON de {V01} em exibição!”
+1e45a7|PORTO DE LILYCOVE CITY\p“A balsa S.S. TIDAL está em obras em SLATEPORT CITY.\p“O serviço deve começar em breve.”
+1e4624|PORTO DE LILYCOVE CITY\p“Faça um belo passeio na balsa S.S. TIDAL.”
+1e466e|FÃ-CLUBE DE TREINADORES POKéMON\pHá nomes de TREINADORES rabiscados por toda a placa…
+1e46be|LOJA DE DEPARTAMENTOS DE LILYCOVE\p“Cheia de ótimos produtos e de emoção!\p“O lugar certo para achar aquilo que você procura!”
+1e473d|CASA DO APAGADOR DE GOLPES\p“Apagamos golpes indesejados.”
+1e4774|Você conhece a máquina chamada BERRY BLENDER?
+1e48a5|Ouvi dizer que há uma torre em algum lugar das rotas do mar.\pO nome dela é SKY PILLAR, parece.
+1e4902|Vi uma torre alta lá pelos lados da ROUTE 131.\pSerá que era…?
+1e494d|Acabamos de chegar, em lua de mel.\pE vimos um POKéMON do tipo DRAGON voando lá no alto.\pPOKéMON legais assim vivem aqui em HOENN?
+1e49f4|Na lua de mel, juramos ver o máximo de POKéMON raros.\pEntão adoramos ver um POKéMON raro logo na chegada.\pQuer dizer, estamos felizes demais!
+1e4ced|Ganhei isto do STEVEN, mas não sei para que serve.\pAcho que se chama KING'S ROCK. Você quer?
+1e4d5b|Para que você ia querer? Que coisa estranha.\pPode ficar, mas é segredo, não conte ao STEVEN.
+1e4db3|A casa do STEVEN é logo ali!
+1e4dd7|É, você também acha! O que dá para fazer com uma pedra esquisita?
+1e4e22|Perto de MOSSDEEP dá para ver WAILMER selvagens.\pIsso se chama, hã… Como era mesmo…\pObservação de WAI, WAI, WAI…\pObservação de WAILMER!
+1e4e90|O CENTRO ESPACIAL da ilha anda lançando foguetes enormes.\pE houve um alvoroço por causa de uma carta que chegou lá.
+1e4f15|O CENTRO ESPACIAL da ilha anda lançando foguetes enormes.
+1e4f50|Um amigo MARUJO disse que a TEAM AQUA se instalou em LILYCOVE.\pE que apareceu alguém e acabou com eles!\pMas MOSSDEEP virou alvo daquela TEAM MAGMA.\pSe quiser saber o que eles tramam, vá ao CENTRO ESPACIAL.
+1e5051|Sou MARUJO, então claro que o mar é mais importante para mim.\pMas sabe? Voltar à terra depois de uma longa viagem dá um alívio!
+1e50d9|Não seria bom?\pSe o mundo todo fosse coberto de plantas e flores como esta ilha?
+1e5135|Toda vida precisa do mar, mesmo que more em terra firme.\pNo fim, a vida vira solo e volta para a terra.\pE o mar está sempre ligado à terra.\pSim, como bem aqui, nesta praia.
+1e5213|Viajar de navio é bom.\pMas cruzar o mar com POKéMON, usando SURF…\pIsso sim é uma viagem emocionante! Não concorda?
+1e529d|Esta pedra é muito especial para o pessoal do CENTRO ESPACIAL.\pEla é o desejo deles de que os foguetes voem em segurança.\pO que você usa para fazer um desejo? Uma estrela cadente?\pEu escrevo o desejo numa etiqueta. É assim que eu faço.
+1e5396|É uma pedra branca.
+1e53a9|GINÁSIO DE MOSSDEEP CITY|LÍDERES: LIZA & TATE\p“A dupla mística!”
+1e53f2|MOSSDEEP CITY|“Nosso lema: ame os POKéMON!”
+1e541f|CENTRO ESPACIAL DE MOSSDEEP|“O lugar mais perto do espaço.”
+1e5453|SCOTT: {V01}{V05}, tudo bem? Eu estou ótimo!\pOuvi dizer que o GINÁSIO de MOSSDEEP é bem forte, então resolvi vir aqui dar uma olhada com os meus próprios olhos.\pMas tem algo errado nesta cidade.\pSó falam de uma carta de aviso e do CENTRO ESPACIAL…\pBom, acho que não é da minha conta.
+1e5581|Ahh… Que delícia sentir as ondas nos pés…\pPor falar em ondas, conhece SOOTOPOLIS, a cidade na ilha?\pAcho que o GINÁSIO de lá está com um LÍDER novo.\pDizem que ele já foi o mestre do WALLACE.
+1e656f|GINÁSIO DE SOOTOPOLIS CITY|LÍDER: JUAN\p“O LÍDER com a beleza da água pura!”
+1e65c8|SOOTOPOLIS CITY\p“A cidade mística onde a história dorme.”
+1e6604|A porta está fechada.
+1e6618|Mergulhar no mar. Subir e descer escadas o tempo todo…\pQuem mora nesta cidade acaba ficando em forma.
+1e6692|Esses POKéMON gigantes surgiram do nada no meio da cidade!\pE eu nunca tinha visto nenhum deles!\pPor que eles estão se batendo assim?\pPor que esses POKéMON não podem ser amigos?
+1e6750|O quê? O quê? O quê? Que POKéMON verde é aquele?!
+1e677f|GROUDON e KYOGRE… Para onde eles foram?\pSerá que vão causar secas ou tempestades em outro lugar?
+1e67dc|Eu sinto que aqueles dois POKéMON não estão com raiva.\pEu acho… que eles não conseguem controlar o próprio poder…
+1e6853|Aquele POKéMON voador desceu do céu e parou os POKéMON que estavam destruindo tudo por aqui…
+1e68a1|Eu… Eu nunca saí desta cidade.\pComo será o mundo do outro lado deste céu redondo?
+1e690b|Uau! Isto é demais!
+1e6920|Uau! Aquilo foi demais!
+1e6936|Vai, POKéMON vermelho! Não recue, POKéMON azul!
+1e696c|… … … … … …\pOi, você sabe o nome dos POKéMON que estão lutando ali?
+1e69b8|Eu queria saber quem ia ganhar, o vermelho ou o azul, mas, caramba, foi o verde que resolveu tudo de uma vez!\pIsso que é uma reviravolta!
+1e6a50|Uma lenda antiga diz que a terra e o mar nasceram de uma batalha colossal entre POKéMON, há muito, muito tempo.\pBom, estou vendo isso com os meus próprios olhos!\pUau! Nunca pensei que fosse ver algo tão grande!
+1e6b2a|Uma lenda antiga diz que a terra e o mar nasceram de uma batalha colossal entre POKéMON, há muito, muito tempo.\pBom, eu vi isso com os meus próprios olhos!\pUau! Nunca pensei que fosse ver algo tão grande!
+1e6bff|Um POKéMON grandão está lutando com outro POKéMON grandão!\pPor favor, alguém faça eles pararem!
+1e6c53|Um POKéMON bonito desceu do céu…
+1e6c7c|Ah, não! SOOTOPOLIS CITY vai ser destruída!
+1e6ca6|SOOTOPOLIS CITY não foi destruída!
+1e6cca|Hm! Você veio até SOOTOPOLIS? Então não é qualquer turista que passa por aqui sem querer.\pMas acho que isso também não faz de você um turista fora do comum.
+1e6d57|A cidade recuperou a calma…
+1e6d77|Quem é você?\pEsta é a CAVE OF ORIGIN.\pDizem que os espíritos dos POKéMON do MT. PYRE renascem aqui.\pPor favor, saia.
+1e6dfe|Alguém de vontade forte e talento superior…\pUm TREINADOR que conheça muitos tipos de POKéMON…\pO WALLACE me pediu que, se tal pessoa aparecesse, eu a levasse para dentro desta CAVERNA, sem demora.
+1e6ed4|Minha nossa…\pO choque entre os dois POKéMON despertos acabou com o despertar de um terceiro POKéMON…
+1e6f38|Esta é a CAVE OF ORIGIN…\pAgora que a crise passou, a caverna também vai dormir…
+1e6f90|SOOTOPOLIS nasceu dentro da cratera de um vulcão.\pSe você olhar para cima, também vê a borda da cratera. Por isso o céu daqui é um círculo.\pMas é isso que faz o céu de SOOTOPOLIS ser o mais bonito.
+1e7078|Quando dois POKéMON tão gigantes lutam com tanta fúria, não há muito que nós possamos fazer além de olhar.
+1e70d4|Quando aquele terceiro POKéMON desceu, eu temi o pior.
+1e710b|Um círculo de céu noturno na moldura da cratera de um vulcão…\pE, nesse anel, as estrelas piscam como se estivessem vivas… É a minha paisagem favorita no mundo inteiro.
+1e71a1|O tempo estava bom hoje cedo, mas…\pDe repente surgiram nuvens escuras, a chuva caiu com força, e vieram trovões e relâmpagos por todo lado.\pO tempo ficou completamente maluco!\pTudo isso é por causa daqueles POKéMON?
+1e728c|Oh?\pFoi você que trouxe aquele POKéMON voador?\pOra, você é incrível!
+1e72db|MAXIE: G… GROUDON… Por favor! Pare com isso!\pAgora eu sei até onde vai o seu poder!\pSe continuar, não só SOOTOPOLIS, mas toda HOENN será destruída!
+1e737e|MAXIE: Então GROUDON e KYOGRE não eram os únicos superancestrais…\pDepois de todos os nossos planos e esforços inúteis, bastou um gesto daquele POKéMON para tudo voltar ao normal…\pFu… Fuhahaha…
+1e7460|ARCHIE: KYOGRE! O que foi?! Olhe para cá! É a RED ORB! Calma! KYOGRE! Acalme-se, por favor!\p… … … … … … … … … … … …\pNão adianta! Ele não reage a nada!
+1e74f6|ARCHIE: KYOGRE e GROUDON voaram para sabe-se lá onde.\pO tempo em HOENN voltou ao normal…\pHaha… Hahaha…\pTalvez o que a gente queria fazer fosse pequeno, até sem sentido, aos olhos dos POKéMON…
+1e75cb|STEVEN: Esses POKéMON lutando… GROUDON… E KYOGRE…\pOs dois superancestrais acordaram de um longo sono…\pE agora se chocam com uma energia que não controlam…\p…{V01}{V05}.\pSe você está aqui, entendo que aceita se envolver nesta crise.\pMuito bem, quero que conheça uma pessoa.\pVenha comigo, por favor.
+1e7737|STEVEN: Escute, {V01}{V05}.\pAo ver GROUDON e KYOGRE, você acha que devemos temer os POKéMON?\pMas não é verdade. Os POKéMON são muito mais do que…\p…Por que pergunto isso? Você já sabe.
+1e77f0|STEVEN: Certo, chegamos!\pAqui dentro está alguém chamado WALLACE.\pAcho que você tem o que é preciso para ajudá-lo…
+1e7866|STEVEN: Acho que você tem o que é preciso para ajudá-lo…
+1e789a|STEVEN: A SKY PILLAR…\pNunca fui lá. Onde será que fica?
+1e78e5|STEVEN: Então aquele é o RAYQUAZA…\pIncrível como os dois POKéMON em fúria fugiram de medo dele…
+1e794b|STEVEN: Parece que o MAXIE e o ARCHIE foram embora.\pTalvez tenham ido ao MT. PYRE devolver as ORBS…
+1e79c8|WALLACE: Oh? {V01}{V05}?\pVocê ainda não subiu a SKY PILLAR?\pTenho certeza de que você consegue chegar ao topo…
+1e7a3e|WALLACE: {V01}{V05}…\pNão acho que os líderes da TEAM MAGMA e da AQUA quisessem o mal.\pNão custa ouvir o que eles têm a dizer.
+1e7acf|WALLACE: {V01}{V05}… Meus olhos não me enganaram.\pGraças a você, SOOTOPOLIS… Não, toda HOENN foi salva.\pEm nome de todos, eu agradeço.\pEste é um presente meu. Por favor, aceite.
+1e7b86|Essa HIDDEN MACHINE contém WATERFALL.\pCom a RAIN BADGE, um POKéMON que sabe esse golpe de HM consegue subir cachoeiras.\pE onde se consegue a RAIN BADGE? Você sabe, não sabe?\pIsso mesmo! Vencendo o LÍDER DO GINÁSIO de SOOTOPOLIS.\pQuando estiver tudo pronto, passe por aquela porta.
+1e7cbc|WALLACE: Tenho certeza de que você vai se encantar com o estilo de batalha do meu mestre, elegante de tirar o fôlego.
+1e7d4f|ENTRADA DA VICTORY ROAD
+1e7d65|ENTRADA DA LIGA POKéMON|PORTÃO CENTRAL
+1e7d89|EVER GRANDE CITY\p“O paraíso das flores, do mar e dos POKéMON.”
+1e99a8|DEWFORD é uma comunidade de uma ilha pequenina. Se algo vira moda aqui, todos aderem na mesma hora, sem exceção.
+1e9a0f|DEWFORD TOWN|“Uma ilhota no mar azul.”
+1e9a3d|GINÁSIO DE DEWFORD TOWN|LÍDER: BRAWLY|“Uma grande onda na luta!”
+1e9a7f|SALÃO DE DEWFORD|“Aqui todos trocam novidades!”
+1e9aaf|MR. BRINEY: Ahoy! Chegamos a DEWFORD.\pImagino que você vá entregar a CARTA ao, quem era mesmo, STEVEN!
+1e9b24|MR. BRINEY: Já entregou a CARTA?\pOu quer voltar para PETALBURG?
+1e9b7f|MR. BRINEY: PETALBURG, então!\pLevantar âncora! PEEKO, vamos zarpar, minha querida!
+1e9bd9|MR. BRINEY: Então vá entregar a CARTA. Eu espero aqui.
+1e9c1d|MR. BRINEY: Ahoy! Chegamos a DEWFORD!\pÉ só me dizer quando quiser zarpar de novo!
+1e9c8a|MR. BRINEY: Ahoy! Por você, vou ao mar a qualquer hora!\pE então, para onde vamos?
+1e9ce5|MR. BRINEY: PETALBURG, é?\pLevantar âncora! PEEKO, vamos zarpar, minha querida!
+1e9d3a|MR. BRINEY: SLATEPORT, é?\pLevantar âncora! PEEKO, vamos zarpar, minha querida!
+1e9d8f|MR. BRINEY: É só me dizer quando precisar zarpar de novo!
+1e9dd1|Este é um ponto de pesca famoso. Está com vontade de pescar?
+1e9e14|É isso aí, gostei de ouvir!\pVou dar a você uma das minhas VARAS de pesca.
+1e9e65|E, de brinde, ainda dou umas dicas de pesca!\pPrimeiro, fique de frente para a água e use a VARA.\pConcentre-se… Se fisgar, puxe a VARA.\pÀs vezes vem algo logo de cara, mas, com os peixes maiores, você precisa puxar a VARA na hora certa, várias vezes, até conseguir tirá-los da água.
+1e9f92|Ah, é? Então que pena.
+1e9fb8|Opa! Como vai a pesca?
+1e9fd0|É mesmo? Que ótimo! Pegue uns bem grandões!
+1ea004|Ah, ei, não desanime! Vou dar umas dicas de pesca.\pPrimeiro, fique de frente para a água e use a VARA.\pConcentre-se… Se fisgar, puxe a VARA.\pÀs vezes vem algo logo de cara, mas, com os peixes maiores, você precisa puxar a VARA na hora certa, várias vezes, até conseguir tirá-los da água.
+1ea136|Gosto do que está na moda. Estou sempre por dentro de tudo.\pEscute, já ouviu falar de|“{V02}”?\pIsso mesmo! Claro que você conhece!\pQuer dizer, puxa,|“{V02}”…|É a maior sensação do momento!\pSeja de onde você for,|“{V02}”|é o que há de mais legal, não é?
+1ea242|Hã? Isso já não está mais na moda?\pBom, então me conte: qual é a nova onda do momento?
+1ea2aa|Hã?|“{V03}”?\p… …\p…Hã… É! Isso mesmo! É, eu sabia! Sempre soube!\pClaro que eu conheço!|“{V03}”, não é?\pIsso, é isso aí!|“{V03}”|é o máximo, ou não é?\pÉ a coisa mais legal que existe. Achou que eu não soubesse?\p“{V02}”…|Isso já é coisa do passado.\pAgora é “{V03}”|que está em sintonia com os tempos!
+1ea3fe|Hmm…|“{V03}”, é?\pMas, para mim,|“{V02}”|é que é legal de verdade.
+1ea443|Bom, se souber de alguma moda nova, venha me contar, está bem?
+1ea491|É, com toda a certeza!\p“{V02}”|é a cara da moda agora.
+1ea7c0|MAY: {V01}{V05}! Quanto tempo!\pOh? Enquanto eu ia às termas, você ganhou a INSÍGNIA do GINÁSIO de LAVARIDGE.\pVocê deve ter juntado bons POKéMON… Não, acho que você é que treinou todos eles muito bem.\pAcho que você já pode ficar com isto.
+1ea897|MAY: Com esses GO-GOGGLES, você vai atravessar sem problema o deserto que fica perto da ROUTE 111.\pMas, uau, {V01}{V05}… Desafiando GINÁSIOS…\pAposto que você se esforça para não perder para mim!\p{V01}{V05}, acho que vou desafiar o seu pai no GINÁSIO.\pAté a próxima!
+1ea9a2|BRENDAN: {V01}, ei, faz tempo. Como vai?\pHmm… Bela coleção de INSÍGNIAS.\pMuito bem, então. Pode ficar com isto.
+1eaa2e|BRENDAN: Leve isso se for entrar naquele deserto perto da ROUTE 111. Sem eles, não dá para ver nada lá.\pDeve haver POKéMON que só vivem no deserto. Vale a pena procurar por eles com calma.\pQuanto a mim… Penso em desafiar o NORMAN, o LÍDER DO GINÁSIO de PETALBURG.\pDiferente de você, {V01}, o seu pai parece forte de verdade.\pA gente se vê!
+1eab80|Tenho aqui um EGG.\pEu queria chocá-lo na areia quente das termas. Mas parece que isso não basta para ele…\pOuvi dizer que o melhor é deixá-lo junto de POKéMON e levá-lo para passear por aí.\pVocê é TREINADOR, não é? E seus POKéMON têm muita vida.\pEntão, o que me diz? Quer levar este EGG e chocá-lo?
+1eacc0|Que bom! Espero que você caminhe bastante com este EGG!
+1eacf4|{V01} recebeu o EGG.
+1ead09|Oh? Você tem POKéMON demais. Não há lugar para este EGG…
+1ead44|Como quiser, então…\pSe mudar de ideia sobre o EGG, estarei aqui.
+1ead9e|De vez em quando aparece um EGG na CRECHE POKéMON.\pPelo menos é o que dizem por aí.
+1eae03|Tiramos toda a água quente que queremos, e as termas nunca secam.\pNão é mágico?\pElas surgem perto de vulcões ativos. A água debaixo da terra é aquecida pelo magma e sobe até aqui, na forma de fonte termal.
+1eaee1|Ficar enterrado nesta areia quente é… Aaah…\pTão quentinho, um paraíso…\pHã? Aaaai!\pUm POKéMON mordeu o meu traseiro!
+1eaf4e|Ah, você gosta de termas?\pQue surpresa, em alguém da sua idade.
+1eaf9b|Tomo banho nas termas todo dia.\pQuero ser uma LÍDER DE GINÁSIO linda e forte como a FLANNERY.
+1eb003|Se pusessem POKéMON nas termas, ia ficar bem esquisito.\pOra, ia ter banho elétrico, banho de bolhas e até banho de lava…
+1eb092|Dizem que estas termas acalmam os nervos, aliviam os músculos doloridos, resolvem problemas de amor e ainda por cima atraem muito dinheiro para quem entra…
+1eb12b|LAVARIDGE TOWN\p“TERMAS DO CENTRO POKéMON: ótimas para relaxar!”
+1eb178|GINÁSIO DE LAVARIDGE TOWN|LÍDER: FLANNERY|“Uma paixão ardente!”
+1eb1cb|ERVAS PARA POKéMON|“Amargou? Curou!”
+1eb26b|Algo está acontecendo, e eu não gosto nada disso!\pVi gente suspeita entrando e saindo da casa do PROF. COZMO…
+1eb2de|Esta região é conhecida pelos meteoros desde antigamente.\pDizem que um meteorito abriu METEOR FALLS há muito tempo.
+1eb35f|Veja! Dê uma olhada! Este é o meu querido AZURILL!\pEle é lisinho, macio e fofinho!
+1eb3b5|AZURILL: Rururiluuu.
+1eb3ca|Você já desafiou a FLANNERY, a LÍDER DO GINÁSIO de LAVARIDGE?\pO avô dela era famoso. Ele já foi um dos ELITE FOUR da LIGA POKéMON, e um dos melhores.\pNão me espantaria ver a FLANNERY virar uma grande TREINADORA por mérito próprio, como o avô dela.
+1eb4c2|BATTLE TENT, FALLARBOR|“Que venham as maiores equipes!”
+1eb4fe|FALLARBOR TOWN|“Vila rural de pequenas hortas.”
+1eb534|CASA DO PROFESSOR DE GOLPES|“Ensinamos golpes novos.”
+1eb5fd|Meu papai me contou.\pEste túnel é cheio de POKéMON medrosos.\pEles se assustam com barulho alto e fazem um escândalo.\pPor isso tiveram que parar a obra do túnel.\pMas tem um homem que está cavando o túnel por conta própria!
+1eb6e0|Um homem cavou um túnel pela mulher que ele amava.\pEu não entendo muito bem, mas tudo bem!
+1eb736|O vento daqui nunca traz as cinzas do vulcão.\pO ar é limpo e delicioso. Viver aqui deve fazer maravilhas até por quem é frágil e doente.
+1eb7e2|Meus POKéMON e eu estamos numa fase de só vitórias.\pPor isso vou estrear na BATTLE TENT desta cidade.
+1eb854|Você viu a caverna ao lado do POKéMON MART?\pTem um homem lá tentando quebrar as rochas para abrir um caminho até o outro lado da montanha.\pSeria ótimo poder passar… Ficaria fácil ir a RUSTBORO.
+1eb935|A caverna ao lado do POKéMON MART virou um túnel até o outro lado.\pÉ ótimo: ficou fácil comprar os produtos da DEVON em RUSTBORO.
+1eb9c4|VERDANTURF TOWN\p“As terras altas do vento e do doce aroma da relva.”
+1eba11|CASA DA WANDA
+1eba1f|BATTLE TENT, VERDANTURF|“Um banquete de batalhas!”
+1eba59|RUSTURF TUNNEL|“Liga RUSTBORO a VERDANTURF.\p“A obra do túnel foi cancelada.”
+1ebae7|O mar entre PACIFIDLOG e SLATEPORT tem uma corrente rápida.\pSe você usar SURF, pode acabar indo parar em outro lugar.
+1ebb6c|Viu? Não é legal? Estas casas ficam em cima da água!\pEu nasci aqui!
+1ebbac|A SKY PILLAR?\p…Ah, você fala daquela torre alta, um pouco mais longe.\pSe fosse eu, não subiria. É alto demais, dá medo.\pA vida em PACIFIDLOG, no nível do mar, está ótima para mim.
+1ebc7a|PACIFIDLOG TOWN\p“Onde o sol da manhã sorri para as águas.”
+1ed5ec|O MR. BRINEY mora naquela casinha à beira-mar.\pEle já foi um grande marujo, que não temia nem a pior tempestade.
+1ed662|O mar, é?\pComo será que é lá no fundo do mar?
+1ed6a2|Antes de jogar uma POKé BALL, enfraqueça o POKéMON selvagem.\pÉ mais fácil pegar os que estão envenenados, queimados ou dormindo.
+1ed735|Tentar pegar o POKéMON de outra pessoa é roubo.\pSó jogue POKé BALLS em POKéMON selvagens.
+1ed7a2|Ah, não, eu não sou TREINADOR.\pMas é isso: se os olhares de dois TREINADORES se cruzam, é desafio.\pSe não quiser batalhar, fique fora da vista deles.
+# The routes.
+1ed838|Gosto de encher a boca de sementes e cuspir tudo bem rápido!\pPode ficar com isto, tente você também!\pUse num POKéMON, e ele aprende um golpe que dispara sementes.
+1ed8e7|Um conselho!\pUma TM, TECHNICAL MACHINE, só serve uma vez.\pUsou, acabou. Pense bem antes de usar!
+1ed96a|Esta FLORICULTURA começou a vender mudas.\pFiquei tão feliz que exagerei nas compras.\pNão preciso mais desta WHITE HERB. Quer ficar com ela?
+1eda0f|Esta FLORICULTURA começou a vender mudas.\pFiquei tão feliz que exagerei nas compras. Onde vou pôr tudo isso?
+1eda8c|CASA DO MR. BRINEY
+1edad6|FLORICULTURA PRETTY PETAL
+1edaef|DICAS PARA TREINADORES\pEm HOENN há duplas de TREINADORES que desafiam os outros para batalhas 2 contra 2, as chamadas BATALHAS EM DUPLA.\pNelas, o TREINADOR envia dois POKéMON: o que está à esquerda da lista e o primeiro da direita. Por isso, preste muita atenção na ordem dos seus POKéMON.
+1edbff|MAY: Ah, oi, {V01}{V05}!\pA DEVON colocou o MATCH CALL no seu POKéNAV, hein?\pVamos registrar um ao outro para falar quando quiser.
+1edc8f|{V01} registrou MAY no POKéNAV.
+1edcb1|MAY: Ah, aliás, {V01}{V05}, como vai a sua POKéDEX?
+1edced|A minha está ficando bem boa. E então… O que você me diz de uma pequena batalha agora?
+1edd2a|MAY: Ué, o que foi?\pVocê não pegou nem treinou muitos POKéMON?\pIsso não é muito bom para um TREINADOR!
+1edd9f|MAY: E aí, o que acha? Que tal uma batalha aqui?
+1edddb|MAY: Você acabou de virar TREINADOR, {V01}{V05}. Não vou perder!
+1ede18|Eita! Você é melhor do que eu esperava!
+1ede3e|MAY: Dá para ver que você já lida bem com os POKéMON.\pMas, em vez de só batalhar, seja como o MR. BRINEY.\pTambém é importante fazer amizade com os POKéMON.
+1edf04|BRENDAN: Ah, ei, {V01}!\pLegal, a DEVON colocou o MATCH CALL no seu POKéNAV!\pVamos registrar um ao outro para manter contato.
+1edfa0|{V01} registrou BRENDAN no POKéNAV.
+1edfc6|BRENDAN: {V01}, como vai a POKéDEX? Já preencheu alguma página?
+1ee009|Eu estou indo muito bem!\pQuer ver numa batalha como eu sou bom?
+1ee04d|BRENDAN: O que foi? Não confia nos seus POKéMON?
+1ee094|BRENDAN: E aí? Quer batalhar comigo?
+1ee0c7|BRENDAN: Sei que você começou agora, mas não vou pegar leve!
+1ee107|Hmm… Você é muito boa.
+1ee120|BRENDAN: Você já lida bem com os POKéMON.\pMas, sabe, não é só fazer os POKéMON batalharem.\pComo o MR. BRINEY faz, é importante ter a amizade deles.
+1ee463|PAI NORMAN foi registrado no POKéNAV.
+1ee53a|DICAS PARA TREINADORES\pComo pescar POKéMON com a VARA: se fisgar, aperte o Botão A.
+1eec1d|MR. BRINEY: Ahoy! Chegamos a SLATEPORT!\pImagino que você vá levar os DEVON GOODS ao CAP. STERN.
+1eec96|MR. BRINEY: Achei que você tinha que entregar os DEVON GOODS.\pQuer voltar para DEWFORD, então?
+1eed06|MR. BRINEY: DEWFORD, então!\pLevantar âncora! PEEKO, vamos zarpar, minha querida!
+1eed5e|MR. BRINEY: Então vá entregar os DEVON GOODS. Eu espero aqui.
+1eeda7|MR. BRINEY: Ahoy! Chegamos a SLATEPORT!\pÉ só me dizer quando quiser zarpar de novo!
+1eee17|MR. BRINEY: Ahoy! Por você, vou ao mar a qualquer hora!\pE então, para onde vamos?
+1eee72|MR. BRINEY: É só me dizer quando precisar zarpar de novo!
+1eeeb4|Ei, TREINADORES! Com a corda toda|ou querendo sombra e água fresca,|relaxem na casa do meu papai!
+1eef08|Crianças pequenas correm tão rápido…\pNão dá para tirar os olhos delas nem um instante. Cansa muito.\pAs minhas estão com o meu POKéMON, então devem estar bem…
+1eefb0|Nosso castelo de areia está demorando para ficar pronto.
+1eefde|Pode ficar com isto!
+1eeff1|Vamos pegar toda a areia da praia e fazer um castelo enorme!\pE aí vamos ser rei e rainha.\pVocê pode ser da criadagem.
+1ef080|A água por aqui é limpa.\pMas às vezes peço ao meu ZIGZAGOON que recolha o lixo da praia.\pA água suja vira chuva, cai nos rios, e nós bebemos dela…\pSe sujarmos o mar, um dia tudo volta para nós.
+1ef173|ZIGZAGOON: Guguu?
+1ef185|CASA DA PRAIA\p“Batalhas quentes na areia quente! O lugar dos TREINADORES!”
+1ef1d5|DICAS PARA TREINADORES\pPOKéMON do mesmo nível nem sempre têm os mesmos atributos.\pDizem que os criados por TREINADORES ficam mais fortes.
+1efb5d|As atividades da TEAM AQUA… Ainda não podemos falar delas.
+1efb93|Quero chegar logo a SLATEPORT e fazer uma bagunça!
+1efbca|É o meu primeiro trabalho na TEAM AQUA. Dá um medinho.
+1efc0d|As ações da TEAM AQUA vão fazer as pessoas sorrirem!
+1efc48|MAY: Oi, {V01}{V05}, quanto tempo!\pEnquanto eu procurava outros POKéMON, os meus ficaram mais fortes.\pEntão… Que tal uma batalha?
+1efccb|Eita! Você é melhor do que eu esperava!
+1efcf1|MAY: {V01}{V05}, você também andou treinando, não foi?\pVocê merece um prêmio! Isto é meu para você!
+1efd58|MAY: É um ITEMFINDER.\pExperimente. Se houver um item escondido, ele faz um som.\pCerto, {V01}{V05}, até a próxima!\pÉ meio bobo eu dizer isso, mas acho que você devia treinar muito mais até lá, para me dar trabalho de verdade.
+1efe3f|BRENDAN: Ei, {V01}. Então você estava aqui. Como vão as coisas por aí?\pAndou treinando os seus POKéMON? Eu vou conferir.
+1efeb4|Hmm… Você é muito boa.
+1efecd|BRENDAN: {V01}, você treinou sem eu perceber…\pMuito bem! Tome, leve isto.
+1eff1c|BRENDAN: É um ITEMFINDER.\pUse para procurar itens que não dá para ver.\pSe ele sentir algo, faz um som.\pEnfim, vou procurar novos POKéMON.
+1effc3|Não seria ótimo correr de BIKE a toda velocidade na CYCLING ROAD?
+1f0006|Gostou do meu cabelo negro voando ao vento?\pDeixei crescer só para isso.
+1f006a|Ah, ei, o RYDEL deu essa BIKE a você!\pÉ, está na cara. Está escrito na sua bike…\pRYDEL, RYDEL, RYDEL, RYDEL, RYDEL,|RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\pRYDEL, RYDEL, RYDEL, RYDEL, RYDEL,|RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\pRYDEL, RYDEL, RYDEL, RYDEL, RYDEL,|RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\pRYDEL, RYDEL, RYDEL, RYDEL, RYDEL,|RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\pRYDEL, RYDEL, RYDEL, RYDEL, RYDEL…|O nome está em todo canto.\pAnde com ela por toda parte: é uma bela propaganda!
+1f0261|Dois caminhos, um em cima, outro embaixo…\pUm para as pessoas, outro para os POKéMON. Talvez seja justo assim.
+1f02ca|Não tenho BIKE, então vou andar com calma pelo caminho de baixo.
+1f030e|Aprender manobras deixa a BIKE ainda mais divertida.\pHá lugares aonde só se chega com uma manobra de BIKE.
+1f0390|O que eu escolho?\pVou direto a MAUVILLE pela CYCLING ROAD, ou pego o caminho de baixo e procuro POKéMON pelo mato alto?
+1f03ff|Número de batidas:|… … {V02}!\pTempo total:|… … {V03}!
+1f0431|Bravo! Que apresentação!\pO seu amor pela bicicleta vem do fundo do coração. Você abalou a minha alma até o último fio!
+1f04a4|Sua técnica é notável.\pSugiro acelerar um pouco, mas sem bater.
+1f0500|Eu diria que você está em evolução.\pMesmo assim, não se esqueça do prazer de pedalar.
+1f0567|Minha nossa… Seu jeito de pedalar chega a dar medo.\pSem dúvida, você precisa praticar muito mais.
+1f05ce|…Estou sem palavras…\pTalvez você não tenha nascido para essa coisa de bicicleta.\pPense seriamente em devolver essa BIKE ao RYDEL.
+1f0661|Esta é a CYCLING ROAD.\pSe você for de MAUVILLE a SLATEPORT numa MACH BIKE, vai receber uma nota pelo número de batidas e pelo tempo total. Não perca a chance de tentar.
+1f06fb|Seja qual for o resultado, conto com novos desafios seus. Mire sempre mais alto! É assim que se melhora!
+1f0755|Nesta CYCLING ROAD, quem anda de MACH BIKE recebe uma nota pelas batidas e pelo tempo.\pACRO BIKES não valem. Elas viram fácil demais, não seria justo.
+1f082d|CYCLING ROAD DA PRAIA
+1f0842|“A TEAM AQUA esteve aqui!”\pAlguém pintou isso na placa, mas depois outra pessoa pintou por cima.\pAgora diz “A TEAM MAGMA é quem manda!”
+1f08e3|ESTACIONAMENTO DA PRAIA
+1f090d|DICAS PARA TREINADORES\pVocê pode deixar o inimigo indefeso com paralisia ou sono.\pÉ uma técnica importante nas batalhas POKéMON.
+1f0992|DICAS PARA TREINADORES\pAperte SELECT para mudar a ordem dos itens da BOLSA.
+1f0a1e|O MELHOR RECORDE ATÉ HOJE…\pBatidas: {V02}\pTempo: {V03}
+1f0a5e|O MELHOR RECORDE ATÉ HOJE…\pParece que ninguém tentou ainda. Não há recorde…
+1f0ab5|PROF. BIRCH: Ah, {V01}{V05}! Que surpresa ver você aqui!\pE onde está {V06}?
+1f0aff|Ah, entendi! Cada um foi para um lado. Bom, não faz mal nenhum, podem ir.\pAh, sim, soube que o seu POKéNAV ganhou o MATCH CALL.\pEntão é melhor eu registrar você no meu POKéNAV também.\pAssim, mesmo de longe, posso avaliar a sua POKéDEX.\p… … … … … …
+1f0c0c|PROF. BIRCH foi registrado no POKéNAV.
+1f0c33|PROF. BIRCH: {V01}{V05}…\pPor favor, fique de olho em {V06}. … … … … … …\pBom, tenho que ir. Até a próxima, {V01}{V05}!
+1f1475|Olá! Vejo que você está de viagem.\pQue tal isto? O que me diz de encarar a nossa família de quatro pessoas em batalhas POKéMON seguidas, sem parar?
+1f14f5|É mesmo? Apareça, se mudar de ideia!
+1f1523|É assim que se fala! Gostei de você!
+1f1542|Aiá! Você é muito mais forte do que eu esperava!
+1f156f|Ei, pessoal! Achei um TREINADOR bem forte!
+1f159d|Minha nossa! Mas como você é jovem!\pDeve ser um TREINADOR e tanto, para vencer o meu marido.\pAgora é a minha vez de batalhar!
+1f1616|Puxa vida! Nem acredito em como você é forte!
+1f1645|Tem um TREINADOR forte aqui! Este é forte de verdade!
+1f167e|Você é mais forte que a mamãe? Uau!\pMas eu também sou forte! De verdade! Juro!
+1f16c6|Hã? Eu acabei de perder?
+1f16dc|Que chato…\p…Snif… Vovó!
+1f16fb|Como ousa fazer a minha netinha chorar!\pPor isso, vou dar uma lição em você! Prepare-se para perder!
+1f1756|Kuá! Você é forte… Minha neta tinha razão…
+1f1788|Se não tiver pressa, fique um pouco com a gente.
+1f17ba|Se não treinar mais os seus POKéMON, vai ser difícil continuar vencendo daqui para a frente.\pDizem que os ELITE FOUR da LIGA POKéMON são muito mais fortes que qualquer LÍDER.
+1f186e|Desafiei a família WINSTRATE, mas quatro batalhas seguidas é pesado demais… Acabaram comigo.
+1f18e8|“Os corações da família batem juntos!”|CASA DOS WINSTRATE
+1f194d|DESCANSO DA VOVÓ|“Entre e descanse os ossos.”
+1f1987|DICAS PARA TREINADORES\pUm dos sinais da força de um POKéMON é o AT. ESP, que quer dizer “ATAQUE ESPECIAL”. Ele é a força dos golpes especiais.\pDo mesmo modo, DF. ESP quer dizer “DEFESA ESPECIAL”.
+1f1a22|Devia haver uma torre de areia em algum lugar por aqui.\pMas, não sei por quê, às vezes dá para ver, e às vezes não.\pPor isso eu a chamo de MIRAGE TOWER.
+1f1ac7|Estou vendo! A torre de areia!\pA torre que chamavam de miragem está bem visível!\pMas ela parece tão frágil… Pode desabar a qualquer hora…\pQuero entrar lá, mas não consigo criar coragem…
+1f1b92|Uau… Que susto.\pDe repente caiu um monte de areia.\pComo era lá dentro? Tinha fantasmas de areia e tal?
+1f1c12|Desde que falei com você, a torre de areia não apareceu mais.\pTalvez fosse mesmo a MIRAGE TOWER…
+1f1c74|O CLAW FOSSIL sumiu na areia…
+1f1c9f|O ROOT FOSSIL sumiu na areia…
+1f1cca|Ah, não!\pMeu tio de MAUVILLE mandou eu levar o ROCK SMASH se viesse para a ROUTE 111! E eu esqueci completamente!\pMeu tio? Ele mora em frente à loja de bicicletas de MAUVILLE.
+1f1f3f|Ei, cara, o nosso líder vai mesmo acordar aquela coisa?
+1f1f7a|Parece que sim. Mas ouvi dizer que precisa de um METEORITE.
+1f1fba|Ah, entendi. Por isso o resto do pessoal foi para FALLARBOR.
+1f2003|Isso aí. E, até eles voltarem, não podemos deixar ninguém passar.
+1f204e|Ah, eu queria ir a MAUVILLE, mas, se descer por aqui, vai ser difícil voltar para LAVARIDGE.
+1f20ed|MT. CHIMNEY\p“Para LAVARIDGE TOWN ou o topo, pegue o TELEFÉRICO.”
+1f235b|Uahahaha! A tecnologia de hoje é uma maravilha!\pVeja esta cinza de vulcão. Dá para fazer vidro com ela.
+1f23ca|É divertido andar pelas cinzas do vulcão, no chão e na grama.\pDá para ver por onde você passou. É muito legal!
+1f2471|DICAS PARA TREINADORES\pVocê pode registrar um ITEM-CHAVE da BOLSA no SELECT.\pDepois é só apertar SELECT para usar o item registrado.
+1f24f8|OFICINA DE VIDRO|“Cinza vulcânica vira vidro”
+1f2809|Meu POKéMON só sabe usar ROAR… Ninguém tem coragem de chegar perto.\pAi, ai… Se puder, por favor, leve esta TM embora…
+1f2872|A TM05 contém ROAR. Um ROAR bota os POKéMON para correr.
+1f28a6|Au! Au-au!
+1f28b3|METEOR FALLS|PARA RUSTBORO CITY
+1f28db|CASA DO MANÍACO POR FÓSSEIS|“Aceitamos fósseis!”
+1f2910|CASA DA LANETTE
+1f2b55|Explorar uma caverna não é como andar numa estrada.\pNunca se sabe quando um POKéMON vai surgir. Dá um suspense!
+1f2be3|METEOR FALLS|PARA FALLARBOR TOWN
+1f309d|Ohhh, o que é que eu faço?\pEu passeava com a PEEKO, quando um bandido estranho nos atacou…\pO canalha fugiu com a minha querida PEEKO!\pUaaaaaaaah! PEEKO!
+1f3140|Nnn… Uaaah!\pEu quero cavar aquele túnel!
+1f3166|Nnn… Uaaah! O que está acontecendo?\pEu cavava o túnel sem ferramentas, e um capanga me mandou sair!\pO túnel é cheio de POKéMON que não gostam nada de barulho alto. Eles podem fazer um escândalo daqueles.\pPor isso paramos de usar as máquinas pesadas…\pTenho medo de que o capanga faça alguma besteira e assuste os POKéMON. Aí sim vai ser um escândalo.
+1f32c1|Nnn… Uaaah!\pAquele capanga bobão fugiu correndo do túnel! Posso voltar a cavar!
+1f3317|Ah! É você!\pVocê me ajudou em PETALBURG WOODS, recuperou o meu pacote roubado e ainda fez a gentileza de levá-lo até SLATEPORT!\pO CAP. STERN avisou que o pacote chegou!\pMuito, muito obrigado!\pOra, se eu fosse uma nuvem, eu faria chover gratidão em cima de você, com raios, trovões e muitos aplausos!\pPara você, o TREINADOR mais maravilhoso, trago boas notícias!\pNossa empresa criou um novo tipo de POKé BALL.\pComo sinal de gratidão, este é o nosso presente para você!
+1f3521|Nossa nova POKé BALL vai ser vendida no POKéMON MART de RUSTBORO.\pExperimente! Obrigado e tchauzinho!
+1f3593|Sua BOLSA está lotada. Não posso dar esta REPEAT BALL.
+1f35ce|Como agradecimento por ter entregado o pacote, trago um novo tipo de POKé BALL para o nosso TREINADOR mais maravilhoso!
+1f3657|Perdi os meus óculos… Pode me ajudar a procurar?
+1f3688|Esses óculos! Posso ver um segundinho?
+1f36b4|Hmm… São BLACKGLASSES. Não são os óculos que eu estou procurando, que pena…\pTalvez os meus não estejam por aqui…
+1f3718|Hmm… Não acho os meus óculos em lugar nenhum… Talvez eles nem estejam por aqui, sabe…
+1f375e|Hmm… São BLACKGLASSES. Não são os óculos que eu estou procurando, que pena mesmo…
+1f37b7|RUSTURF TUNNEL|“Liga RUSTBORO a VERDANTURF.\p“A obra do túnel foi cancelada.”
+1f380f|CASA DE DESCANSO DO TÚNEL
+1f3825|DICAS PARA TREINADORES\pSe quiser impedir um POKéMON de evoluir, aperte o Botão B enquanto ele estiver tentando evoluir. Ele leva um susto e para na mesma hora, sem mudar.\pIsso se chama cancelar a evolução.
+1f38d4|DICAS PARA TREINADORES\pSua BOLSA tem vários BOLSOS.\pOs itens que você pega vão sozinhos para o BOLSO certo.\pNenhum TREINADOR pode ficar sem uma BOLSA.
+1f3c7c|Deixei o meu POKéMON na CRECHE.\pQuando o peguei de volta, ele sabia um golpe novo que eu nunca ensinei. Levei um baita susto!
+1f3cfd|O que acha? Estas flores não são lindas?\pFui eu que plantei todas!
+1f3d41|O ar aqui é delicioso!
+1f3d8e|CRECHE POKéMON|“Nós criamos o seu POKéMON.”
+1f40be|STEVEN: Oi, {V01}{V05}!\pSou eu, STEVEN! Nós nos conhecemos na caverna de DEWFORD.\pVocê encontrou muitos tipos de POKéMON desde então?\pHá muitos e muitos tipos de POKéMON neste mundo imenso.\pSe quiser treinar só os seus favoritos, tudo bem.\pTalvez você ache mais divertido treinar todos os tipos.\pComo TREINADOR, o que você acha?\pClaro, isso não é da minha conta.\pSeria bom nos encontrarmos de novo por aí.
+1f427b|Hmm! Uma GOOD ROD é boa mesmo!\pNão concorda?
+1f42af|Hmm! Pensamos igualzinho!\pHmm! Leve esta GOOD ROD!
+1f42e7|Onde houver água, tente a sorte na pesca.
+1f4319|Você não gosta de pescar?
+1f4331|Tente pegar todo tipo de POKéMON com a sua GOOD ROD.
+1f4367|Mesmo sem barco, dá para cruzar rios e o mar se você tiver um POKéMON que saiba usar SURF. É só subir nele e partir.\pOs POKéMON fazem tanta coisa por nós!
+1f49fd|MAY: {V01}{V05}! Onde você estava? Eu procurei você!\pO quanto você ficou mais forte? Deixe eu conferir!\pSeus POKéMON estão prontos? Claro que estão! Vai!
+1f4a98|Acháh! {V01}{V05}, como você é forte!\pEu tinha medo de que o seu treino não estivesse indo bem.
+1f4af3|MAY: Mas não havia nada com que me preocupar! Continue assim!\pE tome! Tenho um presente para você.
+1f4b56|MAY: Use FLY, e o seu POKéMON leva você num instante a qualquer cidade que você já tenha visitado antes.\pMas, para usar FLY, é preciso ter a INSÍGNIA do GINÁSIO de FORTREE CITY. Isso é importante, então não se esqueça.\pVocê devia voar para casa e visitar LITTLEROOT um pouco.\pAposto que a sua mãe está preocupada, {V01}{V05}.\pBom, até a próxima!
+1f4c9a|BRENDAN: {V01}! Então era aqui que você procurava POKéMON?\pDeixe eu ver como você está. Vou testar você!\pAgora! É uma batalha, então batalhe!
+1f4d24|Hmm… Você ficou boa de verdade.
+1f4d4b|BRENDAN: Você já pode procurar POKéMON em qualquer lugar.\pTome, leve isto. Experimente.
+1f4db5|BRENDAN: Use FLY, e o seu POKéMON leva você num instante a qualquer cidade que você já tenha visitado antes.\pMas é preciso ter a INSÍGNIA de FORTREE para isso.\pEnfim, tenho que seguir viagem.
+1f4e60|SCOTT: Hahahah! Muito bem, {V01}{V05}!\pAcabei de passar por alguém de BIKE.\pVocê acabou de vencer esse TREINADOR, não foi? Estava na cara.\pA criança estava vermelha de raiva.\pEncontro você toda hora! Agora vai ao GINÁSIO de FORTREE?\pAcho que você vai se sair bem no GINÁSIO. Bom, até mais!
+1f50eb|Estamos de vigia aqui.\pEi, você! Fique longe do INSTITUTO DO TEMPO. Não é seguro.
+1f5147|Ficar de vigia é mais chato do que eu pensava.\pEi, você! Não chegue perto do INSTITUTO DO TEMPO.
+1f51a2|Achei que FLY fosse pegar um bando de POKéMON BIRD e dar um jeito de se pendurar em todos eles de uma vez só.\pMas existe um golpe de HM chamado FLY!\pQueria ter sabido disso há muito tempo…
+1f5261|Tsc… Não dá…\pO mato alto prende os pneus da BIKE. Não tem como pedalar.
+1f52b9|Seu POKéMON sabe usar SECRET POWER num monte de capim para fazer uma BASE SECRETA?
+1f5327|INSTITUTO DO TEMPO
+1f5339|DICAS PARA TREINADORES\pCabem até dezesseis enfeites e móveis numa BASE SECRETA. Por isso, pense bem no que vai pôr dentro dela.\pEscolha os seus itens favoritos e monte a sua própria BASE SECRETA do jeitinho que você sempre quis ter.
+1f5998|STEVEN: Hm? Oi, {V01}{V05}. Faz tempo.\pHá algo aqui que você não consegue ver, certo?\pAgora, se eu usar este aparelho no obstáculo invisível…\pNão, não. Em vez de explicar, é melhor eu mostrar de uma vez. Vai ser bem mais divertido assim.\p{V01}{V05}, seus POKéMON estão prontos para batalhar?
+1f5aac|STEVEN: Não?\pEu espero aqui enquanto você se prepara.
+1f5ade|STEVEN: {V01}{V05}, seus POKéMON estão prontos para batalhar?
+1f5b0f|STEVEN: {V01}{V05}, mostre a sua verdadeira força de TREINADOR!
+1f5b43|STEVEN usou o DEVON SCOPE.\pUm POKéMON invisível apareceu por completo!\pO POKéMON se assustou e atacou!
+1f5baf|STEVEN: Entendo… Seu estilo de batalha é interessante.\pSeus POKéMON cresceram muito desde DEWFORD.\pQuero que você fique com este DEVON SCOPE.\pQuem sabe? Pode haver outros POKéMON escondidos.
+1f5c7b|STEVEN: {V01}{V05}.\pGosto de ver POKéMON e TREINADORES que se esforçam juntos.\pAcho que você está indo muito bem.\pBom, até a próxima.
+1f5d00|Há algo invisível no caminho.
+1f5d23|Há algo invisível no caminho.\pUsar o DEVON SCOPE?
+1f5d63|{V01} usou o DEVON SCOPE.\pUm POKéMON invisível apareceu por completo!\pO POKéMON se assustou e atacou!
+1f605a|Certo! Agora vamos para o MT. PYRE!
+1f607f|Lá na frente surge o MT. PYRE…\pUm monumento natural aos espíritos dos POKéMON que se foram…
+1f60d3|PÍER DO MT. PYRE\p…A placa é velha e gasta. Mal dá para ler…
+1f611e|“Cheia de POKéMON raros!”|SAFARI ZONE
+1f641e|Adoro POKéMON do tipo GRASS!\pVocê tem algum POKéMON do tipo GRASS?
+1f645d|Oh?\pVocê também gosta do tipo GRASS, não é?\pFiquei tão feliz que isto é seu! É um sinal da nossa amizade.
+1f64cf|Cuido das árvores com o meu POKéMON GRASS. Sou médico de árvores.
+1f6557|CASA DO MESTRE DAS FRUTAS
+1f6739|CASA DO CAÇADOR
+1f6df5|ARCHIE: O que aconteceu… Que cena terrível é esta…\pSerá que eu… cometi um erro horrível?
+1f6e48|Eu… Eu só queria…
+1f6e5a|MAXIE: Agora você entende, ARCHIE?\pEnfim percebeu o desastre que o seu sonho virou?\pPrecisamos correr! Temos que fazer alguma coisa antes que a situação saia de vez do nosso controle!
+1f6f1e|MAXIE: {V01}, não diga nada.\pSei que não tenho direito de criticar o ARCHIE…\pMas, do jeito que as coisas estão, duvido que nós, humanos, sejamos capazes de fazer alguma coisa.\pMas também não podemos só ficar olhando sem fazer nada.\pA responsabilidade de acabar com isto é do ARCHIE e minha…
+1f704f|MAXIE: Não dá para acreditar…\pEsses POKéMON superancestrais…\pQue poder inacreditável. Eles abalaram o equilíbrio da natureza…
+1f70c9|STEVEN: {V01}{V05}! O que está acontecendo?
+1f70ea|Isto é terrível…\pDepois que o calor escaldante acabou, veio este dilúvio.\pSe não parar, toda HOENN… Não, o mundo inteiro vai afundar.\pEsta nuvem enorme se espalha a partir de SOOTOPOLIS…\pO que será que está acontecendo lá?\pNão adianta discutir aqui… A resposta pode estar em SOOTOPOLIS…
+1f721b|{V01}{V05}… Não sei o que você pretende fazer, mas não faça nenhuma loucura, por favor.\pCerto. Vou para SOOTOPOLIS.
+1f7ea8|Fugiiiiih!
+1f7eb3|Huggoh, uggo uggo…

@@ -22,6 +22,8 @@ test('a story text keeps the number of presses of the game\'s', () => {
   assert.equal(facts(encode(paginate('Um.\\pDois.\\pTrês.', 1, width))).presses, 1, 'short pages are joined');
   assert.equal(paginate(`${words} ${words}`, 0, width), null, 'too long for one box');
   assert.ok(wrap(words, width).every((l) => width(l) <= 208));
+  assert.ok(wrap(words, width, 184).every((l) => width(l) <= 184), 'a phone call has a narrower box');
+  assert.equal(facts(encode(paginate(words, 3, width, 184))).presses, 3);
 });
 
 test('every line of the sources is readable and no place comes twice', () => {

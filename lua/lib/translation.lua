@@ -28,7 +28,7 @@ local back = {} -- [address of a translated text] = the address of the game's ow
 ---@return integer
 function M.original(addr) return back[addr] or addr end
 
----@param env table mem.readRange and rom_write8(offset, value)
+---@param env table mem.readRange, rom_write8(offset, value), and rom_write32 too where there is one: the whole game is half a megabyte of text
 ---@param data table? the texts (the routed ROM's by default)
 ---@param sibs table? the records of lib/sibtext.lua, whose pages follow three of the game's texts
 function M.new(env, data, sibs)
@@ -43,14 +43,21 @@ function M:has(lang)
   return d ~= nil and d.lang == lang and cur ~= nil and cur.id == d.id
 end
 
--- Only the bytes that differ are written. offset: from the start of the ROM
+-- Only what differs is written, four bytes at a time where they lie on a word. offset: from the start of the ROM
 function M:_put(offset, bytes)
+  local write8, write32 = self.env.rom_write8, self.env.rom_write32
   for i = 1, #bytes, CHUNK do
     local want = bytes:sub(i, i + CHUNK - 1)
     local have = self.env.mem.readRange(ROM_BASE + offset + i - 1, #want)
-    if have ~= want then
-      for k = 1, #want do
-        if have:byte(k) ~= want:byte(k) then self.env.rom_write8(offset + i + k - 2, want:byte(k)) end
+    local base, k = offset + i - 2, 1
+    while have ~= want and k <= #want do
+      if write32 and (base + k) % 4 == 0 and k + 3 <= #want then
+        local word = string.unpack("<I4", want, k)
+        if word ~= string.unpack("<I4", have, k) then write32(base + k, word) end
+        k = k + 4
+      else
+        if have:byte(k) ~= want:byte(k) then write8(base + k, want:byte(k)) end
+        k = k + 1
       end
     end
   end

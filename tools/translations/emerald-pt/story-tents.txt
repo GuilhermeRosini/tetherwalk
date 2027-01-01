@@ -1,0 +1,102 @@
+# Emerald (English, USA/Europe): the BATTLE TENTS, the OLD SEA MAP and the move tutors.
+2c47eb|Boas-vindas à BATTLE TENT de FALLARBOR!\pSou o seu guia no Torneio de Nocaute!
+2c4843|E então, aceita o desafio de um Torneio de Nocaute?
+2c487f|Esperamos o seu desafio em outra ocasião!
+2c48ac|Na BATTLE TENT de FALLARBOR, fazemos o Torneio de Nocaute.\pTodos participam com uma equipe de três POKéMON.\pOs três devem estar na ordem em que vão entrar.\pNa batalha, os POKéMON entram um por vez, nessa ordem.\pQuem entra na batalha fica até o fim da luta.\pSem decisão em três turnos, a luta vai a julgamento.\pSe quiser interromper o desafio, salve o jogo, por favor.\pSe não salvar, não vai poder continuar o desafio.\pSe conseguir a façanha de vencer três TREINADORES seguidos, vamos lhe entregar um belo prêmio.
+2c4b35|Antes de ir à BATTLE TENT, preciso salvar. Tudo bem?
+2c4bc8|Muito bem, agora escolha os seus três POKéMON, por favor.
+2c4bfa|Caro desafiante!\pVocê não tem os três POKéMON necessários para entrar.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pQuando estiver tudo pronto, volte, por favor.
+2c4cc0|Caro desafiante!\pVocê não tem os três POKéMON necessários para entrar.\pPara participar, traga três POKéMON diferentes.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pQuando estiver tudo pronto, volte, por favor.
+2c4dc3|Agora vou levar você até a BATTLE TENT.
+2c4ded|Caro desafiante!\pVocê não salvou o jogo antes de desligar, não é?\pInfelizmente, por causa disso, você foi desclassificado do seu desafio. Sinto muito mesmo.\pClaro que você pode começar um novo desafio.
+2c4ec3|Que esplêndido! Você venceu três TREINADORES seguidos!
+2c4eff|Aguarde enquanto eu salvo o jogo.
+2c4f22|Pelas suas 3 vitórias seguidas, entregamos este prêmio.
+2c4f69|{V01} recebeu o prêmio: {V02}.
+2c4f83|Oh? A sua BOLSA parece cheia.\pAbra espaço e volte para buscar o seu prêmio.
+2c4fd7|Muito obrigado por participar!\pAguarde enquanto eu salvo o jogo.
+2c501f|=2c487f
+2c504c|Esperávamos ansiosos pela sua chegada.\pAntes de ir à BATTLE TENT, preciso salvar o jogo. Aguarde.
+2c50c3|Boas-vindas à BATTLE TENT de VERDANTURF!\pAqui se testa a confiança do TREINADOR nos POKéMON.
+2c5129|Aceita o desafio da BATTLE TENT de VERDANTURF?
+2c5163|Na BATTLE TENT de VERDANTURF, há uma regra muito importante que todos precisam obedecer.\pOs TREINADORES só podem trocar os POKéMON em batalha.\pFora isso, é proibido dar ordens aos POKéMON.\pOs POKéMON agem conforme a natureza deles e batalham sozinhos.\pVocê deve confiar nos seus POKéMON e cuidar deles.\pSe alcançar a honra de vencer três TREINADORES seguidos, vamos lhe entregar um prêmio.\pSe quiser interromper o desafio, salve o jogo, por favor.\pSe não salvar antes de parar, você será desclassificado.
+2c539a|Fortaleça o coração e os POKéMON, e então volte.
+2c543d|Ai, ai…\pVocê não tem os três POKéMON necessários para o desafio.\pPara entrar, traga três POKéMON diferentes.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pVolte quando estiver tudo pronto.
+2c5538|=2c543d
+2c5633|Bom. Agora, escolha os seus três POKéMON.
+2c5662|Preciso salvar antes de ir à BATTLE TENT. Tudo bem?
+2c56a2|Bom. Agora, venha comigo.
+2c56b8|Foi uma honra ver as façanhas dos seus POKéMON.\pOs resultados serão registrados. Aguarde um pouco.
+2c5731|Três vitórias seguidas…\pOs laços entre você e os seus POKéMON parecem firmes.
+2c5791|A sua façanha será registrada. Aguarde um pouco.
+2c57cd|Pela façanha de 3 vitórias seguidas, receba este prêmio.
+2c5810|Boas-vindas à BATTLE TENT de SLATEPORT!\pSou o seu guia no Torneio de Troca de Batalha.
+2c586a|Quer encarar o desafio da Troca de Batalha?
+2c589c|Aqui na BATTLE TENT de SLATEPORT, fazemos a Troca de Batalha com POKéMON alugados por nós.\pPrimeiro, emprestamos três POKéMON só para este evento.\pCom os POKéMON alugados, você faz uma BATALHA SIMPLES.\pSe vencer, pode trocar um dos seus POKéMON alugados.\pRepita esse ciclo de batalhas e trocas. Se vencer três vezes seguidas, você ganha um belo prêmio.\pSe quiser interromper o desafio, salve o jogo, por favor.\pSe não salvar antes de parar, você será desclassificado.
+2c5aa5|Esperamos a sua próxima visita.
+2c5b06|Antes do desafio, preciso salvar os dados. Tudo bem?
+2c5b8c|Por aqui, por favor.
+2c5ba2|Obrigado por participar!\pVou devolver os seus POKéMON e receber os alugados.\pTambém preciso salvar os resultados. Aguarde, por favor.
+2c5c6f|Parabéns! Você venceu três batalhas seguidas!\pVou devolver os seus POKéMON e receber os alugados.\pTambém preciso salvar os resultados. Aguarde, por favor.
+2c5d14|Pelas suas 3 vitórias seguidas, entregamos este prêmio.
+2c5d52|=2a678c
+2c5da7|Estávamos esperando você!\pAntes de retomar o desafio, preciso salvar o jogo.
+2c5dfa|Sinto muito, mas você não salvou antes de parar de jogar.\pPor isso, você foi desclassificado do desafio.
+2c5f08|Numa Troca de Batalha, você só pode usar três POKéMON.\pAo alugar ou trocar, a sua equipe não pode ter dois POKéMON iguais ao mesmo tempo. Fique de olho nisso.
+2c5f9d|Você só troca com o TREINADOR que acabou de vencer.\pE só pelos POKéMON que esse TREINADOR usou.
+2c6020|A cada batalha vencida, você pode trocar um POKéMON com o oponente que acabou de vencer.\pCom o terceiro TREINADOR do evento, não dá para trocar.
+2c60c0|Há dois pontos importantes na hora de trocar POKéMON.\pPrimeiro: na troca, você não pode ver os atributos do POKéMON que vai receber. É preciso ter coragem.\pSegundo: os POKéMON da sua equipe ficam em sequência, na mesma ordem em que você os alugou no começo.\pEssa ordem não muda, nem quando há trocas.
+2c61fe|Os POKéMON da BATTLE TENT de SLATEPORT são todos alugados.\pTodos eles ficam no Nível 30.
+2c67cd|Nesta BATTLE TENT, o nível dos oponentes é ajustado para ficar igual ao nível dos seus POKéMON.\pMas nenhum TREINADOR terá POKéMON abaixo do Nível 30.
+2c6878|Aqui estão as regras da BATTLE TENT de VERDANTURF.
+2c68a5|E aí, criança?\pO quê, é você que tem um mapa velho e rasgado?\pDeixe eu ver. … … … … … …\pPuxa, isto fica bem longe. Acho que não posso ajudar…
+2c6951|BRINEY: Espere aí!\pQue história é essa de recusar alguém a quem devo tanto?
+2c69aa|{V01}{V05}, mil desculpas.\pVocê veio pedir a minha ajuda, e quase mandamos você embora.\pBom, deixe eu consertar isso.\pVamos zarpar agora mesmo, claro!\pVamos achar a ilha deste OLD SEA MAP!
+2c6a71|Foi você que trouxe aquela passagem estranha?\pO lugar aonde você quer ir é uma ilha muito, muito distante.\pNinguém sabe o que nos espera lá…\pSó de pensar, o meu sangue de marinheiro ferve!\pSuba a bordo, criança!
+2c6b42|O CAP. BRINEY muda de ideia o tempo todo…\pQuer voltar para LILYCOVE?
+2c6b90|Que ilha de forma estranha, hein? Quer voltar para LILYCOVE?
+2c6bd4|Foi você que trouxe aquelas passagens estranhas?\p… … …Hm.\pCom estas passagens, você vai a ilhas muito distantes.\pNinguém sabe o que nos espera lá, nem o que vai acontecer.\pSó de pensar, o meu sangue de marinheiro ferve!\pSuba a bordo, criança! Aonde vamos primeiro?
+2c6ce6|V-Você ouviu isso? Aquele rosnado baixo lá do fundo.\pTem certeza de que é seguro? Não é melhor a gente ir embora?
+2c6d5a|A escrita está sumindo, como se fosse muito antiga…\p“…bro, dia 6 Se algum humano… pisar aqui… de novo… que seja alguém de bom cora… …om essa esperança, eu par…”
+2c6dff|Myuu…
+2c6e05|Este golpe só pode ser aprendido uma vez. Tudo bem?
+2c6e37|Heh! Meu POKéMON arrasa! É o mais legal de todos!\pEu andava por aí me gabando assim, todo metido, até que o PRESIDENTE me deu uma bronca.\pIsso acabou com a minha pose.\pSe quiser, ensino o golpe SWAGGER a um POKéMON seu.
+2c6f33|O quê, não? Não consegue entrar no clima?
+2c6f66|Certo, qual POKéMON quer aprender SWAGGER?
+2c6f9e|De agora em diante, só vou elogiar o meu POKéMON, sem pose.
+2c6fdb|Sabia que, daqui, dá para ir bem longe naquela direção sem nunca precisar virar para lado nenhum?\pTalvez eu até consiga ir rolando.\pSerá que o seu POKéMON também quer rolar?\pPosso ensinar o golpe ROLLOUT a um deles, se quiser.
+2c70c4|Não precisa ter vergonha. Vamos rolar!
+2c70f3|Ehehe, claro! Seria ótimo se o POKéMON parecesse comigo.
+2c7133|Rolar na grama me deixa feliz. Venha, vamos rolar!
+2c7174|Há um golpe que fica mais forte quando usado em seguida.\pÉ um golpe do tipo BUG, e é demais.\pEle se chama FURY CUTTER. Quer que eu ensine a um POKéMON?
+2c7221|A gente não está na mesma sintonia.
+2c7243|Oba! Mostre a qual POKéMON devo ensinar.
+2c726e|Fico emocionada vendo se o golpe acerta várias vezes seguidas!
+2c72b6|Ah, jovem!\pEu também sou jovem, mas imito o jeito e a fala dos idosos desta cidade. É o meu passatempo.\pO que me diz, jovem? Aceitaria se eu me oferecesse para ensinar o golpe MIMIC? É de graça.
+2c737f|Ah, que chato! Eu queria ensinar MIMIC ao seu POKéMON!
+2c73b1|Fuofuo! Pois então eu ensino! Deixe eu ver a qual dos seus POKéMON devo ensinar.
+2c73f6|MIMIC é um golpe muito profundo.\pSerá que você o executaria tão bem quanto eu…?
+2c7449|Quero tantas coisas! Mas gastei toda a mesada…\pNão seria bom se houvesse um feitiço que fizesse aparecer dinheiro só de balançar o dedo?\pSe quiser, ensino o golpe METRONOME ao seu POKéMON.\pNão aparece dinheiro, mas ele vai balançar o dedo. Quer?
+2c7556|Certo. Estou aqui se você mudar de ideia.
+2c7582|Certo! Vou ensinar! A qual POKéMON devo ensinar?
+2c75b5|Quando um POKéMON balança o dedo como um METRONOME, todo tipo de coisa boa acontece.\pNão seria bom se a gente também pudesse usar?
+2c7637|Humpf! Minha esposa usa HIDDEN POWER para ficar acordada.\pEla devia tirar um cochilo como eu e usar SLEEP TALK.\pPosso ensinar SLEEP TALK ao seu POKéMON. Interessa?
+2c76e2|Ah, está bem. Você também quer ficar acordado com HIDDEN POWER…
+2c7721|Ah, que criança educada! A qual POKéMON devo ensinar?
+2c775a|Nunca acertei o truque da moeda da minha esposa.\pQueria acertar mesmo que fosse falando dormindo…
+2c77c6|Quando vejo o mundo daqui de cima do telhado…\pPenso em como seria bom se houvesse mais de uma de mim, para eu poder viver todo tipo de vida.\pClaro que não dá. Hihihi…\pJá sei! Quer que um POKéMON seu aprenda SUBSTITUTE?
+2c78d1|Ah, não?\pCom ele, um POKéMON pode fazer uma cópia de si mesmo.
+2c7911|Hihihi… A qual dos seus POKéMON você quer que eu ensine o golpe SUBSTITUTE?
+2c794b|A gente deve aproveitar a vida ao máximo!\pEspero que você também viva assim!
+2c79a6|Não aguento mais!\pNão tem jeito nenhum!\pSou TREINADOR do tipo FIGHTING, então não venço no GINÁSIO de MOSSDEEP, por mais que eu tente!\pArgh! Soco! Soco! Soco! Soco! Soco! Soco!\pO quê? Não me olhe assim! Só estou batendo no chão!\pOu quer que eu ensine DYNAMICPUNCH ao seu POKéMON?
+2c7ad4|Droga! Até você zomba de mim? Soco! Soco! Soco!
+2c7b0d|O quê? Quer? Que pessoa boa! A qual POKéMON devo ensinar?
+2c7b4f|Vença no GINÁSIO de MOSSDEEP com esse DYNAMICPUNCH!
+2c7b8e|Ai, ai…\pO LÍDER DO GINÁSIO de SOOTOPOLIS é tão admirável.\pMas por isso tenho muitas rivais pela atenção dele.\pO charme dele tem dois gumes. Ele nem olhou para mim.\pPor favor, deixe eu ensinar DOUBLE-EDGE ao seu POKéMON!
+2c7c7e|Ah… Até você me rejeitou…
+2c7c98|Certo, a qual POKéMON devo ensinar DOUBLE-EDGE?
+2c7cc8|Não vou mais viver por amor! Vou ficar forte!
+2c7cfa|Não pretendo ficar parado neste fim de mundo para sempre.\pEspere só: vou para a cidade grande e vou fazer sucesso.\pÉ sério, vou ser uma EXPLOSION de popularidade!\pSe você ouviu isso, ensino EXPLOSION ao seu POKéMON!
+2c7e04|Gaah! Você está recusando porque moro no interior?
+2c7e40|Certo! Então vai ser EXPLOSION! Qual POKéMON quer explodir?
+2c7e7a|Há muito tempo ensino EXPLOSION aos POKéMON, mas a minha própria EXPLOSION ainda não aconteceu…\pTalvez seja porque, no fundo, eu prefira ficar aqui…

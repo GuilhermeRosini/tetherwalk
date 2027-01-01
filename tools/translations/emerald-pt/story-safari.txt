@@ -1,0 +1,175 @@
+# Emerald (English, USA/Europe): the SAFARI ZONE, the LOTTERY, the BERRY growers, the quiz and contest ladies.
+2a4b33|O efeito do REPEL acabou…
+2a4bf4|Quer sair da SAFARI ZONE agora?
+2a4c26|Din-don! O tempo acabou! Fim do seu Jogo do SAFARI.
+2a4c56|Suas SAFARI BALLS acabaram. Fim do seu Jogo do SAFARI.
+2a4cc5|O {V02} que você deixou antes ainda está aqui.
+2a4d12|Boas-vindas à SAFARI ZONE!\pAqui você vê muitos POKéMON que são raros em HOENN.\pE eles vivem soltos, em seu ambiente natural.\pE tem mais: abrimos os portões aos TREINADORES POKéMON.\pVocê pode pegar os POKéMON e ficar com eles!\pEntre e aproveite a SAFARI ZONE!
+2a4e46|Boas-vindas à SAFARI ZONE! É a sua primeira vez aqui?
+2a4e7e|Entre e aproveite a SAFARI ZONE!
+2a4ea1|Ao entrar na SAFARI ZONE, você recebe 30 SAFARI BALLS para pegar todos os POKéMON que conseguir.\pO Jogo do SAFARI termina quando as SAFARI BALLS acabam ou quando você completa 500 passos lá dentro.\pEntre e aproveite a SAFARI ZONE!
+2a4f74|Boas-vindas à SAFARI ZONE!\pPegue quantos quiser por só ¥500! Quer jogar o Jogo do SAFARI?
+2a4fd7|Certo. Jogue outra hora, por favor!
+2a4ff7|Você não tem dinheiro suficiente. Desculpe.
+2a501b|São ¥500, por favor.
+2a5036|Aqui estão as suas SAFARI BALLS.
+2a5052|{V01} recebeu 30 SAFARI BALLS.
+2a506f|Avisaremos quando o seu jogo terminar.\pAté lá, divirta-se! Boa aventura selvagem!
+2a50e5|Com licença! A CAIXA do seu PC está cheia.
+2a51d4|Você ainda tem tempo. Quer sair da SAFARI ZONE agora?
+2a521a|Aproveite o resto da sua aventura selvagem!
+2a5248|Certo.\pVou pegar de volta as SAFARI BALLS que sobraram.\pObrigado por jogar. Esperamos você de novo.
+2a52ab|Boa sorte!\pSe precisar de alguma coisa, é só me dizer!
+2a533b|Quero ir mais longe, mas esqueci de trazer uma BICICLETA.\pAlgo me diz que há POKéMON raros nas áreas mais distantes.
+2a542c|Ufa… Ufa… Eu… cheguei aqui… mas…\pEstou exausto… Não tenho energia para pegar POKéMON…
+2a5489|Procuro POKéMON WATER que não se veem em HOENN.\pVocê sabe onde fica o lago?
+2a54f0|Vou pegar muitos POKéMON raros e trocar com os meus amigos!
+2a5613|“Descanse os seus pés.” CASA DE DESCANSO
+2a57ee|Esta área ainda está em obras. É proibido entrar, desculpe!
+2a582d|A ampliação da SAFARI ZONE terminou.\pEsperamos que goste da nova área.
+2a5887|=2a57ee
+2a58c6|Uau! Oba! Nunca vi nenhum destes POKéMON!
+2a58fd|Não conheço nenhum POKéMON desta área.\pE posso pegar esses POKéMON raros! Que demais!
+2a5960|Os POKéMON daqui parecem vir de fora de HOENN.
+2a59a4|Só me restam umas poucas SAFARI BALLS.\pEstou com dificuldade para decidir o que pegar.
+2a5a09|Dizem que dá para ver PIKACHU aqui. Onde será que tem?
+2a5a44|Ah, que chato! Não consigo pegar nada!\pSe não pegar nada, joguei fora o preço da entrada!
+2a5c9c|PROF. BIRCH: Ah, {V01}{V05}!\pQuer saber como vai a sua POKéDEX?
+2a5ceb|Hm? Ah, você ainda não pegou POKéMON suficientes.
+2a5d2c|Hmhm…\pEntão, você viu {V02} POKéMON e pegou {V03} POKéMON…
+2a633d|Hmhm… Em escala nacional…\pVocê viu {V02} POKéMON e pegou {V03} POKéMON…
+2a6390|Este é o BALCÃO DA LOTERIA POKéMON.\pQuem compra na nossa LOJA pode tirar um BILHETE DA LOTO POKéMON.\pSe o número do BILHETE for igual ao nº de ID de algum dos seus POKéMON, você ganha um prêmio fabuloso!\pQuer tirar um BILHETE DA LOTO POKéMON?
+2a6496|Volte amanhã, por favor.
+2a64b1|Volte sempre.
+2a64c8|Escolha um BILHETE DA LOTO. …{C080f}{C080f}{C080f}{C080f}…{C080f}{C080f}{C080f}{C080f}…{C080f}{C080f}{C080f}{C080f}
+2a650b|O número do seu BILHETE é {V02}.\pPreciso conferir se ele é igual ao nº de ID de algum dos seus POKéMON. Aguarde um momento, por favor.
+2a6592|Parabéns!\pO nº de ID do {V02} da sua equipe é igual ao número do seu BILHETE DA LOTO!
+2a65e6|Parabéns!\pO nº de ID do {V02} que está no seu PC é igual ao número do seu BILHETE DA LOTO!
+2a663c|Sinto muito. Nenhum número bateu.
+2a6664|Dois dígitos bateram, então você leva o terceiro prêmio! O seu prêmio é este: {V02}!
+2a66a7|Três dígitos bateram, então você leva o segundo prêmio! O seu prêmio é este: {V02}!
+2a66ed|Quatro dígitos bateram, então você leva o primeiro prêmio! O seu prêmio é este: {V02}!
+2a6731|Minha nossa, todos os cinco dígitos bateram!\pVocê levou o grande prêmio! É este: {V02}!
+2a678c|Oh? Parece que você não tem espaço para isto.\pAbra espaço na BOLSA e me avise.
+2a67e1|{V01}? Sim, eu estava esperando.\pEste é o prêmio que guardamos para você.
+2a6831|Volte sempre.
+2a6848|A balsa para SLATEPORT é…\pComo disse? Se dá para navegar até este lugar do mapa?\pConheço alguém que pode ajudar melhor. Aguarde, por favor.
+2a68d2|A balsa para SLATEPORT é…\pOh? Essa PASSAGEM…
+2a68fc|Ahoy, é você que tem essa PASSAGEM tão esquisita?\pVou dizer: você quer ir a uma ilhota minúscula, lá no sul.\pNinguém sabe o que vamos encontrar quando chegarmos lá, ah, não. Até eu fico todo arrepiado!\pTodos a bordo!
+2a69f1|Ahoy, não há nada para ver nem fazer nesta ilha esquecida.\pQue tal voltarmos para LILYCOVE?
+2a6a5d|Certo, então! Vamos para casa!
+2a6a82|Certo, como você quiser.
+2a6aa1|“Todo sonho é só outra realidade. Nunca se esqueça…”
+2a6ad5|“Quem perde a memória quer gravá-la no coração…”
+2a6d3d|PAI: Oi, {V01}!\pAcabei de receber uma FRUTA muito rara. Quero que fique com ela.
+2a6d86|Se vir FRUTAS crescendo na terra fofa, pode pegar.\pMas plante outra FRUTA no mesmo lugar. É questão de educação.\pTome, vou dividir esta com você.
+2a6e32|Pelo jeito, você deve ser TREINADOR, não?\pTREINADORES costumam dar FRUTAS para os POKéMON segurarem.\pPlantar as FRUTAS ou usá-las: a escolha é sua.
+2a6ebd|Reguei as plantas todos os dias. Elas deram muitas flores.\pE me deram muitas FRUTAS também.\pTome! Pode ficar com esta!
+2a6f3d|Vou me esforçar para fazer FRUTAS de outras cores.\pEspero que você se esforce também!
+2a6f9a|Que cor de FRUTA será que vou procurar hoje?
+2a6fcb|Adoro a máquina BERRY CRUSH, então junto FRUTAS.\pPosso dividir uma com você, se quiser.
+2a7034|Experimente a máquina BERRY CRUSH com os amigos.
+2a706e|Qual FRUTA plantar? É melhor usar ou guardar as FRUTAS?\pÉ divertido pensar nisso.
+2a70c7|As FRUTAS crescem com a luz do sol.\pNós ajudamos regando sempre.\pÉ uma forma de carinho, não é?
+2a7147|Sim, sim. Você me entende.\pFique com isto.
+2a7183|Ah… Mas acho que ter a sua própria opinião é importante…\pPode ficar com isto.
+2a71d5|Acho que essa FRUTA é rara. Cuide dela com carinho.
+2a7217|Vou pegar mais FRUTAS com o MESTRE DAS FRUTAS.
+2a7244|Pensando bem…\pUm terno combina comigo, e a brisa combina com o mar.\pE com você, o que combina perfeitamente é uma FRUTA…\pPor que será?
+2a72e3|Pensando bem…\pÉ porque você é TREINADOR!
+2a7386|Pode me chamar de MESTRE DAS FRUTAS.\pSonho em encher o mundo de lindas flores, por isso crio FRUTAS e as dou a todos que passam por aqui.\pVocê merece uma!
+2a7428|Por que economizar? Leve outra!
+2a7445|Visite a floricultura PRETTY PETAL, perto de RUSTBORO.\pQue as flores encham o mundo!
+2a749e|Por hoje é só. Volte outro dia.\pQue as flores encham o mundo!
+2a74e6|Nas FRUTAS, o meu marido é o melhor do mundo.\pEle é o meu orgulho, ah, se é.\pAliás, criança, ouviu alguma frase boa por aí?
+2a7583|Ah! Que frase notável! Dá inspiração!\pQuero que fique com isto.
+2a75d0|Oh! É mesmo uma boa frase. Você é notável.\pQuero que fique com isto.
+2a761b|Nossos quatro netos devem superar o meu marido.\pA minha vida é cheia de alegria!
+2a7686|Olá!\pEsta é a floricultura PRETTY PETAL. Flores para o mundo todo!
+2a76d9|{V01}{V05}, quer aprender sobre as FRUTAS?
+2a7706|Qual é o seu nome?\p{V01}{V05}. Que nome bonito.\p{V01}{V05}, quer aprender sobre as FRUTAS?
+2a775b|As FRUTAS dão em árvores que só crescem em terra fofa e fértil.\pSe pegar FRUTAS, plante uma de novo na terra fofa.\pA FRUTA plantada logo brota, vira uma planta, dá lindas flores e, por fim, dá FRUTAS de novo.\pQuero ver o mundo inteiro, de ponta a ponta, cheio de flores lindas. Esse é o meu grande sonho.\pMe ajude, {V01}{V05}. Plante FRUTAS e traga mais flores ao mundo.
+2a78df|As flores trazem tanta alegria às pessoas, não é?
+2a7916|Olá!\pQuanto mais atenção você dá às flores, mais lindas elas ficam.\pVocê vai gostar de cuidar delas. Pode ficar com isto.
+2a79a6|Enquanto a planta cresce, regue-a com o WAILMER PAIL.\pAh, mais uma coisa.\pSe você demorar para colher as FRUTAS, elas acabam caindo no chão. Mas elas brotam de novo.\pNão é incrível? É como se quisessem viver.
+2a7a98|Quero ser como as minhas irmãs. Também planto flores!\pTome! É para você!
+2a7af3|Você pode plantar uma FRUTA ou dar a um POKéMON para segurar.\pMas agora há uma máquina que mistura as FRUTAS e faz doces para os POKéMON. Não é demais?\pEu também quero doce.
+2a7bb0|Oi, qual é o seu nome?\p… … …  … … …  … … … Certo. Que bonito!\pMeu nome é KIRI.\pMeus pais me deram esse nome para eu crescer com saúde e com um bom coração. Era o que eles desejavam.\pPode ficar com uma destas.
+2a7c7c|A KIRI vai dar esta FRUTA também! Gosto muito dela!
+2a7cb7|Que desejo será que há no seu nome?
+2a7cec|Primavera, verão, outono e inverno.\pQuem nasce na primavera gosta da primavera? E quem nasce no verão gosta do verão? Fico pensando.
+2a7d80|Então a KIRI nasceu no outono e por isso ama o outono!\pDe qual estação você gosta?
+2a7dd2|Ah… Então tanto faz…\pHá tanta coisa que eu quero saber…
+2a7e0e|Você pretende ir lá para o fundo?\pQue tal me trazer SHOAL SALT e SHOAL SHELLS?\pSe trouxer os ingredientes, faço algo bom para você.
+2a7eb3|Se me trouxer quatro SHOAL SALT e quatro SHOAL SHELLS, posso fazer um SHELL BELL para você…\pDá para pegar esses ingredientes todo dia.
+2a7f37|Ah, ei! SHOAL SALT e SHOAL SHELLS! E em quantidade certa!\pQuer que eu faça um SHELL BELL com isso?
+2a7fac|Certinho, então! Vou fazer um SHELL BELL agora mesmo.\p… … … … … … … … … … … … … … … …\pPronto! Terminei!
+2a8012|Dê a um POKéMON para segurar. Ele vai adorar, com certeza.\pAh, o som do SHELL BELL… É simplesmente sublime!\pOs ingredientes aparecem todo dia, então posso fazer mais.
+2a80c6|Ah… É mesmo… Eu queria fazer um SHELL BELL…
+2a80f5|Se eu fizesse um, não caberia na sua BOLSA.\pAbra espaço e volte para buscar um SHELL BELL.
+2a8169|Havia SHOAL SALT aqui. Mas agora não há nada.
+2a81a8|Havia um SHOAL SHELL aqui. Mas agora não há nada.
+2a81e5|Há uma coleção de livros ilustrados de POKéMON.
+2a820d|Está cheio de livros de todo tipo.
+2a8232|Revistas de POKéMON! AMIGO POKéMON…\pMANUAL POKéMON… POKéMON ADORÁVEIS…
+2a8276|Este vaso parece caro… Você olhou dentro…\pMas estava vazio.
+2a82b3|Está vazio.
+2a82bf|As prateleiras estão cheias de produtos POKéMON.
+2a82f7|Uma planta de alguma coisa? É complicada demais!
+2a8a69|Sou a MOÇA DOS FAVORES…
+2a8a7d|Ando com obsessão por uma coisa: {V02}…
+2a8ab1|Ah… Obrigada pela última vez…
+2a8ace|Antes, acho que foi {V04}…\p{V04} me deu {V03} e disse: “{V02}”.\pMas não era {V02}. Nem um pouco.
+2a8b36|Antes, {V04} me deu {V03}. Era mesmo {V02}.\pHoje é o meu tesouro.
+2a8b69|Escute, se você tiver alguma coisa do tipo “{V02}”, pode dividir comigo? Eu ficaria tão feliz…
+2a8bad|…É mesmo? O que vai me dar?
+2a8bcd|É mesmo? Então, adeus…
+2a8bee|Ah… Você não quer dividir?
+2a8c0f|Oh? {V03}: isso é {V02}?\p…Ah, é mesmo?\pBom, obrigada assim mesmo. Vou tentar guardar com carinho…
+2a8c6f|Ah…\p{V03}… É bem {V02}…\pNão é lindo? Parece um sonho…\pObrigada… Vou guardar com carinho…
+2a8cc8|…Ah, ah, ah…\pIsto é incrível! É mesmo {V02}!\pEu não sabia que {V03} podia ser tão {V02}!\pObrigada!\pVou guardar isto pelo resto da vida!
+2a8d5d|Dou este item maravilhoso em troca do seu presente.\pEspero que guarde com carinho…
+2a8dbd|Ah, sem espaço você não pode levar.\pVolte quando arrumar a sua BOLSA…
+2a8e2b|Sou a MOÇA DO QUIZ! Adoro quizzes!
+2a8e4e|Oh?\pEstou esperando alguém responder ao quiz que você fez.\pA gente conversa outra hora, certo?
+2a8eac|Espero alguém que responda ao quiz criado por {V02}!
+2a8eec|Se acertar, você ganha prêmios fabulosos!\pQuer encarar o desafio do quiz?
+2a8f65|Ah, que chato! Tchauzinho!
+2a8f7e|Ahhh! Você vai desistir?
+2a8f9a|Encare o desafio do quiz outra hora!
+2a8fc7|Você é incrível! Acertou! Que cabeça boa!
+2a9007|Parabéns! Você acertou o quiz!\pVocê ganhou um prêmio oferecido por {V02}!
+2a906a|Oh? A sua BOLSA está cheia! Volte quando tiver espaço.
+2a90a5|Hmm… Errado! A resposta certa é “{V04}”!
+2a90cd|Que pena!\pAgora o prêmio do quiz é meu: {V02}!
+2a90fb|Escute, escute! Quer fazer o seu próprio quiz?
+2a9131|Ah, entendo… Bom, quem sabe na próxima!
+2a9153|Certo, a primeira coisa a fazer é escolher o prêmio de quem acertar o seu quiz. Pense bem nele.\pMas cuidado: se a pessoa não souber responder ao seu quiz, quem fica com o prêmio sou eu!
+2a9212|Sem escolher um prêmio, não dá para fazer o quiz.\pVai desistir de fazer o seu quiz?
+2a9270|Ah, que bom! Que prêmio maravilhoso!\pAgora, escreva a pergunta do quiz e a resposta.
+2a92d3|Vai desistir de escrever a pergunta do quiz?
+2a9336|Obrigada! Você fez um belo quiz.\pVou já procurar alguém para encarar o desafio.
+2a93a7|Sou a MOÇA DOS CONCURSOS! Eu adoro CONCURSOS!
+2a93f4|Este é {V02}, o meu amigo! É o máximo de {V03}!\pMas acho que ele ainda pode mostrar mais {V03}!
+2a9556|Puxa! Que pão-duro!
+2a95ad|…Parece que não mudou nada mesmo…\pHmm…\pAh, bom! Muito obrigada!
+2a9605|Ah, oba! Ele ficou muito feliz!\pAcho que isso melhorou mesmo o nível de {V02} em {V03}.\pMuito obrigada!
+2a9669|Hmm…\pAcho que já podemos participar de uns CONCURSOS.\pSe nos vir em um deles, torça por nós.
+2a96da|{V02}: Guguuh!
+2a96e6|{V02}: Igigigiiih!
+2a96f6|{V02}: Baaarun…
+2a9703|{V02}: Pikka!
+2a970e|{V02}: Umyaaaan!
+2b5f52|PROF. BIRCH: Ah, {V01}{V05}! Já me contaram!\pParece que o seu POKéNAV agora tem o MATCH CALL.\pBom, também vou me registrar!\pAssim posso examinar a sua POKéDEX mesmo quando você estiver por aí, viajando pela região de HOENN.\p… … … … … …
+2b603a|PROF. BIRCH foi registrado no POKéNAV.
+2c427c|MESTRE DA MISTURA: Isso mesmo! Sou o MESTRE DA MISTURA!\pMisture comigo e veja a minha maestria!
+2c42f4|MESTRE DA MISTURA: Hmmm! Quer ver a minha maestria?
+2c4332|Hmmm!\pEntão agora você está ocupado, entendo!\pMas não tema! Vou ficar aqui o dia todo! Resolva as suas coisas e volte logo!
+2c439d|Hmmm!\pVocê não tem nenhuma FRUTA!\pVou ficar aqui o dia todo! Volte logo com FRUTAS!
+2c444c|Hmmm!\pAh, mas é bem simples!\pQuando a seta do BLENDER chegar à sua marca, aperte o Botão A.\pÉ só isso.\pQuando vir a precisão com que aperto o Botão A, vai entender.
+2c451b|Certo!\pEntão vamos começar!\pTodos com o MESTRE DA MISTURA: hora do BERRY BLENDER!
+2c464b|Uau! Incrível!
+2c465a|Que rapidez!
+2c4669|Que especialista!
+2c46b1|Olhos que seguem a seta com a atenção de uma máquina…\pUma mão que aperta o Botão A com a precisão de um relógio…\pÉ isso que faz o MESTRE DA MISTURA ser grande.
+2c4763|Dizem que o MESTRE DA MISTURA treina no fundo das montanhas.\pÀs vezes vem a LILYCOVE misturar FRUTAS o dia todo.

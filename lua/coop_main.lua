@@ -107,7 +107,8 @@ local c = Coop.new({
 
 local key_icons = require("lib.keyicons").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end })
 
-local translation = require("lib.translation").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end })
+local translation = require("lib.translation").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end,
+  rom_write32 = function(offset, v) emu.memory.cart0:write32(offset, v) end })
 
 local STATUS_PREFIX = "@@coop-status "
 local json = require("lib.json")

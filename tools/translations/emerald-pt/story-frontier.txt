@@ -1,0 +1,829 @@
+# Emerald (English, USA/Europe): the BATTLE FRONTIER.
+23d6f7|Este é o BATTLE DOME! O caminho para virar um astro invencível!
+23d737|Esta é a BATTLE FACTORY! Procure os POKéMON mais fortes!
+23d772|Este é o BATTLE PIKE! Escolha um de três caminhos!
+23d7a6|Esta é a BATTLE TOWER.\pOs TREINADORES trazem os seus melhores POKéMON para batalhas.
+23d808|Olá, veio pegar a balsa? Posso ver a sua PASSAGEM?
+23d842|{V01} não tem a PASSAGEM…\pSinto muito.\pÉ preciso ter uma PASSAGEM para embarcar na balsa.
+23d89d|{V01} mostrou a PASSAGEM.\pPerfeito! É só isso mesmo!\pE para onde você quer ir?
+23d8f2|SLATEPORT CITY, então!
+23d90e|LILYCOVE CITY, então!
+23d929|Viaje conosco em outra ocasião!
+23d94b|Embarque na balsa e espere a partida, por favor.
+23d97a|Então, para onde você quer ir?
+23d99c|Sou o melhor dos meus amigos. Mas aqui… eu não sirvo para nada, essa é a triste verdade!
+23d9dd|Quero ir à BATTLE TOWER, mas não consigo achá-la nem com o mapa da BATTLE FRONTIER na mão. E já rodei tudo!\pEste lugar é grande demais!
+23da60|Eu queria começar um desafio assim que chegasse.\pMas, na viagem, fiquei enjoado… Urrrrp…
+23dabf|Não é qualquer um que pode vir aqui, sabia?\pSó trazem TREINADORES reconhecidos como fortes.\pPor isso muitos nem conhecem a BATTLE FRONTIER.
+23db7d|Ei, mano…\pTem certeza de que dá para entrar mesmo sem POKéMON?
+23dbce|Hã… Com certeza não tem problema.\pEu acho…\pLembra daquele grandão assustador? Ele disse: “Eu empresto POKéMON!”
+23dc36|Aquela é a BATTLE FACTORY. Lá dá para alugar POKéMON fortes.\pMas quem será que cria esses POKéMON de aluguel?
+23dcb0|Tenho medo de entrar no BATTLE PIKE por causa do SEVIPER…\pM-mas vim até aqui, então vou tentar vencer tudo, custe o que custar! …Que arrepio…
+23dd3b|Vamos jogar pedra, papel e tesoura! Um, dois, três!\p… … … … … …
+23dd7a|Oba! Ganhei! Vou entrar no BATTLE PIKE!
+23ddad|Ah, não… Perdi.\pAcho que hoje não é o meu dia de sorte. Vou deixar o desafio do BATTLE PIKE para amanhã, com certeza.
+23de15|Acho que sou a única pessoa daqui que, por algum motivo, prefere pescar a batalhar. Cada um com o seu gosto.\pHã? Não dá para pegar nada aqui? Que decepção…
+23deb4|Hoje vou batalhar sem parar até ganhar um Símbolo.
+23defd|Oh? Você vai desafiar o BATTLE DOME?\pBoa sorte. Que nós dois cheguemos longe e acabemos nos enfrentando em um desafio lá dentro.
+23df7d|Vovô, aqui! O BATTLE DOME é aqui! Vai lá e acaba com todos eles, vovô!
+23dfbf|Ah, então este é o BATTLE DOME? Não vou perder para GENTLEMEN!\pMas onde fica a entrada?
+23e01e|Até há pouco tempo, não havia nada aqui.\pE agora olhe só! Incrível! Vou trazer a minha mãe para ver isto.
+23e09f|Enfim cheguei à BATTLE FRONTIER!\pVou chamar a atenção pela beleza e pelo talento!
+23e102|Nham, nham…\pParece que esta praça está cheia de gente forte.\pNham, nham…
+23e154|Croc, nham…\pUm dia, conheci uma garota mais velha no BATTLE PIKE.\pEla tinha uns olhos assustadores, de gente braba.\pCroc, nham…\pEla ficou furiosa: “Quer parar de comer?!” E me deu uma surra.\pFoi uma experiência de arrepiar os cabelos.\pCroc, nham…
+23e273|Hã? Você está se ouvindo? Isso não é nada!\pDa última vez que torci, nossos olhares se cruzaram e saiu faísca!
+23e2e9|O quêêêê?! Pfft!\pIsso só aconteceu porque eu estava sentada do seu lado!\pO DOME ACE só olhou por causa dos meus gritos!
+23e37e|Ah, calados! Parem com esse barulho!\pVocês, fãs de ocasião, que torçam para algum LÍDER!\pO DOME ACE é meu! É o meu único ídolo!
+23e410|Aquela gente brigando ali…\pÉ difícil de acreditar, mas eles já foram bons TREINADORES.\pEram fortíssimos, e famosos também.\pMas, num torneio, um certo TREINADOR acabou com eles.\pA surra foi tão grande que ficaram encantados por ele.\pAgora são só fãs desse TREINADOR. Todos os dias vão ao BATTLE DOME torcer pelo ídolo deles, sem faltar um.
+23e5a5|Ouvi um boato de que alguém viu um POKéMON de rabo bem comprido em algum canto da BATTLE FRONTIER.\pDeve ser adorável. Tenho certeza…\pAh, os desafios que esperem. Preciso achar essa criatura!
+23f583|Com licença!\pVocê não salvou antes de parar o último desafio.\pPor isso, aquele desafio foi desclassificado. Sinto muito!
+23f60d|Parabéns! Você venceu os sete TREINADORES!\p
+23f68c|{V01} recebeu o prêmio: {V02}.
+23f6f7|Obrigado por participar!\p
+23f70f|O seu resultado vai ser salvo. Aguarde.
+23f737|Estávamos esperando você!\p
+23f754|Antes de entrar na SALA DE BATALHA, o progresso será salvo. Aguarde.
+23f79d|Você vai enfim enfrentar o 50º TREINADOR.\pA partir daqui, a cada sete TREINADORES vencidos em seguida, os seus POKéMON ganham uma FITA comemorativa.\pBoa sorte!
+23f844|Aqui estão as FITAS por vencer sete TREINADORES em seguida.\p{V01} recebeu as FITAS!
+23f89f|{V01} pôs as FITAS nos POKéMON desafiantes.
+23f8cd|Com licença, tem um momento?\pPode descrever o que sente quando vai começar uma batalha na BATTLE TOWER, e também quando você vence ou perde uma delas?
+23f969|Certo, o que você sente quando vai começar uma batalha?
+23f9aa|O que sente quando vence uma batalha?
+23f9d4|E o que sente quando perde uma batalha?
+23fa0f|Ah, então você nem pensa nisso? Que sangue-frio.
+23fa4f|Hã? Mudou de ideia? Você é de lua, hein?
+23fa83|Certo, então é isso que você sente? Bem original.\pObrigado!
+23fac0|O número de vitórias seguidas fica registrado.\pÉ melhor eu não perder de um jeito vergonhoso!
+23fb26|Depois de entrar na BATTLE TOWER, só dá para sair perdendo ou vencendo sete TREINADORES em seguida. É a regra.\pTenha certeza de que aguenta o desafio.
+23fd07|Esperamos você para outro desafio!
+23fd3b|A SALA DE BATALHA tem dois níveis de desafio: Nível 50 e Nível Livre. Qual deles você escolhe?
+23fdc7|Antes de entrar na SALA DE BATALHA, é preciso salvar. Tudo bem?
+23fe11|Vou levar você à SALA DE BATALHA {V02}.
+23fe3c|Registro a sua última batalha da BATTLE TOWER no FRONTIER PASS?
+240027|Com licença!\pVocê não tem três POKéMON válidos.\pÉ preciso ter três POKéMON diferentes, de Nível 50 ou menos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+24010b|Com licença!\pVocê não tem três POKéMON válidos.\pÉ preciso ter três POKéMON diferentes para entrar.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+2401db|Com licença!\pVocê não tem quatro POKéMON válidos.\pÉ preciso ter quatro POKéMON diferentes, de Nível 50 ou menos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+2402bd|Com licença!\pVocê não tem quatro POKéMON válidos.\pÉ preciso ter quatro POKéMON diferentes para entrar.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+24038b|Com licença!\pVocê não tem dois POKéMON válidos.\pÉ preciso ter dois POKéMON diferentes, de Nível 50 ou menos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+24046b|Com licença!\pVocê não tem dois POKéMON válidos.\pÉ preciso ter dois POKéMON diferentes para entrar.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+240537|Onde o talento dos TREINADORES é posto à prova!\pBoas-vindas à BATTLE TOWER!\pEu cuido das SALAS DE BATALHA SIMPLES.
+2405b3|Quer encarar o desafio da SALA DE BATALHA SIMPLES?
+2405ec|As SALAS DE BATALHA SIMPLES da BATTLE TOWER são para BATALHAS SIMPLES com três POKéMON de cada lado.\pHá muitas SALAS DE BATALHA SIMPLES na BATTLE TOWER.\pEm cada uma, sete TREINADORES esperam o seu desafio.\pSe vencer todos os sete, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+2407a6|Agora escolha os três POKéMON que vão participar.
+2407e2|Onde o talento dos TREINADORES é posto à prova!\pBoas-vindas à BATTLE TOWER!\pEu cuido das SALAS DE BATALHA EM DUPLA.
+24085e|Quer encarar o desafio da SALA DE BATALHA EM DUPLA?
+240897|As SALAS DE BATALHA EM DUPLA da BATTLE TOWER são para BATALHAS EM DUPLA com quatro POKéMON de cada lado.\pHá muitas SALAS DE BATALHA EM DUPLA na BATTLE TOWER.\pEm cada uma, sete TREINADORES esperam o seu desafio.\pSe vencer todos os sete, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+240a50|Agora escolha os quatro POKéMON que vão participar.
+240a8b|Onde o talento dos TREINADORES é posto à prova!\pBoas-vindas à BATTLE TOWER!\pEu cuido das SALAS DE MULTI BATTLE.
+240b06|Quer encarar o desafio da SALA DE MULTI BATTLE?
+240b3e|As SALAS DE MULTI BATTLE da BATTLE TOWER são feitas para as MULTI BATTLES, entre duas equipes de dois.\pVocê entra em dupla com um TREINADOR da TORRE, e cada um leva dois POKéMON para a batalha.\pNa TORRE há o BATTLE SALON, onde você pode conhecer outros TREINADORES.\pLá você precisa achar alguém para formar dupla.\pFormada a dupla, você vai para uma SALA DE MULTI BATTLE.\pNela, sete duplas esperam o seu desafio.\pSe vencer as sete, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+240ddb|Agora escolha os dois POKéMON que vão participar.
+240e15|Onde o talento dos TREINADORES é posto à prova!\pBoas-vindas à BATTLE TOWER!\pEu cuido das SALAS DE LINK MULTI BATTLE.
+240e95|Quer encarar o desafio da SALA DE LINK MULTI BATTLE?
+240ed2|As SALAS DE MULTI BATTLE da BATTLE TOWER também servem para MULTI BATTLES ao lado de um amigo seu.\pOs dois precisam estar conectados por Adaptadores Sem Fio ou por um cabo Game Link de Game Boy Advance.\pVocê e o seu amigo entram com dois POKéMON diferentes cada.\pHá muitas SALAS DE MULTI BATTLE na BATTLE TOWER.\pEm cada uma, sete duplas esperam o desafio de vocês dois, uma depois da outra, sem moleza.\pSe vencerem todas as sete, vocês ganham Pontos de Batalha.\pCuidado: aqui não dá para interromper o desafio.\pDepois de começar, são sete MULTI BATTLES sem parar.
+24115e|Agora escolha os dois POKéMON que vão participar.
+241240|O desafio de LINK MULTI BATTLE é só para dois jogadores conectados.
+241285|Seu amigo também escolheu o POKéMON {V02}.
+2412b3|Seu amigo também escolheu os POKéMON {V02} e {V03}.
+2412e8|Seu amigo escolheu outro nível de batalha.
+2413de|Escolham dois POKéMON diferentes dos do amigo, usem o mesmo nível de batalha e se inscrevam de novo.
+24144d|Vou salvar o jogo antes de levar você. Aguarde.
+241486|Parabéns! Você venceu a SALON MAIDEN e todos os sete TREINADORES!
+2414d4|Em reconhecimento ao seu talento, entregamos estes Pontos de Batalha.
+241520|{V01} ganhou {V02} Ponto(s) de Batalha.
+241540|Aqui estão as regras da BATTLE TOWER.
+241563|Qual assunto você quer ler?
+241586|A BATTLE TOWER tem quatro tipos de batalha: SIMPLES, EM DUPLA, MULTI BATTLE e LINK MULTI BATTLE.\pCada tipo tem as suas próprias SALAS DE BATALHA.\pFale com quem cuida do tipo de batalha que você quer.
+241693|Conforme a SALA DE BATALHA em que entrar, você vai precisar de um certo número de POKéMON.\pA BATALHA SIMPLES pede três POKéMON.\pA BATALHA EM DUPLA pede quatro, e os dois modos MULTI pedem dois.
+241777|É no BATTLE SALON que você acha alguém para formar dupla no desafio da SALA DE MULTI BATTLE.\pEscolha o melhor parceiro para você olhando os POKéMON dos outros TREINADORES e os golpes deles.\pDepois de sete vitórias seguidas, dá para trocar de parceiro.
+24187e|O modo LINK MULTI BATTLE é para dois amigos encararem o desafio juntos.\pVocês precisam estar conectados por Adaptadores Sem Fio ou por um cabo Game Link de GBA.\pEscolham dois POKéMON no balcão de inscrição.\pEles precisam ser diferentes dos do seu amigo.\pAo contrário dos outros, este modo não pode ser interrompido.
+242217|Vamos curar completamente os seus POKéMON.
+242277|Agora vem o oponente nº 2. Tudo pronto?
+2422a9|Agora vem o oponente nº 3. Tudo pronto?
+2422db|Agora vem o oponente nº 4. Tudo pronto?
+24230d|Agora vem o oponente nº 5. Tudo pronto?
+24233f|Agora vem o oponente nº 6. Tudo pronto?
+242371|Agora vem o oponente nº 7. Tudo pronto?
+2423a3|Registrar a batalha no seu FRONTIER PASS?
+2423cd|A batalha de {V01} foi registrada no FRONTIER PASS.
+2423fc|Quer salvar e sair do jogo?
+242426|Salvando os dados da batalha. Aguarde.
+24244c|Quer cancelar o desafio da SALA DE BATALHA?
+242481|Aconteceu um erro. Não foi possível salvar o registro.
+2424c2|Com licença, mas…\pA nossa líder, a SALON MAIDEN, está vindo batalhar com você.\pEla deve chegar daqui a pouco.
+242542|Agora vem a SALON MAIDEN. Tudo pronto?
+242579|Saudações… Meu nome é ANABEL.\pSou a SALON MAIDEN, e cuido da BATTLE TOWER…\pOuvi alguns boatos sobre você…\pSinceramente, o que ouvi não me pareceu nada interessante…\pO motivo de eu ter vindo… Bom, só existe um motivo…
+24268c|Mostre para mim todo o seu talento…
+2426b4|ANABEL: Fufufu, muito bem…\pO seu FRONTIER PASS, por favor… Vou reconhecer o seu talento.
+24270e|O Símbolo da Habilidade foi gravado no FRONTIER PASS!
+242744|… … … … … …\pVocê confia no seu talento para batalhas, não é?\pContinue batalhando e continue vencendo.\pVou esperar por você. Até o nosso próximo encontro…
+2427f9|ANABEL: Você voltou mesmo para me ver…\p… … … … … …\pVenceu sem parar para me ver… Não vou precisar me segurar…\pFaz tanto tempo…\pTanto tempo que não batalho sem pensar em nada…
+2428e0|Vamos começar?
+2428f7|ANABEL: Fufu, parabéns… O seu FRONTIER PASS, por favor…
+242932|O Símbolo da Habilidade ganhou um brilho dourado!
+24295d|Foi divertido…\pNunca tive uma batalha POKéMON tão boa…\pQueria poder batalhar com você de novo…
+242e11|Esta é a BATTLE TOWER! Vença sem parar e seja o TREINADOR mais forte de todos!
+242e58|Este é o BATTLE PALACE! Não tire os olhos das batalhas!
+242e96|Esta é a BATTLE ARENA! Que se reúnam as equipes mais fortes!
+242ecf|Esta é a BATTLE PYRAMID! Avance pela Jornada de Batalha!
+242f0d|SALÃO DO RANKING DA BATTLE FRONTIER: mire nos novos recordes!
+242f4a|BALCÃO DE TROCA DE PONTOS DE BATALHA: troque os seus Pontos!
+242f8c|Uau! É enorme!\pA BATTLE TOWER parece especial. É diferente das outras.
+242fdc|Meu grande sonho é conquistar tanto a BATTLE FRONTIER quanto a LIGA POKéMON. As duas, sem deixar nada para trás.\pE, se o meu sonho se realizar…\pEu… Eu vou pedir à MIMI, minha vizinha, para ser minha amiga!
+24308c|A BATTLE PYRAMID é dura demais! Não consigo chegar ao topo!\pComo não há outro jeito, talvez eu suba por fora…
+243106|Eu floresço na escuridão… Sim… O que é digno de mim? Só mesmo a BATTLE PYRAMID, e nada mais…\pQue tal vagar pela escuridão, no mais completo desespero?
+2431a5|Fiquei uma semana sem dormir, mas montei a equipe perfeita!\pNão me vejo perdendo, é sério. Vamos tomar a BATTLE ARENA!
+243230|O SCOTT também trouxe você? Qual é a daquele homem?\pParece que ele sabe mesmo achar TREINADORES de talento, mas…\pNunca vi o próprio SCOTT batalhar.
+2432dd|ZIGG! Eu acredito em você, amiguinho!\pSe vencer, faço todos os petiscos de que você gosta!
+24334b|O ZIGZAGOON está com o olhar perdido…
+243363|Dizem que eu me meto em tudo, mas não consigo evitar.\pSeu chapéu está torto! Ah, não, lixo no chão! Opa, está quase na hora do jantar, e eu aqui!\pNão sei se aguento só ficar olhando no BATTLE PALACE…
+243425|Posso não parecer grande coisa, mas já venci um LÍDER DE GINÁSIO.\pQuem sabe eu não tento a glória de novo?
+2434a0|Sou rápido na BICICLETA e também nas batalhas.\pVenço num piscar de olhos!
+243504|Sou melhor que o papai com os POKéMON.
+243529|Vai, minha princesinha! Ganhe umas batalhas para o papai!\pVocê é igualzinha à sua mãe, então vai dominar tudo!
+243598|Não foi fácil chegar aqui, mas ouvi falar de uma garota lindíssima que estaria na BATTLE ARENA, e vim correndo.\pSabe o que eu achei em vez dela?\pUm bando suado, fedido e primitivo de artistas marciais!
+243668|Às vezes vejo um senhor com cara de importante entrando ali.\pOs POKéMON dele são incríveis. Mas ele parece ser bem gentil.
+2436f2|Conhece a lenda da BATTLE PYRAMID?\pQuando um TREINADOR confiante tentar alcançar o pico dourado, surgirá um homem entre os homens.\pNão conhece? Mas é claro que não! Acabei de inventar essa história, bem agora, aqui mesmo!\pO que significa? Isso, meu amigo, eu não sei!
+243809|Cara! Ah, cara! Eu nunca tinha perdido!\pMas fui varrido do mapa, sem a menor chance!\pE ainda me disseram que não tenho talento?! Cara!
+243895|Este homem encontrou um TREINADOR terrivelmente forte no meio do desafio da BATTLE TOWER. Coitado.\pE agora olhe só para ele…\pTome cuidado se um dia for à BATTLE TOWER.
+243943|Isso! Enfim juntei Pontos de Batalha suficientes!\pAcho que vou trocar por mais um BONECO gigante de pelúcia!
+2439a0|Ah, sim, certo! Então este é o SALÃO DO RANKING!\pQueria entrar para a história como supercampeão e deixar o meu nome registrado aqui para sempre.
+243a2b|Com você ao meu lado, eu posso tudo.
+243a53|Ooh, querido, você é maravilhoso!\pOoh, não aguento mais esperar!\pVamos já para uma SALA DE MULTI BATTLE!\pSe formos juntos ao BATTLE SALON, o nosso amor vai vencer a todos.\pDiante de nós, querido, tudo vai cair como dominó!
+243b68|A BATTLE FRONTIER não é só para TREINADORES fortes.\pParece que convidaram muita gente com dons especiais.\pAquele homem, o SCOTT…\pTalvez tenha feito este lugar com um objetivo maior…
+243c2c|Com licença, criança. Você enxerga bem?\pHá uma árvore estranha ali adiante. Parece que ela se mexe.
+243ca3|Com licença, criança. Você tem boa memória?\pTenho a impressão de que havia uma árvore estranha por ali.
+243d0b|Eu… Eu vi!\pHavia um POKéMON meio grudento, de rabo comprido, logo ali!\pEstava escondido atrás de uma rocha e não parava de me encarar!
+244056|Escolha um parceiro entre os TREINADORES que estão aqui.
+244094|{V01}, você ainda não achou um parceiro para a sua dupla.\pQuer parar de procurar e voltar ao balcão de inscrição?
+24410c|Então escolha um parceiro entre os TREINADORES daqui.
+244149|Obrigado por escolher um parceiro.\pAgora vou levar você à SALA DE MULTI BATTLE.
+249547|Agora vem a 2ª dupla de oponentes. Tudo pronto?
+249578|Agora vem a 3ª dupla de oponentes. Tudo pronto?
+2495a9|Agora vem a 4ª dupla de oponentes. Tudo pronto?
+2495da|Agora vem a 5ª dupla de oponentes. Tudo pronto?
+24960b|Agora vem a 6ª dupla de oponentes. Tudo pronto?
+24963c|Agora vem a 7ª dupla de oponentes. Tudo pronto?
+24978d|Aguardando conexão…
+249eb7|Onde a estratégia dos TREINADORES é posta à prova!\pBoas-vindas ao BATTLE DOME!\pEu cuido do Torneio de BATALHA SIMPLES.
+249f3a|Quer participar do Torneio de BATALHA SIMPLES?
+249f74|Esperamos ver você de novo.
+249f8e|O Torneio de BATALHA SIMPLES é o que o nome diz: um torneio só de BATALHAS SIMPLES.\pCada TREINADOR inscreve três POKéMON.\pEm cada batalha, um dos três fica na reserva.\pOs outros dois batalham, um de cada vez.\pEscolha os dois depois de ver o trio do oponente.\pVence o torneio quem derrotar quatro TREINADORES.\pO vencedor do torneio ganha Pontos de Batalha.\pSe quiser interromper o torneio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+24a1c6|Antes de levar você ao BATTLE DOME, preciso salvar. Tudo bem?
+24a210|O torneio tem dois níveis de desafio: Nível 50 e Nível Livre. Qual deles você escolhe?
+24a26e|Agora escolha os três POKéMON que vão participar.
+24a2ab|Com licença!\pVocê não tem três POKéMON válidos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+24a353|Com licença!\pVocê não tem três POKéMON válidos.\pÉ preciso ter três POKéMON diferentes, de Nível 50 ou menos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto.
+24a437|Agora vou levar você ao BATTLE DOME.
+24a45f|Com licença!\pVocê não salvou antes de parar o último desafio.\pPor isso, aquele desafio foi desclassificado. Sinto muito!
+24a4e9|Parabéns por vencer o seu Torneio de Batalha!
+24a554|{V01} recebeu o prêmio: {V02}.
+24a5bf|Obrigado por participar!
+24a5d6|O seu resultado vai ser salvo. Aguarde.
+24a5fe|Estávamos esperando você!
+24a61a|Antes de levar você ao BATTLE DOME, preciso salvar. Tudo bem?
+24a664|Onde a estratégia dos TREINADORES é posta à prova!\pBoas-vindas ao BATTLE DOME!\pEu cuido do Torneio de BATALHA EM DUPLA.
+24a6e7|Quer participar do Torneio de BATALHA EM DUPLA?
+24a721|O Torneio de BATALHA EM DUPLA é o que o nome diz: um torneio só de BATALHAS EM DUPLA.\pCada TREINADOR inscreve três POKéMON.\pEm cada batalha, um dos três fica na reserva.\pOs outros dois lutam juntos numa BATALHA EM DUPLA.\pEscolha os dois depois de ver o trio do oponente.\pVence o torneio quem derrotar quatro TREINADORES.\pO vencedor do torneio ganha Pontos de Batalha.\pSe quiser interromper o torneio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+24a966|São os resultados do último Torneio SIMPLES, Nível 50.
+24a9a9|São os resultados do último Torneio EM DUPLA, Nível 50.
+24a9ec|São os resultados do último Torneio SIMPLES, Nível Livre.
+24aa31|São os resultados do último Torneio EM DUPLA, Nível Livre.
+24aa76|Você viu o último Torneio de Batalha?\pQuem venceu, {V02}, era forte demais.\pVeja os resultados no monitor ao lado do PC.
+24ab06|A BATTLE FRONTIER… Sempre sonhei com um lugar assim.
+24ab44|BATTLE DOME: Vire um Astro Invencível!
+24ab75|??????: Em Construção!
+24ab94|Quem vence vários torneios seguidos no BATTLE DOME ganha fama de astro.\pEssa fama atrai TREINADORES fortes ao BATTLE DOME.\pUm verdadeiro astro continua vencendo torneios.
+24ac76|Logo na primeira rodada, peguei um dos favoritos do torneio.\pClaro que levei uma surra…
+24acd3|Eu teria vencido se tivesse deixado este POKéMON na reserva.\pVeja bem os POKéMON do oponente antes de escolher quais dos seus vão entrar na batalha com você.
+24ad67|Parabéns!\pVocê derrotou o DOME ACE e venceu o Torneio de Batalha!
+24adb1|Em reconhecimento à sua bela estratégia, entregamos a você estes Pontos de Batalha!
+24ae17|Quer registrar a sua última batalha do BATTLE DOME no seu FRONTIER PASS? Leva só um instante.
+24ae63|Aqui estão as regras do Torneio de Batalha.
+24ae8b|Qual assunto você quer ler?
+24aeae|As chaves do torneio são montadas conforme a força dos POKéMON que os TREINADORES inscreveram.\pAssim, os mais fortes não se enfrentam logo de cara.
+24af4c|A tabela do torneio, que chamamos de “Árvore”, pode ser vista na Sala de Espera.\pA Árvore do Torneio mostra vários tipos de dados.\pEla traz os resultados do torneio anterior, os POKéMON que os TREINADORES usaram e o estilo de batalha de cada um deles.
+24b073|Se os dois POKéMON desmaiarem ao mesmo tempo numa batalha do torneio, os JUÍZES analisam a luta e anunciam quem foi o vencedor.
+24b65c|Agora vem a sua 1ª rodada. Tudo pronto?
+24b689|Agora vem a sua 2ª rodada. Tudo pronto?
+24b6b6|Agora vem a sua semifinal. Tudo pronto?
+24b6e3|Agora vem a sua final. Tudo pronto?
+24b70c|Escolha os dois POKéMON que vão entrar na batalha.
+24b748|Por aqui, por favor.
+24b760|Obrigado por participar!\pVou curar completamente os seus POKéMON.
+24b7a3|Todas as batalhas da 1ª rodada terminaram.\pEstas são as equipes que avançaram!
+24b7f1|Todas as batalhas da 2ª rodada terminaram.\pEstas são as equipes que avançaram!
+24b83f|Todas as semifinais terminaram.\pEstas são as equipes que avançaram!
+24b9b5|Este é o próximo oponente de {V01}.
+24b9d9|O torneio está na 1ª rodada.
+24b9fd|O torneio está na 2ª rodada.
+24ba21|O torneio está na semifinal.
+24ba46|O torneio chegou à final.
+24ba69|Quer salvar e sair do jogo?
+24ba93|Quer desistir do Torneio de Batalha?
+24bad3|Salvando os seus dados. Aguarde.
+24baf7|Registro a sua última batalha no FRONTIER PASS?
+24bb2e|Parabéns por chegar à final.\pNa final, você vai enfrentar o DOME ACE TUCKER.\pTudo pronto?
+24bbac|Parabéns por chegar à final.\pNa final, você vai enfrentar o DOME ACE TUCKER.\pTudo pronto?
+24bc2a|Agora vem a final contra o TUCKER. Tudo pronto?
+24bc63|Agora vem a final contra o TUCKER. Tudo pronto?
+24c970|{V01} entrou no BATTLE DOME!
+24c990|Batalha: {V02}!\p{V01} contra {V03}!\pQue comece a batalha!
+24c9be|{V01} venceu! Parabéns!
+24c9e1|{V03} venceu! Parabéns!
+24ca04|{V01} é CAMPEÃO do Torneio de Batalha, Nível 50!\pParabéns!
+24ca44|{V01} é CAMPEÃO do Torneio de Batalha, Nível Livre!\pParabéns!
+24ca86|Que final inacreditável! Os dois caíram ao mesmo tempo!\pNesse caso, a regra do Torneio manda os JUÍZES decidirem.\pAguarde enquanto eles analisam a luta.
+24cb34|Os JUÍZES chegaram a uma decisão!\pQuem venceu foi… Minha nossa, que emoção, meus amigos! Quem venceu foi {V02}!|Parabéns!
+24cb9d|Os JUÍZES chegaram a uma decisão!\pQuem venceu foi… Minha nossa, que emoção, meus amigos! Quem venceu foi {V01}!|Parabéns!
+24cc06|A nova grande promessa!\p
+24cc1c|A estrela em ascensão!\p
+24cc2e|Será que vai disparar rumo ao título?\p
+24cc5b|Dá para ser campeão logo na primeira vez?\p
+24cc99|Dá para se vingar da última derrota?\p
+24ccc5|Está pegando fogo atrás do primeiro título!\p
+24ccfd|Vencendo aqui, este TREINADOR vai para a final!\p
+24cd33|Será que o velho sonho do título vai se realizar?\p
+24cd72|O campeão invencível!\p
+24cd8c|Alguém consegue vencer este TREINADOR?\p
+24cdb3|As batalhas existem só para este TREINADOR?\p
+24cdde|O atual campeão quer manter o título!\p
+24ce10|O antigo campeão está de volta!\p
+24ce33|A antiga força está de volta!\p
+24ce57|Será que vai chegar à final, como todos esperam?\p
+24ce94|Será que o antigo campeão vai recuperar a glória?\p
+24cebe|Sinta o brilho de um mestre!
+24cede|E agora… o TREINADOR que está no caminho dos recordes de {V01}…\pSim! O único! O COMISSÁRIO DO BATTLE DOME! O nosso querido DOME ACE!|Abram caminho para o TUCKER!
+24cf7a|Plateia: TUCKER! TUCKER! TUCKER! TUCKER! TUCKER!
+24cfae|TUCKER: Ahahah!\pEstá ouvindo? Essa multidão quer ver a nossa batalha!\pAhahah!\pAposto que você está tremendo só de pensar em me enfrentar!\pMas não se preocupe com nada!\pSou o astro nº 1 do BATTLE DOME! Eu, TUCKER, o DOME ACE, vou banhar você no meu brilho radiante!
+24d0d9|Sua estratégia! Quero vê-la!
+24d0f6|Inacreditável! Incrível! Quem venceu foi {V01}!
+24d127|Quem venceu foi TUCKER! O DOME ACE levou a melhor!\pParabéns, TUCKER!
+24d172|TUCKER: Regras são regras! Mostre o seu FRONTIER PASS.
+24d1aa|O Símbolo da Tática foi gravado no FRONTIER PASS!
+24d1e0|… … … … … …\pEu subestimei você demais. Não vou repetir o erro da próxima vez…
+24d232|Dá para vencer mais uma? Confiança não falta!
+24d26c|Senhoras e senhores! Meninos, meninas e POKéMON!\pEnfim! Enfim a lenda voltou!\pSim, o nome dessa lenda! O nosso querido DOME ACE! É ninguém menos que o grande TUCKER!
+24d319|TUCKER: Ah… O rugido da multidão, batendo no peito… O calor de fornalha dessa empolgação… Que lugar maravilhoso…\pPara a multidão, eu sou o DOME ACE… Represento os sonhos e as esperanças deles… Não posso nunca sumir de vista…\pPreciso arder! Com mais força e com mais brilho! Preciso iluminar todos os que se reuniram aqui!
+24d43e|Vou liberar todo o poder que tenho! Aqui e agora!
+24d47f|TUCKER: Você é mesmo fantástico!\pNunca! Eu nunca tinha perdido usando todo o meu poder.\pSim, fantástico! O seu FRONTIER PASS, por favor?
+24d522|O Símbolo da Tática ganhou um brilho dourado!
+24d54d|Você é forte, mas, acima de tudo, tem um charme único!\pVejo em você potencial para ser um astro como eu.\pVou esperar ansioso pela nossa próxima batalha!
+24d677|A grande final!\p{V01} contra TUCKER, o DOME ACE!\pQue comece a batalha!
+24d6be|Os JUÍZES chegaram a uma decisão!\pQuem venceu foi… Minha nossa, que emoção, meus amigos! Quem venceu foi o nosso DOME ACE!|É o TUCKER!\pParabéns! E obrigado! Uma salva de palmas para o DOME ACE, TUCKER!
+24dd5b|Onde o coração dos TREINADORES é posto à prova.\pBoas-vindas ao BATTLE PALACE.\pEu cuido dos SALÕES DE BATALHA SIMPLES.
+24dde1|Quer encarar o desafio do SALÃO DE BATALHA SIMPLES?
+24de17|No BATTLE PALACE há vários auditórios de BATALHAS SIMPLES, que chamamos de SALÕES DE BATALHA SIMPLES.\pAs BATALHAS SIMPLES são como as de sempre, a não ser por uma regra muito importante, que todos devem obedecer.\pO TREINADOR só pode trocar os seus POKéMON.\pFora isso, não pode dar ordens a eles.\pOs POKéMON batalham por conta própria, conforme a natureza.\pConfie nos seus POKéMON e cuide deles.\pSe tiver a honra de vencer sete TREINADORES em seguida, você vai receber Pontos de Batalha como prêmio.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+24e0d8|Volte quando o seu coração e os seus POKéMON estiverem prontos.
+24e119|Há dois SALÕES DE BATALHA: Nível 50 e Nível Livre. Em qual deles você quer encarar o desafio?
+24e173|Aaah…\pVocê não tem os três POKéMON necessários para o desafio.\pPara entrar, são precisos três POKéMON diferentes.\pTodos devem ser de Nível 50 ou menos.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pVolte quando tiver se preparado.
+24e29e|Aaah…\pVocê não tem os três POKéMON necessários para o desafio.\pPara entrar, são precisos três POKéMON diferentes.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pVolte quando tiver se preparado.
+24e399|Ótimo. Agora escolha os seus três POKéMON.
+24e3c8|Preciso salvar antes de levar você ao SALÃO. Tudo bem?
+24e408|Ótimo. Agora me siga.
+24e41e|É um privilégio ter visto os seus POKéMON em ação.\pO resultado vai ser registrado. Aguarde um momento.
+24e497|Sete vitórias seguidas…\pO laço entre o seu coração e os seus POKéMON é firme e verdadeiro.
+24e4f7|O seu feito vai ser registrado. Aguarde um momento.
+24e57b|Parece que você não tem espaço para o nosso prêmio.\pVolte quando tiver arrumado a sua BOLSA.
+24e5d8|Estávamos esperando você…
+24e5f6|Preciso salvar antes de levar você ao SALÃO. Tudo bem?
+24e636|Aaah…\pVocê não salvou antes de parar o último desafio.\pPor isso, aquele desafio foi desclassificado. Que lástima.
+24e6e3|Para um sujeito valente como eu, só POKéMON valentes.\pO ataque é a melhor defesa! Atacar sem parar é o máximo!\pMas não era disso que eu queria falar.\pDe vez em quando aparece aqui uma moça muito bonita.\pEla diz que sabe o que os POKéMON estão pensando.\pDisso eu não sei, mas que ela é bonita, é.\pHã? Por que está me olhando assim?
+24e851|Hmm…\pParece que a chave das batalhas daqui é a natureza dos POKéMON e os golpes que eles aprenderam. É isso que conta.\pPara ser mais exato, o que importa é se os golpes combinam com a natureza do POKéMON. É simples, mas faz diferença.\pSe o seu POKéMON está em apuros e não mostra tudo o que sabe, veja se os golpes dele combinam mesmo com a natureza que ele tem.
+24e992|Meu POKéMON costuma ser muito manso.\pMas, num SALÃO DE BATALHA, às vezes parece que ele vira uma criatura malvada! Nem dá para reconhecer!\pEle fica assustador de verdade. Chega a dar um choque.
+24ea4b|Qual será a natureza de um POKéMON que gosta de enfraquecer o oponente e ir vencendo bem aos pouquinhos?\pEu me espantaria se fosse LAX.\pMas não, não pode ser isso.
+24eb06|Onde o coração dos TREINADORES é posto à prova.\pBoas-vindas ao BATTLE PALACE.\pEu cuido dos SALÕES DE BATALHA EM DUPLA.
+24eb8c|Quer encarar o desafio do SALÃO DE BATALHA EM DUPLA?
+24ebc2|No BATTLE PALACE há vários auditórios de BATALHAS EM DUPLA, que chamamos de SALÕES DE BATALHA EM DUPLA.\pAs BATALHAS EM DUPLA são como as de sempre, a não ser por uma regra muito importante, que todos devem obedecer.\pO TREINADOR só pode trocar os seus POKéMON.\pFora isso, não pode dar ordens a eles.\pOs POKéMON batalham por conta própria, conforme a natureza.\pConfie nos seus POKéMON e cuide deles.\pSe tiver a honra de vencer sete TREINADORES em seguida, você vai receber Pontos de Batalha como prêmio.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+24ee81|Vencer a PALACE MAVEN e mais sete TREINADORES em seguida…
+24eeb9|Em honra do laço que você tem com os seus POKéMON, nós lhe entregamos estes Pontos de Batalha.
+24ef16|Quer registrar a sua última batalha do BATTLE PALACE no seu FRONTIER PASS? Leva só um instante.
+24ef66|Aqui estão as regras do SALÃO DE BATALHA.
+24ef88|Qual assunto você quer ler?
+24efab|Aqui, os POKéMON precisam pensar e batalhar por conta própria.\pAo contrário dos selvagens, os POKéMON que vivem com pessoas agem conforme a natureza de cada um deles.
+24f049|Conforme a natureza, um POKéMON pode preferir atacar sempre.\pOutro pode preferir se proteger de qualquer dano.\pOutro ainda pode gostar de irritar ou confundir o oponente.\pPor causa da natureza, cada POKéMON tem golpes favoritos, que ele gosta de usar e usa muito bem.\pE também pode não gostar de certos golpes e usá-los mal.
+24f190|Há golpes de ataque, que causam dano direto ao oponente.\pHá golpes de defesa, usados para se preparar para os ataques do inimigo, recuperar HP e coisas assim.\pHá também golpes meio diferentes, que enfraquecem o oponente com problemas de estado, como veneno e paralisia, entre outros.\pO POKéMON pensa nos golpes dentro destes três grupos.
+24f2e8|Sem as ordens do TREINADOR, um POKéMON pode não conseguir usar bem certos golpes.\pEle não usa bem nenhum golpe de que não gosta.\pSe um POKéMON só conhece golpes que não combinam com a natureza dele, quase nunca vai mostrar tudo o que sabe.
+24f3f4|Conforme a natureza, um POKéMON em apuros pode começar a usar golpes que não combinam com ele.\pSe ele agir de um jeito estranho no aperto, observe bem.
+24f5dd|Pessoas e POKéMON são iguais…\pA natureza de cada um faz com que seja bom em algumas coisas, e não tão bom em outras. É assim com todos.
+24f65b|Em vez de obrigar um POKéMON a fazer o que ele não gosta, deixe que ele faça aquilo de que gosta e que faz bem.\pPonha-se no lugar dele e pense nos golpes de que ele ia gostar.
+24f718|A natureza de um POKéMON é algo notável…\pAlguns agem de um jeito totalmente diferente quando se veem encurralados.
+24f78c|Está começando a entender como a natureza muda um POKéMON?
+24f7d4|Ah… Vejo um laço forte e sincero entre você e os seus POKéMON…
+24ff00|Excelente… Vou curar os seus POKéMON.
+24ff28|Agora vem o 2º oponente. Tudo pronto?
+24ff54|Agora vem o 3º oponente. Tudo pronto?
+24ff80|Agora vem o 4º oponente. Tudo pronto?
+24ffac|Agora vem o 5º oponente. Tudo pronto?
+24ffd8|Agora vem o 6º oponente. Tudo pronto?
+250004|Agora vem o 7º oponente. Tudo pronto?
+250030|Quer salvar e sair do jogo?
+25005a|Quer desistir do desafio?
+25007e|Salvando os dados. Tenha paciência…
+25009e|Quer registrar a sua última batalha no FRONTIER PASS?
+2500dd|E agora…\pVencendo sempre, você conquistou o privilégio de desafiar o nosso mestre, o PALACE MAVEN…
+25014a|Vou chamar o PALACE MAVEN. Tudo pronto?
+25017c|Que as fanfarras anunciem a chegada do PALACE MAVEN, SPENSER!
+2501c1|SPENSER: Meu corpo está sempre com os POKéMON!\pMeu coração bate sempre junto com o dos POKéMON!\pJovem TREINADOR! Você acredita nos seus POKéMON?\pConsegue acreditar neles até o fim?\pSe o laço entre vocês for fraco, nunca vai vencer os meus irmãos!
+2502c4|O laço que você tem com os seus POKéMON! Prove-o para mim!
+2502ff|SPENSER: Guahahah!\pHah, você não caiu na minha conversa! Desculpe a encenação!\pVamos! Traga aquela coisa!
+25036d|Ai, ai, se ao menos ele mantivesse a pose de autoridade…\pVamos! Mostre o seu FRONTIER PASS!
+2503dc|O Símbolo do Espírito foi gravado no FRONTIER PASS!
+250412|SPENSER: Os olhos dos seus POKéMON são límpidos e claros.\pVou esperar ansioso para ver você de novo.
+250485|SPENSER: Guahahah! Você lutou e chegou aqui de novo?\pO laço com os seus POKéMON deve estar formidável.\pQue assim seja!\pDesta vez não vou me exibir nem me segurar. Chega de brincadeira.\pTudo pronto? Prepare-se para perder!
+250572|… … …Kaaah!
+25057e|SPENSER: Que belo espetáculo! Nem com toda a força os meus irmãos conseguiram superar você. Que coisa!\pO espírito da sua equipe é admirável!\pVamos! Traga aquela coisa, sim?
+250629|Ai, ai, se ao menos ele tivesse um pouco de compostura…\pAaah, vamos! Ande logo com esse FRONTIER PASS!
+250699|O Símbolo do Espírito ganhou um brilho dourado!
+2506c4|SPENSER: Guahahah!\pVenha me ver sempre! Meus irmãos e eu vamos esperar!
+250f31|Onde a coragem dos TREINADORES é posta à prova!\pBoas-vindas à BATTLE PYRAMID!\pEu cuido da Jornada de Batalha.
+250fa7|Você tem coragem para encarar a Jornada de Batalha?
+250fe5|Esperamos o seu desafio no futuro!
+25100c|Na Jornada de Batalha, você explora a PIRÂMIDE e tenta chegar ao topo dela.\pA PIRÂMIDE tem sete andares de labirintos, cheios de TREINADORES habilidosos e também de POKéMON selvagens.\pVocê entra com três POKéMON, todos sem nenhum item.\pNa subida, você recebe uma BATTLE BAG para guardar itens.\pSe falhar no desafio, perde tudo o que há na BATTLE BAG.\pPara interromper o desafio, escolha “PAUSA” no menu e salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+251248|A PIRÂMIDE tem dois percursos: Nível 50 e Nível Livre. Em qual deles você quer entrar?
+251297|Muito bem. Agora escolha os três POKéMON que vão com você.
+2512e2|Há um probleminha, aventureiro!\pParece que você não tem três POKéMON válidos para o desafio.\pLembre-se também de tirar todos os itens dos seus POKéMON.\pOVOS{V02} inválidos.\pQuando tudo estiver pronto, fale comigo.
+2513c1|Há um probleminha, aventureiro!\pParece que você não tem três POKéMON válidos para o desafio.\pOs três devem ser diferentes e de Nível 50 ou menos.\pLembre-se também de tirar todos os itens dos seus POKéMON.\pOVOS{V02} inválidos.\pQuando tudo estiver pronto, fale comigo.
+2514e6|Antes de entrar na BATTLE PYRAMID, é preciso salvar. Tudo bem?
+251531|Muito bem. Agora vou levar você à BATTLE PYRAMID.
+251569|Vamos guardar a sua BOLSA, {V01}, enquanto você explora.
+2515ad|Em troca, leve esta BATTLE BAG, a mesma que você já usou.
+2515f4|Em troca, leve esta BATTLE BAG.
+25161e|{V01} trocou a BOLSA pela BATTLE BAG.
+251647|Ao pisar nesta placa no chão, você vai ser levado a um andar mais alto da PIRÂMIDE. É assim que se sobe.\pEspero que corra tudo bem na sua jornada!
+2516d6|Um problemão, explorador!\pVocê não salvou antes de parar o último desafio.\pPor isso, sinto dizer, aquele desafio foi desclassificado.\pAqui está a BOLSA que guardamos para você.\p{V01} pegou a BOLSA de volta.
+2517b5|Que ótimo ver você de volta!\pVocê conquistou a PIRÂMIDE! Que esplêndido!
+2517fc|Ah, um probleminha.\pAlgum dos seus POKéMON está segurando um item.\pSinto dizer, mas os itens da PIRÂMIDE não podem sair daqui.
+251881|Os itens dos seus POKéMON vão para a sua BATTLE BAG, {V01}.
+2518c6|Sinto dizer, mas não cabe tudo na BATTLE BAG.\pEscolha os itens que vão ficar na BATTLE BAG e com os POKéMON.
+25194f|Algum POKéMON ainda está segurando um item.
+25197e|Escolha os itens que vão ficar na BATTLE BAG e com os POKéMON.
+2519f8|A sua BATTLE BAG fica guardada para o seu próximo desafio.\p{V01} devolveu a BATTLE BAG e pegou a BOLSA de volta.
+251a77|Preciso registrar o seu resultado. Aguarde.
+251b5a|Que decepção para você…\pAqui está a BOLSA que guardamos para você.\p{V01} pegou a BOLSA de volta.
+251bb6|Esperamos o seu próximo desafio!
+251c3b|Boas-vindas…\pTerei prazer em contar quais desgraças esperam na PIRÂMIDE…
+251cb3|Vejo uma chuva de faíscas…\p…E nela vejo os seus POKéMON sofrendo com a paralisia…
+251d07|Vejo veneno…\p…E vejo os seus POKéMON sofrendo com os efeitos do veneno…
+251d54|Vejo chamas bem vermelhas…\p…E vejo os seus POKéMON sofrendo com queimaduras…
+251d9c|Sinto a pressão enorme de uma raiva sem resposta…\pÉ uma maldição…\p…E vejo os seus POKéMON sem nenhum Ponto de Poder, sem outra saída além de usar STRUGGLE…
+251e3d|Vejo POKéMON flutuando no ar…\p…E vejo os golpes do tipo GROUND dos seus POKéMON não servirem para nada…
+251ea1|Sinto uma energia terrível subindo do chão…\p…E vejo os seus POKéMON sem conseguir escapar dela…
+251f17|Vejo POKéMON do tipo ICE…\p…E vejo os seus POKéMON lutando contra o congelamento…
+251f6e|Vejo golpes que põem em perigo quem os usa…\p…E vejo os seus POKéMON caindo por causa deles…
+251fc7|Vejo POKéMON do tipo PSYCHIC…\p…E vejo os seus POKéMON atormentados por golpes PSYCHIC…
+25201b|Vejo POKéMON do tipo ROCK…\p…E vejo os seus POKéMON sofrendo com golpes ROCK…
+252068|Vejo POKéMON do tipo FIGHTING…\p…E vejo os seus POKéMON apanhando de golpes FIGHTING…
+2520ba|RAIN DANCE… SUNNY DAY… SANDSTORM… HAIL…\pVejo POKéMON que ficam mais fortes com o clima…\p…E vejo os seus POKéMON confusos com golpes de vários tipos…
+252158|Vejo POKéMON do tipo BUG…\p…E vejo os seus POKéMON sofrendo com ataques de todo tipo…
+2521b4|Vejo POKéMON do tipo DARK…\p…E vejo os seus POKéMON sofrendo com golpes do tipo DARK…
+252206|Vejo POKéMON do tipo WATER…\p…E vejo os seus POKéMON sofrendo com golpes do tipo WATER…
+25225a|Vejo POKéMON do tipo GHOST…\p…E vejo os seus POKéMON sofrendo com golpes do tipo GHOST…
+2522ae|Vejo POKéMON do tipo STEEL…\p…E vejo os seus POKéMON sofrendo com golpes fortíssimos…
+25230b|Vejo POKéMON voando…\p…E vejo os seus POKéMON sofrendo com golpes fortíssimos…
+252364|Vejo aqueles que evoluíram pelo poder das pedras…\pSinto também fogo, água e eletricidade…\p…E vejo os seus POKéMON sofrendo com esses três poderes…
+252403|Vejo POKéMON do tipo NORMAL…\p…E vejo os seus POKéMON sofrendo com golpes fortíssimos…
+252461|Acredite ou não nas minhas previsões, a escolha é sua…\pO futuro sempre pode mudar… Desejo a você um bom caminho…
+2524da|Você sabia?\pSe você correr, os TREINADORES podem notar e vir atrás de você.\pPara evitá-los, não chame a atenção. Passe por eles devagar, com cuidado e sem fazer barulho.
+252595|Aaaaaaaaargh!\pEu tinha um monte de itens, mas perdi tudo quando fui derrotado!\pAaaaaaaaargh!
+2525f4|Que bom ver você de volta! Você fez o impensável!\pVenceu o PYRAMID KING e conquistou a BATTLE PYRAMID!
+252662|Jovem explorador! Em homenagem à sua coragem, damos a você estes Pontos de Batalha!
+2526b6|Aqui estão as regras da Jornada de Batalha.
+2526d9|Qual assunto você quer ler?
+2526fc|Quando alguém conquista a PIRÂMIDE, os POKéMON selvagens de lá são trocados por outros.\pExplore e descubra quais POKéMON selvagens podem aparecer.
+2527a9|Há TREINADORES à sua espera dentro da PIRÂMIDE.\pEm cada andar há até oito TREINADORES.\pQuando você vence um deles, ganha uma dica para a sua aventura.
+25285a|Os labirintos da PIRÂMIDE mudam toda vez que você entra.\pEles são mal iluminados. Avance com cuidado.\pA luz aumenta quando você vence um POKéMON selvagem ou TREINADOR.
+252924|Dentro da PIRÂMIDE, a BATTLE BAG é a sua BOLSA.\pHá duas BATTLE BAGS separadas: uma para o Nível 50 e outra para o Nível Livre.\pEm cada uma cabem até 99 unidades de dez tipos de item.\pSe você falhar, perde tudo o que há na BATTLE BAG.
+252c8d|Esta é uma mensagem de exemplo.
+255410|Que alegria ver você aqui! Você chegou ao topo da BATTLE PYRAMID!\pAcima daqui fica o mirante da PIRÂMIDE.\pSó quem conquistou a PIRÂMIDE pode entrar lá.\pAgora, por favor! Pode subir!
+2554e8|A PIRÂMIDE tem um novo nome: que todos conheçam {V01}!
+25551f|Que alegria ver você aqui!\pInfelizmente, você chegou um instante depois!\pNosso chefe conquistou a PIRÂMIDE antes de você.\pMas, jovem explorador… você é um TREINADOR!\pMostre a sua força e tome do nosso chefe a glória do topo!\pAgora, por favor! Quando quiser, dê mais um passo de coragem!
+255669|Jovem aventureiro…\pNão concorda que explorar é a maior das aventuras?\pSó com a sua esperteza!\pSó com a sua força!\pSó com os seus POKéMON!\pE, acima de tudo, só com a sua coragem, por mundos desconhecidos…
+25573e|Aah, sim, esta vida é grandiosa! Grandiosa mesmo! Hein?\pEu sou BRANDON!\pSou o PYRAMID KING, ou seja, quem manda aqui sou eu.\pQuase todos me chamam de chefe!\pSe você veio até aqui, é porque tem muita confiança em si, não é verdade?\pHahahah! Isto vai ser emocionante!
+255846|Pois bem! Traga a sua coragem para a batalha!
+255873|BRANDON: Hahahah! Foi grandioso! Grandioso, sim, senhor!\pMuito bem! Você merece! O seu FRONTIER PASS, por favor!
+2558e9|O Símbolo da Bravura foi gravado no FRONTIER PASS!
+25591d|Jovem explorador! Espero ver você de novo!
+255951|BRANDON: …Você enfim voltou, jovem explorador…\pO seu amor pela aventura parece vir do fundo do coração…\pSim… Você é igual a mim na juventude…\p… … …Ah…\pA paixão!\pO perigo!\pO desespero!\pAqueles dias de desafiar a morte e celebrar a vida voltaram…
+255a6d|Pois bem!\pSinto a minha coragem nas alturas!
+255aa1|Venha com tudo! Estou pronto para qualquer coisa!
+255acd|BRANDON: Hahahah! Notável! Sim, sim, foi mesmo grandioso!\pJovem explorador!\pVocê me superou em tudo! Tome! Quero que fique com isto!
+255b59|O Símbolo da Bravura ganhou um brilho dourado!
+255b82|Ah, sim! Isso mostra que ainda tenho muito a aprender!\pQue a gente se cruze de novo! Até lá, jovem explorador!
+255bfe|Agora, quando quiser, tenha coragem e dê um passo à frente.
+256166|Onde o espírito de luta dos TREINADORES é posto à prova!\pBoas-vindas à BATTLE ARENA!\pEu cuido do Torneio de Nocaute!
+2561ea|Então, quer encarar o desafio da BATTLE ARENA?
+25621f|Esperamos o seu desafio em outra ocasião!
+25624c|Na BATTLE ARENA, fazemos o Torneio de Nocaute.\pTodos participam com uma equipe de três POKéMON.\pOs três ficam em fila, na ordem em que vão aparecer.\pNa batalha, eles aparecem um de cada vez, nessa ordem.\pQuem entra na batalha só sai quando ela se decide.\pSe nada se decidir em três turnos, vai para julgamento.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar, você não vai poder continuar o desafio.\pSe conseguir a façanha de vencer sete TREINADORES em seguida, vai ganhar Pontos de Batalha.
+2564ce|Antes de levar você à BATTLE ARENA, preciso salvar. Tudo bem?
+256513|A BATTLE ARENA tem dois níveis de desafio: Nível 50 e Nível Livre. Qual deles você escolhe?
+256573|Muito bem, agora escolha os seus três POKéMON.
+2565a5|Caro desafiante!\pVocê não tem os três POKéMON necessários para entrar.\pÉ preciso trazer três POKéMON diferentes.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pVolte quando tiver se preparado.
+2566a8|Caro desafiante!\pVocê não tem os três POKéMON necessários para entrar.\pÉ preciso trazer três POKéMON diferentes.\pTodos devem ser de Nível 50 ou menos.\pEles também não podem segurar itens iguais.\pOVOS{V02} inválidos.\pVolte quando tiver se preparado.
+2567e6|Agora vou levar você à BATTLE ARENA.
+256811|Caro desafiante!\pVocê não salvou o jogo antes de desligar, não foi?\pÉ uma pena, mas por isso você foi desclassificado do desafio. Regras são regras.\pClaro que você pode começar um novo desafio.
+2568e7|Parabéns pela bela série de vitórias sobre sete TREINADORES!
+256931|O seu feito vai ser registrado. Aguarde enquanto salvo o jogo.
+256a2c|Muito obrigado por participar!\pAguarde enquanto salvo o jogo.
+256a74|Esperamos o seu desafio em outra ocasião!
+256aa1|Esperávamos ansiosos pela sua chegada.\pAntes de levar você à BATTLE ARENA, preciso salvar o jogo. Aguarde só um momento, por favor.
+256b19|Registro a sua última batalha da BATTLE ARENA no FRONTIER PASS?
+256b5c|Perdi por decisão do JUIZ…\pAcho que não foi boa ideia só me defender e não atacar…
+256bcb|Ganhei no julgamento!\pAcertar golpes no oponente o tempo todo funcionou!
+256c19|Nossa batalha terminou empatada.\pQuando o tempo acabou, o meu POKéMON e o do oponente tinham quase o mesmo HP. Ninguém levou a melhor.
+256c9a|Na BATTLE ARENA, a ordem dos POKéMON é importantíssima.\pPor exemplo, se o seu primeiro POKéMON tem certas fraquezas, ponha em segundo um POKéMON com golpes superefetivos contra quem tentar se aproveitar delas. Parece simples, mas ajuda muito na hora.\pAcho que é um bom jeito de montar uma equipe forte.
+256db8|Aqui estão as regras do Torneio de Nocaute.
+256ddf|Qual assunto você quer ler?
+256e02|O Torneio de Nocaute tem regras próprias.\pPrimeiro, cada batalha dura só três turnos.\pSe nada se decidir em três turnos, vai para julgamento.\pO JUIZ escolhe o vencedor conforme a luta dos POKéMON.\pE não dá para trocar de POKéMON até a batalha se decidir.
+256f43|O primeiro critério é a “Mente”. Ele avalia o quanto os lutadores foram agressivos na batalha.\pConta quantas vezes o TREINADOR mandou usar golpes de ataque. Quanto mais ataques, melhor.
+256ff2|O segundo critério é a “Técnica”. Ele avalia se os golpes dos POKéMON foram bem usados na batalha.\pSe o golpe deu certo, a nota de Técnica sobe.\pSe o golpe falhou, a nota desce.\pCom golpes de ataque, a nota sobe se o golpe foi “superefetivo” e desce se ele foi “pouco efetivo”. Por isso, escolha bem o tipo.\pA nota não sobe com golpes como PROTECT e DETECT.\pSe o oponente usou PROTECT ou DETECT e o seu golpe não acertou por causa disso, a sua nota de Técnica não desce. Pode ficar tranquilo.
+257202|O terceiro critério é o “Corpo”. Ele avalia quanto HP sobrou no fim da batalha. Quanto mais, melhor.\pA nota compara o HP que o POKéMON tinha no começo da batalha com o que restou no fim.
+2572d9|Você venceu a ARENA TYCOON e sete TREINADORES em seguida!\pParabéns por este desafio esplêndido!
+257353|Caro desafiante, em reconhecimento ao seu espírito incansável, receba estes Pontos de Batalha.
+257449|As suas batalhas são na próxima sala. Pode entrar!
+257c3d|JUIZ: TREINADOR {V01}! Dê um passo à frente!
+257c68|JUIZ: TREINADOR {V02}! Dê um passo à frente!
+257c93|JUIZ: Torneio de Nocaute! Comecem!
+257cb3|JUIZ: Quem venceu foi {V01}!
+257cce|JUIZ: Quem venceu foi {V02}!
+257ce9|Vamos curar completamente os seus POKéMON.
+257d17|Agora vem o segundo oponente! Podemos continuar?
+257d50|Agora vem o terceiro oponente! Podemos continuar?
+257d88|Agora vem o quarto oponente! Podemos continuar?
+257dc1|Agora vem o quinto oponente! Podemos continuar?
+257df9|Agora vem o sexto oponente! Podemos continuar?
+257e31|Agora vem o sétimo oponente! Podemos continuar?
+257e6b|Quer salvar e sair do jogo agora?
+257e9e|Quer desistir do Torneio de Nocaute?
+257edb|Salvando os dados do jogo. Aguarde.
+257f04|Quer registrar a sua última batalha no FRONTIER PASS?
+257f45|Caro desafiante!\pO seu nível é mesmo espantoso!\pAgora queremos que enfrente a nossa líder, a ARENA TYCOON!
+257fbb|Uma batalha com a ARENA TYCOON! Tudo pronto?
+257fed|JUIZ: A ARENA TYCOON! Abram caminho para GRETA!
+25801c|GRETA: Ei! Olá!\p…Espere, é você quem vai me desafiar?
+25804e|É mesmo? Hmm… Hmhm…
+258068|Não sei como dizer isto, mas… Falando francamente, você parece bem fraquinho. Acha mesmo que aguenta lutar comigo?\pHmm…\pBom, tudo bem! Vamos pegar leve no começo!
+25810d|Certo! Quero ver você acender a minha paixão pela batalha!
+25813f|GRETA: Ai, espere um pouco! Você é forte mesmo!\pGostei de você! Mostre o seu FRONTIER PASS.
+25819c|O Símbolo da Garra foi gravado no FRONTIER PASS!
+2581cf|Hmm…\pDa próxima vez vai ser divertido! Estou ansiosa!
+258213|GRETA: Ei! Olá! Você enfim chegou até mim!\pEu já estava preocupada de tanto esperar! Estava louca para ver você de novo, sabia?
+2582a2|… … … Então, tudo pronto?
+2582bb|Não aceito corpo mole! Prepare-se para uma surra!
+2582f9|Vamos, JUIZ! Comece logo isso!
+258323|GRETA: Gaaah! Fui arrasada! Mostre o seu FRONTIER PASS!
+25835b|O Símbolo da Garra ganhou um brilho dourado!
+258383|Arrrgh! Que raiva!\pSe a gente batalhar de novo, eu não perco! Não se esqueça! Tchauzinho!
+2588ee|Onde a inteligência dos TREINADORES é posta à prova!\pBoas-vindas à BATTLE FACTORY!\pEu cuido do Torneio de Troca SIMPLES.
+25897a|Quer encarar o desafio do Torneio de Troca SIMPLES?
+2589b3|O Torneio de Troca SIMPLES é de BATALHAS SIMPLES só com POKéMON alugados. Os seus ficam guardados.\pPrimeiro, você recebe três POKéMON emprestados.\pCom os POKéMON alugados, você faz uma BATALHA SIMPLES.\pSe vencer, pode trocar um dos seus POKéMON alugados.\pRepita isso, batalhando e trocando: com sete vitórias em seguida, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+258bc5|Esperamos a sua próxima visita.
+258be9|Em qual nível quer o desafio? Nível 50 ou Nível Livre?
+258c27|Antes de começar o desafio, preciso salvar o jogo. Tudo bem?
+258cb1|Por aqui, por favor.
+258cc7|Obrigado por participar!\pVou devolver os seus POKéMON em troca dos alugados.\pTambém preciso salvar o resultado. Aguarde.
+258d93|Parabéns! Você venceu sete batalhas de Troca em seguida!
+258e77|Estávamos esperando você!\pAntes de retomar o desafio, preciso salvar o jogo.
+258eca|Sinto dizer, mas você não salvou antes de parar da última vez.\pPor isso, você foi desclassificado do desafio.
+258f93|Onde a inteligência dos TREINADORES é posta à prova!\pBoas-vindas à BATTLE FACTORY!\pEu cuido do Torneio de Troca EM DUPLA.
+25901f|Quer encarar o desafio do Torneio de Troca EM DUPLA?
+259058|O Torneio de Troca EM DUPLA é de BATALHAS EM DUPLA só com POKéMON alugados. Os seus ficam guardados.\pPrimeiro, você recebe três POKéMON emprestados.\pCom os alugados, você faz uma BATALHA EM DUPLA.\pSe vencer, pode trocar um dos seus POKéMON alugados.\pRepita isso, batalhando e trocando: com sete vitórias em seguida, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, salve o jogo.\pSem salvar antes de parar, você é desclassificado.
+25926a|Parabéns por derrotar o FACTORY HEAD e vencer sete batalhas em seguida! Que façanha!
+2592bd|Em reconhecimento ao seu saber e à sua inteligência, entregamos a você estes Pontos de Batalha.
+259323|Vou trocar os alugados pelos seus POKéMON.\pPreciso salvar os dados da batalha. Aguarde.
+259388|Quer registrar a sua última batalha da BATTLE FACTORY no seu FRONTIER PASS? Leva só um instante.
+2593d7|Oi! Você aí!\pAcha que aqui é tudo fácil, só porque ninguém precisa de uma equipe já treinada para poder participar?\pEu não teria tanta certeza de vencer fácil assim.\pSem conhecer bem os POKéMON e os golpes deles, vai ser difícil continuar vencendo por muito tempo.
+2594e5|Troquei por um POKéMON fraco… Achei que era um dos bons…\pLevamos uma surra daquelas…
+259547|Nada tem dado certo para mim.\pDurante a batalha, veja bem se os POKéMON do oponente são bons antes de decidir trocar.
+2595c4|Sabe as dicas que dão aqui sobre o próximo oponente?\pBom, sou um homem feito e não consigo entendê-las.
+259721|Aqui estão as regras da Troca de Batalha.
+259743|Qual assunto você quer ler?
+259766|Na Troca de Batalha, você só pode usar três POKéMON.\pNem alugando, nem trocando, a sua equipe pode ter dois ou mais POKéMON da mesma espécie.
+2597fb|Você só pode trocar POKéMON com o TREINADOR que acabou de vencer.\pE só pelos POKéMON que esse TREINADOR usou na batalha.
+25987e|Depois de cada vitória, você pode ficar com um dos POKéMON do oponente, dando um dos seus em troca.\pCom o sétimo TREINADOR, não há troca.
+259920|Há dois pontos importantes sobre a troca de POKéMON.\pPrimeiro: na hora da troca, não dá para ver os atributos do POKéMON que você vai receber. É preciso confiar.\pSegundo: os POKéMON da sua equipe ficam na ordem em que você os alugou no começo, do primeiro ao último.\pEssa ordem não muda, nem com as trocas.
+259a5e|No Nível Livre, os POKéMON alugados e os dos outros TREINADORES são todos de Nível 100.
+25a1c8|Primeiro, vamos guardar os seus POKéMON.\pDepois, escolha entre os POKéMON que temos aqui.
+25a22d|Obrigado por participar! Vamos curar os seus POKéMON!
+25a263|Agora vem a 2ª batalha! Tudo pronto?
+25a289|Agora vem a 3ª batalha! Tudo pronto?
+25a2af|Agora vem a 4ª batalha! Tudo pronto?
+25a2d5|Agora vem a 5ª batalha! Tudo pronto?
+25a2fb|Agora vem a 6ª batalha! Tudo pronto?
+25a321|Enfim, a 7ª batalha! Tudo pronto?
+25a350|Quer salvar e sair do jogo?
+25a37a|Quer desistir do desafio da Troca de Batalha?
+25a3b4|Fiz uma pequena pesquisa sobre o seu próximo oponente.
+25a3f8|Parece que o TREINADOR é especialista no tipo NORMAL.
+25a43e|Parece que o TREINADOR é especialista no tipo FIRE.
+25a482|Parece que o TREINADOR é especialista no tipo WATER.
+25a4c7|Parece que o TREINADOR é especialista no tipo ELECTRIC.
+25a50f|Parece que o TREINADOR é especialista no tipo GRASS.
+25a554|Parece que o TREINADOR é especialista no tipo ICE.
+25a597|Parece que o TREINADOR é especialista no tipo FIGHTING.
+25a5df|Parece que o TREINADOR é especialista no tipo POISON.
+25a625|Parece que o TREINADOR é especialista no tipo GROUND.
+25a66b|Parece que o TREINADOR é especialista no tipo FLYING.
+25a6b1|Parece que o TREINADOR é especialista no tipo PSYCHIC.
+25a6f8|Parece que o TREINADOR é especialista no tipo BUG.
+25a73b|Parece que o TREINADOR é especialista no tipo ROCK.
+25a77f|Parece que o TREINADOR é especialista no tipo GHOST.
+25a7c4|Parece que o TREINADOR é especialista no tipo DRAGON.
+25a80a|Parece que o TREINADOR é especialista no tipo DARK.
+25a84e|Parece que o TREINADOR é especialista no tipo STEEL.
+25a893|Parece que o TREINADOR não tem um tipo favorito.
+25a8d9|O estilo favorito de batalha parece ser lento e constante.
+25a912|O estilo favorito de batalha parece ser o da resistência.
+25a94c|O estilo favorito de batalha parece ser arriscar tudo.
+25a98c|O estilo favorito de batalha parece ser ir com a maré.
+25a9ce|O estilo favorito de batalha parece ser o preparo total.
+25aa16|O estilo favorito parece ser enfraquecer o oponente primeiro.
+25aa5a|O estilo favorito parece ser se adaptar a cada situação.
+25aaa7|O estilo favorito de batalha parece ser imprevisível.
+25aae6|O estilo favorito de batalha parece ser livre e sem amarras.
+25ab2e|Antes da batalha, quer trocar um POKéMON?
+25ab6c|Obrigado! A troca de POKéMON está feita.
+25ab96|Por aqui, por favor!
+25abae|Salvando os seus dados. Aguarde.
+25abd2|Quer registrar a sua última batalha no FRONTIER PASS?
+25ac15|Com licença! Com licença, por favor! Pode esperar um pouquinho?
+25ac58|…Hã-hã? O quê?! …Uau! Entendido, senhor! Agora mesmo!
+25ac89|Puxa… Desculpe a demora!\pTenho um recado do chefe daqui, o FACTORY HEAD.\pEle diz: “Vamos nessa! Venha aqui agora mesmo!”
+25ad20|O FACTORY HEAD está chamando você. Tudo pronto para enfrentá-lo?
+25ad61|Sinto muito, mas não posso contar nada sobre o FACTORY HEAD.
+25b1e2|Ei, ei! Anda logo!
+25b1fb|Ei, eu sou o NOLAND! Basicamente, eu cuido deste lugar, e é por isso que sou o FACTORY HEAD!\pDei uma olhada nos seus dados da Troca de Batalha.\pVocê parece ter a ideia certa, mas ainda é cabeça-dura!\pEscute bem, certo? Saber não é só ler livros e estudar.\pFicar só nisso… não serve para nada!\pÉ preciso viver as coisas com o coração e com o corpo, entendeu?\pVou enfrentar você nas mesmas condições.\pTambém vou usar POKéMON alugados!
+25b3f1|Ponha para fora tudo o que você sabe e venha!
+25b42d|NOLAND: Mandou bem! Mostre o seu FRONTIER PASS.
+25b460|O Símbolo do Saber foi gravado no FRONTIER PASS!
+25b498|Heh… Você é bem esperto…\pDa próxima, vou com tudo. Sem me segurar, entendeu?\pContinue estudando!
+25b517|NOLAND: Ei, ei! Tudo bem? Tem estudado direitinho?\p…Oh?\pVocê está com um olhar mais firme que da última vez.\pIsto vai ser divertido! Já estou animado, ei!
+25b5cf|Muito bem! Venha!
+25b5e7|NOLAND: Mas o quê… Você está ficando bom demais!\pCaramba! Mostre esse FRONTIER PASS!
+25b640|O Símbolo do Saber ganhou um brilho dourado!
+25b66d|Pfft, cara!\pEssa foi a última vez que perdi para você!\pTemos que repetir isto, hein?
+25bb52|Onde a sorte dos TREINADORES é posta à prova…\pBoas-vindas ao BATTLE PIKE…\pEu cuido do BATTLE PIKE…
+25bbc1|Quer encarar o desafio da Escolha de Batalha?
+25bbf5|Aqui fazemos um evento chamado Escolha de Batalha.\pAs regras da Escolha de Batalha são bem simples…\pEscolha um de três caminhos e siga até a sala da chegada, no fim do BATTLE PIKE. Nada mais do que isso.\pMas o que vai acontecer no caminho escolhido depende só da sorte de quem aceita este desafio…\pSe chegar ao fim, você ganha Pontos de Batalha.\pSe quiser interromper o desafio, fale com a nossa equipe nas salas grandes que ficam no caminho.\pSem salvar antes de parar, você é desclassificado.
+25be02|Esperamos ver você em outra ocasião…
+25be35|Há dois percursos à sua escolha: Nível 50 e Nível Livre. Qual deles você quer encarar?
+25be8c|Peço desculpas, mas…\pVocê não tem três POKéMON válidos para a Escolha de Batalha.\pÉ preciso ter três POKéMON diferentes, de Nível 50 ou menos.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto…
+25bf9a|Peço desculpas, mas…\pVocê não tem três POKéMON válidos para a Escolha de Batalha.\pÉ preciso ter três POKéMON diferentes para entrar.\pEles também precisam segurar itens diferentes.\pOVOS{V02} inválidos.\pVolte a falar comigo quando tudo estiver pronto…
+25c094|Escolha os três POKéMON que vão participar do desafio…
+25c0d8|Antes de começar a Escolha de Batalha, preciso salvar o jogo. Você concorda com isso?
+25c130|Por aqui, por favor…
+25c146|O seu desafio terminou…\pVou registrar o seu resultado. Aguarde…
+25c18a|Você completou o desafio…\pPreciso dizer… Parece que você tem sorte de sobra…
+25c1df|Vou registrar o seu resultado. Aguarde…
+25c2e0|Peço desculpas, mas…\pVocê não salvou antes de parar o último desafio.\pPor isso, aquele desafio foi desclassificado. Sinto muito…
+25c383|Parabéns…\pVocê arrancou a vitória da PIKE QUEEN e completou o evento…
+25c3d9|Em reconhecimento à sua sorte incrível, receba estes Pontos…
+25c422|Arrgh! Perdi a chance! Faltava só uma sala!\pAqui é preciso ter cuidado com veneno, congelamento e tal.
+25c4a5|Já completei o desafio 10 vezes e nunca precisei batalhar com nenhum TREINADOR. Acredita nisso?
+25c4fd|Escute! Escute!\pVocê não acha que as habilidades especiais dos POKéMON podem ser úteis aqui?
+25c5fb|Aqui estão as regras da Escolha de Batalha.
+25c621|Qual assunto você quer ler?
+25c644|Na Escolha de Batalha, não dá para usar a BOLSA nem o POKéNAV.
+25c68a|Na Escolha de Batalha, cada FRUTA ou ERVA que os POKéMON segurarem só funciona uma vez.
+25c6eb|Na Escolha de Batalha, a ordem dos POKéMON não pode ser mudada depois que o desafio começa.\pDefina a ordem antes de começar o desafio.
+25c817|A sua Escolha de Batalha começou agora…
+25cbdd|Você está na 1ª sala…
+25cc00|Você está na 3ª sala…
+25cc23|Você está na 5ª sala…
+25cc46|Você está na 7ª sala…
+25cc69|Você está na 9ª sala…
+25cc8c|Você está na 11ª sala…
+25ccb0|Você está na 13ª sala…
+25ccd4|Quer continuar o desafio?
+25ccfb|Quer salvar o desafio e sair do jogo por enquanto?
+25cd3c|Quer desistir da Escolha de Batalha?
+25cd75|Estávamos esperando você voltar…\pAntes de retomar a Escolha de Batalha, preciso salvar o jogo…
+25cdda|Aproveite a sua Escolha de Batalha…
+25ce08|Salvando os seus dados… Só um momento…
+25ce36|O caminho está bloqueado! E não há como voltar…
+25ce69|Peço desculpas, mas…\pSerá que está difícil escolher o caminho?
+25cebb|Entendo… Desculpe a minha ousadia…
+25cee3|Ah, vejamos… Há algo no caminho da direita…
+25cf23|Ah, vejamos… Há algo no caminho do meio…
+25cf64|Ah, vejamos… Há algo no caminho da esquerda…
+25cfa3|Parece haver um cheiro bem claro de POKéMON no ar…
+25cfe5|Será… um TREINADOR? Sinto a presença de pessoas…
+25d017|Acho que ouvi alguma coisa… Talvez fossem sussurros…
+25d054|Por algum motivo, senti uma onda de saudade vindo dali…
+25d094|Sinto dizer…\pAlgo terrível, sim, algo horrível, está para acontecer com você…\pTome o máximo cuidado e prepare-se para o pior…
+25d125|De todos os caminhos sinto uma presença terrível…
+25d9b6|Boas-vindas… Meus parabéns pela sua sorte…\pVou curar completamente os seus POKéMON…
+25da13|Aproveite o resto da sua Escolha de Batalha…
+25da51|Ah, que sorte a sua. Estou de relativo bom humor.\pVou curar completamente um dos seus POKéMON.
+25dabe|Boa sorte para você. Adeus.
+25dbd1|Minha nossa!\pCuidado!
+25dbe4|Ora, ora! KIRLIA, pare com isso!
+25dc01|Ora, ora! DUSCLOPS, pare com isso!
+25dc20|KIRLIA usou TOXIC!
+25dc33|KIRLIA usou HYPNOSIS!
+25dc49|KIRLIA usou THUNDER WAVE!
+25dc63|KIRLIA usou WILL-O-WISP!
+25dc7c|DUSCLOPS usou WILL-O-WISP!
+25dc97|DUSCLOPS usou ICE BEAM!
+25dcaf|Vamos! Já chega!
+25dccf|Preciso pedir desculpas…\pMinha KIRLIA tem natureza TIMID…
+25dd06|Preciso pedir desculpas…\pMeu DUSCLOPS tem natureza TIMID…
+25dd3f|Se alguém o assusta, ele ataca sem avisar…\pVocê e os seus POKéMON estão bem?
+25dda3|Desculpe mesmo pelo que houve… Espero que estejam todos bem.
+25ddfe|Boas-vindas…\pAqui você vai batalhar com um TREINADOR até que forte…
+25de3f|Que maravilha…\pEm honra à sua vitória, vou curar completamente os seus POKéMON…
+25de94|Aproveite o resto da sua Escolha de Batalha…
+25ded2|Eu sou LUCY… Aqui, a lei sou eu… Pois eu sou a PIKE QUEEN…\pVocê já sabe: para avançar, tem que me derrotar…\p…Não gosto de conversa fiada. Ande. Venha…
+25df71|A sua sorte… Espero que não tenha gastado tudo aqui…
+25dfa2|LUCY: … … … … … … Mostre o seu FRONTIER PASS…
+25dfd0|O Símbolo da Sorte foi gravado no FRONTIER PASS!
+25e003|…É só isso… Suma daqui…
+25e02c|LUCY: …Você de novo…\p… … … … … …\p…Pisei em flores e enfrentei tempestades para chegar aonde estou…\pNão tenho a menor vontade de perder sempre para a mesma pessoa…\p… … … … … … Certo… Eu aceito…
+25e0e8|Agora! Venha!
+25e0f6|LUCY: … … … … … …\p…FRONTIER PASS…
+25e118|O Símbolo da Sorte ganhou um brilho dourado!
+25e140|…De você eu não vou esquecer… …Nunca…
+25e15d|Boas-vindas…\pHihihi… Parece que a sorte abandonou você…\pSe não tivesse escolhido esta sala, os seus POKéMON estariam curados…
+25e1dd|Boas-vindas…\pJá que escolheu esta sala, vou curar completamente um POKéMON…
+25e238|Boas-vindas…\pJá que escolheu esta sala, vou curar completamente dois POKéMON…
+25e311|Vou chamar a nossa mestra…
+25e32e|Ah, que sorte a sua! Hoje estou de bom humor.\pVou curar completamente dois dos seus POKéMON!
+25e3f2|Parabéns… Agora, por aqui, por favor…
+25e57c|Este é o SALÃO DO RANKING.\pAqui homenageamos os TREINADORES imortais que deixaram grandes recordes na BATTLE FRONTIER.
+25e5f9|Recordes do BATTLE DOME, do BATTLE PIKE e da BATTLE FACTORY
+25e62e|Recordes do BATTLE PALACE, da BATTLE ARENA e da BATTLE PYRAMID
+25e666|Oi, o seu nome está nesta lista?
+25e685|Uau, que demais! Também vou me esforçar mais!
+25e6b6|Ah, é?\pSe visse o nome de um amigo aqui, aposto que você ia se esforçar mais!
+25e715|Hmm… Meu nome não está ali…\pBom, é natural, porque ainda não fiz nenhum desafio.
+25e95f|Crio POKéMON há 70 anos! Sou o homem que todos respeitam como o lendário maior CRIADOR DE POKéMON!\pQuando tiver a minha experiência, você vai ver o talento de um POKéMON só de bater o olho nele.\pVocê é TREINADOR. Não tem curiosidade de conhecer o verdadeiro talento dos seus próprios POKéMON?\pVamos! Deixe eu dar uma olhada no seu POKéMON!
+25ea92|…Hmm…\pNo geral, eu diria que o talento deste aqui é mediano.
+25ead9|…Hmm…\pNo geral, eu diria que o talento deste está acima da média.
+25eb2a|…Hmm…\pNo geral, eu diria que o talento deste impressiona!
+25eb6f|…Hmm…\pNo geral, eu diria que o talento deste é extraordinário!
+25ebbb|Aliás, eu diria que o ponto mais forte dele é o HP…
+25ebf8|Aliás, eu diria que o ponto mais forte dele é o ATAQUE…
+25ec39|Aliás, eu diria que o ponto mais forte dele é a DEFESA…
+25ec7b|Aliás, eu diria que o ponto mais forte dele é o ATAQUE ESPECIAL…
+25ecc4|Aliás, eu diria que o ponto mais forte dele é a DEFESA ESPECIAL…
+25ed0e|Aliás, eu diria que o ponto mais forte dele é a VELOCIDADE…
+25ed4e|Esse atributo é razoavelmente bom. …Hm… É o que eu acho.
+25ed87|Esse atributo impressiona bastante. …Hm… É o que eu acho.
+25edc1|Esse atributo é extraordinário! …Hm… É o que eu acho.
+25edf6|É impecável! Pura perfeição! …Hm… É o que eu acho.
+25ee37|O quê? Não tem tempo para o meu conselho?\pDevia ter sempre vontade de aprender com os mais velhos!
+25eef6|Ah, criança! Quer saber do talento dos seus POKéMON?\pVamos! Deixe eu dar uma olhada no seu POKéMON!
+25ef5e|Sou especialista, mas nem eu sei nada de um que ainda não nasceu!\pMostre um POKéMON! É um POKéMON que eu preciso ver!
+25efdd|Ele disse que o meu POKéMON é extraordinário! Valeu o carinho!
+25f020|Ele disse que o meu POKéMON é extraordinário! Mas eu nem fiz nada de especial para criá-lo… Que surpresa!
+25f7fa|Olá, este é o BALCÃO DE TROCAS.\pTrocamos os Pontos de Batalha que você juntou por ótimos prêmios.\pEscolha um prêmio desta lista.
+25f8b6|Você escolheu: KISS POSTER. Está certo?
+25f8e6|Você escolheu: KISS CUSHION. Está certo?
+25f917|Você escolheu: SMOOCHUM DOLL. Está certo?
+25f949|Você escolheu: TOGEPI DOLL. Está certo?
+25f979|Você escolheu: MEOWTH DOLL. Está certo?
+25f9a9|Você escolheu: CLEFAIRY DOLL. Está certo?
+25f9db|Você escolheu: DITTO DOLL. Está certo?
+25fa0a|Você escolheu: CYNDAQUIL DOLL. Está certo?
+25fa3d|Você escolheu: CHIKORITA DOLL. Está certo?
+25fa70|Você escolheu: TOTODILE DOLL. Está certo?
+25faa2|Você escolheu: LAPRAS DOLL. Está certo?
+25fad2|Você escolheu: SNORLAX DOLL. Está certo?
+25fb03|Você escolheu: VENUSAUR DOLL. Está certo?
+25fb35|Você escolheu: CHARIZARD DOLL. Está certo?
+25fb68|Você escolheu: BLASTOISE DOLL. Está certo?
+25fb9b|Você escolheu: PROTEIN. Está certo?
+25fbc7|Você escolheu: CALCIUM. Está certo?
+25fbf3|Você escolheu: IRON. Está certo?
+25fc1c|Você escolheu: ZINC. Está certo?
+25fc45|Você escolheu: CARBOS. Está certo?
+25fc70|Você escolheu: HP UP. Está certo?
+25fc9a|Você escolheu: BRIGHTPOWDER. Está certo?
+25fccb|Você escolheu: WHITE HERB. Está certo?
+25fcfa|Você escolheu: QUICK CLAW. Está certo?
+25fd29|Você escolheu: MENTAL HERB. Está certo?
+25fd59|Você escolheu: CHOICE BAND. Está certo?
+25fd89|Você escolheu: KING'S ROCK. Está certo?
+25fdb9|Você escolheu: FOCUS BAND. Está certo?
+25fde8|Você escolheu: SCOPE LENS. Está certo?
+25fe17|Você escolheu: LEFTOVERS. Está certo?
+25fe45|Obrigada! Vamos enviar para o PC da sua casa.
+25fe72|Aqui está o seu prêmio!
+25fe86|Sinto muito… Você não tem Pontos de Batalha suficientes…
+25feb9|Sinto muito… Parece que o seu PC está cheio…
+25fee3|Sinto muito… Você não tem espaço para levar isto…
+25ff12|Muito obrigada.\pVolte quando tiver juntado mais Pontos de Batalha.
+25ff5d|Ah, que coisas lindas! Queria ter tudo isso! As almofadas fofas! Os BONECOS grandes de pelúcia! Os BONECOS pequenos! Ah, eu queria ter todos!
+25ffd0|Deixe com a mamãe!\pSe você quer, meu bem, eu faço qualquer coisa para conseguir!
+26002e|Com os itens daqui, os meus POKéMON vão ficar mais fortes.\pAh, se vão! Não tenho a menor dúvida!
+260099|Hã? O que você está olhando?\pNão gosto que encarem o meu boneco desse jeito.\pSe quer um, vá buscar o seu! Não é, SMOOCHUM?
+26012d|Você sabia?\pAumentando o seu recorde em qualquer lugar daqui, você ganha cada vez mais Pontos de Batalha.
+260766|Olá! Em notícias da BATTLE FRONTIER, eu sou o nº 1.\pPode me chamar de MANÍACO DA FRONTIER.\pSó para confirmar: você é TREINADOR, não é?\pVou contar com prazer as notícias mais quentes da BATTLE FRONTIER.
+260857|Olá! Veio saber das últimas notícias? Ah, está bem!
+2608f2|Vejamos…\pParece que o lugar do momento é: {V02}.
+260933|Vejamos…\pParece que o destaque da BATTLE TOWER é: {V02}.
+261c9c|Que faro para notícias! Meu mestre é sem igual!
+261cdc|Que poder de observação! Meu mestre é sem igual!
+261d1d|Que poder de persuasão! Meu mestre é sem igual!
+261d5c|…Que lugar é este? Estou ficando com medo…
+261ffe|…O que você quer?\pNão vê que estamos ocupados? Não dá para deixar para depois?
+262061|…Hã? Você parece ser um TREINADOR forte.\pHeheh… Escute, tenho uma proposta.\pNosso grupinho faz um joguinho com o que acontece na BATTLE FRONTIER.\pAs regras são bem simples.\pPrimeiro, escolhemos um dos lugares da BATTLE FRONTIER.\pDepois, cada um escolhe um TREINADOR que está no desafio de lá e aposta Pontos de Batalha nele.\pQuem apostou no TREINADOR com o melhor resultado leva todos os Pontos de Batalha da mesa.\pSimples, não é? Então, enfim…
+262a60|Você também vai sair ganhando. E então? Que tal entrar naquele evento por mim? É moleza para você!
+262abd|Certo, perfeito. Então… hã… Que tal me emprestar uns Pontos de Batalha para eu começar?\pConfie em mim, depois eu mostro a minha gratidão.
+262b42|Ótimo, ótimo! E quanto pode me emprestar?
+262b6e|Ah, não, não, não! Você não tem Pontos de Batalha suficientes!\pNão venha de brincadeira fazer todo mundo perder tempo!
+262be0|Heheh! Muito obrigado! Então, pode ir!
+263298|Ah, é você… Foi por pouco…\pDetesto dizer isso, mas não posso devolver os seus Pontos…\pQue isso nos dê ânimo para tentar mais da próxima vez!
+263334|Ah, sim! Olá, campeão!\pEu sabia que você conseguia! Sabia que ia dar certo! Nós dois ganhamos bastante com isso!\pVou devolver os seus Pontos e, claro, dar um extra!
+2633d4|{V01} ganhou {V02} Pontos de Batalha.
+2633f2|Se quiser outro desafio, lembre-se de mim!
+26342d|Não quer?! Você não devia ter tanto medo de arriscar!
+26346f|Apostei no TREINADOR errado de novo!\pTalvez eu devesse batalhar como todo mundo…
+2634c9|Aquele TREINADOR…\pEle é bom, mas se abala demais para aguentar o BATTLE DOME…
+26351d|Hihihi! Eu reconheço quem vence só de olhar!
+263545|Aqueles TREINADORES… O que eles estão fazendo? Deviam estar nos desafios, e não parados aqui.
+2635a8|Será que hoje vão passar entrevistas com TREINADORES fortes?
+2635ec|Se eu abrisse um restaurante aqui, ia ganhar dinheiro.
+263625|Ufa…\pPreciso tomar um fôlego depois de umas batalhas intensas…\pMas nem agora eu paro de pensar em estratégias e combinações.
+263a3f|SCOTT: Ora, olá! Entre! Heheh… Desculpe o aperto.\pBom, {V01}{V05}, seja oficialmente bem-vindo à BATTLE FRONTIER.\pÉ o meu sonho realizado. Levou muitos e muitos anos, mas enfim consegui dar forma a ele. Olhe só para tudo isto!
+263b29|Pensando bem, foi uma longa viagem…\pSaí de casa por conta própria atrás de TREINADORES fortes.\pNinguém imagina o esforço e o tempo que isto custou.
+263bd4|Mas tudo isso já passou. Não adianta ficar remoendo!\pSó quero que você batalhe aqui até não poder mais.\p{V01}{V05}, fique com isto de lembrança das vezes em que os nossos caminhos se cruzaram nas nossas viagens.
+263cb0|{V01} ganhou {V02} Ponto(s) de Batalha.
+263cd0|SCOTT: Você pode ver os seus Pontos no FRONTIER PASS.\pQuanto mais sucesso tiver na BATTLE FRONTIER, mais Pontos de Batalha você vai juntar.\pUse os Pontos como quiser, por exemplo, trocando por itens.
+263db8|Espero grandes coisas de você!
+263ddd|SCOTT: Cada TREINADOR é único. Cada um tem a sua vida.\pMas, numa batalha, não importa quem a pessoa é.\pTodos são iguais!\pAmo a pureza da batalha, em que todos são iguais.\pPor isso ando por aí atrás de TREINADORES que levam as batalhas a sério, e convido todos eles para cá.
+263f12|SCOTT: Já conheceu algum dos FRONTIER BRAINS?\pMelhor ainda: já ganhou algum símbolo deles?\pEscolhi os FRONTIER BRAINS a dedo. São os mais fortes de todos.\pMas a sua força vai espantar até eles, tenho certeza!
+263ffe|SCOTT: Você não treina só para batalhar, certo?\pAcho que me lembro de ver você com uma POKéDEX também.\pPois adivinhe só!\pTalvez você encontre POKéMON selvagens em algum lugar da BATTLE FRONTIER… Fufufu!
+2640bc|SCOTT: Está gostando da BATTLE FRONTIER?\p…Espere um pouco… Oh!\pO seu FRONTIER PASS! Você juntou a coleção inteira de símbolos de prata! Todos eles, sem faltar nenhum!\pÉ mais que impressionante! Você é forte, como eu suspeitava!\pNormalmente eu não faria isto, mas a ocasião é especial!\pQuero que fique com isto. Sei que vai saber usar bem.
+264216|SCOTT: Espero que esteja gostando da BATTLE FRONTIER.\p…Espere um pouco… Não acredito no que vejo!\pO seu FRONTIER PASS! Você juntou a coleção inteira de símbolos de ouro! Todos eles, sem faltar nenhum!\pÉ mais que estupendo! Você é incrível, como eu suspeitava!\p… … … … … …\p{V01}, você precisa aceitar isto!\pAcho que você vai saber dar valor ao meu presente!
+264373|Tenho o dom de reconhecer um bom TREINADOR só de olhar.\pQue bom que tive a ideia de trazer você para cá!
+2643eb|Parece que a sua BOLSA DE FRUTAS está cheia.
+264412|SCOTT: Ah, fiquei sabendo! Você dominou a BATTLE TOWER! Venceu mais de 50 TREINADORES em seguida? É isso mesmo?\pQue fantástico! Quero que fique com isto!
+26449f|SCOTT: Minha nossa! Fiquei sabendo! Você arrasou a BATTLE TOWER! Venceu mais de 100 em seguida? É isso mesmo?\pQue coisa mais espetacular! Você tem que ficar com isto!
+264546|Agora espero ouvir coisas ainda maiores sobre você!
+264583|Opa, se estiver sem espaço, volte para buscar depois.
+264632|Ehehe! Eu sei o que os POKéMON estão pensando!\pPor favor! Posso ver o seu POKéMON?
+26467f|Buu! Que pão-duro!
+264eee|Que bobagem! Um OVO está dormindo! Não dá para falar com ele!
+264f22|Que encanto! Aquela menininha diz que entende o que os POKéMON dizem! Será que é verdade?
+264f64|Sinto que essa menininha diz algo muito profundo.
+264fab|Eu sei uma coisa!\pAquela menininha brinca muito na casa vermelha!
+26508d|Meu POKéMON é um {V03}. Conhece? Ele é bem fofo e muito bonzinho.|Você ia gostar.\pEste pequeno eu trocaria com orgulho!\pQuer trocar um {V02} pelo meu {V03}?
+265128|Ah, que adorável! Obrigada! Prometo que vou cuidar muito bem dele, pode confiar em mim!\pAh! E cuide bem do meu {V03} também!
+26518d|Ah, desculpe! Não pretendo trocar por nenhum outro que não seja um {V02}.
+2651cb|Ah, não quer? Bom, tudo bem também. Venha nos visitar de novo qualquer dia desses, por favor.
+26520e|Hihihi! Uma SKITTY é muito mais fofa do que eu imaginava. Estou encantada!
+2656ed|Buhahaha!\pOlhando agora nem parece, mas eu já fui uma TREINADORA forte.\pEu tinha fama de ser a BEAUTY mais durona da região!\p… … … … … …\pO que foi? Não acredita em mim?\pNão sou como aquela fanfarrona ali. Eu tenho talento de verdade!\pVou provar. Posso ensinar golpes especiais, e mesmo assim fofos, ao seu POKéMON. Ninguém faz isso como eu!\pMas as minhas aulas não são de graça. Que tal pagar os golpes que eu ensinar com uns poucos Pontos de Batalha?
+2658ab|Buhahaha!\pVoltou para aprender golpes especiais e fofos?
+2658ef|Certo, certo, veja aqui! Qual golpe devo ensinar?
+265921|O golpe {V02}, é? São {V03} Pontos de Batalha, tudo bem?
+26595a|Certo, certo, agora escolha o POKéMON que vai aprender.
+265997|Mas o quê… Você não tem Pontos de Batalha suficientes!
+2659c7|Viu como sou talentosa? Fico com os seus Pontos, obrigada!
+265a0e|O que foi? Você não quer…\pSe quiser ver como sou talentosa, venha quando quiser!
+265a6c|Ihihihi!\pHoje é difícil de ver, mas eu já fui uma TREINADORA fantástica.\pEu tinha fama de ser a SWIMMER mais invencível da região!\p… … … … … …\pO que foi? Não acredita em mim?\pNão sou como aquela palhaça ali. Eu tenho experiência de verdade!\pPosso provar. Posso ensinar golpes duros, e mesmo assim bonitos, ao seu POKéMON. Ninguém faz isso como eu!\pMas as minhas aulas não são de graça. Que tal pagar os golpes que eu ensinar com uns poucos Pontos de Batalha?
+265c2c|Ihihihi!\pVeio aprender golpes duros e bonitos?
+265c6f|Do jeito que aquelas senhoras falam mal uma da outra, você deve achar que elas não se dão bem.\pMas, se fosse verdade, não ficariam aqui juntas, ficariam?
+265d17|Quando eu era só um YOUNGSTER, elas eram fortes e lindas.\pEram ídolos para nós, TREINADORES.\pE a idade não tirou nada do talento delas.\pNa verdade, os golpes dos POKéMON delas estão até melhores.\pMas… não sei por quê, não consigo deixar de sentir…\pComo o tempo é cruel…
+266580|É a sua primeira vez aqui? Por aqui, por favor!
+2665b2|O que há de melhor em batalhas POKéMON! Boas-vindas à BATTLE FRONTIER!
+2665f7|Na primeira visita, entregamos o FRONTIER PASS.\pEle serve para todos os lugares da BATTLE FRONTIER.\pAqui está!
+266676|{V01} recebeu o FRONTIER PASS.
+266695|{V01} pôs o CARTÃO DE TREINADOR no FRONTIER PASS.
+2666c6|Aproveite tudo o que a BATTLE FRONTIER tem a oferecer!
+266703|???: Ora, se não é {V01}{V05}! Você veio até aqui!
+266733|GUIA: Oh! Senhor SCOTT! Muito bom dia para o senhor!
+266764|SCOTT: Que bom ver você aqui, é sério!\pVá com calma e conheça tudo.\pE, claro, espero que você também viva a essência das batalhas.\pTambém tenho a minha casa aqui. Se der tempo, venha me visitar.
+266857|Posso explicar os vários lugares da BATTLE FRONTIER.
+26689d|Qual deles você quer conhecer?
+2668c2|É a torre gigantesca, o símbolo da BATTLE FRONTIER.\pHá quatro tipos de SALAS DE BATALHA na torre: SIMPLES, EM DUPLA, MULTI e LINK MULTI BATTLE.
+26696f|O BATTLE DOME é o prédio grande com formato de ovo.\pLá acontecem os Torneios de Batalha.\pOs Torneios de Batalha têm dois percursos: de BATALHAS SIMPLES e de BATALHAS EM DUPLA. Você escolhe.
+266a34|O BATTLE PALACE é o prédio vermelho à direita.\pEle tem dois tipos de SALÃO: para BATALHAS SIMPLES e EM DUPLA.
+266ac2|A BATTLE ARENA é o prédio parecido com um dojô, no centro-direita da BATTLE FRONTIER. Não tem como errar.\pLá acontece o Torneio de Nocaute.
+266b5d|A BATTLE FACTORY é o prédio grande mais perto daqui.\pLá acontece a Troca de Batalha.\pA Troca de Batalha tem dois percursos: de BATALHAS SIMPLES e de BATALHAS EM DUPLA. Você escolhe.
+266c24|O BATTLE PIKE é o prédio com formato de POKéMON, no centro-esquerda da BATTLE FRONTIER. Não tem como errar.\pLá acontece a Escolha de Batalha.
+266cbb|A BATTLE PYRAMID é a pirâmide enorme.\pLá acontece a Jornada de Batalha.
+266d1c|O SALÃO DO RANKING fica perto da BATTLE TOWER.\pLá você pode ver os recordes mais fantásticos que os TREINADORES deixaram nos desafios da BATTLE FRONTIER.
+266dcb|O BALCÃO DE TROCAS fica perto da BATTLE TOWER.\pLá dá para trocar os Pontos de Batalha que você ganhou aqui na BATTLE FRONTIER por prêmios fabulosos.
+266e66|Posso explicar as regras básicas que valem para todos os desafios dos lugares da BATTLE FRONTIER. É só perguntar!
+266ee0|O que você quer saber?
+266f04|Todos os desafios da BATTLE FRONTIER têm dois percursos: Nível 50 e Nível Livre. Você escolhe um.
+266f69|No Nível 50, podem entrar POKéMON até o Nível 50.\pMas lembre-se de que nenhum TREINADOR de lá vai ter POKéMON abaixo do Nível 50. Por isso, prepare-se bem.\pÉ o percurso de entrada da BATTLE FRONTIER.\pRecomendamos que você comece por ele.
+267080|No Nível Livre, não há limite para o nível dos POKéMON que entram nos desafios. Vale qualquer um.\pO nível dos oponentes se ajusta ao nível dos seus POKéMON.\pMas nenhum TREINADOR vai ter POKéMON abaixo do Nível 60.
+26716a|Quase todo POKéMON pode entrar nos desafios.\pMas OVOS e certos tipos de POKéMON não podem.\pO número de POKéMON necessário muda em cada lugar.\pE em nenhum deles a sua equipe pode ter dois ou mais POKéMON da mesma espécie. Fique atento a isso.
+267298|Nos desafios da BATTLE FRONTIER, os POKéMON não podem segurar o mesmo item. Um item de cada tipo, e só.\pVeja bem se todos os POKéMON que vão participar estão segurando itens diferentes uns dos outros.
+267357|Posso explicar o FRONTIER PASS.
+26737c|Qual deles você quer conhecer?
+2673a1|A BATTLE FRONTIER tem sete lugares de batalha.\pTREINADORES reconhecidos pelo seu talento podem ganhar o símbolo de cada um desses lugares como recompensa.\pPara isso, talvez seja preciso vencer vários TREINADORES em seguida e ganhar os eventos mais de uma vez.\pNão é nada fácil ganhar os símbolos. Boa sorte!
+2674f3|Dá para registrar uma batalha no FRONTIER PASS.\pPode ser uma batalha contra um ou mais amigos.\pOu uma batalha da BATTLE FRONTIER, menos as do BATTLE PIKE e as da BATTLE PYRAMID, porque essas duas não podem ser registradas.\pVocê escolhe se quer registrar quando a batalha termina.
+26761c|Os Pontos de Batalha são a recompensa de quem batalha de forma notável na BATTLE FRONTIER. Junte bastante!\pVocê pode trocar os Pontos por prêmios no BALCÃO DE TROCAS, quando quiser.
+2676e5|O que um TREINADOR precisa ter…\pSaber… Tática… Sorte… Garra… Espírito… Bravura…|E habilidade…|Tudo isso junto, numa pessoa só…\pBom, eu tenho tudo isso! Ninguém me segura em nenhum prédio!\pHã? POKéMON? O que é isso?
+26779c|Você conhece os FRONTIER BRAINS?\pÉ como o SCOTT chama os sete TREINADORES especiais que cuidam dos sete lugares da BATTLE FRONTIER.
+26782c|Na BATTLE TOWER, uma garota mais velha me disse que eu tenho muito talento para batalhas!\pMas eu gosto mais de CONCURSOS POKéMON!\pSó que eu sou péssima em CONCURSOS!\pAcho que ter talento e gostar são coisas bem diferentes.
+267944|Tinha alguém aqui com um POKéMON que eu nunca vi antes.\pPelo menos na ESCOLA DE TREINADORES não ensinaram sobre ele.\pOnde será que dá para pegar POKéMON assim?
+2679eb|Certo! Próxima parada: a BATTLE ARENA! É melhor eu pegar os POKéMON certos no Sistema do PC.
+267a4b|Hihihi… Vou passar por todos os desafios só com este aqui!
+267a90|SKITTY: Mya myaaah!
+267b29|Viemos acompanhar o nosso neto.\pMas, já que estamos aqui, vamos levar umas lembranças.
+267b8f|Querido, o que acha disto? Não daria um bom presente?\pÉ… PRO… TE… IN? Parece delicioso, não acha?
+267c01|Muitos lugares da BATTLE FRONTIER não deixam usar itens durante as batalhas. Nenhum mesmo.\pEssa regra deixa tudo ainda mais difícil!

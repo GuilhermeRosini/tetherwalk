@@ -1,0 +1,443 @@
+# Emerald (English, USA/Europe): TRAINER HILL, the SEASHORE HOUSE, the TRICK HOUSE and the rest of the places.
+267ef1|A sensação de ser observado sumiu…
+268430|Esta é a TRAINER HILL, onde você enfrenta muitos TREINADORES em batalhas de dupla.\pInfelizmente, ainda estamos arrumando tudo. Volte depois!
+2684c6|Boas-vindas!\pEsta é a TRAINER HILL, onde você enfrenta muitos TREINADORES em batalhas de dupla!
+26851c|É a sua primeira visita?\pAntes de entrar, salve o jogo, por favor.
+268564|Vejamos… Os TREINADORES que estão aqui agora…\pVão até o andar nº {V02}.
+26859e|Vejamos… Os TREINADORES que estão aqui agora…\pParece que há TREINADORES em todas as salas.
+2685f8|Quer desafiar os TREINADORES que estão esperando?
+26862a|Vou marcar o seu tempo. Boa sorte!\pEm seus lugares…\pPreparar…\pJá!
+26866f|Visite-nos de novo!
+268689|Que pena.\pAcho que você se esforçou muito nas batalhas.\pVolte e tente de novo!
+2686f4|Espero que dê o melhor de si.
+268712|Quando os TREINADORES trocam de lugar, é uma correria.\pPara fugir do tumulto, pusemos o balcão aqui.\pDesculpe o incômodo.
+2687ac|Obrigado por participar!
+2687c3|Aqui na TRAINER HILL, fazemos um evento chamado Contra o Relógio.\pÉ uma corrida que mede quanto tempo você leva para ir deste balcão até o nosso dono, lá no terraço.\pOs melhores tempos ficam no Quadro de Tempos. Que tal disputar com os amigos para ver quem chega antes?\pNas batalhas do caminho, não se ganham Pontos de EXP nem dinheiro. O que vale aqui é só o tempo.
+268986|Hm! Hm!\pVocê enfim chegou! Sim, você chegou!\pEspere! Não diga nada! Eu sei por que você veio até aqui! É claro que eu sei!\pVocê queria ver a mim, o dono da TRAINER HILL, porque…\pQuer formar uma dupla comigo! U-hu!\p…Hã? Não é isso?\pEnfim, vi você subindo. Que batalhas maravilhosas! Bravo!
+268ac5|Para alguém maravilhoso, o mais maravilhoso dos presentes!
+268b07|Ah, não, você está sem espaço! Volte depois para buscar!
+268b43|Ah, espere aí! Será que você chegou maravilhosamente rápido?\pQue esplêndido! Não precisava correr tanto para me ver!\pQue alegria. Vou mandar atualizar o Quadro de Tempos!
+268c03|Mas, oh… Você não foi muito rápido.
+268c31|Talvez eu fique mais feliz se você vier mais depressa.\pAí terei prazer em formar uma dupla com você!\pAté a próxima, amigo!
+268d47|{V02} min {V03},{V04} s
+268d5a|Quem sabe que TREINADORES e POKéMON esperam lá na frente?\pSó sei que vou derrubar todo mundo que ficar no meu caminho!
+268dda|Dizem que TREINADORES fortes de todo canto vêm a esta TRAINER HILL.\pMal posso esperar para começar!\pVou derrubar todo mundo que ficar no meu caminho!
+268e6a|Está vendo o Quadro de Tempos ali?\pMeus amigos e eu queremos ver quem chega ao topo mais rápido.
+268edc|Sabe quando vão abrir este lugar?\pEstou aqui para ser a primeira pessoa a entrar!
+268f3e|Quer voltar ao balcão de inscrição?
+269555|Sou o dono da SEASHORE HOUSE. Mas pode me chamar de MR. SEA!\pO que eu mais amo é ver batalhas POKéMON quentes.\pMostre que o seu coração pega fogo!\pSe vencer todos os TREINADORES daqui, dou uma recompensa a você.
+269635|Mostre umas batalhas quentes!\pÉ só por isso que eu tenho esta SEASHORE HOUSE!
+269685|Você está pegando fogo! Que batalhas ardentes! Estou mais que satisfeito!|Muito mais!\pPara agradecer, quero que fique com isto.\pÉ meia dúzia de garrafas de SODA POP!
+26973a|Ah, mas a sua BOLSA está lotada. Vou guardar para você.
+26977e|Quer comprar SODA POP? Os POKéMON adoram!\pSó ¥300 a garrafa! Compre!
+2697c8|Aqui está!
+2697d5|Você não tem dinheiro.
+2697ef|Não? Que pena.
+269803|Se procura uma batalha na SEASHORE HOUSE, não vai achar TREINADOR mais quente do que eu, parceiro!
+269867|Que batalha quente! Essa derrota eu aceito, parceiro!
+26989d|Em SLATEPORT, eu gosto de batalhas quentes e SODA POP gelada!
+2698e3|Batalhas chatas não valem o esforço.\pSão as batalhas ardentes que fortalecem TREINADORES e POKéMON!
+269947|Que quente!
+269953|Ufa, que sede. Acho que vou tomar uma SODA POP.
+269986|Vou mostrar como os meus POKéMON são ótimos. Não chore!
+2699c5|…Perdi, mas não vou chorar…
+2699df|Se algum POKéMON meu soubesse o golpe que me leva pela água nas costas dele, eu largava esta boia.
+26a474|Há alguém observando você…
+26a48a|Hã? Grrr…\pComo soube que eu estava escondido debaixo desta mesa? Que olho vivo!
+26a4da|Hã? Grrr…\pComo soube que eu estava escondido atrás desta árvore? Que olho vivo!
+26a529|Hã? Grrr…\pComo soube que eu estava escondido nesta cômoda? Que olho vivo!
+26a577|Hã? Grrr…\pComo soube que eu estava escondido do lado de fora da janela? Que olho vivo!
+26a5c8|Hã? Grrr…\pComo soube que eu estava escondido neste vaso? Que olho vivo!
+26a616|Hã? Grrr…\pComo soube que eu estava escondido neste armário? Que olho vivo!
+26a665|Hã? Grrr…\pComo soube que eu estava escondido atrás desta janela? Que olho vivo!
+26a6b6|Hã? Grrr…\pComo soube que eu estava escondido sob esta almofada? Que olho vivo!
+26a709|Contemple!\pPois eu sou o maior homem misterioso de toda HOENN! Todos me chamam de…|Prepare-se para ouvir…\pTRICK MASTER! Uahahaha! Muito prazer!
+26a78c|Você, você veio desafiar a minha TRICK HOUSE, não veio?\pÉ por isso que está aqui, não é? Sim, é isso!\pDesafio aceito!\pEntre pelo pergaminho ali, e que comece o seu desafio!\pEstarei esperando lá no fundo!
+26a878|É um pergaminho.
+26a887|Há um buraco enorme atrás do pergaminho!\pQuer entrar?
+26a8bd|Há um bilhete preso no pergaminho…\p“Vou partir em viagem. Não me procure. TRICK MASTER”
+26a921|Da próxima vez, vou usar este truque, e aquele plano, e mais…\pMufufufu… Modéstia à parte, é genialmente difícil, até para mim!
+26a9af|Hã? O quê?! Ah, é você!\pEstou no meio da criação de novos desafios cheios de truques!\pNão é pedir demais um pouco mais de tempo para eu pensar, é? Você não ia me negar isso, ia? Volte daqui a pouco, por favor!
+26aa82|Ah, é você! Veio buscar a recompensa da outra vez, não foi? Sim, claro que foi! Eu acertei!\pTome! Vou entregá-la agora!
+26ab00|Hã? Não veio buscar a sua recompensa?
+26ab2c|SOU A MECHADOLL 5! SE VOCÊ NÃO PEGAR A RECOMPENSA, NÃO PODERÁ SEGUIR O TRICK MASTER. É A REGRA.\pTENDA VERMELHA OU TENDA AZUL: QUAL VOCÊ PREFERE?
+26abae|ENTÃO, ADEUS.
+26abbd|SEU PC: CHEIO DE NOVO. COMO VOCÊ É MAU.
+26abe8|{V01} achou um pergaminho.
+26abfb|{V01} decorou o código secreto escrito no pergaminho.
+26ac2f|Há um código secreto escrito nele.
+26ac4f|A porta está trancada.\p…De perto, dá para ler: “Escreva aqui o código secreto.”
+26b08d|Aak! Você chegou até mim? Hmmm… Que mente afiada! Não é para qualquer um, não mesmo!
+26b0bc|Levei a noite toda para plantar aquelas árvores…\pPara ser grande como eu, só faltam um, dois, três, quatro, cinco, seis degraus!
+26b13b|Levei a noite toda para fazer o labirinto…\pPara ser grande como eu, faltam a você só um, dois, três, quatro, cinco degraus!
+26b1ad|Levei a noite toda para preparar os painéis da parede…\pPara ser grande como eu, faltam a você só um, dois, três, quatro degraus!
+26b223|Levei a noite toda para empurrar aquelas rochas…\pPara ser grande como eu, faltam a você só um, dois, três degraus!
+26b293|Levei uma noite para fazer as MECHADOLLS e outra para o quiz…\pPara ser grande como eu, faltam a você só um, dois degraus!
+26b315|Levei a noite toda para instalar as portas…\pVocê é quase tão grande quanto eu!
+26b365|Levei a noite toda para colocar as setas…\pVocê é tão grande quanto eu!
+26b3ab|Levei a noite toda polindo o chão…\pVocê é maior do que eu! Talvez…
+26b3fa|O q-que eu faço? Minha fonte de ideias para truques secou de vez, não sobrou uma gota…\pTalvez seja hora de viajar pelo país atrás de novos truques…
+26b485|Detesto admitir a derrota, mas você me superou!\pMesmo assim, se você voltou tantas vezes, foi por causa do meu carisma.|Sim, só pode ter sido!\pMas isso não tem nada a ver com a minha derrota!\pEm homenagem à amizade entre você, cheio de garra, e o gênio que sou eu, exijo que você leve esta lembrança! Não aceito um não como resposta!\pNa verdade, são duas: uma TENDA VERMELHA e uma TENDA AZUL. Qual delas você prefere?
+26b615|O quê? Não há espaço no seu PC? O que devo pensar disso?\pEu queria reclamar, mas sou gentil demais. Volte mais tarde!
+26b69a|… … … … … …\pVou partir numa viagem de descobertas, atrás de novos truques.\pQue um dia você venha me visitar e me divertir de novo.\pE agora, adeus!
+26b73d|Muito bem! Você mereceu esta recompensa!
+26b760|O quê? Não tem espaço para isto? Que tipo de coisa você carrega?\pMas tudo bem: a sua recompensa fica comigo até depois.
+26b7ef|Tire esse sorrisinho do rosto! É cedo para achar que venceu!\pVou fazer novos truques para derrubar você! Só ria de mim no fim.\pVolte para o próximo e emocionante capítulo!
+26b8bd|Ora, ora! Agora vai me ignorar? Isso sim me parte o coração!
+26b98d|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é fabuloso.” … … … … … … … …\pA fechadura se abriu com um clique!
+26b9fb|Vou abrir caminho até a vitória com o CUT que aprendemos!
+26ba3f|Por que tanta seriedade?
+26ba57|Nunca me canso de cortar tudo!
+26ba82|Entrei nesta casa esquisita por engano…
+26bab0|E agora eu perdi…
+26bac3|Perdi o caminho, perdi a batalha e não sei mais como sair…
+26bb10|Quem será o TRICK MASTER?
+26bb2e|Perdi porque estava perdido em pensamentos!
+26bb52|Que força! Quem é você?
+26bcba|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é esperto.” … … … … … … … …\pA fechadura se abriu com um clique!
+26bd25|Qual botão fecha qual buraco?
+26bd45|Depois dessa batalha, fiquei ainda mais confuso!
+26bd70|Pode apertar todos os botões por mim?
+26bd9e|Oh! Este é o seu segundo desafio da TRICK HOUSE!
+26bdcf|Você também é bom em batalhas?
+26bdec|O TRICK MASTER montou todos os truques desta casa sem ajuda.
+26be31|Um dia quero ter o meu GINÁSIO. Por isso estudo armadilhas.
+26be77|Não estudei o bastante sobre batalhas!
+26be97|Você é forte, não é? Talvez até para ser LÍDER DE GINÁSIO!
+26c609|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é cobiçado.” … … … … … … … …\pA fechadura se abriu com um clique!
+26c676|Sempre volto para este mesmo lugar!
+26c69d|Já está difícil, e você ainda me vence? Não é justo!
+26c6e6|Só tem porta aqui! É pequeno e escuro demais! Socorro!
+26c726|Não sei o que acontece aqui. Estou começando a ficar triste…
+26c763|Você… Você é terrível!
+26c776|Eu sei que sou fraca! E não tenho senso de direção!
+26c7aa|Não entendo. Para que alguém ia querer uma casa tão bizarra?
+26c7ec|Não entendo. Como foi que eu perdi?
+26c80c|Não entendo. Quantas armadilhas há nesta casa?\pTalvez seja você quem vai resolver isso.
+26c8c3|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é legal.” … … … … … … … …\pA fechadura se abriu com um clique!
+26c92d|Dá muito trabalho pensar nisso. Eu só queria batalhar!
+26c96e|Mesmo perdendo, batalhar é o que eu mais gosto!
+26c9a2|Você não concorda? Onde há TREINADORES, a gente vai.
+26c9e4|Heh! Rochas assim, eu empurro com um dedo só!
+26ca20|Consigo empurrar rochas, mas não resolver o enigma…
+26ca53|Não basta ter músculos… É preciso usar a cabeça. Pense!
+26ca9c|A TRICK HOUSE está ficando mais difícil, não está?
+26cacb|Aaak!
+26cad1|Será que alguém já chegou ao fim?
+26d660|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é um gênio.” … … … … … … … …\pA fechadura se abriu com um clique!
+26d6ce|CLIQUE-CLAQUE… SOU A MECHADOLL 1!\pSE RESPONDER CERTO ÀS PERGUNTAS, VOCÊ CHEGARÁ À MECHADOLL 5. ENTÃO PODERÁ OBTER O CÓDIGO SECRETO.
+26d757|PERGUNTA DA MECHADOLL 1.\pUm destes POKéMON não aparece na ROUTE 110. Qual é?
+26d7aa|PERGUNTA DA MECHADOLL 1.\pUm destes POKéMON não é do tipo WATER. Qual é?
+26d7fc|PERGUNTA DA MECHADOLL 1.\pUm destes POKéMON não usa LEECH LIFE. Qual é?
+26d84d|PARABÉNS. RESPOSTA CERTA. PASSE. POR FAVOR.
+26d883|BZZZT. DECEPÇÃO. ERRO.
+26d8a1|UAHAHAHAHA! UAHAHAHAHA! CLIQUE-CLAQUE!
+26d8c9|ESPERAMOS O SEU PRÓXIMO DESAFIO.
+26d8ea|CLIQUE-CLAQUE… SOU A MECHADOLL 2!\pO QUIZ DA MECHADOLL 1 É FÁCIL DEMAIS.
+26d940|PERGUNTA DA MECHADOLL 2.\pQual destes POKéMON o WALLY pegou emprestado do seu pai?
+26d98c|PERGUNTA DA MECHADOLL 2.\pQual destes POKéMON perseguia o PROF. BIRCH?
+26d9ce|PERGUNTA DA MECHADOLL 2.\pQual destes POKéMON a TEAM AQUA usou em PETALBURG WOODS?
+26da1e|CLIQUE-CLAQUE… SOU A MECHADOLL 3!\pSÓ ME INTERESSO POR DINHEIRO.
+26da64|PERGUNTA DA MECHADOLL 3.\pO que custa mais? Três HARBOR MAILS ou um BURN HEAL?
+26daad|PERGUNTA DA MECHADOLL 3.\pVenda uma GREAT BALL e compre uma POTION. Quanto sobra?
+26daff|PERGUNTA DA MECHADOLL 3.\pUm REPEL e uma SODA POP custam mais que uma SUPER POTION?
+26db4c|CLIQUE-CLAQUE… A MECHADOLL 4 SOU EU!\pMEU QUIZ É UMA BELEZA.
+26db94|PERGUNTA DA MECHADOLL 4.\pNa SEASHORE HOUSE, havia mais homens ou mulheres?
+26dbd7|PERGUNTA DA MECHADOLL 4.\pEm LAVARIDGE TOWN, havia mais velhinhos ou velhinhas?
+26dc2a|PERGUNTA DA MECHADOLL 4.\pNa ESCOLA DE TREINADORES, quantas alunas havia?
+26dc78|CLIQUE-CLAQUE… SOU A MECHADOLL 5!\pSOU O MAIOR ORGULHO DO MESTRE.
+26dccb|PERGUNTA DA MECHADOLL 5.\pNo FÃ-CLUBE DE POKéMON de SLATEPORT, quantos POKéMON havia?
+26dd1b|PERGUNTA DA MECHADOLL 5.\pEm FORTREE CITY, quantas casas na árvore havia?
+26dd5f|PERGUNTA DA MECHADOLL 5.\pNa CYCLING ROAD, quantos TRIATHLETES havia?
+26de26|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é a minha vida.” … … … … … … … …\pA fechadura se abriu com um clique!
+26de93|Soube de uma casa estranha e tive que vir ver.
+26ded2|Descobri um TREINADOR forte!
+26def3|Estou me divertindo muito explorando este lugar.\pÉ um desafio que vale a pena repetir!
+26df55|E se os meus BIRD POKéMON voassem por cima da parede…
+26df8d|Guaaah! Estraguei tudo!
+26dfa0|Ehehehe… Acho que perdi porque estava tentando trapacear.
+26dfd7|Estou ficando tonta com estas portas giratórias…
+26e004|Está tudo girando e girando. Não aguento mais…
+26e048|Você nem parece tonto. Ou está só disfarçando bem?
+26e413|{V01} escreveu o código secreto na porta.\p“TRICK MASTER é fofinho.” … … … … … … … …\pA fechadura se abriu com um clique!
+26e481|O TRICK MASTER sempre some como fumaça. Como ele faz isso?
+26e4c1|Aiêêê! Você é forte demais! Como consegue?
+26e4f4|Eu também queria aparecer e sumir como fumaça.
+26e531|Ficar girando no mesmo lugar… Isso atrai má sorte…
+26e564|Derrotada! É um mau sinal…
+26e57f|Já dei mais de dez voltas no mesmo lugar… É má sorte…
+26e5c0|Quem vencer passa primeiro por aqui. É o que eu sinto.
+26e604|Oh! Bom, então pode passar!
+26e61e|Você vai resolver todos os enigmas da TRICK HOUSE. É o que eu sinto.
+26e66b|Nufufufu, enfim aqui! Vamos direto ao assunto!
+26e69c|Você vence com tanta naturalidade!
+26e6bc|Humpf! Não estou com raiva! Não estou!
+26e6da|Fiquei de olho em você vindo até aqui!
+26e700|Este resultado eu não vi chegar…
+26e722|Bom, enfim, que lugar esquisito para a gente se conhecer.\pDe um esquisito para outro, vamos dar o nosso melhor!
+26e78d|É apertado demais aqui dentro…
+26e7ab|Ah, sim, você é mesmo forte.
+26e7c4|Eu queria trocar de lugar com você quando vencesse, mas…
+26e864|{V01} escreveu o código secreto na porta.\p“TRICK MASTER, eu amo.” … … … … … … … …\pA fechadura se abriu com um clique!
+26e8cd|Poucos TREINADORES chegaram tão longe.
+26e8f6|Então você também deve ser forte…
+26e918|Você venceu o CAMPEÃO da LIGA POKéMON? Isso é demais!
+26e954|Sorte a sua poder batalhar comigo!
+26e97f|Isto não está certo! Eu não posso perder!
+26e99f|É um milagre você ter me vencido. Pode se gabar.
+26e9d7|Você também vem enfrentando a TRICK HOUSE com garra.
+26ea14|Entendo… Você tem um estilo extraordinário.
+26ea3f|Ver alguém como você deve alegrar o TRICK MASTER.
+26eac1|Na CYCLING ROAD, dá para pedalar o mais rápido que puder.\pÉ uma delícia ir tão rápido, mas cuidado para não bater em ninguém!
+26eb48|Desculpe, não dá para andar a pé na CYCLING ROAD. É perigoso.\pVolte com uma BICICLETA.
+26ec23|=26eac1
+26ecaa|=26eb48
+26f19d|Esta área está coberta de cinza vulcânica, puf-puf!\pEu tenho um dom especial, puf-puf.\pFaço vidro com cinza vulcânica e crio itens, puf-puf.\pVá juntar cinza com isto, puf-puf.
+26f252|É só levar esse SOOT SACK e andar pelos montes de cinza, puf-puf.\pEle vai se encher de cinza vulcânica, puf-puf.\pQuando achar que já juntou bastante, venha me ver, puf-puf.
+26f312|Juntou cinza, puf-puf? Deixe eu ver, puf-puf.
+26f34e|Hmmm… Não tem cinza suficiente aqui, puf-puf. Não dá para fazer vidro com isto, puf-puf.\pVejamos… Você ainda precisa dar {V02} passos para eu poder fazer uma BLUE FLUTE, puf-puf. Falta pouco!
+26f40a|Oh! Você tem bastante cinza, puf-puf!\pVou fazer um item de vidro, puf-puf! Qual você quer, puf-puf?
+26f480|Uma {V02}, puf-puf? É essa que você quer, puf-puf?
+26f4b5|Qual você quer, puf-puf?
+26f4da|Então é uma {V02}, puf-puf!\pCerto! Vou fazer para você, puf-puf. Espere um pouquinho, puf-puf.
+26f543|Uma {V02}, puf-puf?\pMas não tem cinza suficiente aqui para isso, puf-puf.\pVejamos… Você ainda precisa dar {V03} passos na cinza vulcânica para eu poder fazer esse item, puf-puf.\pQual outro item você quer no lugar, puf-puf?
+26f641|Juntou tanta cinza e não quer nada, puf-puf?
+26f688|Ah, a sua {V02} está pronta. Tome, puf-puf.
+26f6b7|Oh? Não tem espaço na sua BOLSA, puf-puf.\pVou guardar. Volte mais tarde, puf-puf.
+26f715|Oh? Não tem espaço no seu PC, puf-puf?\pVou guardar. Volte mais tarde, puf-puf.
+26f772|Hã? Você está sem o seu SOOT SACK, puf-puf.\pPrecisa estar com ele para juntar cinza vulcânica, puf-puf.
+26f7ec|É divertido soprar a flauta de vidro enquanto o chefe fala.\pPuf-puf! Puf-puf!
+26fb57|O CHEFE ficou interessado na pesquisa que fazem aqui e nos mandou para cá. Ordens são ordens.\pPare de se intrometer!
+26fbbb|Droga… Derrotado por uma criança…
+26fbd7|Nosso CHEFE sabe de tudo.\pMas eu sou só um RECRUTA. Como vou saber o que ele pensa?
+26fc34|Hã? O que uma criança faz aqui?
+26fc52|Hã? Eu perdi?!
+26fc60|Ah, não… Vou ouvir muito por perder para uma criança…\pEu devia era tirar um cochilo na cama…
+26fcb7|Enquanto eu dormia, todo mundo subiu!
+26fce5|Uau, você é muito forte!\pQueria ser um TREINADOR POKéMON como você!
+26fd2e|O PROFESSOR adora chuva. Isso é um fato.\pMas, se não parar de chover, todos vão sofrer. Isso também é um fato.\pPor isso o PROFESSOR estuda como fazer bom uso da chuva.
+26fde8|No 2º andar do INSTITUTO, estudamos o clima de toda a região de HOENN, dia após dia, sem parar.\pNotamos secas e chuvas fortes, isoladas e passageiras, nos últimos tempos. Ninguém sabe bem por quê…
+26fe94|Olá! Você nos salvou!\pO que eu não entendo é o que aqueles AQUAS queriam aqui.
+26fefc|Há uma cama… Vamos descansar.
+27019c|O INSTITUTO criou um tipo de POKéMON que tem a ver com o clima. Viemos aqui para levar todos eles!
+270208|Uma criança vai estragar o nosso plano?
+27022b|Se o POKéMON que fizeram aqui controla o clima à vontade, a TEAM AQUA precisa muito dele!
+270292|Somos a TEAM AQUA! Aparecemos onde quer que surja alguma coisa rara! Pode contar com isso!
+2702ce|Você me pegou!
+2702da|Você não faz ideia do que a TEAM AQUA quer alcançar! Trate de ficar bem longe do nosso caminho!
+270335|Não me diga que você também procura o POKéMON do clima?\pNão, senhor! Nós chegamos primeiro!
+27039f|Ah, veja só o meu POKéMON!
+2703c0|Humpf, e daí? O que queremos…\pO que queremos de verdade não está aqui… Ihihihihi…
+270409|Ahahahaha!\pVai se meter nos assuntos da TEAM AQUA?\pOu você não tem medo de nada, ou não sabe de nada, ou os dois!\pVocê é tão fofinho que dá nojo! Vou acabar com você!
+2704bd|Ahahahaha! Você é forte de dar nojo!
+2704e4|Já bastava a TEAM MAGMA atrapalhando, e agora tem você!\pPor que você fica metendo o nariz nos nossos assuntos?
+270568|Temos um problema!\pUm bando da TEAM MAGMA acabou de passar pelo INSTITUTO.\pParece que estão indo para o MT. PYRE!
+2705dd|O quê?!\pNão podemos perder mais tempo! Temos que correr para o MT. PYRE!\pAhahahaha! TEAM MAGMA, esperem só!
+270650|Obrigado! Você nos salvou!\pTalvez seja um jeito estranho de agradecer, mas fique com este POKéMON.
+2706e8|{V01} recebeu um CASTFORM!
+2706fe|Esse POKéMON muda de forma conforme o clima.\pTemos muitos no INSTITUTO. Pode levar.
+27077e|Estudo a chuva há muitos anos, mas é ridículo pensar que os humanos podem mudar o clima.
+2707f1|Eu acompanho o clima de toda HOENN.\pNo momento, há uma seca em {V02}.\pSerá que isso quer dizer que, perto de {V02}…
+270873|Eu acompanho o clima de toda HOENN.\pNo momento, chove muito forte em {V02}.\pSerá que isso quer dizer que, perto de {V02}…
+2708fc|Não há mais notícias de clima anormal.\pUma chuva de vez em quando é uma bênção.
+270982|Ouvi falar de um lugar chamado CAVE OF ORIGIN.\pDizem que lá os espíritos dos POKéMON voltam à vida. Será que isso pode mesmo acontecer?
+270a17|WINGULL: Pihyoh!
+270f6c|Eu sou o CAÇADOR DE TESOUROS DO MAR!\pSou o cara incrível que mergulha fundo atrás de tesouros.
+270fe5|Diga, você viu algum SHARD de ferramentas antigas?
+271027|Você não tem nenhum tesouro para mim…\pSe achar algum SHARD, como o RED SHARD, troque comigo!
+271098|Ei! Isso… Isso é um SHARD! Estou atrás deles!\pCara, você tem que trocar comigo! Dou algo bom em troca!
+271117|O que você quer trocar?
+271132|Vai trocar o seu {V02} pelo meu {V03}?
+271158|Negócio fechado! Use com sabedoria!
+27117b|Quer trocar mais alguma coisa?
+2711a0|Opa, a sua BOLSA está cheia. Jogue uns itens fora, amigo!
+2711d8|Não? Que pena. Bom, se mudar de ideia, volte.
+27260d|Quer misturar recordes com outros TREINADORES?
+272860|E-esse cartão… Será… o CARTÃO DE OURO?!\pOh, que dourado brilhante! As quatro estrelas parecem cintilar!\pJá vi vários TREINADORES com o CARTÃO DE PRATA, {V01}, mas ninguém com um CARTÃO DE OURO. Você é a primeira pessoa!\pCerto, {V01}, me dê a honra de cuidar dos seus POKéMON!
+272982|Que alegria ver você, {V01}! Vai querer o de sempre, certo?
+272bcf|Talvez {V02} goste deste programa. … … … … … … … … … … … …\pÉ melhor ir andando!
+272c1d|Boas-vindas à LOJA DE DEPARTAMENTOS DE LILYCOVE.\pQual andar?
+272c5f|A tempestade de areia está violenta. Não dá para continuar.
+272cd5|Há um e-mail da ESCOLA DE TREINADORES POKéMON.\p… … … … … …\pUm POKéMON pode aprender até quatro golpes.\pOs golpes que você escolhe para ele mostram o quanto você sabe.\p… … … … … …
+272e30|Conhece a TM SECRET POWER?\pNosso grupo ama a TM SECRET POWER.\pUm dos nossos membros vai dar uma a você. Volte e me mostre.\pAí você entra no grupo, e vendemos coisas boas em segredo.
+272fd6|A água é de um azul profundo… Usar SURF?
+27300d|{V02} usou SURF!
+27301b|Parece que uma porta se abriu em algum lugar distante.
+27304e|Há um buraco enorme na parede.
+27306f|Sinto muito. O CLUBE SEM FIO DE POKéMON está passando por alguns ajustes agora.
+2730bc|Parece que está em ajustes…
+273161|{V01} entregou: {V02}.
+273178|Obrigado por acessar o Sistema MYSTERY GIFT.
+2731a9|{V01} achou: {V02} {V03}!
+2731bd|A árvore estranha não gosta do WAILMER PAIL!\pA árvore estranha atacou!
+273204|{V02} voou para longe!
+273216|{V03} foi enviado ao PC DE ALGUÉM.\pEstá na CAIXA “{V02}”.
+273256|{V03} foi enviado ao PC DA LANETTE.\pEstá na CAIXA “{V02}”.
+273296|A CAIXA “{V04}” no PC DE ALGUÉM estava cheia.\p{V03} foi enviado para a CAIXA “{V02}”.
+2732d9|A CAIXA “{V04}” no PC DA LANETTE estava cheia.\p{V03} foi enviado para a CAIXA “{V02}”.
+27331c|Não há mais espaço para POKéMON!\pAs CAIXAS estão cheias e não aceitam mais nenhum!
+273374|Quer dar um apelido a este {V02}?
+27339f|Há um questionário. Quer preencher?
+2733d8|Obrigado por preencher o nosso questionário.\pA sua opinião vai ser usada no futuro.
+273446|Ah, olá! Você conhece essas palavras?\pEntão deve conhecer o MYSTERY GIFT.\pDe agora em diante, você vai poder receber MYSTERY GIFTS!
+2734cc|Depois de salvar o jogo, você vai poder usar o MYSTERY GIFT.
+273506|Ah, olá! Você conhece essas palavras?\pEntão deve conhecer o MYSTERY EVENT.
+273559|Depois de salvar o jogo, você vai poder usar o MYSTERY EVENT.
+273594|Obrigado por usar o Sistema MYSTERY EVENT.\pVocê deve ser {V01}. Há uma passagem aqui para você.
+2735f2|Parece que ela serve para o porto de LILYCOVE CITY.\pQue tal experimentar e ver do que se trata?
+273656|Parece que a chuva torrencial parou…
+273684|Parece que o sol escaldante passou…
+2744f0|A terra é fofa e fértil.
+274507|A terra é fofa e fértil. Plantar uma FRUTA?
+274535|{V01} plantou uma {V02} na terra fofa e fértil.
+274560|Há uma {V02} plantada aqui.
+274579|{V02}: já brotou.
+27458a|Esta planta de {V02} está crescendo.
+2745ab|As flores de {V02} estão desabrochando {V03}.
+2745ee|Você achou {V03} {V02}!\pQuer colher a {V02}?
+27461b|{V01} colheu {V03} {V02}.
+274630|{V01} guardou a {V02} no bolso de FRUTAS da BOLSA.\pA terra voltou a ficar fofa e fértil.
+27468f|O bolso de FRUTAS está cheio.\pNão deu para levar a {V02}.
+2746cb|{V01} deixou a {V02} no pé.
+2746e4|Quer regar a {V02} com o WAILMER PAIL?
+274710|{V01} regou a {V02}.
+274723|A planta parece muito contente.
+274746|Se caírem uns cipós, dá para subir nesta árvore.
+274779|Se caírem uns cipós, dá para subir nesta árvore.\pUsar SECRET POWER?
+2747c2|Caiu um cipó bem grosso!
+2747dd|Se der para mover este mato, talvez dê para entrar.
+274825|Se der para mover este mato, talvez dê para entrar.\pUsar SECRET POWER?
+274883|Descobriu uma pequena entrada!
+2748a0|Você já fez uma BASE SECRETA?\pFui a todo canto antes de escolher este lugar.\pJá que você está aqui, que tal uma batalha?
+274939|Certo! Lá vamos nós!
+27494d|Hã? Ah, agora não dá…
+2749aa|O que achou da minha BASE SECRETA? Volte amanhã.
+2749ed|Você já fez uma BASE SECRETA?\pFui a todo canto antes de escolher este lugar.\pFique à vontade!
+274a64|Há muitos lugares para fazer uma BASE SECRETA.\pMas este é o meu favorito. Não é bonito?\pAh, quer batalhar?
+274afa|Certo, lá vai!
+274b0b|Ah… Agora não dá, tudo bem.
+274b6c|Se passar por aqui de novo, venha me visitar.
+274ba2|Há muitos lugares para fazer uma BASE SECRETA.\pMas este é o meu favorito. Não é bonito?
+274c13|Este lugar é muito disputado. Está sempre ocupado.\pOh! Você também queria ficar com ele?\pVamos fazer assim: se você me vencer, ele é seu.
+274cb0|Certo! Vou defender a minha BASE SECRETA!
+274cda|Hã? É mesmo? Você não quer este lugar?
+274d34|Certo, quando eu me mudar, este lugar vai ser seu!
+274d69|Este lugar é muito disputado. Está sempre ocupado.\pEsperei muito até ele vagar. Enfim consegui!
+274dd2|Boas-vindas ao meu LABORATÓRIO POKéMON.\pFaço pesquisas sobre batalhas em segredo.\pQuer ver como sou forte?
+274e41|Vou com tudo!
+274e5a|Ah. Fica para outro dia, então!
+274eb3|Obrigado por batalhar comigo. Volte amanhã.
+274ef1|Boas-vindas ao meu LABORATÓRIO POKéMON.\pFaço pesquisas sobre batalhas em segredo.
+274f39|Uma mansão é boa, mas gosto mais de um lugar assim.\pGosto porque todo tipo de gente vem me visitar.\pE então, que tal uma batalha?
+274fca|É assim que se fala!
+274fda|Quando quiser, é só gritar!
+27502a|Bom, enfim, preciso comprar mais enfeites e móveis.\pQuero que todos gostem da minha BASE SECRETA.
+2750a4|Uma mansão é boa, mas gosto mais de um lugar assim.\pGosto porque todo tipo de gente vem me visitar.
+275114|Eu simplesmente adoro comprar enfeites e móveis.\pE amo criar POKéMON na mesma medida.\pFaria a gentileza de batalhar com os meus POKéMON?
+2751af|Obrigada. Vamos começar?
+2751ca|Ah. Que decepção…
+2751ec|Foi muito divertido! Agora vou aproveitar umas compras.
+275226|Eu simplesmente adoro comprar enfeites e móveis.\pE amo criar POKéMON na mesma medida.
+275287|Há quem faça a BASE SECRETA em lugares bem escondidos. Será que essas pessoas querem sossego?\pMas, já que você me achou, que tal uma batalha?
+275315|Não vou cair fácil!
+275330|Ah… Você se cansou de tanto procurar este lugar?
+275374|Onde fica a sua BASE SECRETA? Eu devia ir visitar você.
+2753ab|Há quem faça a BASE SECRETA em lugares bem escondidos. Será que essas pessoas querem sossego?
+275405|Dizem que há vários jeitos de conseguir enfeites.\pVamos ver quem consegue os enfeites e móveis mais bonitos!\pEnquanto isso, quer batalhar?
+2754b2|Esta é a minha BASE SECRETA. Não posso perder!
+2754d8|Batalho com você quando quiser.
+27550c|Não vou perder na coleção de enfeites. Volte sempre!
+275546|Dizem que há vários jeitos de conseguir enfeites.\pVamos ver quem consegue os enfeites e móveis mais bonitos!
+2755d2|Achei um lugar de que gostei e o arrumei com os meus enfeites.\pCrio o meu POKéMON favorito e fico mais forte com ele.\pÉ isso que eu faço. Quer batalhar comigo?
+275679|Mostre do que você é capaz!
+275696|Acho que às vezes a gente não está a fim.
+2756ef|Nós dois podemos ficar mais fortes. Vamos continuar!
+27571e|Achei um lugar de que gostei e o arrumei com os meus enfeites.\pCrio o meu POKéMON favorito e fico mais forte com ele.\pTodo dia é um ótimo dia.
+2757b5|Dá para saber muito do gosto de uma pessoa pelos enfeites que ela tem e pelo jeito como ela arruma todos eles na casa.\pO que acha do meu gosto? Ficou sem palavras?\pQuer ver o meu gosto nas batalhas?
+275884|Não vou me segurar!
+27589d|Mostro o meu estilo com prazer, quando quiser.
+275909|O que achou do meu estilo? Vou continuar melhorando!
+275944|Dá para saber muito do gosto de uma pessoa pelos enfeites que ela tem e pelo jeito como ela arruma todos eles na casa.\pO que acha do meu gosto? Ficou sem palavras?
+2762c9|O quê? O que estou fazendo?\pEstou pensando em fazer um quarto só meu aqui, com um golpe.\pJá sei! Vou dar esta TM a você. Quer usá-la para fazer o seu quarto?
+27636e|Ache uma árvore grande, com jeito de quem vai soltar cipós.\pUse SECRET POWER na frente dela. Alguns cipós devem se soltar e cair, e aí dá para subir na árvore.\pLá em cima há bastante espaço para as suas coisas favoritas.\pÉ o seu quarto secreto… UMA BASE SECRETA!\pVocê devia fazer uma também.\pE mais: a BASE SECRETA não precisa ser numa árvore.\pUse SECRET POWER em paredes de rocha com pequenas fendas.\pVou procurar outros lugares também. Certo, tchau!
+27655c|Ah, não quer? Se mudar de ideia, me diga, certo?
+27659d|Ah, você não tem espaço para isto.\pVou guardar. Volte para buscar depois, certo?
+2766aa|Todos os enfeites e móveis da sua BASE SECRETA vão voltar para o PC.\pTudo bem?
+276707|Quer registrar a BASE SECRETA de {V02}?
+276731|Estes dados já estão registrados. Quer apagá-los?
+27676f|Só dá para registrar até 10 lugares.\pApague um deles se quiser registrar outro.
+2767d1|Registro feito.
+2767e9|O registro foi apagado.
+276835|Uma BASE SECRETA registrada só some se o outro TREINADOR mudar a base dele para um lugar diferente.\pSe você apagar uma BASE SECRETA da lista, outra pode tomar o lugar dela.\pDá para registrar até dez BASES SECRETAS.
+27692b|Escudo de {V03}: {V02} vitórias seguidas na BATTLE TOWER.
+276974|Uma TV de brinquedo realista. Dá para confundir com uma de verdade.
+2769b8|Uma TV de brinquedo em forma de SEEDOT. Parece que vai sair rolando…
+2769ff|Uma TV de brinquedo em forma de SKITTY. Parece que vai sair andando…
+276a3d|Você só pode ter uma BASE SECRETA.\pQuer sair da BASE SECRETA perto de {V02}?
+276a95|Mudança feita.\pQuer usar SECRET POWER?
+277ea4|Boas-vindas ao CLUBE POKéMON CABLE.\pQual dos nossos serviços você quer usar?
+277ef1|Qual dos nossos serviços você quer usar?
+277fee|Para uma BATALHA EM DUPLA, é preciso ter dois POKéMON ou mais.
+278027|Para trocar, é preciso ter pelo menos dois POKéMON com você.
+278061|Um POKéMON que segura a {V02} BERRY não pode ser trocado.
+278091|Aguarde, por favor. … … Botão B: Cancelar
+2781c7|Alguém não está pronto para a conexão.\pVoltem quando todos tiverem se preparado.
+27821c|Houve um erro na conexão… Reinicie e tente de novo.
+278255|Parece que os parceiros fizeram escolhas diferentes.
+278291|Visite-nos de novo.
+2782a8|O número de participantes está errado.
+2782d1|A BATALHA SIMPLES não pode ser jogada por {V02} jogadores.
+278307|A BATALHA EM DUPLA não pode ser jogada por {V02} jogadores.
+27833d|São precisos quatro jogadores para este modo de batalha.
+278372|Confira o número de jogadores e comece de novo.
+2783a8|Se você sair da sala, a conexão vai acabar. Tudo bem?
+27842e|O TREINADOR está ocupado demais para notar…
+278452|Oba! Deu para ver o CARTÃO DE TREINADOR de {V02}!
+27847b|Oba! Deu para ver o CARTÃO DE TREINADOR de {V02}!\pÉ um cartão {V03}!
+2784b4|Vá para o seu lugar e comece a batalha.
+2784e2|Sente-se no seu lugar e comece a troca.
+27850e|Obrigado por vir.
+278521|Os dados do CARTÃO DE TREINADOR vão ser substituídos.
+27854c|Espero ver você de novo!
+278565|Sinto muito.\pAinda não temos como fazer trocas com TREINADORES de outra região muito distante…
+2785c9|O outro TREINADOR não está pronto.
+2785e9|Você tem pelo menos um POKéMON que não pode ser levado.
+27861c|Sente-se no seu lugar e espere.
+27863c|{V02} enviou: {V03}.
+278651|Houve um erro de transmissão.\pNão dá para misturar recordes com Ruby e Sapphire japoneses.\pTambém não dá para misturar ao mesmo tempo com o Emerald japonês e com o Ruby ou Sapphire de fora do Japão.
+27871f|O Adaptador Sem Fio não está bem conectado.
+27874f|Participantes, venham até o balcão, por favor.
+2788fc|Para usar o BERRY CRUSH, você precisa ter pelo menos uma FRUTA.
+27893e|Para entrar na UNION ROOM, você precisa ter dois POKéMON ou mais.
+27897b|POKéMON que seguram a {V02} BERRY não entram na UNION ROOM.
+2789b5|Esta é a UNION ROOM do CLUBE SEM FIO DE POKéMON.\pInfelizmente, o seu Adaptador Sem Fio não está bem conectado.\pVolte outra vez, por favor.
+278a48|Parece que {V02} está jogando agora. Vai com tudo! Estamos todos torcendo aqui!
+278a7d|Posso explicar as regras dos jogos, se você quiser.\pQual jogo devo explicar?
+278acb|“POKéMON JUMP”\pFaça o seu POKéMON pular a corda de VINE WHIP com o Botão A.\pSó participam mini POKéMON de até cerca de 28 polegadas.\pPOKéMON que só nadam, cavam ou voam não sabem pular.\pPor isso, esses POKéMON não podem participar.\pCoisas boas acontecem quando todos pulam no ritmo.
+278bf1|“DODRIO BERRY-PICKING”\pComande as três cabeças do DODRIO para pegar as FRUTAS que caem.\pMova as cabeças com direita, cima ou esquerda no {KF904} Direcional.\pPara jogar, você precisa ter um DODRIO.
+278cac|Se quiser jogar, fale com o velhinho ao meu lado.
+278ceb|Oi, boas-vindas! Veio jogar com a Comunicação Sem Fio? Que bom, fico feliz em receber você!\pPode esperar só um pouquinho?
+278d51|Certo, volte sempre!
+278d68|O Adaptador Sem Fio não está conectado. Volte quando estiver!
+278dad|Certo, qual jogo você quer jogar?
+278dd9|Qual POKéMON vai participar?
+278e60|Parece que você não tem nenhum POKéMON que possa participar…\pQuer que eu explique quais POKéMON podem entrar?
+278edc|“POKéMON JUMP” é para POKéMON de até cerca de 28 polegadas.\pNão podem entrar os POKéMON que não sabem pular.\pSabe, aqueles que só nadam, cavam ou voam.\pÉ só isso que você precisa saber.
+278fa4|O DODRIO BERRY-PICKING é um jogo em que só entra DODRIO.
+279013|Boas-vindas ao DIRECT CORNER do CLUBE SEM FIO DE POKéMON.\pAqui você interage direto com os seus amigos.\pEm qual sala você quer entrar?
+27909d|Quer trocar POKéMON?
+2790be|Qual modo de batalha você quer jogar?
+2790e8|Quer entrar no RECORD CORNER?
+279114|Quer usar o Sistema BERRY CRUSH?
+279142|Há três modos de batalha.\pA BATALHA SIMPLES é para dois TREINADORES com um ou mais POKéMON.\pCada TREINADOR batalha com um POKéMON por vez.\pA BATALHA EM DUPLA é para dois TREINADORES com dois ou mais.\pCada TREINADOR batalha com dois POKéMON por vez.\pA MULTI BATTLE é para quatro TREINADORES com um ou mais POKéMON.\pCada TREINADOR batalha com um POKéMON por vez.
+2792cd|Decidam qual de vocês dois vai ser o LÍDER.\pO outro jogador deve escolher “ENTRAR NO GRUPO”.
+279334|Decidam qual de vocês quatro vai ser o LÍDER DO GRUPO.\pOs outros devem escolher “ENTRAR NO GRUPO”.
+2793a3|Decidam qual de vocês vai ser o LÍDER DO GRUPO.\pOs outros devem escolher “ENTRAR NO GRUPO”.
+27940d|Boas-vindas à UNION ROOM do CLUBE SEM FIO DE POKéMON.\pAqui você interage direto com outros TREINADORES, até mesmo com alguns que você ainda nem conhece.\pQuer entrar na SALA?
+2794b8|Os TREINADORES da UNION ROOM são os jogadores perto de você que também entraram na SALA, e mais ninguém.\pAqui dá para fazer de tudo, como trocar cumprimentos.\pDá para entrar com dois POKéMON até o Nv. 30 e batalhar.\pDá para conversar em grupos de duas a cinco pessoas.\pOu registrar um POKéMON para troca.\pQuer entrar na SALA?
+27961c|Divirta-se na UNION ROOM.
+27964a|Olá! Meu nome é TEALA.\pEsta deve ser a sua primeira vez aqui em cima.\pVou mostrar como funciona a Comunicação Sem Fio.\pPrimeiro, quero mostrar este andar do CENTRO POKéMON.\pPor aqui, por favor.
+279718|No andar de cima há duas salas.\pPrimeiro, a sala da esquerda. É a UNION ROOM.\pLá você se conecta com os TREINADORES perto de você que também entraram na UNION ROOM. É bem simples.\pCom eles dá para conversar, batalhar e trocar.\pSegundo, a sala da direita é o DIRECT CORNER.\pLá você troca ou batalha com os seus amigos.\pSem o Adaptador Sem Fio, ainda dá para se conectar com um cabo Game Link de GBA. Também funciona bem.\pNesse caso, vá ao DIRECT CORNER.\pAproveite a Comunicação Sem Fio.
+279937|Olá, {V01}!\pSou eu, TEALA, a atendente do 2º andar do CENTRO POKéMON.\pQuer perguntar alguma coisa sobre a conexão?
+2799aa|Vou explicar como funciona o CLUBE SEM FIO DE POKéMON.\pNeste andar, o de cima, há duas salas.\pPrimeiro, a sala da esquerda. É a UNION ROOM.\pLá você se conecta com os TREINADORES perto de você que também entraram na UNION ROOM. É bem simples.\pCom eles dá para conversar, batalhar e trocar.\pSegundo, a sala da direita é o DIRECT CORNER.\pLá você troca ou batalha com os seus amigos.\pÀs vezes, pode ser que você não ache os seus amigos na UNION ROOM nem no DIRECT CORNER. Isso acontece.\pNesse caso, chegue mais perto deles.\pSem o Adaptador Sem Fio, ainda dá para se conectar com um cabo Game Link de GBA. Também funciona bem.\pNesse caso, vá ao DIRECT CORNER.\pAproveite a Comunicação Sem Fio.
+279c91|Aproveite a Comunicação Sem Fio.

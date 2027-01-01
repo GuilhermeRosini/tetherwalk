@@ -1,0 +1,160 @@
+# Emerald (English, USA/Europe): the apprentices of the BATTLE TOWER, first part.
+2b6eec|Sou aprendiz nº {V03} de {V02}! Lá vamos nós!
+2b6f16|Sou aprendiz nº {V03} de {V02}! Aceite o meu desafio!
+2b6f4c|Hã… Sou aprendiz nº {V03} de {V02}… Acha que eu posso ganhar?
+2b6f92|Sou aprendiz nº {V03} de {V02}! Deixo você me desafiar!
+2b6fc9|Vivo sem tempo, mas também sou aprendiz nº {V03} de {V02}.
+2b700c|Sou aprendiz nº {V03} de {V02}. Muito prazer!
+2b703a|Sou aprendiz nº {V03} de {V02}. Posso começar?
+2b706a|Ai! Sou aprendiz nº {V03} de {V02}! Vou dar o melhor de mim!
+2b709c|Iihaa! Sou aprendiz nº {V03} de {V02}! Pode vir!
+2b70cc|Sou aprendiz nº 1.000 de {V02}! Na verdade, nº {V03}! Lá vai!
+2b710a|Yeah, sou aprendiz nº {V03} de {V02}! Vamos agitar!
+2b714d|Uhul! Sou o que chamam de aprendiz nº {V03} de {V02}!
+2b7185|Cof! Sou aprendiz nº {V03} de {V02}. Muito prazer! Cof!
+2b71c1|Que nervoso… Sou aprendiz nº {V03} de {V02}.
+2b71f9|Sou aprendiz nº {V03} de {V02}, e isso não é mentira.
+2b7229|Você é… {V01}? Oh! Snif…buá…\pOh! D-desculpe… O nervoso me faz chorar…\pEu sou {V02}, e admiro muito você, {V01}.\pEu… Eu sonhava em encontrar você um dia e perguntar sobre POKéMON.\pPor favor, por favor, {V01}! Me ensine sobre POKéMON!
+2b731c|Ah… M-mas… Snif… Buááááá!\pPor favor! Eu imploro, por favor!
+2b735b|Ah, é mesmo? Você ensina? Que demais! Uhuuul!\pAh… Desculpe… Estou chorando de alegria…\pHã… Então me diga, por favor! É sobre a BATTLE TOWER.\pO que seria melhor para mim: Nível 50 ou Nível Aberto?
+2b7423|{V02}? Buááááá!\pAh! Desculpe! Você escolheu o nível para mim, e a alegria me fez chorar…\pSnif… Agradeço muito! Fale comigo de novo, por favor!
+2b74c1|Uau! Você é {V01}, não é? Tem uma força incrível, não tem?\pSou {V02}! Acabei de virar TREINADOR!\pPor favor, {V01}! Pode ser meu mestre e me ensinar muito sobre ser TREINADOR?
+2b756f|Ah, por quê? Por favor? Por favorzinho? Seja meu mestre, por favor!
+2b75b2|Oba! Que ótimo!\pA primeira coisa que eu queria perguntar é sobre a BATTLE TOWER!\pAs salas de Nível 50 e de Nível Aberto… Qual seria perfeita para mim?
+2b763f|{V02}, é? É verdade! Vou dar o melhor de mim lá!\pSe a gente se encontrar aqui de novo, me ensine outra coisa, mestre!
+2b76ac|Hã… Você é {V01}? Meu nome é {V02}.\pQuero ser TREINADOR POKéMON, mas não sei o que fazer…\pPensei em pedir conselhos a você, que tem tanta fama.\p{V01}, pode me dar conselhos?
+2b7772|Ah, mas…\pEu quero mesmo ser TREINADOR POKéMON!\pPor favor, pode responder às minhas perguntas?
+2b77ce|Que bom! Já vou fazer a primeira pergunta!\pA BATTLE TOWER tem dois níveis, Nível 50 e Nível Aberto, certo?\pQual deles você acha mais indicado para mim?
+2b7871|Ah, o desafio de {V02}? Entendi!\pSe eu tiver outra pergunta, volto aqui para pedir o seu conselho!
+2b78d4|Oh? Hã? Você é… Não, não pode ser.\pAlguém como eu jamais encontraria {V01}.\p…Você é mesmo {V01}? Nem acredito que estou falando com você!\pQuando acontece uma coisa boa assim, depois só vêm coisas horríveis, eu sei…\p…Desculpe… Eu sou… {V02}…\pNão tenho nada de especial de que possa me orgulhar…\pNem devia falar de mim, porque você vai esquecer…\pEu sonhava que, se um dia encontrasse você, {V01}, talvez pudesse pedir conselhos de TREINADOR.\pMas acho que você não vai concordar.\p…Ou teria a bondade de me dar conselhos?
+2b7b1a|Eu sabia…\pTinha que acontecer, porque não tenho graça nenhuma…\pMas pensei que talvez… Não vai mudar de ideia, vai?\pNão posso desistir assim. Vou pedir enquanto a sorte dura!\pPor favor, teria a bondade de me dar conselhos?
+2b7c13|É mesmo? Não acredito! Você vai me dar conselhos! Que… Que alegria…\pO que quero perguntar é bem bobo, mas não consigo decidir…\pNa BATTLE TOWER, dá para escolher Nível 50 ou Nível Aberto.\pEm qual deles você acha que até eu posso ter chance?
+2b7d18|{V02}? Tá! Mas acha mesmo que alguém como eu teria chance?\pVou dar o melhor de mim, mesmo achando que não vai dar.\pAgradeço muito por gastar o seu tempo com alguém como eu.
+2b7dd4|Oh! Você é {V01}, não é?\pOuvi dizer que você é forte em POKéMON!\pEu sou {V02}! Vou ser sua amizade!\pVocê sabia?\pNão dá para ganhar na BATTLE FRONTIER só com o que se aprende na ESCOLA DE TREINADORES.\pAceito ouvir os seus conselhos. Você concorda, é claro?
+2b7ee5|Hã? Por que está me recusando? Sou eu quem está pedindo! Tem que pensar de novo!
+2b7f35|Tá, então tem uma coisa. Quero que você decida por mim.\pSabe que a BATTLE TOWER tem salas de Nível 50 e de Nível Aberto?\pQual acha que seria boa para mim, {V01}?
+2b7fe8|Tá, {V02} é o indicado para mim? Que bom!\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2b8087|Ah, oi! {V01}! Conheço você, que tem tanta fama! Pode me chamar de {V02}! Muito prazer!\pFaço TRIATLO, então fico em forma até criando POKéMON.\pTambém faço outras coisas, como trabalhar, cochilar, dançar valsa…\pCom tanta coisa, não é fácil virar um TREINADOR decente.\pPor isso, tenho uma proposta!\pDeve haver um motivo para este encontro. {V01}, que tal dividir a sua sabedoria comigo de vez em quando?
+2b822b|Ah, mas, por favor? Um cara como eu precisa de alguém como você, {V01}!\pÉ sério, preciso dos seus conselhos!
+2b8286|Valeu! Assim é que se fala! Vamos começar com uma fácil!\pSabe os dois percursos da BATTLE TOWER? Nível 50 e Nível Aberto.\pEu, que vivo sem tempo, devo me preparar para qual?
+2b8356|{V02}, é? Tá, entendi. Vou arranjar tempo e tentar!\p…Opa, tenho que ir trabalhar! Valeu! A gente se vê!
+2b83ce|Não pode ser! Será que você é {V01} de verdade?\pA-há! Que demais! Sou {V02}, muito prazer!\p{V01}, você tem muita força, não tem?\pTodo mundo fala de você!\pAh! Acabei de ter uma ótima ideia! Vou pegar conselhos com você, {V01}! Com certeza vou ficar mais forte!\pNão é uma ótima ideia? Por favor, quero os seus conselhos!
+2b84fc|Ahahaha, pode fingir maldade, mas não me engana! Na verdade quer dizer que sim, não é?
+2b8559|Oba! Eu sabia que você tinha um coração enorme, {V01}!\pO que vou perguntar primeiro? …Ah, pensei numa coisa!\pRufem os tambores! A minha pergunta é…\pSe eu encarasse a BATTLE TOWER, qual caminho seria o certo?\pNível 50 ou Nível Aberto? Qual combina mais comigo?
+2b8656|Oh-oh-oh! {V02}, você diz! Que resposta mais legal!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2b86ea|Com licença, mas… Você é {V01}?\pEu sou {V02}, e é um prazer conhecer você.\pHá muito tempo admiro você…\p… … … … … …\pHã… Espero que este pedido não seja um incômodo, mas…\pPosso ser aprendiz de {V01}?
+2b87da|Oh…!\p… … … … … …|… … … … … …\p…Devo ter desmaiado com o choque. Desculpe, acho que ouvi mal.\pPor favor! Diga que me aceita como aprendiz!
+2b887c|Oh… Que alegria!\pNão quero tomar o seu tempo, então me aconselhe nisto.\pPretendo encarar a BATTLE TOWER em breve.\pMas há dois níveis…\pQual seria o mais indicado para mim? Nível 50 ou Nível Aberto?
+2b8957|{V02} é a sua escolha! Entendo. Vou dar o melhor de mim!\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2b89c6|Ai! Ai! {V01}! Você falou comigo! Que… Que emoção!\pEu! O meu nome é {V02}! Acabei de virar TREINADOR!\pQue alegria encontrar {V01}, o grande nome do mundo POKéMON!\pOh-oh-oh, já sei! Posso pedir um favor enorme, {V01}?\pPor favor, me aceite como aprendiz! Quero aprender com você!
+2b8acf|Buááá! {V01} me disse não… É… É uma experiência valiosa!\p{V01}, por favor! Desta vez quero ouvir um sim!\pEu imploro a sua orientação!
+2b8b66|Aaaah! {V01} disse sim! {V01} disse sim!\pHoje não vou conseguir dormir… Agradeço demais!\pEntão, a minha pergunta é esta!\pNa BATTLE TOWER, o que é certo para mim, Nível 50 ou Nível Aberto?
+2b8c20|{V02}! Entendi perfeitamente! Perfeitamente! Que alegria, estou nas nuvens!\pEspero que queira me ensinar mais outra hora.
+2b8caa|Uau! Será que você é… {V01}?! Aquele TREINADOR forte e famoso? Alô, que sorte a minha!\pAlô, o nome é {V02}!\pEu estava procurando alguém para me ensinar POKéMON.\pE, bem na hora certa, apareceu você, {V01}!\pEntão é isso, {V01}! Quero ser seu aprendiz!
+2b8dd3|Gwaaaah! Você é durão mesmo…\pNão seja assim, por favor. Estou pedindo!
+2b8e24|Ah, é! Isso é que é resposta! Excelente, devo dizer!\pQue tal um primeiro conselho sobre a BATTLE TOWER?\pSe eu fosse lá, o que seria melhor? Nível 50 ou Nível Aberto?
+2b8ed5|Aham, {V02}, então! OK, beleza! Vou mostrar do que sou capaz, tipo, bam!\pCerto, você vai ser meu mentor! Adiós!
+2b8f45|Ah, ei, {V01}, né? A polícia estava procurando você!\p… … … Claro que é mentira!\pEu sou {V02}. Apesar da minha cara, sou o CAMPEÃO POKéMON! …Isso também é mentira!\pMas isto não é mentira. Não sou muito bom de batalha.\pEntão, que tal ser meu mestre em tudo sobre POKéMON?
+2b905f|Se vai me tratar com essa frieza, olhe só o que eu faço!\pBuáá! Buáá! Buáá! Hic!\pHahaha, era o meu FAKE TEARS!\pVamos, por favor, seja meu mestre POKéMON!
+2b910e|Uhul! Vou comprar um barco para você por isso!\pClaro que é mentira de novo! Mas… Valeu, mestre!\pSabe que há Nível 50 e Nível Aberto na BATTLE TOWER?\pNão consigo decidir qual nível devo desafiar…\pPode decidir por mim, mestre?
+2b9204|Tá, então {V02} é melhor! Então vou para o outro nível!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2b929c|A-H-O-Y! Ahoy! É assim que eu digo oi!\pEu sou {V02}, o MARINHEIRO que faz rap, ouve só, é pra já!\pAgora é com você, conte quem é, quero ver, vamos lá!\pAham, aham! {V01} é como se diz, e com POKéMON é feliz!\pE está naquela idade em que o mundo é sua cidade!\pEnfim, só quero dizer, sem errar: é o décimo TREINADOR com quem hoje vim falar.\pVamos fazer disso uma comemoração! Seja meu mentor nesta ocasião!
+2b9438|Mas! Assim não dá, me ajude já!\pNão me deixe na mão! Seja meu mentor, de coração!
+2b9488|É isso aí! {V01}, você tem espírito, eu vi!\pLá vai a primeira questão, que pede a sua opinião!\pÉ sobre a BATTLE TOWER, e tudo depende do meu poder!\pNível 50 e Nível Aberto, qual dos dois para mim é o certo?
+2b9564|Tá, {V02}, você falou! É para lá que agora eu vou!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2b95d8|Ei, ei, não é {V01}? O que eu faço? Falo com você? Por que não? Já estou falando com você!\p{V01}, ficou de queixo caído? É melhor eu me apresentar!\pPode me chamar de {V02}. A estrela mais brilhante da guitarra, sou eu!\pEstá me ouvindo? Está me ouvindo!\pA minha sorte está demais, vou fazer um pedido a mais!\p{V01}, me deixe seguir você! Quero que me ensine tudo!
+2b9763|Então está me dizendo não? Vou ter que pedir de novo!\p{V01}, imploro para seguir você! Preciso que me ensine tudo!
+2b97e5|Que sorte, yeah, uhul! Posso fazer uma pergunta?\pJá que a BATTLE TOWER é aqui, que tal uma pergunta sobre ela?\pDas opções que você vê, qual é a certa para mim?
+2b989a|Se você sugere {V02}, deve ser o melhor que há!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2b992d|Ah, oi! Ei, você! Pode massagear o meu ombro?\p…Isso, aí! Bem aí! Ai, ai! Aaah, que maravilha!\pMeu nome é {V02}. Treino caratê, mas o meu corpo não aguenta a pancada…\pDecidi batalhar com POKéMON para ficar mais forte.\pVocê é {V01}, não é? CAMPEÃO da LIGA POKéMON?\pEscute, pode me dar uns conselhos?
+2b9a84|Ah, por quê?\pNão vou incomodar muito, prometo! Por favor?
+2b9ab9|Valeu. Muita bondade sua! …Cof! Cof!\pUgh, tenho que ficar forte logo…\pVou já para a BATTLE TOWER, mas o que seria melhor para mim? Nível 50 ou Nível Aberto?
+2b9b76|Hm, certo. É {V02}. Vou para lá agora mesmo.\pEspero poder pedir mais ajuda. Afinal, você é meu mentor!
+2b9bf2|Er… Hã… {V01}…?\pPor favor, não me olhe assim. Fico sem jeito.\pEu… Eu sou {V02}.\pTenho muita vergonha de dizer, mas exploro ruínas antigas.\pTenho mais vergonha ainda de admitir que gosto da BATTLE FRONTIER.\p{V01}, você tem fama de TREINADOR forte…\pÉ difícil para mim dizer isto, mas quero pedir uma coisa.\pPode ser meu mestre e me dar conselhos?
+2b9d83|Por favor, não me despreze assim! Não aguento a humilhação.\pPor favor, seja meu mestre! Preciso dos seus conselhos!
+2b9df9|V-valeu…\pMas não me olhe assim, por favor. Fico sem graça.\pPor favor, responda sem olhar nos meus olhos.\pNa BATTLE TOWER… Qual nível eu devo tentar?
+2b9eaa|Ah… Tá! Vou tentar esse.\pEspero fazer um desafio valente sem ficar sem graça…\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2b9f55|Hm? Você parece ser {V01}… Mas será de verdade?\pPode me chamar de {V02}.\pTenho pensado em ser aprendiz de um TREINADOR forte.\pEntão, que sorte você ter aparecido! …Você é mesmo {V01}, não é?\pNão, não, se for de verdade, tudo bem. Só quero que me reconheça como seu aprendiz.
+2ba084|Oh? Mas o que faria você recusar?\pPeço desculpas por duvidar da sua identidade.\pPor favor, aceite as minhas desculpas e me aceite como aprendiz.
+2ba11d|Está mesmo me aceitando? Não quero comemorar antes da hora.\pSe é verdade, peço desculpas. Mas agora preciso do seu conselho.\pSe eu entrasse na BATTLE TOWER, o que seria digno de mim? Nível 50 ou Nível Aberto?
+2ba1f3|{V02}? Tem certeza?\pEntendo. Se é assim, tudo bem. Agradeço o seu tempo.\pSei que posso incomodar, mas me alegra que me aceitou.\pVamos nos ver de novo!
+2ba2a3|Ai… Buá… Oh, {V01}!\pEstou num dilema e não consigo resolver.\pNão consigo decidir que item dar ao meu {V02}.\pPor favor, me diga, {V01}. Que item ele deve segurar?
+2ba34e|Ah, é? O meu {V02} não deve segurar nada?
+2ba380|Ah, tá! Que alívio, está resolvido! Que demais! Uhuuul!\pAgradeço muito!
+2ba3d2|Ah, que bom… Acho que também tenho esse item, {V02}.\pQue alívio, está resolvido! Que demais! Uhuuul!\pAgradeço muito!
+2ba448|Buááá! Não faça maldade comigo!\pEsse item, {V02}, já foi recomendado antes, buá…\pOu quer dizer que o meu {V03} não deve segurar nada?
+2ba4d3|Oba! É {V01}! Que bom! Eu queria perguntar uma coisa!\pVocê dá itens para os seus POKéMON segurarem? Eu quero dar, mas…\pQue item seria bom para {V02} segurar?\pO que você acha?
+2ba58c|Hã? O meu {V02} não precisa segurar nada?
+2ba5bf|Ah, entendi! Vou fazer isso! Valeu por me ensinar!
+2ba5f3|Uau! {V02}, é? Tá, vou fazer isso!\pValeu por me ensinar!
+2ba635|Ah, hã, não, não foi isso que eu quis dizer. Quero saber de um item que eu ainda não conheça.\pOu quer dizer que desta vez o meu POKéMON não precisa segurar nada?
+2ba6e6|{V01}, alô! É sobre o meu {V02}…\pQuero que ele segure um bom item. O que seria bom para ele?
+2ba742|Ah, então o meu {V02} não precisa segurar nada?
+2ba770|Tá, entendi! Até a próxima!
+2ba78f|Ah, o item {V02}? Entendi!\pVou fazer de tudo para achar um! Até a próxima!
+2ba7d8|Alguém já me ensinou sobre o item {V02}.\pQuero que o meu POKéMON segure um item diferente.\pOu acha que {V03} não precisa segurar nada?
+2ba867|Alô, {V01}… Desculpe incomodar, mas eu queria perguntar outra coisa.\pAcho que não consigo ganhar por conta própria, então penso em dar um item ao meu {V02}.\pMas não sei o que seria bom.\p{V01}, por favor, pode decidir por mim?
+2ba96b|O POKéMON de alguém como eu fica melhor sem item?
+2ba9b7|Entendo… Está dizendo que não devo depender de itens. Vou tentar!\pAgradeço muito!
+2baa1b|O item {V02}, tá. Não sei se consigo um… Não! Vou fazer de tudo para conseguir.\pAgradeço muito!
+2baa81|Ah, mas… Acho que já ouvi isso antes…\pSerá que é porque não usei direito o item {V02}?\pOu quer dizer que o meu {V03} não deve segurar nada?
+2bab22|Ah, {V01}. Eu queria perguntar uma coisa.\pLembra que você decidiu qual POKéMON eu devia ter?\pMas nunca perguntei que item ele devia segurar.\pJá que me deu conselhos, que tal ir até o fim?\pO que seria bom? Quero que o meu {V02} segure alguma coisa.
+2bac43|Ah! Então o meu {V02} deve se virar de mãos vazias?
+2bac78|Se acha que é o melhor, vou fazer isso.\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2bad17|O item {V02}, é? Nada mau. Vou usar!\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2badb6|Hã? O que está dizendo? Você já me falou do item {V02} antes.\pOu quer dizer que o meu {V03} deve se virar de mãos vazias?
+2bae36|Ei, {V01}!\pVivemos sem tempo, mas sempre nos encontramos!\pHoje tenho que passear, limpar e escovar.\pNem tive tempo de comprar algo para o meu querido {V02}.\pNão tenho tempo nenhum, então que tal me dizer o que o meu {V02} deve segurar?
+2baf4e|Ah, então, como vivo sem tempo, o meu {V02} não precisa de nada?
+2baf8f|Tá, entendi. Para isso não preciso de tempo nenhum.\pValeu por hoje! A gente se vê!
+2bafdb|Tá, entendi. Vou arranjar tempo e achar esse item que você recomendou, {V02}.\pQue bom ter você como mentor. Valeu! A gente se vê!
+2bb05f|Hã? Eu já conheço esse item, {V02}.\pAh, certo, entendi. Como vivo sem tempo, o meu {V03} não precisa de nada?
+2bb0d4|Oi, {V01}! Sou eu! Preciso da sua cabeça hoje de novo. Por favor, um conselho!\pRufem os tambores! A minha pergunta é…\pSe eu quiser dar um item ao meu {V02}, qual deve ser?
+2bb18c|É mesmo? Então o meu {V02} não precisa segurar um item.
+2bb1ce|Tá, é isso que vou fazer!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2bb242|Aham! {V02}. Que escolha legal! Vou tentar com certeza!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2bb2d9|Ahahah! Que bobagem! Você já me falou desse item, {V02}!\pVocê está bem, {V01}?\pAh, espere! Está dizendo que o meu {V03} não precisa segurar um item.
+2bb370|Alô, {V01}. Espero que esteja bem.\pPosso pedir o seu conselho?\pNuma batalha recente, parece que o rival deu um item para o POKéMON dele segurar.\pPor isso, eu perdi…\pNão quero ficar para trás. Queria que o meu {V02} também segurasse um item.\pEu adoraria que você decidisse o que é certo para o meu POKéMON…
+2bb4c3|Em outras palavras… O meu POKéMON não precisa segurar um item?
+2bb4fb|Agora entendi com clareza! Vou continuar tentando assim.\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2bb575|Então é {V02}! Vou encomendar agora mesmo.\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2bb5e1|Você já me falou desse, e eu já tenho.\pOu está dizendo… Que o meu POKéMON não precisa segurar um item?
+2bb656|Ai! {V01}! Que… Que alegria ver você de novo!\pOh-oh-oh! Eu precisava perguntar uma coisa, {V01}!\pPor favor, decida o que o meu {V02} deve segurar!
+2bb6e5|Uau! Eu não esperava essa resposta! Então não precisa de item?
+2bb72c|Entendi perfeitamente! Vou continuar sem item!\pEspero que queira me ensinar mais outra hora.
+2bb7a2|{V02}! Vou usar esse!\pHã… Será, {V01}, que os seus POKéMON também seguram esse item?\pVou conseguir, com certeza! Espero que queira me ensinar mais outra hora.
+2bb84a|Oh? Você já recomendou esse item, {V02}, antes.\pSerá que é o melhor de todos? Ou quer dizer que o meu {V03} não precisa segurar nada?
+2bb8cd|Hola! Meu maestro, {V01}!\pQuero um conselho seu sobre itens de POKéMON.\pO que acha que seria bom para o meu {V02} segurar?\pNão tenha vergonha. Solte logo!
+2bb970|Oh? Então o meu {V02} pode ganhar sem segurar item nenhum?
+2bb9ae|Si, bueno! Vou com tudo, tipo, pá!\pCerto, valeu, como sempre! Adiós!
+2bba05|Aham, {V02}, é? Si, bueno! Vou achar um para mim, tipo, bam!\pCerto, valeu, como sempre! Adiós!
+2bba6c|Não, não! Você já me falou desse tal item, {V02}!\pAh, espere só um minuto… Então o meu {V03} pode ganhar sem segurar item nenhum?
+2bbb01|{V01}, aconteceu uma coisa inacreditável!\pAcordei hoje e o meu POKéMON tinha 10 NUGGETS!\pClaro que é mentira! Uahahaha!\pMas isto não é mentira. Não sou bom em pensar que itens os POKéMON devem segurar.\pEntão, que tal decidir por mim o que o meu {V02} deve segurar, mestre?
+2bbc1c|Como assim? Não é para segurar nada?
+2bbc4b|Tá, então não deve segurar nada. É melhor eu dar alguma coisa!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2bbcf6|Tá, então é {V02}! Vou dar qualquer coisa, menos isso!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2bbd90|Hã, você já me falou disso antes, não falou?\pNão tem outra coisa?\pOu quer dizer que o meu {V03} não deve segurar nada?
+2bbe0b|A-H-O-Y! Ahoy, é assim que eu digo oi! O MARINHEIRO do rap chegou! E uma pergunta eu lhe dou!\pÉ de item a questão, que pede a sua opinião!\pMeu {V02} quer algo para segurar, o que é que eu devo dar?
+2bbee5|É mesmo, é pra valer? Meu {V02} nada tem que ter?
+2bbf25|Tá, ouvi, pode apostar! De mãos vazias ele vai ficar!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2bbfa4|Tá, {V02}, vou usar, foi bom ter deixado você falar!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2bc024|Tá, {V02}, você diz? Isso eu já ouvi, e já fiz. Quero uma ideia nova, para ser feliz!\pOu será que é pra valer? Meu POKéMON nada tem que ter?
+2bc0c8|Ei, ei, {V01}! Achei você hoje de novo!\pO que eu faço? Peço o seu conselho? Por que não? Já estou falando com você!\p{V01}, já se cansou de mim? Nah, de jeito nenhum.\pQuer me ouvir? Estou atrás de um conselho, é disso que estou falando.\pÉ sobre um bom item para o meu {V02} segurar. Não consigo decidir, e isso me tira o sono.
+2bc213|O meu {V02} não precisa de nada? Não precisa segurar nada?
+2bc247|Se não segurar nada é o melhor, faço como você diz!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2bc2dd|Se {V02} é o melhor, faço como você diz!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2bc373|Já não ouvi falar desse item, {V02}? Tenho certeza que sim!\pPreciso de algo novo! Ou o meu {V03} não precisa de nada? Não precisa segurar nada?
+2bc40e|Gwah! Ai! {V01}, quebrei o braço! Não toque nele, por favor!\pDevo ter quebrado testando vários itens com a minha turma de POKéMON.\pSendo assim, preciso que você decida por mim.\p{V01}, o que acha que seria bom para o meu {V02} segurar?
+2bc514|Ai…\pEntão sugere que o meu {V02} não precisa segurar nada?
+2bc555|Hm, certo. Do jeito que estou, é até mais fácil para mim.\pEspero poder pedir mais ajuda assim.
+2bc5ce|Hm, certo. {V02}, então. O braço do meu POKéMON está bom, então ele já vai segurar.\pEspero poder pedir mais ajuda assim.
+2bc666|Não, não, você já me falou desse item, {V02}, lembra?\pQue tal me dizer algo ainda melhor?\pAh, espere um segundo. Então sugere que o meu {V03} não precisa segurar nada?
+2bc714|Er… Hã… {V01}…\pPor favor, não me olhe assim. Os meus POKéMON não têm nada.\pEu… Tenho muita vergonha, mas preciso mesmo do seu conselho.\pNão consigo decidir que item deixaria o meu {V02} forte.\p{V01}, o que acha que seria bom?
+2bc808|Ah… Então acha melhor o meu {V02} ficar sem item?
+2bc84d|Ah… Tá! Vou sem item.\pMas dá um nervoso. Não seria legal demais?\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2bc8ea|Ah… Tá! Vou com esse item, {V02}.\pMas dá um nervoso. Não seria legal demais?\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2bc984|M-mas esse eu já conheço.\pPor favor, não me despreze assim! Não aguento a humilhação.\pAh… Estou me precipitando? Acha melhor o meu {V03} ficar sem item?
+2bca4d|Hm? Você parece ser {V01}… Mas será mesmo? Talvez tenha alguém igualzinho?\pAh, não, não, não se preocupe! Se é mesmo {V01}, esqueça a minha grosseria.\pO que eu queria era mais um dos seus ótimos conselhos.\pTenho aqui o meu {V02} e quero que ele segure um item útil.\pO que seria digno dele?
+2bcb75|É melhor não segurar nada? Tem certeza?
+2bcba6|Entendo. Se é assim, tudo bem. Agradeço o seu tempo.\pVamos nos ver de novo!
+2bcbfc|{V02}? Tem certeza?\pEntendo. Se é assim, tudo bem. Agradeço o seu tempo.\pEspero que o meu POKéMON faça bom uso dele.\pVamos nos ver de novo!
+2bcca4|Não, não, espere um minuto. Acho que você já me ensinou isso.\pQueria que recomendasse algo diferente desta vez.\pTalvez esteja sugerindo que o meu {V03} não segure nada? Tem certeza?

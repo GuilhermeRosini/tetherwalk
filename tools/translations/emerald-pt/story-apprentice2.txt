@@ -1,0 +1,129 @@
+# Emerald (English, USA/Europe): the apprentices of the BATTLE TOWER, second part.
+2bcd68|Buá, {V01}! Estou num dilema, buá…\pQuero batalhar com outras pessoas, mas não sei o que fazer.\pComo devo pôr os meus POKéMON em ordem para ficarem mais fortes?\pPor favor, me diga, {V01}. No meu lugar, qual destes POKéMON você mandaria primeiro?
+2bce64|O meu {V02} vai primeiro? Buááááá!\pAh! Desculpe! Você escolheu o meu primeiro POKéMON, e a alegria me fez chorar…\pAgradeço muito!
+2bcef2|Oba! É {V01}! Que bom! Eu queria perguntar uma coisa!\pHã, dos meus POKéMON, qual você acha que deve ir primeiro?
+2bcf61|O meu {V02}? É verdade. Tá, vou fazer isso!\pValeu por me ensinar!
+2bcfa1|{V01}, alô!\pAcho que, numa batalha, é muito importante qual POKéMON sai primeiro.\pDos POKéMON que eu tenho, qual seria bom mandar primeiro?
+2bd03c|O meu {V02} vai primeiro? Tá, entendi!\pAté a próxima!
+2bd06d|Alô, {V01}… Desculpe incomodar de novo com outra pergunta.\pTenho tão pouca confiança que não sei o que faria sem você, {V01}.\pTalvez nem valha a pena me preocupar, mas não consigo decidir uma coisa…\pQual dos meus POKéMON devo mandar primeiro numa batalha?
+2bd18a|O meu {V02}? Entendi!\pNem acredito que você se dá ao trabalho de me responder tantas vezes!\pFico tão feliz só de você falar comigo… Agradeço!
+2bd222|Ah, {V01}! Sou eu! Que bom ver você, porque tenho um probleminha.\pNão consigo decidir a ordem dos meus POKéMON. Pode decidir por mim?\pAh, não precisa decidir o time inteiro agora.\pQue tal decidir só o primeiro POKéMON?
+2bd325|O meu {V02}? Que ótimo!\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2bd3b1|Oi, {V01}, meu mestre! Hoje estou sem tempo de novo!\pTenho que pedalar, fazer compras e cantarolar.\pNem tive tempo de decidir a ordem do meu time POKéMON.\pEntão, que tal dar uma olhada no meu time? Qual deve ir primeiro?
+2bd493|Tá, entendi. Tempo para pôr o meu {V02} na frente da fila eu tenho!\pOpa, a minha namorada está esperando! Valeu! A gente se vê!
+2bd51c|Uhuu! Oi, {V01}! Você sempre anda por aí com cara de forte!\pEscute, preciso de você de novo! É o de sempre!\pRufem os tambores! A minha pergunta é sobre o meu time.\pQual POKéMON meu deve ser o primeiro a sair numa batalha?
+2bd609|Hmhm! O meu {V02}, você diz! Que resposta mais legal!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2bd697|Agradeço muito por parar para conversar comigo, {V01}.\pSei que abuso da sua bondade, mas posso pedir um conselho?\pQueria que você decidisse a ordem do meu time POKéMON.\pEu adoraria que você escolhesse qual POKéMON deve vir primeiro.
+2bd797|Então é o meu {V02}! Vou pôr na frente agora mesmo!\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2bd806|Ai! {V01}! Que… Que alegria ver você de novo!\pOs meus POKéMON ficaram bem mais fortes!\pMas nem sempre ganho. Parece que depende de quem vai primeiro.\p{V01}, por favor, preciso da sua ajuda!\pPor favor, decida qual dos meus POKéMON deve ir primeiro!
+2bd8f5|Ai… Quanta felicidade…\pÉ como um sonho você decidir por mim, {V01}.\pMas entendi perfeitamente! Vou com o meu {V02} primeiro!\pEspero que queira me ensinar mais outra hora.
+2bd9be|Alô, alô! Meu mentor, {V01}! Me dê o seu sábio conselho de hoje!\pSabe, juntei um time de três POKéMON. Até aí, tudo bem.\pMas ainda não decidi a ordem de batalha do time.\pÉ aí que você entra, {V01}! Decida qual POKéMON vai na frente!\pNão tenha vergonha. Solte logo!
+2bdae1|Aham, o meu {V02} vai na frente! OK, beleza! Vou mudar a ordem, tipo, zás!\pCerto, valeu, como sempre! Adiós!
+2bdb4e|{V01}, escute! É uma crise!\pOs meus três POKéMON entram na batalha todos de uma vez!\pClaro que é impossível! Uahahaha!\pMas isto não é mentira. Não sou bom em pensar na ordem dos meus POKéMON.\pEntão, que tal decidir por mim qual POKéMON vai primeiro, mestre?
+2bdc6b|Tá, então escolheu o meu {V02}? Vou mandar qualquer um, menos esse!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2bdd0d|A-H-O-Y! É assim que eu digo ahoy!\pO MARINHEIRO do rap chegou! E uma pergunta eu lhe dou!\pÉ da ordem do time a questão, que pede a sua opinião!\pDesta turma toda aqui, quem é que eu mando sair?
+2bddec|Tá, ouvi, pode apostar! A ordem eu já vou trocar!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2bde68|Uhul, {V01}! Como vai?\pO que eu faço? Pergunto logo? Aham, tenho uma pergunta! Está me ouvindo? Está me ouvindo!\pVocê tem que decidir qual dos meus POKéMON vai primeiro! Para a batalha, quero dizer.
+2bdf4d|O meu {V02}? Yes! Serve bem, sem estresse!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2bdfd8|…Uf…ai… {V01}… Deu uma dor de barriga de repente…\p…Está melhorando agora…\pDevo ter me preocupado demais, pensando na ordem da minha turma de POKéMON.\pSendo assim, preciso que você decida por mim.\p{V01}, qual dos meus POKéMON deve ir primeiro? Para eu ganhar, quero dizer.
+2be0fd|Hm, certo. O meu {V02} vai primeiro.\pVou arrumar a ordem assim depois do jantar.\pEspero poder pedir mais ajuda assim.
+2be189|Er… Hã… {V01}?\pPor favor, não me olhe assim. Fico sem graça.\pHã… Preciso mesmo do seu conselho.\pTenho vergonha de dizer, mas escolhi o meu time de 3 POKéMON. Só que não consigo decidir a ordem.\pQual POKéMON devo mandar primeiro para ao menos parecer capaz?
+2be2a5|Ah… Tá! Vou começar com o meu {V02}.\pEspero dar o melhor de mim sem ficar sem graça.\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2be33e|Hm? Você parece ser {V01}… Mas será mesmo? Ou é alguém muito parecido?\pAh, não, não, não se preocupe! Se é mesmo {V01}, esqueça a minha grosseria.\pO que eu queria era um dos seus ótimos conselhos.\pTenho aqui o meu time POKéMON. Queria que me dissesse qual deve ir primeiro numa batalha.
+2be46c|O meu {V02}… Não está zombando de mim?\pEntendo. Se é assim, tudo bem. Agradeço o seu tempo.\pEu sou como você vê, mas vou dar o melhor de mim.\pVamos nos ver de novo!
+2be50d|Snif… Oh, {V01}!\pEm boa hora! Tem uma coisa que não consigo decidir…\pNão consigo decidir qual POKéMON devo usar.\pEstou entre os POKéMON {V02} e {V03}…\p{V01}, qual deles você acha que dá até a mim uma chance de ganhar?
+2be5f5|Snif… En… Entendi! Ah! Desculpe! Estou chorando de alegria…\pVou fazer de tudo para pegar um {V02}!\pAgradeço muito!
+2be679|Oba! É {V01}! Oba, e chegou bem na hora! Preciso do seu conselho de novo!\pHã, estou sem saber: devo usar o {V02} ou o {V03}…\pQual você acha que devo criar, {V01}?
+2be71e|Ah, então o {V02} é melhor! Tá, vou fazer isso!\pValeu por me ensinar!
+2be762|{V01}, alô! Eu queria fazer uma pergunta.\pNão sei se devo criar um {V02} ou um {V03}.\pQual POKéMON você acha que vai ser mais forte?
+2be7f8|{V02} é a sua escolha? Tá, entendi!\pVou já pegar um {V02} bem forte!\pAté a próxima!
+2be850|Alô, {V01}…\pHã, você já deve ter esquecido alguém como eu…\p…Mas tudo bem, se puder me dar um conselho…\pNão consigo decidir que POKéMON devo criar…\pFiquei entre {V02} e {V03}, mas dali não saí…\p{V01}, você não deve querer se incomodar, mas decida por mim, por favor.
+2be99c|Mas será que um {V02} selvagem vai me dar atenção?\pVou tentar!\pMas será que consigo pegar um… Não! Vou dar o melhor de mim!\pAgradeço!
+2bea1b|Ah, {V01}! Que bom ver você! Eu já ia procurar você!\pPode decidir que tipo de POKéMON eu devo usar?\pPor exemplo… Que tal os POKéMON {V02} e {V03}?\pQual deles você acha que seria melhor?
+2beae9|{V02}? Que ótimo!\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2beb72|Ora, se não é {V01}! Como vai? Estou sem tempo, como sempre!\pTambém quero ir bem com os POKéMON, mas não consegui decidir qual devo usar.\pSabe como {V02} parece forte? Mas {V03} também é difícil de ignorar.\p{V01}, me dê um dos seus bons conselhos! Qual seria bom para mim?
+2bec8e|Tá, entendi. Vou arranjar tempo e pegar o {V02} que você recomendou.\pQue bom ter você como mentor. Valeu! A gente se vê!
+2bed16|Oh! Oba, é {V01}!\pNem esperei para me gabar aos meus amigos de ter encontrado você!\pPreciso da sua cabeça hoje de novo. Esta é fácil para você!\pRufem os tambores! A minha pergunta é…\pSe eu fosse criar um POKéMON, e a escolha fosse {V02} ou {V03}, qual devia ser?
+2bee29|Ahhh! {V02}, você diz! Que resposta mais legal!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2beeb4|Oh, é você, {V01}? Que alegria ver você de novo!\pDesde que virei seu aprendiz, a minha confiança só floresce.\pAcho que já posso criar um POKéMON só meu!\p{V01}, posso pedir que escolha qual POKéMON devo criar?\pA escolha é entre {V02} e {V03}… Qual POKéMON é certo para mim?
+2befe2|Então é {V02}! Vou achar um agora mesmo!\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2bf04e|Ai! {V01}! Encontrei você de novo! Que… Que alegria!\pOh-oh-oh, já sei! Não posso perder esta oportunidade!\pPosso pedir um favor enorme, {V01}? Escolha um POKéMON para mim!\pPor favor, decida qual seria melhor, {V02} ou {V03}!
+2bf11d|Uau! Você decidiu por mim! Vou criar um {V02} da melhor forma que eu puder.\pEspero que queira me ensinar mais outra hora.
+2bf1a8|Ei, ei! Meu mentor, {V01}!\pAlô, eu procurava você para mais um dos seus sábios conselhos!\pQue POKéMON seria certo para mim, {V02} ou {V03}?\pNão tenha vergonha. Solte logo!
+2bf268|Aham, então é {V02}! OK, beleza! Vou pôr um na BALL, tipo, tum!\pCerto, valeu, como sempre! Adiós!
+2bf2d1|{V01}, escute! Grande notícia! Peguei um POKéMON miragem!\pClaro que é mentira! Uahahaha!\pMas isto não é mentira. Não sou muito bom em pegar POKéMON.\pEntão, que tal decidir por mim que POKéMON eu devo pegar, mestre?\pQual seria melhor? {V02} ou {V03}?
+2bf3cf|Tá, então escolheu {V02}? Então vou pegar o outro!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2bf46a|A-H-O-Y! É assim que eu digo ahoy!\pO MARINHEIRO do rap sou eu! De mim você não se esqueceu!\pDe POKéMON é a questão, que pede a sua opinião!\pÉ {V02} ou {V03}, você vê. Qual dos dois eu vou querer?
+2bf551|{V02}, você falou! Pegar um agora eu vou!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2bf5c3|Uau, se não é {V01}!\pO que eu faço? Peço o seu conselho? Por que não? Já estou falando com você!\pFaz tempo que a gente não se vê. Também quero um conselho! Está me ouvindo? Está me ouvindo!\pQual POKéMON eu devo usar? É {V02} ou {V03}. Qual você escolhe?
+2bf6e5|Se {V02} é o melhor, faço como você diz!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2bf773|Ah, oi, {V01}… Estou com uma dor de cabeça horrível…\pDevo ter pensado demais em que POKéMON devo criar.\pSendo assim, preciso que você decida por mim.\p{V01}, se eu tivesse que escolher entre {V02} e {V03}, qual devia ser?
+2bf869|Hm, {V02}, certo. Vou procurar um quando melhorar.\pEspero poder pedir mais ajuda assim.
+2bf8dd|Er… Hã… {V01}…?\pPor favor, não me olhe assim. Fico sem graça… Eu… Preciso do seu conselho.\pTenho muita vergonha, mas não consigo decidir qual POKéMON usar.\pSe a escolha fosse {V02} ou {V03}, qual seria melhor?
+2bf9ba|Ah… Tá! Vou dar o melhor de mim com um {V02}.\pEspero conseguir sem ficar sem graça.\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2bfa5a|Hm? Você parece ser {V01}… Mas será de verdade?\pNão, não, se for de verdade, tudo bem. Aliás, eu queria um conselho seu.\pÉ sobre o POKéMON que devo usar.\pSe a escolha é entre {V02} e {V03}, qual é mais digno de mim?
+2bfb4e|{V02}? Tem certeza?\pEntendo. Se é assim, tudo bem. Agradeço o seu tempo.\pEspero que até eu consiga lidar bem com ele.\pVamos nos ver de novo!
+2bfbf2|Buááá! Oh, {V01}! Snif… Hic…\pEstou num dilema! Não consigo decidir um golpe para o meu {V02}…\pPor favor, por favor, {V01}. Pode decidir por mim?\pPara o meu {V02}, qual golpe seria a melhor escolha: {V03} ou {V04}?
+2bfcae|{V02}? Buááááá!\pAh! Desculpe, {V01}! Você decidiu o golpe, e estou chorando de alegria…\pSnif… Agradeço muito!
+2bfd26|Oba! Oi, {V01}! Preciso do seu conselho de novo!\pQuero ensinar um golpe legal ao meu {V02}.\pGosto de {V03} e de {V04}. Qual você recomenda?
+2bfdb1|{V02} é melhor? É, acho que sim! Tá, vou com esse!\pSe a gente se encontrar aqui de novo, me ensine outra coisa, mestre!
+2bfe24|{V01}, alô! É sobre o meu {V02}. Os golpes dele me preocupam.\pSabe, são os golpes {V03} e {V04}.\pQual é mais forte e melhor para o meu {V02}?
+2bfead|{V02} é a sua escolha? Tá, entendi!\pVou já ensinar {V02} ao meu POKéMON!\pAté a próxima!
+2bff0a|Ohhh, {V01}… Não tenho jeito mesmo, é sério!\pDecidi criar um POKéMON, mas agora nem consigo decidir que golpe ele deve aprender…\pSei que isso não significa nada para você, {V01}.\pMas para mim significa muito…\pPor favor, {V01}, pode escolher um golpe para o meu {V02}?\pSe ao menos pudesse escolher entre {V03} e {V04}…
+2c0032|Entendi!\pMas será que ele vai querer aprender {V02} comigo… Não! Vou dar o melhor de mim!\pAgradeço!
+2c0090|Ah, {V01}! Eu estava mesmo querendo ver você!\pEu me perguntava que golpe seria bom para o meu {V02}.\pNão consigo decidir, então pode decidir por mim?\pPor exemplo… Que tal os golpes {V03} e {V04}? Qual seria melhor?
+2c016e|{V02}? Que ótimo!\pSabendo que foi você quem decidiu, {V01}, não vou me chatear tanto se perder.\pTá, vou pedir os seus conselhos de novo. Tchau!
+2c01f7|Como pode haver tanta coisa a fazer? Ei, se não é {V01}! Como vai?\pDesde que acordei, já corri, nadei e cozinhei!\pVocê não acredita em como vivo sem tempo!\pNem consigo decidir que golpe o meu {V02} deve aprender!\p{V03} parece bom, né? Mas {V04} também não é mau.\p{V01}, me dê um dos seus bons conselhos! Qual golpe seria bom para mim?
+2c034c|Tá, entendi. Vou abrir espaço na agenda e ensinar esse golpe.\pQue bom ter você como mentor. Valeu! A gente se vê!
+2c03ca|Oh! Que sorte! Encontrei você de novo, {V01}! Preciso da sua cabeça hoje.\pRufem os tambores! A minha pergunta é…\pPara o meu {V02}, qual golpe combina mais, {V03} ou {V04}?
+2c046e|Ahhh! {V02}, você diz! Que resposta mais legal!\pAcho que era só isso que eu queria perguntar hoje.\pVamos nos ver aqui de novo, tá? Valeu!
+2c04f9|Oh, alô, {V01}. Espero que esteja bem.\pTenho que pedir o seu conselho de novo. É sobre o meu querido {V02}.\pQual seria o golpe ideal para o meu amado {V02}? {V03} ou {V04}?
+2c0598|Então é {V02}! Vou ensinar agora mesmo!\pAgradeço, {V01}. Espero poder contar com você de novo. Se cuide!
+2c0602|Ai! {V01}! Encontrei você de novo! Que… Que alegria!\pSempre que preciso, você está aqui para me ajudar, {V01}!\pHoje quero que me recomende um golpe!\pPor favor, escolha um golpe para o meu {V02}!\pQual golpe seria melhor, {V03} ou {V04}?
+2c06d8|Oh-oh-oh! Agradeço! Então é {V02}! Entendi perfeitamente!\pEspero que queira me ensinar mais outra hora.
+2c074a|Hola, {V01}, bueno! Quero mais um dos seus sábios conselhos hoje!\pQual seria o melhor golpe para o meu {V02}?\pTem que ser algo que me faça ganhar assim, num estalo!\pSeria {V03}? Ou {V04}?
+2c0809|Aham, então é {V02}! Si, bueno! Vou ensinar, tipo, cabum!\pCerto, valeu, como sempre! Adiós!
+2c086e|{V01}, é a maior loucura!\pO meu POKéMON! Ele aprendeu seis golpes!\pClaro que é mentira! Uahahaha!\pMas isto não é mentira. Não sou muito bom em escolher golpes para os meus POKéMON.\pEntão, que tal decidir por mim que golpe eu devo ensinar?\p{V03} ou {V04}: qual combina melhor com o meu {V02}?
+2c0982|Tá, então escolheu {V02}? Então vou escolher outro golpe!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu, mestre! Espero que continue me ensinando!
+2c0a1d|A-H-O-Y! É assim que eu digo ahoy!\pO MARINHEIRO do rap sou eu! Sempre no ritmo, esse sou eu!\pHoje de golpe é a questão, que pede a sua opinião!\p{V03} e {V04} são os golpes para usar. Com qual deles o meu {V02} vai arrasar?
+2c0afd|{V02}, você falou! Ensinar agora eu vou!\pSe um conselho eu precisar, {V01}, é você que vou escutar!
+2c0b6f|Oh, yeah, se não é {V01}!\pO que eu faço? Peço o seu conselho? Por que não? Já estou falando com você!\p{V01}, ficou de queixo caído? Quero o seu conselho, não está vendo?\pEstá me ouvindo? Está me ouvindo!\pO que o meu {V02} deve usar? É {V03} ou {V04}, qual você escolhe?
+2c0c7d|Se {V02} é o melhor, faço como você diz!\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim.\pA gente se vê, mente brilhante!
+2c0d0b|Cof! Aaah! Oh, {V01}… Peguei uma gripe horrível…\pQuero escolher um golpe para o meu POKéMON, mas não tenho forças…\pSendo assim, preciso que você decida por mim.\p{V01}, se eu tivesse que escolher entre {V03} e {V04} para o meu {V02}, qual seria?
+2c0dfe|Hm, {V02}, certo. Cof! Vou ensinar quando melhorar.\pEspero poder pedir mais ajuda assim.
+2c0e71|Er… Hã… {V01}…?\pPor favor, não me olhe assim. Fico sem graça… Eu… Preciso do seu conselho.\pTenho muita vergonha, mas não consigo decidir que golpe ensinar ao meu POKéMON.\pÉ para o meu {V02}. Se a escolha fosse {V03} ou {V04}, qual seria melhor?
+2c0f6d|Ah… Tá! Vou tentar {V02}.\pEspero conseguir ensinar esse golpe… Que nervoso…\pAgradeço, {V01}. Se a gente se vir de novo, espero a mesma ajuda.
+2c1003|Hm? Você parece ser {V01}… Mas será de verdade?\pTalvez seja alguém que só imita, como está na moda?\pNão, não, se for de verdade, tudo bem. Não precisa se zangar!\pAliás, eu queria um conselho seu.\pÉ sobre o meu {V02}.\pQual golpe seria melhor para ele usar, {V03} ou {V04}?
+2c1122|{V02}? Sem dúvida nenhuma?\pEntendo. Se é assim, tudo bem. Agradeço o seu tempo.\pEspero que até o meu POKéMON consiga aprender.\pVamos nos ver de novo!
+2c11d1|Oh… {V01}? É {V01}! Ah! Snif…buá… Por favor, escute!\pEu… Batalhar me dá tanto nervoso que choro até quando ganho…\pQueria dizer alguma coisa legal quando eu ganhar…\pPor favor, por favor, {V01}! Pode me ensinar algo legal para dizer ao ganhar, para eu não chorar?
+2c12d5|{V02}\pQue demais! Uhuuul! É muito legal!\pAh… Desculpe… Estou chorando de alegria…\pSnif… {V01}! Agradeço muito por tudo!\pVou batalhar o melhor que eu puder por você, {V01}!\p{V01}… Da próxima vez… Vamos batalhar!
+2c13ab|Oba! É {V01}! Alô! Eu queria perguntar uma coisa!\pQuero dizer algo legal quando ganhar uma luta.\pTem alguma frase legal para me recomendar?
+2c1444|{V02}\pUau! Que legal! Tá, vou dizer isso!\pValeu por me ensinar todo esse tempo! Vou dar o melhor de mim aonde quer que eu vá!\pQuando a gente se vir de novo, vai ser numa batalha!
+2c1501|{V01}, alô!\pOs meus POKéMON e eu topamos tudo, só falta uma coisa.\pAcho que seria bom ter algo para gritar quando eu ganhar.\pPode pensar em algo bom para eu dizer?
+2c15b6|{V02}\p…Legal! Vou usar isso!\pVou sair para batalhar por toda parte.\pQuem sabe um dia eu até batalhe com você, {V01}.\pDa próxima vez, vamos nos ver num lugar de batalha!
+2c165e|Alô, {V01}… Desculpe incomodar, mas não tenho jeito mesmo…\pAté quando… Até quando eu ganho, não tenho nada de especial para dizer…\pSei que isso não significa nada para você, {V01}.\pMas para mim significa muito…\pPor favor, {V01}, o que devo dizer se ganhar uma batalha?
+2c174f|{V02}\pQue inspirado…\pHã… Será que alguém como eu pode mesmo dizer isso?\pNão! Vou dar o melhor de mim!\p{V01}, agradeço muito por me aguentar por tanto tempo…\pPrometo me esforçar daqui para a frente.\pSei que você logo vai esquecer alguém como eu, mas vamos nos ver de novo!
+2c1862|Ah, {V01}. Quero que você ouça uma coisa.\pSei que nem sempre falo de um jeito gentil ou educado…\pQuando ganho uma batalha, acho que pareço arrogante.\pNão quero que não gostem de mim, então quero dizer algo gentil a quem eu vencer.\pMas não consigo pensar em nada bom! Pode pensar em algo por mim?
+2c19a0|{V02}\pNada mau! É, vou com essa!\pVou pegar a estrada e fazer o que puder com o que você me ensinou.\pDesculpe por ter forçado tanto a barra com você!\pDa próxima vez, a gente batalha, tá? Até!
+2c1a76|Ai, nem acredito em como vivo sem tempo! Ei, {V01}, eu procurava você.\pTudo bem com você, como sempre? Por aqui nada mudou.\pTenho que correr, lutar e desenhar mapas. Por que tanta coisa?\pMas, mesmo sem tempo, seria feio virar as costas depois de ganhar sem dizer nada.\pEntão, qual seria uma frase legal para eu dizer enquanto vou embora? {V01}, me ajude!
+2c1c16|{V02}\pTá, entendi. Para dizer isso eu arranjo tempo!\pÉ sério, que bom ter um mentor como você.\pVou arranjar tempo de algum jeito para entrar nas batalhas.\pValeu por tudo, {V01}! Um dia temos que batalhar, você e eu!
+2c1cf5|Que sorte, de novo! {V01}! Que bom ver você! Preciso do seu conselho, como sempre!\pRufem os tambores! A minha última pergunta é…\pSe eu ganhar uma batalha e quiser terminar com estilo, o que devo dizer?
+2c1dc1|{V02}\pQue… Que fabuloso! É digno e legal! É meu!\p…Escute, acho que estou ficando bom nisso, hein?\pPor isso, penso em desafiar outros TREINADORES daqui em diante.\p{V01}, os seus conselhos me ajudaram muito.\pTalvez um dia a gente batalhe!\pValeu por tudo!
+2c1edc|Oh, {V01}. Que bom que encontrei você!\pJá não tenho preocupações com os meus POKéMON.\pÉ comigo que me preocupo…\pSabe como um TREINADOR diz umas palavras ao ganhar uma batalha?\pQuem me dera fazer isso também!\pPor favor, o que devo dizer quando ganhar uma batalha?
+2c1fec|{V02}\pAh! Essa frase! Ela me refresca e me faz renascer!\pTenho que usá-la agora mesmo!\pE agora preciso me despedir, {V01}…\pVou batalhar com muitos outros, mas nunca esquecerei os seus ensinamentos.\pTalvez um dia… Adeus!
+2c20d1|Ai! Achei {V01}! Que… Que alegria ver você!\pOh-oh-oh! Eu precisava perguntar uma coisa!\pHá pouco, ganhei uma batalha. Foi de dar tontura!\pMas foi tanta alegria que engasguei e não consegui dizer nada!\pEntão, {V01}, por favor, invente uma frase para quando eu ganhar!
+2c21ff|{V02}\pBuááááá! Eu vou dizer isso?! Que delírio de alegria!\pA-a-agradeço! Agora não me falta mais nada!\pVou viajar e batalhar com todo tipo de gente.\pTudo isso eu devo a você, {V01}. De verdade, de verdade!\pTenho que ir, mas um dia vamos nos ver em batalha!
+2c231c|Hola, bueno! {V01}!\pSabe, estou com vontade de sair por aí, batalhando.\pMas, antes disso, quero o seu conselho mais uma vez, por favor!\pSe eu ganhar uma batalha, o que seria bom dizer, me gabando, ao TREINADOR derrotado?
+2c2407|{V02}\pAham, que doce! Si, bueno! Vou tentar dizer isso, tipo, tchan!\pE agora é hora de dizer adeus! Valeu por tanta coisa!\pBatalhe comigo um dia, OK? Adiós!
+2c24b5|{V01}, é um problemão!\pQuando ganho uma batalha, fico me gabando por uma hora, no mínimo!\pClaro que é mentira! Uahahaha!\pMas isto não é mentira. Não sou muito bom de conversa.\pEntão, que tal decidir por mim o que eu devo dizer depois de ganhar uma batalha, mestre?
+2c25b1|{V02}\pÉ isso que devo dizer, é? Então vou passar longe disso!\pBrincadeira! Vou seguir o seu ensinamento, mestre!\pValeu por me ensinar todo esse tempo, mestre!\pEnfim estou entendendo o que é ser um TREINADOR.\pVou sair e ganhar batalhas de qualquer TREINADOR.\pTalvez um dia seja você, mestre!\pÉ só isso! Adeus, meu mestre!
+2c2707|A-H-O-Y! É assim que eu digo ahoy!\pO MARINHEIRO do rap quer falar! É a última pergunta, não vá chorar!\pÉ de uma frase a questão, que pede a sua opinião!\pSe uma luta eu ganhar, que coisa legal eu posso falar?
+2c27d4|{V02}\pPerfeito! É isso que eu vou usar. Foi bom deixar você falar!\pE agora, eu vou dizer, do ninho é hora de descer!\pTudo o que ensinou, valeu! Vou batalhar, agora sou eu!\pB-O-A-V-I-A-G-E-M! É o que eu digo, de coração, e é minha homenagem e gratidão!
+2c28d6|Oh, yeah, {V01}! Achei você hoje de novo!\pO que eu faço? Pergunto de novo? Por que não? Já estou perguntando!\pEnfim, {V01}… Está me ouvindo? Está me ouvindo! Preciso de mais um conselho!\pÉ sobre o que eu devo gritar. Algo legal para quando uma batalha acaba bem.\pVamos, quero ouvir você dizer!
+2c2a0b|{V02}\pMuito bem, muito bem! Vou usar essa, que é boa demais!\pNão tenho mais o que perguntar. Só falta acenar e dizer tchau.\pMas talvez um dia a gente se enfrente, e um dos dois vai perder.\pMas agora é mesmo hora de dizer adeus.\pBom, {V01}, preciso andar por aí, mas não se esqueça de mim!\pSe cuide, {V01}! Adoro você!
+2c2b50|{V01}, é o meu fim… O meu nariz não para de escorrer…\pEu tentava pensar em algo legal para dizer ao ganhar uma batalha.\pFoi tão inspirador que chorei, e agora o nariz não para…\pSendo assim, preciso que você decida por mim, {V01}.\pQuando eu ganhar uma batalha, o que devo dizer?
+2c2c77|{V02}\p… … …É bom. Não, é de tirar o fôlego! Já me vêm novas lágrimas aos olhos!\pMas, mesmo com lágrimas e nariz escorrendo, vou usar essa frase!\pNão tenho mais nada a perguntar, {V01}.\pDaqui em diante, somos rivais! Valeu por tudo!
+2c2d67|Er… Hã… {V01}…\pPor favor, não me olhe assim. Você me deixa sem jeito.\pEu… Preciso do seu conselho de novo. Mas vai ser o último…\pDá muita vergonha perguntar, mas e se eu ganhar uma batalha? O que devo dizer?
+2c2e41|{V02}\pAh… Tá! Vou tentar dizer isso! Mas talvez o nervoso não deixe…\pAgradeço, {V01}. Agora tenho que dizer adeus.\pVou seguir tudo o que me ensinou, {V01}, e dar o melhor de mim.
+2c2ef5|Hm? Você parece ser {V01}… Mas será mesmo? Ou é um BONECO de {V01}?\pAh, não, não, não se preocupe! Se é de verdade, esqueça a minha grosseria.\pNão precisa se zangar. Só quero mais um dos seus ótimos conselhos.\pÉ sobre uma frase.\pMais exatamente, o que devo dizer se ganhar uma batalha?
+2c3023|{V02}\p… … … … … … Quando eu ganhar uma luta…\p{V02}\p…É sério?\pEntendo. Se é sério, tudo bem. Agradeço o seu tempo.\pEspero que até eu consiga fazer bom uso dessa frase.\pParece que não me faltam mais conselhos.\pCreio que já é hora de me despedir e seguir o meu próprio caminho.\pAgradeço, meu mentor! Perdoe as minhas dúvidas!

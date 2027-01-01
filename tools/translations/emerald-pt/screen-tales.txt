@@ -1,0 +1,82 @@
+# Emerald (English, USA/Europe): the titles of the old man's tales, chosen from a list.
+28e930|O TREINADOR que Sempre Salva
+28e947|Salvou o jogo
+28e9d7|O TREINADOR da Moda
+28e9ef|Lançou modas
+28ea7d|O TREINADOR que Planta FRUTAS
+28ea98|Plantou FRUTAS
+28eb19|O TREINADOR das BICICLETAS
+28eb31|Trocou de BICICLETA
+28ebb5|O TREINADOR Entrevistado
+28ebcd|Deu entrevistas
+28ec60|O TREINADOR Batalhador
+28ec79|Batalhou
+28ed04|O TREINADOR que Pega POKéMON
+28ed21|Pegou POKéMON
+28eda1|O TREINADOR Pescador
+28edb5|Pegou POKéMON com a VARA
+28ee45|O TREINADOR dos OVOS
+28ee5d|Chocou OVOS
+28eedd|O TREINADOR da Evolução
+28eef1|Evoluiu POKéMON
+28ef73|O Fã de CENTROS POKéMON
+28ef95|Usou CENTROS POKéMON
+28f045|O TREINADOR Caseiro
+28f05a|Descansou POKéMON em casa
+28f0f3|O TREINADOR da SAFARI ZONE
+28f10d|Entrou na SAFARI ZONE
+28f1be|O TREINADOR Louco por CUT
+28f1d5|Usou CUT
+28f24f|O TREINADOR Quebra-PEDRAS
+28f269|Quebrou pedras
+28f2fc|O TREINADOR das Mudanças
+28f314|Mudou a BASE SECRETA
+28f3ad|O TREINADOR Fã de SPLASH
+28f3c6|Usou SPLASH
+28f44b|O TREINADOR Persistente
+28f461|Recorreu ao STRUGGLE
+28f50c|O Rei das MÁQUINAS
+28f51b|Prêmios máximos nas MÁQUINAS
+28f5be|O Rei da ROLETA
+28f5d1|Vitórias seguidas na ROLETA:
+28f678|O Desafiante da BATTLE TOWER
+28f694|Encarou a BATTLE TOWER
+28f751|O TREINADOR das Misturas
+28f7f6|O TREINADOR dos CONCURSOS
+28f811|Entrou em CONCURSOS
+28f89c|O Mestre dos CONCURSOS
+28f8af|Venceu CONCURSOS
+28f92f|O Comprador Feliz
+28f941|Fez compras
+28f9d1|O TREINADOR Acha-Tudo
+28f9ea|Usou o ITEMFINDER
+28fa81|O TREINADOR Ensopado
+28fa99|Tomou chuva
+28fb1d|O Leitor da POKéDEX
+28fb35|Consultou a POKéDEX
+28fbc4|O Colecionador de FITAS
+28fbd9|Recebeu FITAS
+28fc6b|O TREINADOR Saltador
+28fc85|Pulou barrancos
+28fd1d|A Lenda da TV
+28fd35|Viu TV
+28fda2|O TREINADOR Pontual
+28fdbd|Olhou as horas
+28fe57|O Mago da LOTERIA POKéMON
+28fe72|Ganhou na LOTERIA POKéMON
+28ff0c|O TREINADOR da CRECHE
+28ff27|Deixou POKéMON na CRECHE
+28ffdd|O TREINADOR do BONDINHO
+28fffa|Andou de BONDINHO
+290097|O Fã de Águas Termais
+2900b5|Foi às águas termais
+292668|Hã?
+2a5b6b|Prêmios especiais agora mesmo!
+2a5bcb|Acertou!
+2a5bd7|Jackpot!
+2a5be0|Nada feito!
+2a5bef|Ganhou {V02} FICHAS!
+2a5c04|Sem FICHAS…
+2a5c13|Jogar mais?
+2a5c21|O quadro da ROLETA será limpo.
+2a5c61|O seu COIN CASE está cheio!|Troque as FICHAS por prêmios.

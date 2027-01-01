@@ -1,0 +1,15 @@
+# Emerald (English, USA/Europe): the POKéNAV's calls, third part: STEVEN and the PRESIDENT of DEVON.
+2b5e26|STEVEN: Oh! {V01}!\pNão é preciso falar. A hora de conversar já passou.\pAcredite em si e faça o que é certo.
+2b5ea2|… … … … … …\pParece que STEVEN não está recebendo a ligação…
+2b5ed9|STEVEN: {V01}… Parabéns por entrar no HALL DA FAMA.\p… … … … … …|… … … … … …\pEspero que a gente se encontre de novo!
+2b60c0|SR. STONE: Oh? {V01}!\pSe você me ligou, o POKéNAV deve estar funcionando!\pOutras pessoas serão registradas, ligue para elas também!\pBom! Bom! Você parece bem feliz!\pHm… Como é que eu sei?\pÉ que estou vendo você da janela da minha sala!\pUahahaha! Até a próxima!
+2b61e6|SR. STONE: Oh? {V01}!\pO que foi? Esqueceu aquele meu pedido?\pPreciso que leve a minha carta a STEVEN, em DEWFORD.\pDepois, leve o pacote ao CAP. STERN, em SLATEPORT.\pVocê lembra, não é?\pAgora, como sou um PRESIDENTE muito ocupado, vou indo! Tchauzinho!
+2b6302|SR. STONE: Oh! {V01}!\pAh, então encontrou STEVEN! Você merece um prêmio!\pQuando voltar a RUSTBORO, venha à minha sala.\pEspero você!
+2b63a0|SR. STONE: Oh! {V01}!\pSabia que a DEVON cavava o RUSTURF TUNNEL?\pMas paramos a obra para proteger os POKéMON de lá.\pNem foi preciso pensar muito.\pÉ mais importante deixar os POKéMON em paz do que cuidar do nosso conforto.
+2b64a2|SR. STONE: Alô, alô, {V01}!\pAlguém de PETALBURG me disse que o seu pai é NORMAN!\pNão é à toa que você é tão capaz!
+2b6526|SR. STONE: O que foi?\pVocê batalhou com o seu próprio pai e venceu?\pQue espanto!\pEu não sabia que era amigo de alguém tão especial! Uahaha!
+2b65bb|Alô! Aqui é da DEVON CORPORATI… Ah, alô, {V01}!\pO nosso PRESIDENTE estava aqui há pouco, mas saiu.\pEle vive ocupado, mas pelo jeito você também, {V01}.
+2b6664|…Hã? …O que foi?\pGROU… Sim? …DON?\pA ligação está… …não dá para…\pBZZZZ…
+2b66b1|…Hã? …O que foi?\pSeaflo… Sim? …Caver…?\pA ligação está… …não dá para…\pBZZZZ…
+2b6703|SR. STONE: {V01}! Sou eu!\pVocê se meteu em muita coisa, mas eu, ocupado que sou, não faço ideia do quê!\pMas siga sempre o caminho em que você acredita.\pEstarei sempre do seu lado! Se cuide!
+2b67ed|SR. STONE: … … … … … … Será que é {V01}?\pA sua voz está tão confiante que nem reconheci na hora!\pHm! Tem que vir nos visitar na DEVON um dia!

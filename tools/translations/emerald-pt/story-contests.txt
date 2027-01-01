@@ -1,0 +1,71 @@
+# Emerald (English, USA/Europe): the POKéMON CONTESTS and the reporters.
+27ae47|Certo, agora que isso está resolvido…\pOlá!\pEste é o balcão de inscrição dos CONCURSOS POKéMON.
+27aea8|Olá!\pEste é o balcão de inscrição dos CONCURSOS POKéMON.
+27af28|Quer inscrever o seu POKéMON nos nossos CONCURSOS?
+27af5e|Qual assunto você quer?
+27af7a|Num CONCURSO POKéMON, quatro TREINADORES inscrevem um POKéMON cada e disputam a preferência do júri.\pO CONCURSO tem duas fases de julgamento: a primeira e a segunda.\pA primeira é uma votação de popularidade com a plateia.\pNa segunda, os POKéMON se apresentam usando os golpes deles.\pPlaneje bem as apresentações para chamar a atenção do JURADO e empolgar a plateia. Faça o que puder para se destacar!\pNo fim, somam-se os pontos das duas fases.\pO POKéMON com mais pontos é o vencedor.
+27b17d|Há cinco tipos de CONCURSO.\pESTILO, BELEZA, FOFURA, ESPERTEZA e DUREZA são as categorias.\pEscolha o CONCURSO certo para o POKéMON que vai inscrever.
+27b221|Os CONCURSOS POKéMON têm quatro níveis.\pNORMAL, SUPER, HYPER e MASTER são os quatro níveis.\pNo nível NORMAL, qualquer POKéMON pode participar.\pUm POKéMON que venceu no nível NORMAL pode passar para o nível SUPER da mesma categoria de CONCURSO.\pDo mesmo jeito, quem vence no SUPER pode passar para o HYPER, e quem vence no HYPER pode passar para o MASTER, sempre na mesma categoria.\pUm POKéMON que venceu no nível MASTER pode disputar o MASTER de novo quantas vezes o TREINADOR quiser.
+27b3ff|Em qual nível você quer participar?
+27b423|De qual CONCURSO você quer participar?
+27b44a|Qual POKéMON você quer inscrever?
+27b471|Sinto muito, mas o seu POKéMON ainda não pode participar neste nível. É preciso vencer o anterior…
+27b4c4|Desculpe, mas um OVO não pode participar de um CONCURSO.
+27b501|Parece que o seu POKéMON não está em condições de participar…
+27b547|Ah, mas essa FITA…\pO seu POKéMON já venceu este CONCURSO, não foi?\pQuer inscrevê-lo neste CONCURSO mesmo assim?
+27b5c4|É esse o seu POKéMON para o CONCURSO?
+27b5e2|Certo, o seu POKéMON está inscrito neste CONCURSO.\pEle é o participante nº 4. O CONCURSO já vai começar.
+27b653|Entre por aqui, por favor. Boa sorte!
+27b67b|Parabéns! O seu POKéMON venceu o CONCURSO!\pO seu prêmio está aqui. Por aqui, por favor!
+27b6e7|Volte mais tarde para buscar o seu prêmio.
+27b711|APRESENTADOR: Olá! Vai começar um {V03} POKéMON de nível {V04}!\pEstes são os TREINADORES que vão participar e os POKéMON deles:
+27b815|APRESENTADOR: Nº {V03}! {V04}, de {V02}!
+27b830|APRESENTADOR: Acabamos de ver os quatro POKéMON.\pAgora é hora da primeira fase!\pA plateia vai votar nos seus POKéMON favoritos.\pSem mais demora, que comece a votação!
+27b8f2|Votação em andamento…
+27b904|A votação terminou!\pEnquanto os votos são contados, vamos para a segunda fase!\pA segunda fase é a esperada hora das apresentações!\pQue os participantes nos encantem com golpes deslumbrantes!\pQuero ver animação! Vamos às apresentações!
+27ba15|APRESENTADOR: É o fim do julgamento!
+27ba30|Obrigado a todos por apresentações tão maravilhosas!\pO julgamento terminou! Obrigado pelo esforço de todos!
+27baac|Agora só falta o emocionante anúncio do vencedor.\pO JURADO parece pronto para o anúncio!
+27bb25|JURADO: Agora vamos anunciar o vencedor!
+27bb4c|APRESENTADOR: Nº {V03}!\p{V04} e {V02}, parabéns!
+27bb7a|APRESENTADOR: Parabéns! Participe de novo!
+27bba8|APRESENTADOR: Aqui está! Receba o seu prêmio!
+27bbd4|Entregamos a você esta FITA como prêmio!
+27bc00|{V01} recebeu uma FITA.
+27bc16|{V01} pôs a FITA em {V02}.
+27bc2f|Pegue o seu prêmio mais tarde, no balcão de inscrição, por favor. E participe de novo quando quiser!
+27bd17|Antes de entrar num CONCURSO, o seu progresso vai ser salvo.
+27bd4f|Esperamos que participe em outra ocasião.
+27befa|Erro de transmissão…
+27bf0e|Talvez você tenha escolhido um CONCURSO diferente.
+27bf4b|Talvez você tenha feito uma escolha diferente da dos outros.
+27bf85|Aguarde, por favor. … … Botão B: Cancelar
+27c063|Boas-vindas! Este é o balcão de CONCURSOS com conexão.\pVocê pode participar com um ou mais amigos.
+27c0da|Qual assunto você quer?
+27c0f6|Quer participar de um CONCURSO?
+27c119|De qual CONCURSO você quer participar?
+27c140|Parece que o seu POKéMON não está em condições de participar…
+27c186|Desculpe, mas um OVO não pode participar de um CONCURSO.
+27c1c3|Qual POKéMON você quer inscrever?
+27c1ea|Decidam qual de vocês vai ser o LÍDER DO GRUPO.\pOs outros devem escolher “ENTRAR NO GRUPO”.
+27c254|Pelo menos um jogador entrou pelo balcão de 4 jogadores.\pSão precisos quatro jogadores conectados por um cabo Game Link.\pQuando os quatro estiverem prontos, escolham o MODO G (MODO GLOBAL) e façam a inscrição de novo, por favor.
+27c340|Este CONCURSO é para dois a quatro jogadores conectados por Adaptador Sem Fio ou por um cabo Game Link de GBA.\pPrimeiro, cada um escolhe o modo em que quer participar.\pHá dois modos diferentes.\pO MODO E (MODO EMERALD) é para dois a quatro jogadores, cada um com um cartucho de POKéMON Emerald.\pO MODO G (MODO GLOBAL) é só para quatro jogadores, cada um com um cartucho de POKéMON Emerald, Ruby ou Sapphire.\pConversem sobre o modo e escolham todos o mesmo.\pQuando todos escolherem o mesmo CONCURSO e o mesmo modo, a inscrição está completa. É só isso.\pDepois disso, o CONCURSO começa como sempre.
+27c5b1|No MODO E (MODO EMERALD), dá para fazer um CONCURSO COM CONEXÃO de dois a quatro jogadores. Cada um deles precisa ter um cartucho de POKéMON Emerald.\pOs jogadores precisam se conectar por Adaptadores Sem Fio ou por cabos Game Link de GBA.\pSe houver menos de quatro jogadores, TREINADORES que estão no salão entram para completar os quatro lugares.\pAtenção: o MODO E não existe em POKéMON Ruby e Sapphire.
+27c742|O MODO G (MODO GLOBAL) é só para quatro jogadores conectados por cabos Game Link de GBA.\pCada jogador precisa ter um cartucho de POKéMON Emerald, Ruby ou Sapphire.\pO CONCURSO começa quando todos escolhem o MODO G (no Emerald) ou entram pelo balcão de 4 jogadores (no Ruby ou no Sapphire).
+27c879|Sinto muito.\pO MODO G não funciona com Adaptadores Sem Fio.\pEscolha o MODO E ou tente de novo com um cabo Game Link de GBA.
+27c8fd|Em qual MODO DE CONCURSO você quer participar?
+27ef15|Ah, olá! Você estava num CONCURSO POKéMON, não estava? Dá para perceber pelo seu POKéMON.\pSou repórter. Estou fazendo uma matéria sobre CONCURSOS POKéMON.\pPosso fazer umas perguntas a você?
+27efe7|Ah, pode? Obrigada.\pEm poucas palavras, como foi o CONCURSO de que você participou?
+27f03e|Ah, entendo. Que comentário esclarecedor.\pDá para sentir bem como foi o CONCURSO.\pTenho uma última pergunta.\pQuando você ouve a palavra “{V03}”, que imagem vem à sua mente?
+27f0ec|Entendo!\pEntão é assim que você imagina o sentido de “{V03}”.\pObrigada! Você me deu boas ideias.\pAcho que já dá para escrever uma boa matéria sobre CONCURSOS.\pTalvez, só talvez, esta matéria acabe até na televisão. Espero que você fique de olho para ver!
+27f1ef|Ah, que pena…\pBom, se souber de alguma boa história, conte para mim.
+27f23f|Vou esperar ansiosa pelo seu próximo CONCURSO POKéMON.
+27f704|Olá! Você é o TREINADOR que acabou de batalhar, certo?\pEstou entrevistando TREINADORES por toda parte.\pPode dizer umas palavras sobre as suas impressões da batalha?
+27f7ba|Pode? É mesmo? Obrigada! Então, hã… deixe eu ver as minhas anotações aqui, só um instante…\pComo foram as coisas na BATTLE TOWER hoje?\pVocê gostou da batalha? Ou não gostou?
+27f84c|Ah… Desculpe incomodar.\pDê uma entrevista na próxima vez que vier à BATTLE TOWER.
+27f8ae|Ora, claro!\pEssa cara de satisfação é inconfundível…\pDá para ver que você teve uma ótima batalha.
+27f921|Ah, entendo…\pBom, é mesmo difícil uma batalha sair exatamente como planejado.
+27f97a|Ah, ah, posso fazer mais uma pergunta?\pSe você fosse resumir as suas impressões desta batalha numa frase só, qual ela seria?
+27f9fd|Oh, que frase espetacular!\pÉ ótima! Espero que se saia bem na próxima também.\pTomara que a gente se veja de novo!
+27fa6f|Ah, entendo…\pMesmo assim, ser do tipo calado também tem estilo, não tem?\pEspero que me dê outra chance de ouvir o que você pensa!
+27faf3|Vou esperar ansiosa pela sua próxima batalha!
