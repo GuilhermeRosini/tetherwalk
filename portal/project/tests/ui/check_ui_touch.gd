@@ -995,6 +995,8 @@ func reach_checks() -> void:
 	live.listen(0, "127.0.0.1")
 	var live_port := live.get_local_port()
 	main.server_text = "127.0.0.1:%d" % live_port
+	main.game_text.tick(core) # the game is told its language once, before anything else: only the connection counts below
+	core.lua.clear()
 	main._connect("")
 	ok("reach_connect_waits_for_the_probe", core.lua.is_empty() and main.probe_kind == "first")
 	await poll_reach_until(main, func(): return not core.lua.is_empty())

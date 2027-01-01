@@ -6,6 +6,8 @@ extends SceneTree
 
 const Gamepad := preload("res://gamepad.gd")
 const ButtonIcons := preload("res://button_icons.gd")
+const GameText := preload("res://game_text.gd")
+const Lang := preload("res://lang.gd")
 const Router := preload("res://seat_router.gd")
 
 var failed := 0
@@ -114,5 +116,17 @@ func _initialize() -> void:
 			presses.reverse()
 		ok("join_%s_first_press_only_takes_the_place" % first, r.target(presses[0]) == Router.TARGET_NOBODY and r.target(presses[1]) == Router.TARGET_NOBODY)
 		ok("join_%s_first_is_player_1" % first, r.target(presses[0].duplicate()) == 0 and r.target(presses[1].duplicate()) == 1, "%s %s" % [r.keyboard_seat, r.pad_seat])
+	var texts := GameText.new()
+	var first := FakeCore.new()
+	Lang.set_code("pt")
+	texts.tick(first)
+	texts.tick(first)
+	ok("the_game_hears_the_language_once", first.calls == ["if coop and coop.language then coop.language('pt') end"], str(first.calls))
+	Lang.set_code("en")
+	texts.tick(first)
+	ok("and_again_when_it_changes", first.calls.size() == 2 and first.calls[1].contains("'en'"), str(first.calls))
+	var other := FakeCore.new()
+	texts.tick(other)
+	ok("a_new_game_hears_it_too", other.calls.size() == 1, str(other.calls))
 	print("ICONS done failed=%d" % failed)
 	quit(1 if failed > 0 else 0)

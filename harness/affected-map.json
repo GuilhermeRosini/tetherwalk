@@ -79,6 +79,7 @@
   "title",
   "together",
   "trade",
+  "translation",
   "tune",
   "tweaks",
   "watch"
@@ -872,6 +873,7 @@
     "rom",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -2103,6 +2105,7 @@
     "rom",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -2771,6 +2774,7 @@
     "solo",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -2805,6 +2809,7 @@
     "solo",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -2832,6 +2837,7 @@
     "rom",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -2896,6 +2902,7 @@
     "rom",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]
@@ -4107,6 +4114,22 @@
     "title",
     "together",
     "watch"
+   ]
+  },
+  "game-language": {
+   "files": [
+    "harness/lib/patch.mjs",
+    "harness/scenarios/game-language.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "coop",
+    "json",
+    "mouse",
+    "rom",
+    "title",
+    "translation"
    ]
   },
   "game-slot-hack-config": {
@@ -7115,6 +7138,7 @@
    ],
    "lua": [
     "coop",
+    "json",
     "mon",
     "mouse",
     "rom",
@@ -7143,6 +7167,7 @@
     "coop",
     "follow",
     "invite",
+    "json",
     "mon",
     "mouse",
     "names",
@@ -19849,6 +19874,7 @@
     "rom",
     "story",
     "title",
+    "translation",
     "tune",
     "tweaks"
    ]

@@ -22,6 +22,7 @@
 local M = {}
 local T = require("lib.strings").get -- the texts we print: data/text/<lang>.lua
 local scriptpos = require("lib.scriptpos")
+local translation = require("lib.translation")
 pcall(require, "data.scriptranges") -- read here, in the main context: mGBA loads no file from a coroutine (lib/strings.lua)
 
 M.KEEP = 600 -- frames a partner's advance waits while this game runs no script (a scene that starts late here); in a script, until it ends
@@ -774,7 +775,7 @@ function S:_wait()
   local ptr = mem.read32(A.ctx + 8)
   local parts = { string.format("%x", ptr) }
   for i = 0, math.min(depth, 20) - 1 do parts[#parts + 1] = string.format("%x", mem.read32(A.ctx + 0xC + i * 4)) end
-  parts[#parts + 1] = string.format("%x", mem.read32(A.ctx + 0x64))
+  parts[#parts + 1] = string.format("%x", translation.original(mem.read32(A.ctx + 0x64)))
   -- mixed siblings (kmix, _keys_mixed): the two games may take different branches of a checkplayergender script, which differ in the call stack
   -- and the message loaded, so the key cannot hold them: it is the script position of the wait and the count of waits so far (scene_tick)
   local base = self.kmix and string.format("%x", ptr) or table.concat(parts, ".")

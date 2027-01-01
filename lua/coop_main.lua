@@ -107,6 +107,8 @@ local c = Coop.new({
 
 local key_icons = require("lib.keyicons").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end })
 
+local translation = require("lib.translation").new({ mem = mem, rom_write8 = function(offset, v) emu.memory.cart0:write8(offset, v) end })
+
 local STATUS_PREFIX = "@@coop-status "
 local json = require("lib.json")
 local last_status
@@ -183,6 +185,7 @@ coop = {
   own_language = function(on) c:set_own_language(on == true) end, -- "Each player in their own language" (off by default)
   shown = function(on) c:set_shown(on) end, -- this seat's game is on screen (true) or not (false: it draws no ghosts)
   one_view = function(on) c:set_one_view(on) end, -- the session is in One view (true) or not: the leash's screen box needs it
+  language = function(lang) return translation:set(lang) end, -- the game's own texts in the player's language (lib/translation.lua)
   key_icons = function(labels) return key_icons:set(labels) end, -- what the game's texts show for each button (lib/keyicons.lua)
   mouse = function(what, x, y) c.mouse:event(what, x, y) end, -- the mouse over the game's picture (lib/mouse.lua)
   signal = function(i) return c:send_signal(i) end, -- a quick signal to the partner (index 1-5 of lib/hud.lua SIGNALS)

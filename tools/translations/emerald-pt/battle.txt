@@ -1,0 +1,453 @@
+# Emerald (English, USA/Europe): the battle. The names of moves, abilities and items stay in English.
+5cae02|{V0F} achou|{V16}!
+5cae13|Um aroma calmante se espalhou|pelo lugar!
+5cae3d|Não dá para usar itens agora.{C0840}
+5cae59|Para {V13},|{V16} {V00}
+5cae67|{V13} usou|{V16} e se animou!
+5cae81|{V0F} perdeu o|foco e não se mexeu!
+5caea6|{V10} foi|arrastado para fora!\p
+5caebb|A parede se quebrou!
+5caecf|Mas não teve efeito!
+5caee5|{V12} não tem|mais golpes!\p
+5caefc|{V12}: {V14}|está bloqueado!\p
+5caf12|{V12} não repete|golpe por causa do TORMENT!\p
+5caf4b|{V12} não pode usar|{V14} depois do TAUNT!\p
+5caf6d|{V12} não pode usar|{V14}, que foi selado!\p
+5caf8a|{V1A} de {V13}|fez chover!
+5cafa0|{V1A} de {V13}|aumentou a VELOCIDADE!
+5cafba|{V10} se protegeu|com {V19}!
+5cafd2|{V19} de {V10}|impede {V0F}\lde usar {V14}!
+5caff5|{V10} recuperou HP|com {V19}!
+5cb012|{V19} de {V10}|anulou {V14}!
+5cb02b|{V19} de {V10}|mudou o tipo para {V00}!
+5cb048|{V19} de {V11}|impede a paralisia!
+5cb064|{V19} de {V10}|impede a paixão!
+5cb07e|{V19} de {V11}|impede o veneno!
+5cb09a|{V19} de {V10}|impede a confusão!
+5cb0b6|{V19} de {V10}|aumentou seu poder de FOGO!
+5cb0d5|{V10} se segura|com {V19}!
+5cb0f0|{V1A} de {V13}|corta o ATAQUE de {V10}!
+5cb10a|{V1A} de {V13}|impede a perda de atributos!
+5cb126|{V19} de {V10}|feriu {V0F}!
+5cb137|{V13} copiou|{V01} de {V00}!
+5cb14a|{V1B} de {V11}|impede queimaduras!
+5cb162|{V19} de {V10}|bloqueia {V14}!
+5cb175|{V1A} de {V13}|bloqueia {V14}!
+5cb188|{V18} de {V0F}|recuperou um pouco do HP!
+5cb1aa|{V1A} de {V13}|levantou uma tempestade de areia!
+5cb1ca|{V1A} de {V13}|deixou o sol mais forte!
+5cb1ee|{V1A} de {V13}|impede a perda de {V00}!
+5cb208|{V19} de {V10}|apaixonou {V0F}!
+5cb21f|{V19} de {V10}|deixou {V14} sem efeito!
+5cb23c|{V1A} de {V13}|curou: {V00}!
+5cb25a|Ele sugou o|LIQUID OOZE!
+5cb278|{V13} se transformou!
+5cb288|{V19} de {V10}|recebeu o ataque!
+5cb2a1|{V17} de {V00}|impede a troca!\p
+5cb2be|{V19} de {V10}|impediu {V00}\lde {V13}!
+5cb2e6|{V1A} de {V13}|anulou o efeito!
+5cb303|{V1B} de {V11}|impede que recue!
+5cb31f|{V18} de {V0F}|impede {V19}\lde {V10}!
+5cb346|{V1A} de {V13}|curou: {V00}!
+5cb364|{V1A} de {V13}|não afetou {V11}!
+5cb381|rapidamente 
+5cb38a|subiu!
+5cb390|rapidamente 
+5cb399|caiu!
+5cb39f|{V00} de {V0F}|{V01}
+5cb3aa|{V00} de {V10}|{V01}
+5cb3b5|Com {V16}, {V00}|de {V13} {V01}
+5cb3cf|{V00} de {V0F}|{V01}
+5cb3da|{V00} de {V10}|{V01}
+5cb3e5|Os atributos de {V0F}|não sobem mais!
+5cb405|Os atributos de {V10}|não caem mais!
+5cb424|Acerto crítico!
+5cb434|Nocaute de um golpe só!
+5cb447|{C0820}1, {C080f}2, e{C080f}… {C080f}… {C080f}… {C080f}{C103800}Puf!\p
+5cb473|E…\p
+5cb479|Golpes de HM não podem ser|esquecidos agora.\p
+5cb49b|Não foi muito eficaz…
+5cb4b4|Foi supereficaz!
+5cb4ca|{C101100}Você escapou!\p
+5cb4e0|{C101100}{V0F} fugiu|com {V16}!\p
+5cb4fb|{C101100}{V0F} fugiu|com {V18}!\p
+5cb512|{C101100}{V00} selvagem fugiu!
+5cb524|Você derrotou|{V20}!
+5cb538|Você venceu {V20}|e {V21}!
+5cb54f|Você perdeu para|{V20}!
+5cb567|Você perdeu para {V20}|e {V21}!
+5cb581|Você empatou com|{V20}!
+5cb5a6|Você empatou com|{V20} e {V21}!
+5cb5d2|{C101100}{V20} fugiu!
+5cb5df|{C101100}{V20} e|{V21} fugiram!
+5cb5f3|Não! Não dá para fugir de uma|batalha de TREINADOR!\p
+5cb622|Não dá para fugir!\p
+5cb631|PROF. BIRCH: Não me deixe assim!\p
+5cb659|Mas nada aconteceu!
+5cb66f|Mas falhou!
+5cb67e|Ele se feriu na própria|confusão!
+5cb69f|O MIRROR MOVE falhou!
+5cb6b7|Começou a chover!
+5cb6cb|Começou um temporal!
+5cb6df|A chuva continua.
+5cb6f7|O temporal continua.
+5cb70f|A chuva parou.
+5cb721|Veio uma tempestade de areia!
+5cb735|A tempestade de areia segue.
+5cb74a|A tempestade de areia passou.
+5cb762|O sol ficou forte!
+5cb77b|O sol está forte.
+5cb793|O sol voltou ao normal.
+5cb7a7|Começou a cair granizo!
+5cb7bb|O granizo continua.
+5cb7d3|O granizo parou.
+5cb7e5|Mas não tinha nada para|o SPIT UP!
+5cb807|Mas não tinha nada para|o SWALLOW!
+5cb829|O vento virou uma|HEAT WAVE!
+5cb84b|Todas as mudanças de atributos|foram anuladas!
+5cb86d|Moedas se espalharam por aí!
+5cb889|Fraco demais para fazer um|SUBSTITUTE!
+5cb8af|Os dois dividiram|a dor!
+5cb8cf|Um sino tocou!
+5cb8de|Os POKéMON afetados vão|desmaiar em três turnos!
+5cb90e|Este golpe não tem mais|PP!\p
+5cb931|Mas o golpe não tinha|mais PP!
+5cb958|{V0F} ignorou|a ordem dormindo!
+5cb978|{V0F} ignorou|a ordem!
+5cb98b|{V0F} foi cochilar!
+5cb99c|{V0F} está|com preguiça!
+5cb9b2|{V0F} não|obedece!
+5cb9c1|{V0F} se virou!
+5cb9d1|{V0F} fingiu|que não ouviu!
+5cb9ed|{V1C} {V1D}|vai usar {V01}.\p{V23} vai trocar de|POKéMON?
+5cba1f|{V0F} aprendeu|{V00}!
+5cba2e|Você derrotou|{V1C} {V1D}!\p
+5cba46|{V23} chegou mais perto|de {V06}!
+5cba5d|{V23} já está bem perto!
+5cba76|{V06} está de olho|em tudo!
+5cba90|{V06} ficou curioso|com {V00}!
+5cbaac|{V06} ficou encantado|com {V00}!
+5cbac8|{V06} nem ligou|para {V00}!
+5cbb02|{C104900}LOCUTOR: Acabaram as SAFARI|BALLS! Fim de jogo!\p
+5cbb47|{V06} selvagem apareceu!\p
+5cbb5a|{V06} selvagem apareceu!\p
+5cbb6d|{V06} selvagem apareceu!{C087f}
+5cbb82|{V06} e {V08}|selvagens apareceram!\p
+5cbb9c|{V1C} {V1D}|quer batalhar!\p
+5cbbb9|{V20}|quer batalhar!
+5cbbcd|{V20} e {V21}|querem batalhar!
+5cbbe7|{V1C} {V1D}|enviou {V06}!
+5cbbfa|{V1C} {V1D}|enviou {V06} e {V08}!
+5cbc14|{V1C} {V1D}|enviou {V00}!
+5cbc27|{V20} enviou|{V06}!
+5cbc37|{V20} enviou|{V06} e {V08}!
+5cbc4e|{V20} enviou {V0A}!|{V21} enviou {V0C}!
+5cbc6e|{V20} enviou|{V00}!
+5cbc7e|{V22} enviou|{V00}!
+5cbc8e|Vai! {V05}!
+5cbc96|Vão! {V05} e|{V07}!
+5cbca5|Vai! {V00}!
+5cbcad|Agora! {V00}!
+5cbcb8|Força, {V00}!
+5cbcc7|O inimigo está fraco!|Pega ele, {V00}!
+5cbce5|{V1F} enviou {V0B}!|Vai! {V09}!
+5cbcfd|{V00}, já chega!|Volte!
+5cbd1b|{V00}, volte!
+5cbd2a|{V00}, certo!|Volte!
+5cbd3d|{V00}, muito bem!|Volte!
+5cbd52|{V1C} {V1D}|recolheu {V00}!
+5cbd65|{V20} recolheu|{V00}!
+5cbd75|{V22} recolheu|{V00}!
+5cbd85|Inimigo 
+5cbd8b|Inimigo 
+5cbd91|Inimigo
+5cbd95|Aliado
+5cbd9a|Inimigo
+5cbd9e|Aliado
+5cbda3|Inimigo
+5cbda7|Aliado
+5cbdac|{V0F} usou|{V01}
+5cbdc4|ATAQUE
+5cbdcb|DEFESA
+5cbdd3|VELOCIDADE
+5cbdd9|ATQ. ESP.
+5cbde1|DEF. ESP.
+5cbde9|precisão
+5cbdf2|evasão
+5cbe20|é picante demais!
+5cbe2f|é seco demais!
+5cbe3c|é doce demais!
+5cbe4b|é amargo demais!
+5cbe5b|é azedo demais!
+5cbe80|{V23} usou|{V16}!
+5cbe8c|WALLY usou|{V16}!
+5cbe9b|{V1C} {V1D}|usou {V16}!
+5cbeaa|O TREINADOR bloqueou a BOLA!
+5cbec8|Não seja ladrão!
+5cbeda|Ele desviou da BOLA!|Este POKéMON não pode ser pego!
+5cbf13|Você errou o POKéMON!
+5cbf2b|Ah, não!|O POKéMON se soltou!
+5cbf4b|Ah!|Parecia que tinha sido pego!
+5cbf6a|Aargh!|Foi quase!
+5cbf80|Droga!|Faltou tão pouco!
+5cbf9d|Peguei!|{V06} foi capturado!{C0A}{C0B6001}\p
+5cbfbb|Peguei!|{V06} foi capturado!{C0A}{C0B6001}{C087f}
+5cbfdb|Quer dar um apelido para|{V06}?
+5cbfff|{V06} foi para|o PC {V27}.
+5cc015|de alguém
+5cc01f|da LANETTE
+5cc029|Os dados de {V06}|foram para a POKéDEX.\p
+5cc04e|Está chovendo.
+5cc05d|Há uma tempestade de areia.
+5cc074|A CAIXA está cheia!|Não dá para pegar mais!\p
+5cc0b4|{V16} de {V13}|curou a paralisia!
+5cc0cd|{V16} de {V13}|curou o veneno!
+5cc0e3|{V16} de {V13}|curou a queimadura!
+5cc0fc|{V16} de {V13}|derreteu o gelo!
+5cc112|{V16} de {V13}|o acordou!
+5cc132|{V16} de {V13}|acabou com a confusão!
+5cc157|{V16} de {V13}|curou: {V00}!
+5cc175|{V16} de {V13}|normalizou seu estado!
+5cc194|{V16} de {V13}|recuperou HP!
+5cc1ad|{V16} de {V13}|recuperou PP de {V00}!
+5cc1c7|{V16} de {V13}|recuperou seus atributos!
+5cc1e4|{V16} de {V13}|recuperou um pouco do HP!
+5cc206|{V16} só permite|usar {V14}!\p
+5cc225|{V10} aguentou|com {V16}!
+5cc23f|Agora jogo uma BOLA, certo?|Eu… vou dar o meu melhor!
+5cc990|Hã?|{V02} está evoluindo!
+5cc9a6|Parabéns! Seu {V02}|evoluiu para {V03}!{C0A}\p
+5cc9d3|Ué? {V02}|parou de evoluir!\p
+5cc9f3|O que fará|{V12}?
+5cca04|O que fará|{V23}?
+5cca15|O que fará|WALLY?
+5cca29|{C0810}Aguardando o outro…
+5cca3a|LUTAR{C1338}BOLSA|POKéMON{C1338}FUGIR
+5cca73|TIPO/
+5ccabb|{C0505}{C040d0e0f}Sim|Não
+5ccaca|{C0505}{C040d0e0f}Trocar|qual?
+5ccaf4|ATAQUE
+5ccafb|DEFESA
+5ccb03|ATQ. ESP
+5ccb0b|DEF. ESP
+5ccb3c|{C0202}Restam: 
+5ccb4a|sono
+5ccb50|veneno
+5ccb57|queimadura
+5ccb5c|paralisia
+5ccb66|gelo
+5ccb6a|confusão
+5ccb74|paixão
+5ccb79| e 
+5ccb9e|{C0200}Vitória
+5ccba5|{C0200}Derrota
+5ccbad|{C0200}Empate
+5ccbbc|um golpe NORMAL
+5cccfd|Rodada 1
+5ccd05|Rodada 2
+5ccd17|Final
+5ccdde|{V1C} {V1D}|enviou {V06}!\p{V2E} {V2F}|enviou {V08}!
+5cce04|{V2E} {V2F}|enviou {V00}!
+5cce17|{V1C} {V1D} e|{V2E} {V2F}\lquerem batalhar!\p
+5cce38|{V32} {V33}|enviou {V07}!\lVai, {V05}!
+5cce53|{V1C} {V1D} e|{V2E} {V2F}\lforam derrotados!\p
+5cd24c|Você perdeu para|{V1C} {V1D}!
+5cd267|Você empatou com|{V1C} {V1D}!
+5cd301|{V20}|quer batalhar!{C0831}
+5cd318|{V20} e {V21}|querem batalhar!{C0831}
+5ecf5d|{V02} desmaiou…\p|
+5ecf71|NOME: 
+5ecf7e|DINHEIRO
+5ecf99|TEMPO
+5ecfa6|CARTÃO DE {V02}
+5c9b7b|{V00} ganhou{V01}|{V34} pontos de EXP.!\p
+5c9b99| bônus de
+5c9ba4|{V00} subiu para o|Lv. {V01}!{C0A}\p
+5c9bba|{V00} aprendeu|{V01}!{C0A}\p
+5c9bcc|{V00} quer|aprender {V01}.\p
+5c9be7|Mas {V00} não pode ter|mais de quatro golpes.\p
+5c9c12|Esquecer um golpe para|aprender {V01}?
+5c9c35|{V00} esqueceu|{V01}.\p
+5c9c44|{C0820}Desistir de|{V01}?
+5c9c59|{V00} não aprendeu|{V01}.\p
+5c9c6f|Usar outro POKéMON?
+5c9c81|O ataque de {V0F}|errou!
+5c9c95|{V10}|se protegeu!
+5c9caa|{V10} evitou|o dano com {V19}!
+5c9cc5|{V10} escapa de golpes|GROUND com {V19}!
+5c9ce9|{V10} evitou|o ataque!
+5c9d00|Não afeta|{V10}…
+5c9d16|{V0F}|desmaiou!\p
+5c9d23|{V10}|desmaiou!\p
+5c9d30|{V23} ganhou ¥{V00}|pela vitória!\p
+5c9d49|{V23} não tem mais|POKéMON para lutar!\p
+5c9d67|Tudo escureceu para {V23}!{C09}
+5c9d78|{V13} impede a|fuga com {V1A}!\p
+5c9d95|Não dá para fugir!\p
+5c9da4|{V0F} não consegue fugir!
+5c9db5|Acertou {V00} vez(es)!
+5c9dc5|{V11}|adormeceu!
+5c9dd5|{V1A} de {V13}|fez {V11} dormir!
+5c9dec|{V10} já|está dormindo!
+5c9e02|{V0F} já|está dormindo!
+5c9e18|{V10}|não foi afetado!
+5c9e2c|{V11}|foi envenenado!
+5c9e3d|{V1A} de {V13}|envenenou {V11}!
+5c9e52|{V0F} sofre|com o veneno!
+5c9e68|{V10} já está|envenenado.
+5c9e80|{V11} foi gravemente|envenenado!
+5c9e96|{V10} teve sua|energia drenada!
+5c9eb1|{V11} se queimou!
+5c9ec0|{V1A} de {V13}|queimou {V11}!
+5c9ed3|{V0F} sofre|com a queimadura!
+5c9eeb|{V10} já está|queimado.
+5c9f02|{V11} ficou|congelado!
+5c9f17|{V1A} de {V13}|congelou {V11}!
+5c9f2f|{V0F} está|congelado!
+5c9f43|{V10}|descongelou!
+5c9f55|{V0F}|descongelou!
+5c9f67|{V0F}|descongelou com {V14}!
+5c9f7f|{V11} está paralisado!|Talvez não se mexa!
+5c9faa|{V1A} de {V13}|paralisou {V11}!\lTalvez não se mexa!
+5c9fda|{V0F} está paralisado!|Não consegue se mexer!
+5c9ffa|{V10} já|está paralisado!
+5ca013|{V10} se|curou da paralisia!
+5ca02f|O sonho de {V10}|foi devorado!
+5ca045|{V00} de {V0F}|não sobe mais!
+5ca05e|{V00} de {V10}|não cai mais!
+5ca076|{V00} do seu time|parou de funcionar!
+5ca096|{V00} do inimigo|parou de funcionar!
+5ca0b4|{V0F} está|confuso!
+5ca0c4|{V0F} não está|mais confuso!
+5ca0e1|{V11} ficou|confuso!
+5ca0f5|{V10} já|está confuso!
+5ca10d|{V10}|se apaixonou!
+5ca11e|{V0F} ama|{V13}!
+5ca135|{V0F} não se|mexe de tanta paixão!
+5ca150|{V10} foi|soprado para longe!
+5ca163|{V0F} virou|do tipo {V00}!
+5ca184|{V0F} recuou!
+5ca191|{V10} recuperou|HP!
+5ca1a5|O HP de {V10}|está cheio!
+5ca1b6|{V14} de {V2A}|aumentou a DEF. ESP.!
+5ca1ce|{V14} de {V2A}|subiu um pouco a DEF. ESP.!
+5ca1ef|{V14} de {V2A}|aumentou a DEFESA!
+5ca207|{V14} de {V2A}|subiu um pouco a DEFESA!
+5ca228|Um véu cobre o time de|{V2A}!
+5ca249|O SAFEGUARD protege o time|de {V10}!
+5ca26f|O SAFEGUARD não protege mais|o time de {V2C}!
+5ca29f|{V0F} foi|dormir!
+5ca2b1|{V0F} dormiu e|ficou saudável!
+5ca2ce|{V0F} fez|um redemoinho!
+5ca2e9|{V0F} absorveu|a luz do sol!
+5ca2fe|{V0F} baixou|a cabeça!
+5ca313|{V0F} está brilhando!
+5ca322|{V0F} voou|bem alto!
+5ca333|{V0F} cavou um buraco!
+5ca342|{V0F} mergulhou|na água!
+5ca355|{V0F} saltou!
+5ca363|{V10} foi apertado pelo|BIND de {V0F}!
+5ca381|{V10} ficou preso|no redemoinho!
+5ca39f|{V10} ficou preso|no SAND TOMB!
+5ca3bc|{V10} foi enrolado por|{V0F}!
+5ca3d2|{V0F} prendeu|{V10}!
+5ca3e1|{V0F} sofre|com {V00}!
+5ca3f3|{V0F} se livrou|de {V00}!
+5ca409|{V0F} seguiu|direto e bateu!
+5ca424|{V2A} se cobriu|de névoa!
+5ca440|{V13} está protegido|pela névoa!
+5ca459|{V0F} está|se animando!
+5ca46f|{V0F} sofreu|com o impacto!
+5ca486|{V0F} se|protegeu!
+5ca49b|{V0F} sofre com a|tempestade de areia!
+5ca4bc|{V0F} sofre|com o granizo!
+5ca4d2|{V00} de {V28}|acabou!
+5ca4e4|{V10} foi semeado!
+5ca4f3|{V10} desviou|do ataque!
+5ca509|O LEECH SEED suga a energia|de {V0F}!
+5ca52e|{V0F} dorme|profundamente.
+5ca541|{V0F} acordou!
+5ca54d|Mas o barulho de {V13}|não o deixou dormir!
+5ca56c|{V0F} acordou|com o barulho!
+5ca586|{V0F} fez|um barulhão!
+5ca59b|{V0F} está|fazendo barulho!
+5ca5b3|{V0F} se acalmou.
+5ca5c3|Mas {V10} não|dorme com esse barulho!
+5ca5e4|{V0F} acumulou|{V00}!
+5ca5f6|{V0F} não pode|acumular mais!
+5ca613|Mas {V10} não|dorme com esse barulho!
+5ca634|Mas o barulho não deixou|{V10} dormir!
+5ca652|{V10} ficou acordado|com {V19}!
+5ca670|{V0F} está|juntando energia!
+5ca686|{V0F} soltou|a energia!
+5ca69b|{V0F} ficou|confuso de cansaço!
+5ca6be|{V23} pegou|¥{V00}!\p
+5ca6d1|{V10} não|foi afetado!
+5ca6e3|{V0F} virou|{V00}!
+5ca6fb|{V0F} fez|um SUBSTITUTE!
+5ca711|{V0F} já|tem um SUBSTITUTE!
+5ca72e|O SUBSTITUTE recebeu o dano|por {V10}!\p
+5ca752|O SUBSTITUTE de|{V10} sumiu!\p
+5ca76a|{V0F} precisa|descansar!
+5ca77c|O RAGE de {V10}|está crescendo!
+5ca793|{V00} de {V10}|foi bloqueado!
+5ca7a9|{V0F} não está|mais bloqueado!
+5ca7c1|{V10} recebeu|um ENCORE!
+5ca7d3|O ENCORE de {V0F}|acabou!
+5ca7e6|{V0F} mirou|em {V10}!
+5ca7f9|{V0F} copiou|{V00}!
+5ca809|{V0F} quer|levar o inimigo junto!
+5ca82f|{V10} levou|{V0F} junto!
+5ca843|{V00} de {V10}|caiu {V01}!
+5ca85a|{V0F} roubou|{V16} de {V10}!
+5ca86c|{V10} não|pode mais fugir!
+5ca881|{V10} caiu em|um pesadelo!
+5ca89b|{V0F} está preso|em um pesadelo!
+5ca8b8|{V0F} cortou seu HP e|amaldiçoou {V10}!
+5ca8e2|{V0F} sofre|com a maldição!
+5ca900|SPIKES se espalharam pelo lado|do inimigo!
+5ca936|{V13} se feriu|nos SPIKES!
+5ca94c|{V0F} identificou|{V10}!
+5ca95e|A contagem de PERISH de|{V0F} caiu para {V00}!
+5ca97c|{V0F} se|preparou!
+5ca98e|{V10} aguentou|o golpe!
+5ca9b0|{V0F} cortou seu HP|e maximizou o ATAQUE!
+5ca9d8|{V0F} copiou as|mudanças de {V10}!
+5ca9f5|{V0F} se soltou de|{V00} de {V10}!
+5caa0d|{V0F} se livrou|do LEECH SEED!
+5caa21|{V0F} soprou|os SPIKES!
+5caa36|{V0F} fugiu da|batalha!
+5caa4b|{V0F} previu|um ataque!
+5caa61|{V10} recebeu|{V00}!
+5caa78|{V0F} escolheu|{V14} como destino!
+5caa94|{V00} ataca!
+5caaa1|{V0F} virou o|centro das atenções!
+5caac4|{V0F} começou|a se carregar!
+5caadd|NATURE POWER virou|{V14}!
+5caafa|O estado de {V0F}|voltou ao normal!
+5cab1a|{V10} sofreu|o TORMENT!
+5cab37|{V0F} está|se concentrando!
+5cab53|{V10} caiu|no TAUNT!
+5cab6a|{V0F} vai|ajudar {V10}!
+5cab82|{V0F} trocou|de item com o inimigo!
+5caba7|{V0F} recebeu|{V00}.
+5cabb7|{V10} recebeu|{V01}.
+5cabc7|{V0F} recebeu|{V00}.\p{V10} recebeu|{V01}.
+5cabe7|{V0F} copiou|{V19} de {V10}!
+5cabfa|{V0F} fez um pedido!
+5cac0a|O pedido de {V00}|se realizou!
+5cac1f|{V0F} criou raízes!
+5cac35|{V0F} absorveu|nutrientes pelas raízes!
+5cac5b|{V10} se firmou|com as raízes!
+5cac7e|{V0F} deu sono|em {V10}!
+5cac91|{V0F} derrubou|{V16} de {V10}!
+5caca9|{V0F} trocou de|habilidade com o inimigo!
+5cacd1|{V0F} selou|golpes do inimigo!
+5cacf3|{V0F} quer que o|inimigo sofra o GRUDGE!
+5cad1b|{V00} de {V0F} perdeu|todo o PP pelo GRUDGE!
+5cad46|{V0F} se cobriu|com {V14}!
+5cad60|{V14} de {V0F}|voltou pelo MAGIC COAT!
+5cad88|{V0F} espera o|golpe de um alvo!
+5cadae|{V10} roubou|o golpe de {V13}!
+5cadc5|O poder elétrico|diminuiu!
+5cade7|O poder do fogo|diminuiu!

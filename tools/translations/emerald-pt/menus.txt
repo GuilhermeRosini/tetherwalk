@@ -1,0 +1,654 @@
+# Emerald (English, USA/Europe): menus. Each line: the text's place in the ROM, |, the Portuguese. "|" is a line break, \p a new page.
+5e827c|NOVO JOGO
+5e8285|CONTINUAR
+5e828e|OPÇÕES
+5e8295|PRESENTE
+5e82a2|PRESENTE
+5e82af|EVENTOS
+5e82be|O Wireless Adapter não está|conectado.
+5e83c2|O save está corrompido. O|save anterior será carregado.
+5e8405|O save foi apagado por estar|corrompido ou danificado.
+5e8453|A bateria interna acabou.|Dá para jogar normalmente.\pMas os eventos que dependem do|relógio não vão acontecer.
+5e84ce|TEMPO
+5e855c|{KF80A}MOVER {KF800}OK {KF801}VOLTAR
+5e8574|{KF80A}MOVER {KF800}{KF801}VOLTAR
+5e8588|{KF800}SAIR
+5e858f|GAROTO
+5e8593|GAROTA
+5e8692|Isto é o que chamamos de “POKéMON”.{C0860}\p
+5e8723|COMPARADO COM 
+5e8735|Registrado na POKéDEX!
+5e875b|Procurando…|Aguarde.
+5e8773|Busca concluída.
+5e8785|Nenhum POKéMON encontrado.
+5e87a5|Procurar POKéMON com os|filtros escolhidos.
+5e87d6|Mudar a lista da POKéDEX.
+5e87ef|Voltar para a POKéDEX.
+5e8806|Escolha a POKéDEX.
+5e881f|Escolha a ordem da lista.
+5e8840|Pela primeira letra do nome.|Só POKéMON já vistos.
+5e887c|Pela cor do corpo.|Só POKéMON já vistos.
+5e88a6|Pelo tipo.|Só POKéMON que você tem.
+5e88c8|Procurar ou mudar.
+5e88df|HOENN
+5e88e9|NACIONAL
+5e88f6|POR NÚMERO
+5e8905|DE A A Z
+5e8911|MAIS PESADOS
+5e891f|MAIS LEVES
+5e892d|MAIS ALTOS
+5e893a|MAIS BAIXOS
+5e896b|VERM.
+5e896f|AZUL
+5e8974|AMAR.
+5e897b|VERDE
+5e8981|PRETO
+5e8987|MARROM
+5e898d|ROXO
+5e8994|CINZA
+5e8999|BRANCO
+5e899f|ROSA
+5e89a4|POKéDEX da região de HOENN
+5e89bb|POKéDEX nacional
+5e89d4|Os POKéMON aparecem pela ordem|do número.
+5e8a02|Os POKéMON vistos e capturados|aparecem em ordem alfabética.
+5e8a37|Os POKéMON que você tem, do|mais pesado ao mais leve.
+5e8a73|Os POKéMON que você tem, do|mais leve ao mais pesado.
+5e8aaf|Os POKéMON que você tem, do|mais alto ao mais baixo.
+5e8aea|Os POKéMON que você tem, do|mais baixo ao mais alto.
+5e8b26|TANTO FAZ
+5e8b35|NADA
+5e8b3e|Bem-vindo ao HALL DA FAMA!
+5e8c14|CAMPEÃO DA LIGA!|PARABÉNS!
+5e8c48|NOME
+5e8c53|O PROF. BIRCH está em apuros!|Solte um POKéMON e salve-o!
+5e8c90|Quer escolher este POKéMON?
+5e8cb4|VOAR para onde?
+5e8cc2|USAR
+5e8cc6|LARGAR
+5e8ccb|ATALHO
+5e8cd4|DAR
+5e8cd9|VER FICHA
+5e8ce3|CONFIRMAR
+5e8ceb|ANDAR
+5e8cf0|VOLTAR
+5e8cf7|VOLTAR
+5e8cfe|MOSTRAR
+5e8d0b|ITEM
+5e8d10|CARTA
+5e8d15|TIRAR
+5e8d1a|GUARDAR
+5e8d20|VER
+5e8d26|NADA
+5e8d2b|TIRAR
+5e8d62|Volta ao menu|anterior.
+5e8d80|O que você quer fazer?
+5e8d9b|DAR
+5e8dab|{V02} FICHAS
+5e8db4|FECHAR
+5e8dbe|{V02}|escolhido.
+5e8dce|Não dá para|escrever aqui.
+5e8de9|Não há|POKéMON.
+5e8dfe|Mover|{V02}|para onde?
+5e8e11|{V02} não pode ser segurado.
+5e8e27|{V02} não|serve aqui.
+5e8e42|Guardar quantos|{V02}?
+5e8e5a|Guardou {V03}|{V02}.
+5e8e6e|Não há espaço|para guardar.
+5e8e8e|Itens importantes|não podem ir|para o PC!
+5e8eb9|Isso é importante|demais para|jogar fora!
+5e8ee0|Jogar fora quantos|{V02}?
+5e8ef9|Jogou fora {V03}|{V02}.
+5e8f0e|Jogar fora|{V03}|{V02}?
+5e8f31|O conselho do PAI…|{V01}, tudo tem a sua hora e\lo seu lugar!{C09}
+5e8f6e|Não dá para descer da BIKE aqui.{C09}
+5e8f93|Hã?|O ITEMFINDER está reagindo!\pTem um item enterrado por aqui!{C09}
+5e8fdb|Oh!|O ITEMFINDER está tremendo muito!{C09}
+5e9002|… … … …Nada!|Nenhuma reação.{C09}
+5e9026|Suas FICHAS:|{V02}{C09}
+5e9037|Você ligou uma TM.
+5e9047|Você ligou uma HM.
+5e9058|Ela contém|{V02}.\pEnsinar {V02}|a um POKéMON?
+5e9080|{V01} usou|{V03}.{C09}
+5e9092|Mas o efeito do REPEL anterior|ainda não acabou.{C09}
+5e90c6|{V01} usou|{V03}.\pOs POKéMON selvagens serão atraídos.{C09}
+5e90f4|{V01} usou|{V03}.\pOs POKéMON selvagens vão se afastar.{C09}
+5e9125|A CAIXA está cheia.{C09}
+5e9138|PÓ: {V02}{C09}
+5e9149|o campo
+5e9153|a batalha
+5e915e|a LISTA
+5e916f|a loja
+5e9178|o PC
+5e91c0|Voltar para|{V02}.
+5e91ce|ITENS
+5e91d4|POKé BALLS
+5e91df|TMs e HMs
+5e91e9|FRUTAS
+5e91f1|ESPECIAIS
+5e9225|TAMANHO /
+5e922c|FIRMEZA /
+5e923a|Muito macia
+5e9244|Macia
+5e9249|Dura
+5e924e|Muito dura
+5e9258|Duríssima
+5e926b|FICHA DA FRUTA
+5e931d|PICANTE
+5e9323|SECO
+5e9327|DOCE
+5e932d|AMARGO
+5e9334|AZEDO
+5e9353|Jogar fora|{V02}?
+5e9367|{V02}|foi jogado fora.
+5e93c7|COMPRAR
+5e93cb|VENDER
+5e93d0|SAIR
+5e93d5|TEM: {V02}
+5e93e0|Sair da loja.
+5e93ef|{V02}? Claro.|Quantos você quer?
+5e9417|{V02}? Claro.|Quantos você quer?
+5e943f|{V02}? E você quer {V03}?|São ¥{V04}.
+5e9468|{V02}, certo?|São ¥{V03}. Vai querer?
+5e9493|Você quer {V02}?|São ¥{V03}. Tudo bem?
+5e94c5|Aqui está!|Muito obrigado.
+5e94e7|Obrigado!|Vou mandar para o seu PC.
+5e9510|Obrigado!|Vou mandar para o PC da sua casa.
+5e9539|Você não tem dinheiro suficiente.{C09}
+5e9558|Você não tem mais espaço para|este item.{C09}
+5e957f|Não há espaço para {V02}.{C09}
+5e959b|Posso ajudar em mais alguma|coisa?
+5e95c7|Posso ajudar em mais alguma coisa?
+5e95ea|Leve também uma PREMIER BALL.{C09}
+5e960f|{V03}? Ah, não.|Isso eu não posso comprar.{C09}
+5e962f|{V03}?|Quantos você quer vender?
+5e9654|Posso pagar ¥{V02}.|Tudo bem?
+5e9677|Entregou {V03}|e recebeu ¥{V02}.
+5e96a0|TROCAR
+5e96a6|ENVIAR
+5e96af|TROCAR
+5e96b6|RESUMO
+5e96c4|ENTRAR
+5e96ca|NÃO ENTRAR
+5e96d3|TIRAR
+5e96d8|LER
+5e96dd|TROCA
+5e96e6|ATQ. ESP.
+5e96ee|DEF. ESP.
+5e96f6|Não vai ter efeito nenhum.{C09}
+5e9712|Não dá para usar isto nesse|POKéMON.{C09}
+5e9738|{V02} não pode sair|da batalha!{C09}
+5e9754|{V02} já está|na batalha!{C09}
+5e976f|{V02} já foi|escolhido.{C09}
+5e978f|{V02} não tem mais|energia para lutar!{C09}
+5e97b2|Não dá para trocar o POKéMON|de {V02} por um seu!{C09}
+5e97e5|Um OVO não pode lutar!{C09}
+5e97fc|Só dá para usar isto depois de|ganhar uma nova INSÍGNIA.{C09}
+5e9830|No máximo {V02} POKéMON|podem entrar.{C09}
+5e9855|Mandar a CARTA retirada para o|seu PC?
+5e9877|A CARTA foi para o seu PC.{C09}
+5e9897|A CAIXA POSTAL do PC está cheia.{C09}
+5e98b4|Se tirar a CARTA, a mensagem|será perdida. Tudo bem?
+5e98ec|Tire a CARTA antes de dar um|item.{C09}
+5e991b|{V02} agora segura|{V03}.{C09}
+5e993a|{V02} já está segurando|{V03}.\pQuer trocar os dois itens?
+5e9980|{V02} não está|segurando nada.{C09}
+5e999d|Você pegou {V03}|de {V02}.{C09}
+5e99b8|A CARTA foi tirada do|POKéMON.{C09}
+5e99db|{V03} foi trocado|por {V02}.{C09}
+5e9a08|Este POKéMON já segura um item.|Não pode levar uma CARTA.{C09}
+5e9a40|A CARTA veio da CAIXA POSTAL.{C09}
+5e9a69|A BOLSA está cheia. Não deu|para tirar o item do POKéMON.{C09}
+5e9aa5|{V02} aprendeu|{V03}!
+5e9ab4|{V02} não é compatível|com {V03}.\pNão dá para aprender|{V03}.{C09}
+5e9ae9|{V02} quer aprender|{V03}.\pMas {V02} já sabe|quatro golpes.\pEsquecer um golpe para aprender|{V03}?
+5e9b5d|Desistir de ensinar|{V03}?
+5e9b76|{V02} não aprendeu|{V03}.{C09}
+5e9b96|Qual golpe deve ser esquecido?{C09}
+5e9bb8|1, {C080f}2, e{C080f}… {C080f}… {C080f}… {C080f}{C103800}Puf!\p{V02} esqueceu|{V03}.\pE…{C09}
+5e9c00|{V02} já sabe|{V03}.{C09}
+5e9c17|{V02} recuperou|{V03} de HP.{C09}
+5e9c3e|{V02} se curou do|veneno.{C09}
+5e9c5f|{V02} se curou da|paralisia.{C09}
+5e9c7c|{V02} acordou.{C09}
+5e9c8a|{V02} se curou da queimadura.{C09}
+5e9ca2|{V02} descongelou.{C09}
+5e9cb7|O PP foi recuperado.{C09}
+5e9ce0|{V02} ficou saudável.{C09}
+5e9cf5|O PP de {V02} subiu.{C09}
+5e9d0a|{V02} subiu para o|Lv. {V03}.
+5e9d25|{V02}: a base de {V03}|aumentou.{C09}
+5e9d45|{V02} ficou mais amigo.|A base de {V03} caiu!{C09}
+5e9d6d|{V02} adora você!|A base de {V03} caiu!{C09}
+5e9d90|{V02} ficou mais amigo.|{V03} não pode cair mais!{C09}
+5e9dbe|{V02} não está mais|confuso.{C09}
+5e9de1|{V02} não está mais|apaixonado.{C09}
+5e9e00|Jogar fora|{V02}?
+5e9e14|{V02}|foi jogado fora.{C09}
+5e9e43|Escolha um POKéMON.
+5e9e55|Mover para onde?
+5e9e64|Ensinar a quem?
+5e9e79|Usar em quem?
+5e9e8f|Dar a quem?
+5e9ea6|O que fazer?
+5e9ebc|Nada para CORTAR.
+5e9ed4|Não dá para SURFAR.
+5e9ee9|Você já está SURFANDO.
+5e9f01|Não serve aqui.
+5e9f16|Recuperar qual golpe?
+5e9f2a|Aumentar qual golpe?
+5e9f42|O que fazer?
+5e9f58|Ninguém pode lutar!
+5e9f6f|Escolha um POKéMON.
+5e9f81|Pouco HP…
+5e9f90|Precisa de {V02} POKéMON.
+5e9fa7|Não pode repetir POKéMON.
+5e9fc2|Não pode repetir itens.
+5e9fdb|A correnteza é muito forte!
+5e9ff9|Fazer o que com a CARTA?
+5ea010|Escolha ou VOLTE.
+5ea02a|Escolha e confirme.
+5ea046|Vamos pedalar!
+5ea05b|Já está em uso.
+5ea073|{V02} já está segurando|{V03}.
+5ea091|Inútil.
+5ea099|PODE
+5ea09e|1.º
+5ea0a4|2.º
+5ea0ab|3.º
+5ea0b1|PODE
+5ea0b6|NÃO PODE
+5ea0bf|PODE!
+5ea0c5|NÃO PODE!
+5ea0cf|JÁ SABE
+5ea0d7|TEM
+5ea0dc|NÃO TEM
+5ea0e7|4.º
+5ea126|Cancelar a batalha?
+5ea155|Cancelar o desafio?
+5ea16b|Quer fugir daqui e voltar para|{V02}?
+5ea196|Quer voltar ao último lugar de|cura, em {V02}?
+5ea1e8|É o seu único POKéMON|para lutar.
+5ea210|Esse POKéMON não pode ser|trocado agora.
+5ea234|Um OVO não pode ser trocado agora.
+5ea320|Isso não é um OVO.
+5ea33c|ATAQUE
+5ea343|DEFESA
+5ea34b|AT. ESP
+5ea353|DF. ESP
+5ea35b|VELOC.
+5ea365|TO/
+5ea378|TIPO/
+5ea37e|FORÇA
+5ea384|PRECISÃO
+5ea398|ESTADO
+5ea39f|EXP.
+5ea3ab|PRÓX. Lv
+5ea3b4|FITAS: {V02}
+5ea3c8|TROCAR
+5ea3cf|DADOS
+5ea3dc|ATRIBUTOS
+5ea3eb|GOLPES
+5ea3f8|CONCURSO
+5ea406|INFO
+5ea40b|Parece que este OVO ainda vai|demorar para chocar.
+5ea442|O que vai nascer daqui?|Ainda vai levar um tempo.
+5ea475|Ele se mexe às vezes.|Deve chocar logo.
+5ea4a2|Está fazendo barulho.|Vai chocar a qualquer momento!
+5ea4cb|Golpes de HM não podem ser|esquecidos agora.
+5ea4ec|Natureza {D00}{D02}{D01}{D05},|encontrado no {KF905}{D00}{D03}{D01},|{D00}{D04}{D01}.
+5ea516|Natureza {D00}{D02}{D01}{D05},|chocado no {KF905}{D00}{D03}{D01},|{D00}{D04}{D01}.
+5ea544|Natureza {D00}{D02}{D01}{D05},|recebido em uma troca.
+5ea56a|Natureza {D00}{D02}{D01}{D05},|recebido em um encontro|do destino no {KF905}{D00}{D03}{D01}.
+5ea5a8|Natureza {D00}{D02}{D01}{D05},|talvez encontrado no {KF905}{D00}{D03}{D01},|{D00}{D04}{D01}.
+5ea5db|Natureza {D00}{D02}{D01}{D05}
+5ea5eb|Natureza {D00}{D02}{D01}{D05},|encontrado por aí no {KF905}{D00}{D03}{D01}.
+5ea617|Natureza {D00}{D02}{D01}{D05},|chocado por aí no {KF905}{D00}{D03}{D01}.
+5ea647|Um OVO estranho que o casal da|CRECHE encontrou.
+5ea6ab|Um OVO curioso, recebido em|uma troca.
+5ea6d7|Um OVO recebido nas fontes|termais.
+5ea702|Um OVO estranho, recebido de|um viajante.
+5eab2d|DESLIGAR
+5eab36|DECORAÇÃO
+5eab41|ITENS
+5eab4e|CAIXA POSTAL
+5eab56|GUARDAR ITEM
+5eab63|RETIRAR ITEM
+5eab71|JOGAR FORA
+5eab7b|Guardar itens no PC.
+5eab92|Retirar itens do PC.
+5eabae|Jogar fora itens guardados no PC.
+5eabd1|Não há itens.{C09}
+5eabe7|Não há mais espaço|na BOLSA.
+5eac09|Retirar quantos|{V02}?
+5eac22|Retirou {V03}|{V02}.
+5eac35|LER
+5eac3a|PARA BOLSA
+5eac46|DAR
+5eac4b|Não há CARTAS.{C09}
+5eac63|O que fazer com a CARTA de|{V02}?
+5eac8d|A mensagem será perdida.|Tudo bem?
+5eacb5|A BOLSA está cheia.{C09}
+5eacc8|A CARTA voltou para a BOLSA|sem a mensagem.{C09}
+5ead04|PAI
+5ead08|MÃE
+5ead67|ENTRAR
+5ead6d|INFO
+5eae53|Já vi
+5eae5a|Ainda não
+5eae62|SIM
+5eae66|NÃO
+5eae6e|INDIVIDUAL
+5eae7c|DUPLA
+5eaea2|DESAFIAR
+5eaeac|INFO
+5eaef6|COMO PEDALAR
+5eaf02|COMO VIRAR
+5eaf0e|RAMPAS DE AREIA
+5eaf1b|EMPINAR
+5eaf24|SALTITAR
+5eaf2f|PULAR
+5eaf34|Gostei
+5eaf3e|Não gostei
+5eb02a|Excelente
+5eb034|Nem tanto
+5eb07e|Direita
+5eb084|Esquerda
+5eb13c|ITENS
+5eb142|ESPECIAIS
+5eb14c|POKé BALLS
+5eb157|TMs e HMs
+5eb161|FRUTAS
+5eb169|PC DE ALGUÉM
+5eb176|PC DA LANETTE
+5eb183|PC: {V01}
+5eb18b|HALL DA FAMA
+5eb198|DESLIGAR
+5eb25c|POKéDEX
+5eb264|POKéMON
+5eb26c|BOLSA
+5eb270|POKéNAV
+5eb279|SALVAR
+5eb27e|OPÇÕES
+5eb285|SAIR
+5eb2fc|NÃO
+5eb2ff|Vou lutar agora!
+5eb310|Ganhei!
+5eb317|Perdi!
+5eb31f|Não vou contar.
+5eb7db|Não lembro
+5eb7ea|SAIR
+5eb7ef|Sair das CAIXAS?
+5eb802|O que você quer fazer?
+5eb81a|Escolha um tema.
+5eb82f|Escolha o fundo.
+5eb843|{D00} escolhido.
+5eb853|Ir para qual CAIXA?
+5eb866|Guardar em qual CAIXA?
+5eb87c|{D00} foi guardado.
+5eb88e|A CAIXA está cheia.
+5eb89f|Soltar este POKéMON?
+5eb8b5|{D00} foi solto.
+5eb8c6|Tchau, {D00}!
+5eb8d3|Marque o POKéMON.
+5eb8e6|É seu último POKéMON!
+5eb900|Sua equipe está cheia!
+5eb913|Tem um POKéMON na mão!
+5eb92d|Qual você quer levar?
+5eb946|Não dá para soltar OVO.
+5eb960|Continuar nas CAIXAS?
+5eb979|{D00} voltou!
+5eb987|Será que ficou com saudade?
+5eb9ab|Tire a CARTA antes.
+5eb9c3|DAR a um POKéMON?
+5eb9d6|Item foi para a BOLSA.
+5eb9ee|A BOLSA está cheia.
+5eb9ff|Pôr este item na BOLSA?
+5eba19|{D00} segurado.
+5eba29|Trocou por {D00}.
+5eba38|CARTA não se guarda!
+5eba4e|VOLTAR
+5eba55|GUARDAR
+5eba5b|RETIRAR
+5eba64|TROCAR
+5eba6a|MOVER
+5eba6f|PÔR
+5eba75|RESUMO
+5eba7d|SOLTAR
+5eba85|MARCAR
+5eba8a|NOME
+5eba8f|IR PARA
+5eba94|FUNDO
+5eba9e|TIRAR
+5ebaa3|DAR
+5ebaa8|TROCAR
+5ebaaf|BOLSA
+5ebab3|INFO
+5ebab8|CENÁRIO 1
+5ebac2|CENÁRIO 2
+5ebacc|CENÁRIO 3
+5ebad6|OUTROS
+5ebadf|AMIGOS
+5ebae7|FLORESTA
+5ebaee|CIDADE
+5ebaf3|DESERTO
+5ebafa|SAVANA
+5ebb02|ROCHAS
+5ebb07|VULCÃO
+5ebb0f|NEVE
+5ebb14|CAVERNA
+5ebb19|PRAIA
+5ebb1f|MAR
+5ebb28|RIO
+5ebb2e|CÉU
+5ebb32|BOLINHAS
+5ebb3c|CENTRO
+5ebb47|MÁQUINA
+5ebb4f|SIMPLES
+5ebb71|RETIRAR POKéMON
+5ebb82|GUARDAR POKéMON
+5ebb92|MOVER POKéMON
+5ebb9f|MOVER ITENS
+5ebbaa|ATÉ MAIS!
+5ebbb2|Passar POKéMON das CAIXAS para|a sua equipe.
+5ebbde|Guardar POKéMON da equipe.
+5ebc04|Organizar os POKéMON das CAIXAS|e da equipe.
+5ebc35|Mover os itens dos POKéMON das|CAIXAS e da equipe.
+5ebc6c|Voltar ao menu anterior.
+5ebc89|Você só tem um POKéMON.
+5ebcad|Sua equipe está cheia!
+5ebcc1|CAIXA
+5ebcc5|Ver o mapa da região de HOENN.
+5ebce8|Ver os POKéMON em detalhe.
+5ebd01|Ligar para um TREINADOR.
+5ebd1c|Ver as FITAS recebidas.
+5ebd34|Guardar o POKéNAV.
+5ebd4a|Ninguém ganhou FITAS.
+5ebd83|Ver os POKéMON da equipe.
+5ebda2|Ver todos os POKéMON.
+5ebdbf|Voltar ao menu do POKéNAV.
+5ebe5f|N.º de contatos
+5ebe6e|N.º de batalhas
+5ebea8|ESTRATÉGIA
+5ebeb1|POKéMON
+5ebec3|APRESENTAÇÃO
+5ebed9|{KF800}ZOOM {KF801}VOLTAR
+5ebee9|{KF800}TUDO {KF801}VOLTAR
+5ebf39|{KF800}MENU {KF801}VOLTAR
+5ebf49|{KF800}OK {KF801}VOLTAR
+5ebf57|{KF801}VOLTAR
+5ebf73|{KF800}VER {KF801}VOLTAR
+5ebf84|{KF801}VOLTAR
+5ebf95|Esse TREINADOR está por perto.|Fale com ele pessoalmente!
+5ec017|LIGAR
+5ec01c|VER
+5ec022|VOLTAR
+5ec816|Não salvou. Verificando a cópia|de segurança… Aguarde.|{C0104}“Leva cerca de 1 minuto”
+5ec86f|A cópia está danificada ou a|bateria interna acabou.|Dá para jogar, mas não salvar.
+5ec8d4|{C0104}“Não dá para continuar o jogo.|Voltando à tela de título…”
+5ec917|Verificação concluída.|Tentando salvar de novo.|Aguarde.
+5ec94f|Jogo salvo.|{C0104}“Não dá para continuar o jogo.|Voltando à tela de título.”
+5ec9a2|Jogo salvo.|{C0104}“Aperte o botão A.”
+5ec9ec|Zerar o relógio?|A: Sim, B: Não
+5eca0d|Hora atual no jogo
+5eca22|Hora anterior no jogo
+5eca38|Acerte a hora.
+5eca4f|O relógio foi zerado.|Salvando os dados. Aguarde.
+5eca8a|Jogo salvo.
+5eca9a|Não salvou…
+5ecaa7|Não há save, então não dá para|acertar a hora.
+5eb60a|um filho
+5eb60e|uma filha
+5eec49|SIM
+5eec4d|NÃO
+5eecca|SIM
+5eecce|NÃO
+5ee491|SIM|NÃO
+5ee6d3|BOLSA
+5ee6f3|DESISTIR
+5ee6fa|PAUSA
+5ee6ff|SAFARI BALLS|Restam: {V02}
+5ee590|VEL. DO TEXTO
+5ee59b|CENAS DE LUTA
+5ee5a8|ESTILO DE LUTA
+5ee5b5|SOM
+5ee5bb|MOLDURA
+5ee5c8|BOTÕES
+5ee5d4|{C0106}{C0307}DEV.
+5ee5df|{C0106}{C0307}MÉD
+5ee5e9|{C0106}{C0307}RÁP.
+5ee5f4|{C0106}{C0307}SIM
+5ee5fd|{C0106}{C0307}NÃO
+5ee607|{C0106}{C0307}TROCA
+5ee613|{C0106}{C0307}FIXO
+5ee635|{C0106}{C0307}TIPO
+5ee68a|DIA
+5ee84f|HOENN
+5ee855|NACIONAL
+5ee8f7|Opa! Fisgou!
+5ee903|Um POKéMON mordeu a isca!{C09}
+5ee91e|Não mordeu nada…{C09}
+5ee933|Ele escapou…{C09}
+5ee942|{V03} vai|para {V02}.
+5ee959|Tchau, {V03}!
+5ee966|{V02} mandou {V04}.
+5ee977|Cuide bem de {V04}!
+5eeabe|SEU NOME?
+5eeac9|NOME?
+5eead3|Apelido de {V02}?
+5eeae2|Diga as palavras.
+5eeaf6|{KF80C}MOVER  {KF800}OK  {KF801}VOLTAR
+5eeb0b|Não dá para ligar daqui.
+5eed26|JOGADOR
+5eed2d|INSÍGNIAS
+5edcc3|JOGADOR
+5edcd7|INSÍGNIAS
+5ef8c2|Ensinar qual golpe a {V02}?
+5ef8da|Ensinar {V03}?
+5ef8f3|{V02} quer aprender|{V03}.\pMas {V02} não pode ter|mais de quatro golpes.\pEsquecer um golpe antigo para|aprender {V03}?
+5ef979|{C0820}1, {C080f}2, e {C080f}… {C080f}… {C080f}… {C080f}{C103800}Puf!\p
+5ef9a6|{V02} esqueceu {V04}.\pE…\p{V02} aprendeu {V03}.
+5ef9e6|Desistir de ensinar um golpe|novo a {V02}?
+5efa10|Qual golpe deve ser|esquecido?\p
+5efa56|FORÇA/
+5efa5d|PRECISÃO/
+5efa8f|Apagar todos os saves?
+5efaaa|Apagando os dados…|Aguarde.
+5efac6|A hora está certa?
+5efb47|PAI
+5efb4b|MÃE
+5efbc0|CAMPEÃO
+5ed5a5|{V02} nasceu do OVO!
+5ed5be|Quer dar um apelido para o|recém-nascido {V02}?
+5ed3c5|{D00} salvou o jogo.
+5e8264|OVO
+5e871b|SOM DE 
+5e8bdc|Os dados do HALL DA FAMA se perderam.
+5e8c00|HALL DA FAMA N.º {V02}
+5e9344|Guardar.
+5e937f|{V02} comeu|{V03}.{C09}
+5e9390|{V02} comeu feliz|{V03}.{C09}
+5e93a9|{V02} comeu sem vontade|{V03}.{C09}
+5ea0ee|Esse POKéMON não pode participar.{C09}
+5ea110|Não participar?
+5ea139|Voltar para a SALA DE ESPERA?
+5ea250|O POKéMON do outro TREINADOR|não pode ser trocado agora.
+5ea284|O outro TREINADOR não pode|aceitar esse POKéMON agora.
+5ea2b8|Não dá para trocar com esse|TREINADOR agora.
+5ea2e0|Não é o tipo de POKéMON que o|outro TREINADOR quer.
+5ea737|Apagar {V02}|do REGISTRO?
+5ea762|O registro foi apagado.{C09}
+5ea785|Não há REGISTRO.{C09}
+5ea7b1|DECORAR
+5ea7ba|GUARDAR
+5ea7cf|Colocar a decoração escolhida.
+5ea7f5|Guardar a decoração no PC.
+5ea81c|Jogar fora decorações.
+5ea83d|Não há decorações.{C09}
+5ea859|MESA
+5ea85e|CADEIRA
+5ea864|PLANTA
+5ea86a|ENFEITE
+5ea873|TAPETE
+5ea87e|BONECO
+5ea883|ALMOFADA
+5ea88b|OURO
+5ea890|PRATA
+5ea897|Colocar aqui?
+5ea8a6|Não dá para colocar aqui.
+5ea8bf|Parar de decorar?
+5ea8ea|Não cabem mais decorações.|O máximo é {V02}.
+5ea931|Não cabem mais decorações.|O máximo é {V02}.
+5ea9ae|Esta decoração não pode ficar|no seu quarto.
+5ea9e0|Esta decoração está em uso.|Não dá para jogar fora.
+5eaa14|{V02} vai para o lixo.|Tudo bem?
+5eaa3d|A decoração foi jogada fora.
+5eaa62|Parar de guardar decorações?
+5eaa81|Não há decoração aqui.
+5eaaa3|Devolver a decoração ao PC?
+5eaac5|A decoração voltou para o PC.
+5eaaec|Não há decorações em uso.{C09}
+5ead72|O que é CONCURSO?
+5ead84|Tipos de CONCURSO
+5eade7|CONCURSO DE FORÇA
+5eae04|GUARDAR
+5eae12|REGISTRO
+5eae1b|INFORMAÇÃO
+5eb1a0|INIMIGO
+5eb1f3|INDIVIDUAL
+5eb1fa|DUPLA
+5eb21d|ITEM
+5eb5b6|SEGUIR
+5eb5bc|GRAVAR
+5eb5c3|PAUSA
+5eb5c8|DESISTIR
+5eb69d|TERRAÇO
+5eb6a5|Agora no:
+5ebddb|Achar POKéMON legais.
+5ebdee|Achar POKéMON bonitos.
+5ebe06|Achar POKéMON fofos.
+5ebe19|Achar POKéMON espertos.
+5ebe2d|Achar POKéMON fortes.
+5ebe41|Voltar ao menu CONDIÇÃO.
+5ebef9|{KF800}CONDIÇÃO {KF801}VOLTAR
+5ebf0e|{KF800}MARCAS {KF801}VOLTAR
+5ebf22|{KF800}MARCAR {KF801}VOLTAR
+5ebf60|{KF800}FITAS {KF801}VOLTAR
+5ebf8d|NATUREZA/
+5ebfce|NA EQUIPE
+5ec00f|DESCONHEC.
+5ec030|FITAS {D00}
+5ec7e1|melhorou!
+5ec7ef|Nada mudou!
+5ec800|Ele não quer mais comer…
+5ecad8|Agora dá para acertar o relógio|do jogo.
+5ecb1b|Bom
+5ecb20|Muito bom
+5ecb34|Mais ou menos
+5ecb3a|Ruim
+5ecb3e|O pior
+5ecb48|picante
+5ecb4e|seco
+5ecb52|doce
+5ecb58|amargo
+5ecb5f|azedo

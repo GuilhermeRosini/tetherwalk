@@ -1,0 +1,205 @@
+# Emerald (English, USA/Europe): the start of the story. Lines are broken by the tool: only pages (\p) are written.
+2c8739|Ei! Não desista agora! Levante-se! Não perca a fé em você!
+2c877b|Isso! Você conseguiu! Você se esforçou para isso!
+2c87b4|Quer salvar o jogo?
+2c87d5|Já existe um jogo salvo. Quer salvar por cima dele?
+2c8810|SALVANDO… NÃO DESLIGUE O JOGO.
+2c8832|{V01} salvou o jogo.
+2c8845|ATENÇÃO!\pJá existe um save de outra aventura.\pSe você salvar agora, a outra aventura, com itens e POKéMON, será perdida para sempre.\pTem certeza de que quer salvar por cima do outro jogo?
+2c892a|Erro ao salvar.\pTroque a memória de segurança.
+2c8959|SALVANDO… NÃO DESLIGUE O JOGO.
+2c897b|Oi! Desculpe a demora!\pEste é o mundo dos POKéMON!\pMeu nome é BIRCH.\pMas todos me chamam de PROFESSOR POKéMON.\p
+2c8a1f|Este mundo é habitado por criaturas chamadas POKéMON.\pNós, humanos, vivemos com eles: às vezes como amigos de brincadeira, às vezes como colegas de trabalho.\pE, de vez em quando, nos unimos para batalhar contra outros.\pMas, apesar dessa amizade, não sabemos tudo sobre os POKéMON.\pNa verdade, existem muitos e muitos segredos sobre eles.\pPara desvendar esses mistérios, eu faço pesquisas. É esse o meu trabalho.\p
+2c8bd0|E você, quem é?
+2c8bdd|Você é um garoto? Ou é uma garota?
+2c8bff|Certo. Qual é o seu nome?
+2c8c1c|Então é {V01}{V05}?
+2c8c2a|Ah, claro!\pVocê é {V01}{V05}, que vai morar em LITTLEROOT, a minha cidade. Agora entendi!\p
+2c8c7a|Tudo pronto?\pA sua própria aventura está prestes a começar.\pTenha coragem e entre no mundo dos POKéMON, onde sonhos, aventuras e amizades esperam por você!\pEspero você mais tarde. Venha me ver no meu LABORATÓRIO.\p
+1e87e1|MÃE: Espere, {V01}!
+1e87f0|MÃE: {V01}! {V01}! Você já se apresentou ao PROF. BIRCH?\pOh! Que POKéMON mais fofo! Foi o PROF. BIRCH que deu? Que bom!\pVocê puxou mesmo ao seu pai. Você combina com os POKéMON!\pTome! Se vai sair em uma aventura, calce estes RUNNING SHOES.\pEles vão apressar o seu passo!
+1e8925|{V01} calçou os RUNNING SHOES.
+1e894f|MÃE: {V01}, esses tênis vieram com instruções.\p“Segure o botão B com os RUNNING SHOES para correr bem rápido!\p“Calce os RUNNING SHOES e corra ao ar livre!”
+1e8a03|… … … … … … … … … … … … … … … …\pE pensar que agora você tem o seu próprio POKéMON… Seu pai vai ficar tão feliz.\p…Mas tome cuidado. Se algo acontecer, volte para casa.\pVá em frente!
+1e8acf|Com um PC, dá para guardar itens e POKéMON.\pO poder da ciência é incrível!
+1e8b25|O PROF. BIRCH passa dias estudando no LABORATÓRIO e, de repente, sai pela natureza para pesquisar…\pQuando é que o PROF. BIRCH fica em casa?
+1e8bb8|Hã, hã, hã!\pSe você sair e entrar no mato, POKéMON selvagens vão pular!
+1e8c07|É perigoso sem ter o seu próprio POKéMON.
+1e8c3a|Hã, oi!\pTem POKéMON assustadores lá fora! Dá para ouvir os gritos!\pEu quero ver o que está acontecendo, mas não tenho POKéMON…\pVocê pode ir ver o que é para mim?
+1e8ce3|Você salvou o PROF. BIRCH! Que bom!
+1e8d07|Vai pegar POKéMON? Boa sorte!
+1e8d32|LITTLEROOT TOWN|“A cidade sem cor que a esconda.”
+1e8d69|LABORATÓRIO DO PROF. BIRCH
+1e8d83|CASA DE {V01}
+1e8d8e|CASA DO PROF. BIRCH
+1e8da2|PROF. BIRCH: Ora, ora, {V01}{V05}! Que belo trabalho você fez!\pEu sabia que você era especial desde que vi você, mas nunca esperei por isto.\pAh, sim. Você ainda tem a POKéDEX que eu dei?\pTenho algo para mostrar. Vamos ao meu LABORATÓRIO.
+1f7b24|MÃE: E então, {V01}?\pNão quer ver o seu próprio quarto?
+1f7b67|MÃE: {V01}.\pVá acertar o relógio do quarto.
+1f7b96|MÃE: Oh! {V01}, {V01}! Rápido! Venha rápido!
+1f7bbc|MÃE: Olhe! É o GINÁSIO DE PETALBURG! Talvez o PAI apareça!
+1f7bf1|MÃE: Ah… Acabou.\pAcho que o PAI apareceu, mas nós perdemos. Que pena.
+1f7c35|Ah, sim. Um amigo do PAI mora aqui na cidade.\pO nome dele é PROF. BIRCH.\pEle mora na casa ao lado. Vá até lá e se apresente.
+1f7cc3|MÃE: Até logo!
+1f7cd8|MÃE: Você se apresentou ao PROF. BIRCH?
+1f7d08|MÃE: Como vai, {V01}? Que carinha de cansaço.\pAcho bom você descansar um pouco.
+1f7d5c|MÃE: Cuide-se!
+1f7d73|MÃE: Oh? O PAI deu essa INSÍGNIA?\pEntão aqui vai algo da sua MÃE!
+1f7dbe|Não exagere, viu? Você sempre pode voltar para casa.\pForça!
+1f7e0e|MÃE: O que é isso? Um POKéNAV? Alguém da DEVON deu a você?\pQue tal registrar a sua mãe?\p… … …
+1f7e89|A MÃE foi registrada no POKéNAV.
+1f7ec6|REPÓRTER: …Foi a nossa reportagem direto do GINÁSIO DE PETALBURG.
+1f7f0f|Está passando um filme na TV.\pDois homens dançam nas teclas de um piano gigante.\pMelhor ir andando!
+1f7f66|São as instruções dos RUNNING SHOES.\p“Segure o botão B para correr com os RUNNING SHOES.\p“Amarre os RUNNING SHOES e caia na estrada!”
+1f8668|O relógio está parado…\pMelhor acertar e fazer andar!
+1f869a|MÃE: {V01}, gostou do seu novo quarto?\pÓtimo! Está tudo no lugar!\pEles também já terminaram a mudança lá embaixo.\pOs POKéMON de mudança são uma mão na roda!\pAh, veja se está tudo certo na sua mesa.
+1f877f|{V01} abriu o caderno.\pREGRA DE AVENTURA N.º 1 Abra o MENU com START.\pREGRA DE AVENTURA N.º 2 Guarde o progresso em SALVAR.\pO resto está em branco…
+1f8820|{V01} olhou de perto o mapa da região de HOENN.
+1f884f|É um Nintendo GameCube.\pHá um Game Boy Advance ligado nele, servindo de controle.
+1f8bc5|Oh, olá. E você, quem é?\p… … … … … … … … … … … … … … … … … …\pAh, você é {V01}{V05}, da casa ao lado! Oi!\pTemos {V02} com a sua idade.\pE estava querendo muito uma nova amizade.\pAcho que está lá em cima.
+1f8ca5|Tal pai, tal cria.\pMeu marido é tão louco por POKéMON quanto a nossa criança.\pSe não estiver no LABORATÓRIO, deve estar no meio do mato.
+1f8d37|Esse {V06}!\pAcho que os POKéMON ocupam tanto a cabeça que nem notou a sua visita, {V01}{V05}.
+1f8d93|Ah, {V06} saiu agora mesmo para a ROUTE 103.\pTal pai, tal cria. {V06} não consegue ficar em casa.
+1f8e01|Acho maravilhoso viajar com os POKéMON.\pMas volte para casa de vez em quando, para sua mãe saber que está bem.\pTalvez ela não diga, mas com certeza se preocupa com você, {V01}{V05}.
+1f8ec6|Hã? Quem… Quem é você?\p… … … … … … … … … … … … … … … …\pAh, você é {V01}{V05}. Então a mudança foi hoje.\pHã… Eu sou a MAY. Muito prazer!\pEu… Eu sonho em fazer amizade com POKéMON do mundo inteiro.\pMeu pai, o PROF. BIRCH, me falou de você, {V01}{V05}.\pEu torcia para você ser legal, {V01}{V05}, e para a gente ser amigo.\pAh, que bobagem, né? Eu… acabei de conhecer você, {V01}{V05}.\pHehehe…\pAh, não! Esqueci!\pEu tinha que ajudar meu pai a pegar POKéMON selvagens!\p{V01}{V05}, a gente se vê depois!
+1f959c|=1f8ec6
+1f90b4|Ei! Você…\pQuem é você?\pAh, você é a {V01}, não é? A nova vizinha, certo?\pEu não sabia que você era uma garota.\pMeu pai, o PROF. BIRCH, disse que você vinha de um LÍDER DE GINÁSIO, e achei que fosse um garoto.\pMeu nome é BRENDAN. Então, oi, vizinha!\pHã? Ei, {V01}, você não tem um POKéMON?\pQuer que eu pegue um para você?\pAh, droga, esqueci…\pEu tinha que ajudar meu pai a pegar POKéMON selvagens.\pFica para outra hora, tá?
+1f97b4|=1f90b4
+1f9262|Oi, vizinha!\pVocê já tem o seu próprio POKéMON?
+1f978a|POKéMON recuperados! Itens prontos, e…
+1f9962|POKéMON recuperados… Itens guardados, e…
+1f9991|É a POKé BALL de {V06}!\pMelhor deixar aí mesmo.
+1f99c9|MAY: {V01}{V05}!\pEu estava olhando a minha POKéDEX.\pAinda há muitos POKéMON que eu vi, mas não peguei.\pE há muitos outros que devem evoluir.\pOnde será que eu vou pegar POKéMON agora?
+1f9a9e|MAY: Onde será que eu vou pegar POKéMON agora?\pSeria engraçado a gente se encontrar por aí, {V01}{V05}!
+1f9b0d|BRENDAN: Ei, é você, {V01}.\pEu estava olhando a minha POKéDEX.\pSei que ainda faltam muitos POKéMON para pegar, mas ela já está ficando bem boa.\pOlhar esta POKéDEX me dá vontade de sair por aí de novo.
+1f9be7|BRENDAN: Está difícil decidir onde pegar POKéMON agora.\pEi, {V01}, se eu encontrar você por aí, a gente pode batalhar, se você quiser.
+1ebe9a|Ei! Você aí! Por favor! Socorro!\pNa minha BOLSA! Tem uma POKé BALL!
+1ebedf|A-Aonde você vai?! Não me deixe assim!
+1ebf12|PROF. BIRCH: Ufa…\pEu estudava os POKéMON no mato alto quando fui atacado.\pVocê me salvou. Muito obrigado!\pOh?\pOi, você é {V01}{V05}!\pAqui não é lugar de conversar. Passe no meu LABORATÓRIO depois, tá?
+1ebfdd|Se os POKéMON cansarem, leve-os a um CENTRO POKéMON.\pHá um CENTRO POKéMON aqui perto, em OLDALE TOWN.
+1ec04a|Os POKéMON selvagens pulam em você no mato alto.\pPara pegar POKéMON, é preciso entrar no mato e procurar.
+1ec1f8|WALLY: {V01}… Os POKéMON se escondem no mato alto, não é?\pOlhe só se eu consigo pegar um direitinho.\p…Opa!
+1ec271|WALLY: Consegui… É o meu… O meu POKéMON!
+1ec297|{V01}, obrigado! Vamos voltar ao GINÁSIO!
+1ec7a6|MAY: Vejamos… Os POKéMON da ROUTE 103 são…
+1ec7de|Ah, oi, {V01}{V05}!\p…Entendi, meu pai deu um POKéMON de presente a você.\pJá que estamos aqui, vamos fazer uma batalha rápida!\pVou mostrar como é a vida de TREINADOR.
+1ec881|Uau! Que demais! {V01}{V05}, você é bom nisso!
+1ec8ae|MAY: Acho que sei por que meu pai está de olho em você.\pVocê acabou de ganhar esse POKéMON e ele já gosta de você.\pVocê deve conseguir a amizade de qualquer POKéMON.\pBom, é hora de voltar para o LABORATÓRIO.
+1ec989|BRENDAN: Certo, então são este e aquele que vivem na ROUTE 103…
+1ec9ce|Ei, é você, {V01}!\p…Ah, é, meu pai deu um POKéMON a você.\pJá que estamos aqui, que tal uma batalha?\pVou ensinar o que é ser TREINADOR!
+1eca59|Hã, {V01}, você até que é boa.
+1eca79|BRENDAN: Acho que entendi. Já sei por que meu pai está de olho em você.\pVeja, seu POKéMON já gosta de você, e você acabou de ganhar.\p{V01}, acho que você faria amizade com qualquer POKéMON.\pVamos voltar para o LABORATÓRIO.
+1ecb73|Meu POKéMON está exausto… Eu devia ter trazido uma POTION…
+1ecbb5|Cruzando o mar por aqui, há um atalho para OLDALE TOWN.\pFufufu, útil, não é?
+1e91c0|Oi! Eu trabalho em uma LOJA POKéMON.\pVocê pode vir comigo?
+1e91fd|Esta é a LOJA POKéMON. É só procurar o telhado azul.\pVendemos muitas coisas, como as POKé BALLS para pegar POKéMON.\pTome, fique com isto. É uma cortesia da loja.
+1e92af|A POTION serve a qualquer hora. Às vezes é ainda mais útil do que um CENTRO POKéMON.
+1e9313|Aaaaah! Espere! Não entre aqui, por favor.\pAcabei de achar as pegadas de um POKéMON raro!\pEspere até eu terminar o desenho, tá?
+1e939a|Acabei de achar as pegadas de um POKéMON raro!\pEspere até eu terminar o desenho, tá?
+1e93f8|Terminei o desenho das pegadas de um POKéMON raro.\pMas descobri que eram só as minhas pegadas…
+1e9462|MAY: {V01}{V05}! Por aqui! Vamos logo para casa!
+1e948a|BRENDAN: Vou voltar para o LABORATÓRIO. {V01}, venha logo também.
+1e94da|OLDALE TOWN|“Onde as coisas mal começam.”
+1fa4e2|Hã? O PROF. BIRCH?\pO PROF. está em trabalho de campo. Ou seja, não está aqui.\pAh, deixe eu explicar o que é trabalho de campo.\pÉ estudar as coisas na natureza, nos campos e nas montanhas, e não em um laboratório.\pO PROF. não gosta de ficar na mesa. Ele prefere sair e viver as coisas em vez de ler sobre elas aqui dentro, no laboratório.
+1fa6ce|O PROF. BIRCH estuda onde e como vivem os POKéMON.\pO PROF. adora a ajuda de {V06}. Há muito carinho ali.
+1fa74d|PROF. BIRCH: Então, {V01}{V05}.\pSeu pai me falou muito de você.\pSoube que você ainda não tem o seu próprio POKéMON.\pMas você batalhou agora há pouco com muita classe!\pAcho que você tem mesmo o sangue do seu pai!\pAh, sim. Como agradecimento por me salvar, quero que fique com o POKéMON que você usou.\p{V01} recebeu {V02}!
+1fa8b1|PROF. BIRCH: Já que é assim, que tal dar um apelido para {V02}?
+1fa8f6|PROF. BIRCH: Se você se dedicar e ganhar experiência, acho que vai dar um TREINADOR e tanto.\p{V06} também estuda os POKéMON enquanto me ajuda.\p{V01}{V05}, não acha uma boa ideia ir ver {V06}?
+1fa9d5|PROF. BIRCH: Ótimo! {V06} também vai gostar.\pPeça a {V06} para ensinar o que é ser TREINADOR.
+1faa35|PROF. BIRCH: Ah, não seja assim. Vá conhecer a minha cria.
+1faa74|PROF. BIRCH: {V06}? Foi para casa, acho.\pOu está no meio do mato de novo…\pSe você ou seu POKéMON cansarem, descansem em casa.
+1fab22|PROF. BIRCH: Ah, oi, {V01}{V05}!\pSoube que você venceu {V06} na primeira tentativa. Excelente!\p{V06} me ajuda nas pesquisas há muito tempo.\p{V06} já tem uma longa história como TREINADOR.\pTome, {V01}{V05}. Pedi isto para a minha pesquisa, mas acho que você deve ficar com esta POKéDEX.
+1fac32|{V01} recebeu a POKéDEX!
+1fac4b|PROF. BIRCH: A POKéDEX é uma máquina que registra sozinha os POKéMON que você encontra ou captura.\p{V06} leva a sua para todo lado.\pSempre que {V06} pega um POKéMON raro e registra na POKéDEX, vai me procurar no trabalho de campo, só para me mostrar.
+1fad6f|PROF. BIRCH: Inúmeros POKéMON esperam por você!\pArgh, que vontade de voltar ao trabalho de campo!
+1fadd7|MAY: Uau, {V01}{V05}! Você também ganhou uma POKéDEX!\pQue legal! Igual a mim! Também tenho algo para você!
+1fae40|MAY: É divertido ter muitos POKéMON!\pVou procurar por toda parte, porque quero POKéMON diferentes.\pSe eu achar um fofinho, pego com as minhas POKé BALLS!
+1faef3|Oh? Sua BOLSA está cheia.
+272640|Volte sempre!
+27265a|{V01} ligou o PC.
+27266f|Qual PC você quer acessar?
+27268c|Você acessou o PC DE ALGUÉM.
+2726a3|Sistema de CAIXAS aberto.
+2726c2|Você acessou o PC de {V01}.
+2726d4|Você acessou o PC da LANETTE.
+2726eb|Olá, este é o CENTRO POKéMON.\pNós recuperamos seus POKéMON cansados.\pQuer que eles descansem?
+272768|Certo, vou ficar com seus POKéMON por uns segundos.
+272798|Obrigada por esperar.\pSeus POKéMON estão totalmente recuperados.
+2727db|Volte sempre!
+2727f5|Olá, este é o CENTRO POKéMON.\pNós recuperamos seus POKéMON cansados.\pVocê gostaria de…
+2729c0|Certo, vou ficar com seus POKéMON por uns segundos.
+2729f0|Obrigada por esperar.
+272a07|Volte sempre!
+272a21|Olá!\pEm que posso ajudar?
+272a3f|Volte sempre!
+272a52|Olá, {V01}{V05}!\pEm que posso ajudar?
+272a78|Você recebeu {V03}!
+272a89|A BOLSA está cheia…
+272a9a|{V01} guardou {V03} em {V04}.
+272abf|{V01} achou {V03}!
+272ad0|Que pena! A BOLSA está cheia…
+272aea|{V01} guardou {V03} na BOLSA.
+272b09|Você recebeu {V03}!
+272b1a|Que pena! Não há espaço para mais {V03}…
+272b48|{V03} foi para o PC.
+272b6a|“Itens escolhidos para você!” LOJA POKéMON
+272b9e|“Recupere seus parceiros!”|CENTRO POKéMON
+272c98|Um item da BOLSA pode ir para o SELECT, como atalho.
+272d87|{V01} ligou o PC.
+272d9c|A conexão foi cancelada.
+272de3|{V01} não tem mais POKéMON que possam lutar!\pTudo escureceu para {V01}!
+272e0f|{V02} {V03}: registrado no POKéNAV.
+272f07|Seu POKéMON talvez tenha o POKéRUS.\pPouco se sabe do POKéRUS, só que são seres microscópicos que se prendem aos POKéMON.\pDizem que o POKéMON com ele cresce muito bem.
+294513|Se você tem POKéMON, então você é TREINADOR POKéMON de verdade! Não pode recusar o meu desafio!
+29457c|Arrgh, perdi… Eu devia ter treinado mais o meu…
+2945ac|Olha só. Se você é forte, devia ter me avisado antes!
+2945eb|Venho me esforçando desde a última vez que nos vimos.\pQuero batalhar de novo. Pode me registrar no POKéNAV?
+1dc91b|Viu? Este é o GINÁSIO de PETALBURG.
+1dc93e|Esta é a placa do GINÁSIO. Procure por ela em outras cidades.
+1dc985|Meu rosto aparece na água.\pÉ um sorriso cheio de esperança…\pOu talvez um olhar sério, que luta contra o medo…\pO que você vê no seu rosto?
+1dca30|Digamos que você tenha seis POKéMON. Se pegar mais um…\pEle vai sozinho para uma CAIXA, pelo PC.
+1dcaaa|GINÁSIO POKéMON DE PETALBURG|LÍDER: NORMAN|“Um homem em busca de poder!”
+1dcaf1|PETALBURG CITY|“Gente e natureza, lado a lado.”
+1dcb23|CASA DO WALLY
+1dcb31|Com licença!\pDeixe eu adivinhar: pelas suas roupas, você é TREINADOR POKéMON?
+1dcb82|… … … … … …\pBom, talvez não. Suas roupas nem estão sujas.\pOu você está começando agora, ou não batalha.
+1dcc09|Ando pelo mundo atrás de TREINADORES de talento.\pDesculpe tomar o seu tempo.
+1e86bc|MÃE: {V01}, chegamos!\pDeve ter sido cansativo vir no caminhão com a mudança.\pBom, esta é LITTLEROOT TOWN.\pO que achou? É a nossa nova casa!\pTem um ar antigo, mas parece um bom lugar para viver, não acha?\pE você vai ter o seu próprio quarto, {V01}! Vamos entrar.
+1f7a1c|MÃE: Viu, {V01}? Aqui dentro também é bonito, não é?
+1f7a46|Os POKéMON da mudança carregam tudo e ainda limpam depois. Que mão na roda!\p{V01}, seu quarto fica lá em cima. Vá ver!\pO PAI comprou um relógio novo para marcar a nossa mudança. Não se esqueça de acertar a hora!
+1fbe8f|Quando a batalha começa, o primeiro POKéMON da lista sai na frente.\pPor isso, quando tiver mais POKéMON na equipe, experimente mudar a ordem deles de vez em quando.\pIsso pode dar vantagem a você.
+1fbf6d|Batalhando, os POKéMON sobem de nível e ficam mais fortes.
+1fbfb0|Se os seus POKéMON ficarem mais fortes, você vai poder ir bem mais longe daqui, para conhecer outros lugares.
+1fc059|Aquele PC ali no canto é para todos os TREINADORES POKéMON.\pClaro que você também pode usar!
+1fc0cd|Os CENTROS POKéMON são ótimos!\pVocê pode usar quantas vezes quiser, e é tudo de graça. Não precisa se preocupar com nada!
+1fc148|O CLUBE SEM FIO POKéMON do segundo andar abriu há pouco.\pMas dizem que ainda estão fazendo ajustes.
+1fc1b9|O CLUBE SEM FIO POKéMON do segundo andar abriu há pouco.\pEu já fui trocar POKéMON.
+1fc2b2|O vendedor disse que acabaram. Não dá para comprar POKé BALLS.
+1fc2f3|Vou comprar um monte de POKé BALLS e pegar um monte de POKéMON!
+1fc338|Se o POKéMON perder todo o HP, ele desmaia e não pode mais batalhar.\pPara isso não acontecer, recupere o HP dele com uma POTION.
+1ebe8f|S-socorro!
+1ec2c0|Eu… não sou muito alto, então afundo no mato alto.\pO mato entra no meu nariz e… Fuafuafuafuafua…\pAtchim!
+1ec32e|Eu vou pegar um montão de POKéMON!
+1e918e|Quero descansar, então estou salvando o jogo.
+1faf08|MAY: Onde será que eu vou procurar POKéMON agora?
+1faf3f|BRENDAN: Hã… Então você também ganhou uma POKéDEX.\pNesse caso, tome. Fique com estas.
+1faf8e|BRENDAN: Sabe, é mais divertido ter um monte de POKéMON.\pVou explorar tudo por aí para achar POKéMON diferentes.\pSe eu achar um bem legal, pode apostar que vou pegar com as POKé BALLS.
+1fa641|O PROF. não gosta de ficar na mesa. Ele prefere sair e viver as coisas em vez de ler sobre elas aqui dentro, no laboratório.
+2042df|Você é… Ah, deve ser {V01}{V05}, não é?\pObrigado por brincar com o WALLY outro dia.\pEle tem a saúde frágil desde bebê.\pEle vai passar um tempo com nossos parentes em VERDANTURF TOWN.\pO ar de lá é bem mais limpo do que o daqui.\pHã? Onde está o WALLY? Ele já foi, o nosso WALLY.\pPor onde será que ele anda agora?
+20444d|Como será que está o nosso WALLY?
+204732|O WALLY ficou tão feliz quando contou que pegou um POKéMON.\pFazia tempo que eu não via um sorriso daqueles.
+2057a2|PAI: Hm?\pOra, se não é {V01}! Então a mudança já acabou?\pÉ uma surpresa você chegar até aqui sem ajuda.\pAh, entendi. Seus POKéMON estão com você.\pHm… Então acho que você vai ser TREINADOR como eu, {V01}.\pQue ótima notícia! Vou torcer muito por você!
+2058b1|Hã… Eu… Eu queria ter um POKéMON, por favor…
+2058db|PAI: Hm? Você é… Ah, sim. Você é o WALLY, certo?
+205910|WALLY: Eu vou morar com meus parentes em VERDANTURF TOWN.\pAchei que ia me sentir sozinho, então queria levar um POKéMON.\pMas eu nunca peguei um POKéMON. Não sei como se faz…
+2059d8|PAI: Hm. Entendi.
+2059e8|PAI: {V01}, você ouviu, não é?\pVá com o WALLY e ajude-o a pegar um POKéMON em segurança.
+205a46|WALLY, tome. Empresto o meu POKéMON.\pWALLY recebeu um ZIGZAGOON!
+205a89|WALLY: Uau! Um POKéMON!\pPAI: Hm. Leve também uma POKé BALL. Boa sorte!\pWALLY recebeu uma POKé BALL!
+205af4|WALLY: Uau! Muito obrigado!
+205b0f|{V01}… Você vem mesmo comigo?
+205b32|PAI: E aí, deu certo?
+205b4c|WALLY: Deu, sim, obrigado. Aqui está o seu POKéMON.\p{V01}, obrigado por ir comigo.\pFoi por causa de vocês que consegui pegar o meu POKéMON.\pPrometo que vou cuidar muito bem dele.\pAh! Minha mãe está esperando. Preciso ir!\pTchau, {V01}!
+205c40|PAI: Agora…\p{V01}, se quer ser um TREINADOR forte, aqui vai o meu conselho.\pVá para RUSTBORO CITY, depois desta cidade.\pLá, desafie a LÍDER DE GINÁSIO, ROXANNE.\pDepois dela, vá a outros GINÁSIOS e vença os LÍDERES.\pJunte as INSÍGNIAS deles, entendeu?\pClaro, eu também sou LÍDER. Um dia nós vamos batalhar, {V01}.\pMas só quando você ficar mais forte.
+205db4|PAI: Hm? Você não vai ao GINÁSIO de RUSTBORO CITY?\pNão tem graça batalhar com quem está começando.\p{V01}, quero que me desafie quando estiver bem mais forte.\pVamos batalhar quando você tiver quatro INSÍGNIAS, certo?
+1dc837|Onde foi parar o nosso WALLY?\pTemos que ir para VERDANTURF TOWN daqui a pouco…
+1dc881|Oi! Será que você… está começando como TREINADOR?\pSabe o que os TREINADORES POKéMON fazem quando chegam a uma cidade nova?\pPrimeiro, olham que tipo de GINÁSIO ela tem.

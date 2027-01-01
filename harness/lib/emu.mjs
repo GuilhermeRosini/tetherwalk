@@ -81,6 +81,8 @@ if ok then loader.migrate_state(env); ok, err = loader.install(env) end
 if ok then ok, err = coop.client:_cp_sound(true) end
 return ok and "migrated" or ("stale " .. tostring(err))`;
 
+let started = 0; // the games started with the client, for COOP_GAME_LANGUAGE
+
 export class Emu {
   // opts: { name, scripts: [.lua paths], sav: path of the .sav (default .local/<name>.sav) }
   static async start({ name, scripts = [], sav, rom = ROM } = {}) {
@@ -123,6 +125,9 @@ export class Emu {
     await e._reply(); // "=OK ready ..." after loading the ROM and the startup scripts
     // netbytes: the host's `frames` also waits for the bytes written to the game and reports what the game wrote
     if (SETTLE || TLS_ROOM) { const r = await e.cmd('nodelay').catch(() => null); e.nodelay = r !== null; e.netbytes = /\bnetbytes\b/.test(r ?? ''); }
+    // COOP_GAME_LANGUAGE="pt" or "pt,en": the language of the game's own texts, one per game in the order they start, as the app asks it
+    const languages = (process.env.COOP_GAME_LANGUAGE ?? '').split(',').filter(Boolean);
+    if (languages.length && e.client) await e.lua(`coop.language("${languages[started++ % languages.length]}")`);
     return e;
   }
 
