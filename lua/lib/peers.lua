@@ -23,7 +23,7 @@ M.CLASSES = {
   tw = "broadcast",
   tx = "broadcast",
   ts = "broadcast", th = "broadcast", tm = "broadcast", ig = "broadcast", te = "broadcast", td = "broadcast",
-  ru = "broadcast", ro = "broadcast", rt = "broadcast", rd = "broadcast", ck = "broadcast", cl = "broadcast", cg = "broadcast", sc = "broadcast",
+  ru = "broadcast", ro = "broadcast", rt = "broadcast", rd = "broadcast", nq = "broadcast", ck = "broadcast", cl = "broadcast", cg = "broadcast", sc = "broadcast",
   sk = "broadcast", iv = "broadcast", ix = "broadcast", iy = "broadcast", sf = "broadcast", sf_no = "broadcast", sb = "broadcast", sb_a = "broadcast", lf = "broadcast", pk = "broadcast",
   bb = "broadcast",
   away = "broadcast", -- this seat's app went to the background (on) or came back

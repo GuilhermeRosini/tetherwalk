@@ -759,7 +759,7 @@ function Coop:_gift_done(res)
   else
     self.env.log(string.format("partner delivery: type %d, %d -> %d", g.msg.k, g.msg.i, res))
     self:_once_got(g.msg, res)
-    local text = gifts.describe(g.msg, res, self:_names())
+    local text = not g.msg.nc and gifts.describe(g.msg, res, self:_names()) or nil
     if text and not (res == 1 and (g.msg.late or 0) > 1) then self:notify(text) end
   end
 end

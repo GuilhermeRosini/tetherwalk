@@ -4,6 +4,7 @@
 -- the wheel goes up and down. The game knows only its buttons, so the mouse plays them: each frame this reads where the cursor and the
 -- options are, and presses what brings the one to the other. It writes nothing in the game's memory, and its presses are added to
 -- the player's own before anything else looks at them (Coop:on_keys_read), so every rule for the keys holds for the mouse too.
+-- Held where there is no menu, the left button is A held: a message runs fast until it is let go.
 -- The way it works follows menu_mouse.cpp of Mario Party Trinity Online (by GuilhermeRosini, GPL-3.0).
 local romselect = require("lib.romselect")
 local DATA = require("data.mouse")
@@ -23,12 +24,14 @@ function M.new(mem) return setmetatable({ mem = mem, held = 0, hold = 0, rest = 
 local function u16(s, i) return s:byte(i + 1) | s:byte(i + 2) << 8 end
 local function u32(s, i) return u16(s, i) | u16(s, i + 2) << 16 end
 
---- What the mouse did, in the game's 240x160: "move", "left", "right", "up", "down"; "off" forgets it
+--- What the mouse did, in the game's 240x160: "move", "left", "let" (the left button is up again), "right", "up", "down"; "off" forgets it
 function M:event(what, x, y)
   if what == "off" then
-    self.at, self.goal, self.queue = nil, nil, {}
+    self.at, self.goal, self.queue, self.down = nil, nil, {}, false
     return
   end
+  if what == "let" then self.down = false; return end
+  if what == "left" then self.down = true end
   if x then self.at = { x = x, y = y } end
   if what == "move" then self.moved = true
   elseif #self.queue < 4 then self.queue[#self.queue + 1] = { what = what, x = x, y = y } end
@@ -210,7 +213,7 @@ function M:over(frame)
   return self.on or false
 end
 
-function M:press(k) self.held, self.hold, self.rest = k, M.HOLD, 2 end
+function M:press(k) self.held, self.hold, self.rest, self.grip = k, M.HOLD, 2, false end
 
 --- The buttons the mouse holds in this frame
 function M:keys(frame)
@@ -219,8 +222,14 @@ function M:keys(frame)
   if self.hold > 0 then
     self.hold = self.hold - 1
     if self.hold > 0 then return self.held end
-    self.held = 0
+    self.look_grip = frame + M.LOOK
   end
+  if self.grip and self.down and not self.queue[1] then
+    if frame < self.look_grip then return self.held end
+    self.look_grip = frame + M.LOOK
+    if not (self.d and self:screen()) then return self.held end -- a menu that opened is for the pointer
+  end
+  self.held, self.grip = 0, false
   if self.rest > 0 then self.rest = self.rest - 1; return 0 end
   if not (self.goal or self.moved or self.queue[1]) then return 0 end
   self.d = DATA[romselect.current and romselect.current.id]
@@ -234,7 +243,7 @@ function M:keys(frame)
     self.goal, self.moved, g = nil, false, nil
     if e.what == "right" then self:press(B)
     elseif e.what == "up" or e.what == "down" then if s then self:press(e.what == "up" and UP or DOWN) end
-    elseif not s then self:press(A) -- a message is read on, a person is talked to
+    elseif not s then self:press(A); self.grip = true -- a message is read on, a person is talked to
     else
       local to = s.pick(e.x, e.y)
       if to then g = { id = s.id, to = to, click = true, tries = 0, steps = 0, since = frame }

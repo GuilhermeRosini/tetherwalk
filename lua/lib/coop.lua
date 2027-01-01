@@ -516,7 +516,7 @@ function Coop:_frame()
   -- restarted: the game this client was in is gone (a reset) until the patch is in again, and the save loaded meanwhile
   -- is not a write to send; its story is told once it is taken in (Coop:_new_life)
   local restarted = self.life and not self.ingame
-  if self.state_due and self.in_room and self.partner_present and not ql and not undoing and not restarted then
+  if self.state_due and self.in_room and self.partner_present and not ql and not undoing and not restarted and not self.nc then
     local f, v = self.save:flags_raw(), self.save:vars_raw()
     if f and v then
       -- What was written with no partner in the room (a dropped connection) is told by the snapshot alone, and weighed there with
@@ -528,6 +528,7 @@ function Coop:_frame()
       else self:_story_scan(f, v) end
       self:_league_tell() -- the one thing written alone that no snapshot tells
       local msg = flagsync.snapshot_message(self:_with_owed(f), v)
+      msg.nw = self:_nc_says() -- whether its player is new, and where one would start (lib/coop/newcomer.lua)
       msg.pz = 1 -- this build sends its puzzle pieces as they change in "individual" too (lib/coop/puzzle.lua)
       msg.zb, self.state_zb = self.state_zb, nil -- the answer to the partner's "zb"
       self.told_again = self.tell_again and self.told_again + 1 or 0
@@ -563,6 +564,7 @@ function Coop:_frame()
     self:_apply_state()
     if hosts and self:_story_of_host() ~= hosts then self:_story_met() end
   end
+  self:_nc_tick(pos)
   self.extras:tick()
   self:_options_tick()
 
@@ -634,6 +636,7 @@ require("lib.coop.pair_battle")
 require("lib.coop.cage")
 require("lib.coop.own")
 require("lib.coop.continue")
+require("lib.coop.newcomer")
 require("lib.coop.rules")
 require("lib.coop.starters")
 require("lib.coop.save")

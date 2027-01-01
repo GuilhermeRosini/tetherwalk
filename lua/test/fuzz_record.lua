@@ -33,6 +33,8 @@ local HAND = {
   '{"t":"sy","k":1,"g":1,"m":2,"l":3,"n":2,"x":5,"y":6}', '{"t":"th","h":true}', '{"t":"tm","a":"continue"}',
   '{"t":"tm","a":"ask","pick":"new"}', '{"t":"tw","g":1,"m":2,"l":3,"x":5,"y":6,"d":2}', '{"t":"tx","g":1,"m":2,"l":3}',
   '{"t":"vl","c":["ff5f0000000000000000000000000000"]}', '{"t":"zb","k":"134217728:4"}',
+  '{"t":"nq"}', '{"t":"state","flags":"' .. ("00"):rep(300) .. '","vars":"' .. ("00"):rep(512) .. '","nw":{"g":1,"c":0,"d":0,"l":0,"h":[1,0,4,7]}}',
+  '{"t":"state","flags":"' .. ("00"):rep(300) .. '","vars":"' .. ("00"):rep(512) .. '","nw":{"g":0,"c":3,"d":1,"l":24,"h":[2,2,7,4]}}',
   '{"t":"wv","on":true}', '{"t":"wv","on":false}', '{"t":"wo","k":"on"}', '{"t":"wo","k":"no"}',
 }
 local peers -- only the types of the protocol (a test hands other tables to the JSON writer too)

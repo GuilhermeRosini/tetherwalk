@@ -28,6 +28,8 @@ M.FLAG, M.ITEM = 1, 2
 --   again: whose var is there keeps their own; a giver who is there passes it clear, so the receiver finds the thing.
 -- bag: those of `left` whose giver hands over a thing of the bag nobody else is given: with a full pocket the giver keeps it (M.live).
 -- things: { [mark] = item }, those of `left` whose item is delivered to the partner too (a key item, an HM): the mark goes in with it.
+-- born: vars of each player's own that the game's first minutes write, for a new player who skips them (lib/coop/newcomer.lua): the value that says they are over;
+--   pairs: flags of the boy's house and of the girl's.
 -- live: as `give`, for M.live alone.
 M.EMERALD = {
   dex = 0x861,
@@ -61,6 +63,7 @@ M.EMERALD = {
   one_of = { 0x14F, 0x150 },
   scenes = { { 0x5A, 5, 3, n = 1 } }, -- the Great Ball for the Devon Goods
   spent = { { 269, 0x95 }, { 274, 0xBD } },
+  born = { vars = { 0x82, 0x8C }, value = 2, pairs = { { 0x2DF, 0x2E0 }, { 0x2F6, 0x2F7 }, { 0x2F9, 0x2FA }, { 0x310, 0x311 }, { 0x331, 0x332 } } }, -- VAR_LITTLEROOT_HOUSES_STATE_*: 2, the neighbours have met; 3 is what follows the title (lib/title.lua)
 }
 M.FRLG = {
   dex = 0x829,

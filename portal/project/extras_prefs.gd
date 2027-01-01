@@ -22,7 +22,7 @@ const CATALOG: Array[Dictionary] = [
 		"values": [["off", "Off"], ["sound", "A short sound"], ["vibration", "Vibration (Android)"], ["both", "Sound and vibration"]]},
 	{"id": "fast_forward", "kind": "choice", "default": 1, "page": "My game", "heading": "Speed", "label": "Game speed (fast-forward)",
 		"desc": "With a partner, the game runs faster only once everyone in the room has asked for it, at the slowest speed asked for. It goes back to normal when a partner waits for you; pair battles and shared scenes stay at normal speed unless every player fast-forwards (shared scenes also need \"Speed up shared scenes\" on for all).",
-		"values": [[1, "Off"], [2, "x2"], [3, "x3"], [4, "x4"], [8, "x8"]]},
+		"values": [[1, "Off"], [2, "x2"]]},
 	{"id": "fast_scenes", "kind": "bool", "default": false, "page": "My game", "label": "Speed up shared scenes",
 		"desc": "When every player fast-forwards and has this on, shared story scenes play faster. Nothing is skipped."},
 ]

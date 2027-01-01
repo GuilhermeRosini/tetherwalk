@@ -11,6 +11,7 @@
 --   vl ps pm iu lq la cs ct pk    the pair battle's turn traffic (lib/pair.lua); pk is its keepalive
 --   tq ta tn tp tr tc tk tz       trades (lib/trade.lua); sg sr sv sx are the joint save's asks and answers (coop/save.lua)
 --   tm ts th ig          the screen sync of a new game's intro (lib/screen.lua), with a `k` on "ta"; tb: a box pressed; te: a shared scene ended; td: what a seat of three back from a cut is told
+--   nq                   a new player has chosen a starter: the partner's story is asked for (coop/newcomer.lua; `nw` on "state")
 --   gf                   a delivery for both players (lib/gifts.lua); rd: the story digest {h, p}; sd: the joint save counter
 --   ru ro rt             the host's shared rules, its own-randomizer mode bits and seed, and its randomizer flags and trainer id
 --   rq ra                a change of a shared setting asked of the host, and its answer
@@ -44,6 +45,7 @@ local FROM_PEER = { pos = true, flags = true, state = true, pb = true, pb_ok = t
   ff = true,
   nm = true, ns = true, nt = true, ne = true, sy = true, fq = true, bb = true, rm = true,
   rf = true, bc = true, bk = true, bw = true, bi = true, ov = true, bz = true, bs = true, wv = true, wo = true,
+  nq = true, -- a new player's game asks for the story it is about to take (lib/coop/newcomer.lua)
   cg = true, -- the cage match (lib/coop/cage.lua)
   away = true } -- the reserve's commands (lib/coop_reserve.lua)
 for t in pairs(trade.TYPES) do FROM_PEER[t] = true end

@@ -257,21 +257,13 @@ func _initialize() -> void:
 	await frames(30)
 	ok("play_starts", shown != null and shown.core != null and shown.frames > 0 and shown.screen.texture != null)
 	ok("no_coop_core", main.core == null and not main.lobby.visible)
-	# held Space fast-forwards here as in any game, on top of the speed that stays; letting go is all it takes
-	var hold := func(down: bool) -> void:
-		var e := InputEventKey.new()
-		e.keycode = KEY_SPACE
-		e.physical_keycode = KEY_SPACE
-		e.pressed = down
-		Input.parse_input_event(e)
-		Input.flush_buffered_events()
-	var stays: String = shown.speed_button.text
-	hold.call(true)
+	# the speed button turns x2 on and off here as in any game
+	shown._cycle_speed()
 	await frames(3)
-	ok("hold_runs_fast", shown.speed_badge.visible and shown.speed_badge.text == "x4" and shown.speed_button.text == stays, shown.speed_badge.text)
-	hold.call(false)
+	ok("speed_on", shown.speed_badge.visible and shown.speed_badge.text == "x2", shown.speed_badge.text)
+	shown._cycle_speed()
 	await frames(3)
-	ok("hold_let_go", not shown.speed_badge.visible and shown.speed_button.text == stays and not shown.menu.visible)
+	ok("speed_off", not shown.speed_badge.visible and not shown.menu.visible)
 	var source_text := FileAccess.get_file_as_string("res://screens/modified_play.gd") + FileAccess.get_file_as_string("res://screens/modified_screen.gd")
 	ok("no_script_loaded", not source_text.contains("load_script(") and not source_text.contains("run_lua(") and not source_text.contains("lua_main"))
 	shown.back()

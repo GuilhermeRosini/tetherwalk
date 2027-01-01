@@ -17,6 +17,7 @@ const Lang := preload("res://lang.gd")
 const NoticeFilter := preload("res://notice_filter.gd")
 const ChoiceDialog := preload("res://choice_dialog.gd")
 const Notices := preload("res://notices.gd")
+const ObsState := preload("res://obs_state.gd")
 const PartnerSafety := preload("res://partner_safety.gd")
 const Portal := preload("res://portal.gd")
 const Settings := preload("res://settings.gd")
@@ -198,7 +199,7 @@ func _leave_room() -> void:
 	shell.menu.hide()
 
 # The extras choices (and whether the OBS view wants the game's snapshot) go to the running client
-# the one-tap speed button (touch pad, F): x1 -> x2 -> x3 -> x4 -> x8 -> x1. It writes the same fast_forward preference the Extras
+# the one-tap speed button (touch pad, F): x1 <-> x2. It writes the same fast_forward preference the Extras
 # page shows, so both stay in step; the client is told at once.
 # With a partner in the room it asks: the speed runs once both have it (speed_pact.gd).
 func _cycle_speed() -> void:
@@ -218,7 +219,7 @@ var _speed_core := 0 # the game it is of
 # The slowest and the fastest wish of the partners, (0, 0) with none
 func _partner_wish() -> Vector2i:
 	var x: Variant = shell.status.get("x")
-	return Vector2i(int(x.get("fl", 0)), int(x.get("fp", 0))) if x is Dictionary else Vector2i.ZERO
+	return Vector2i(Portal.wish_of(x.get("fl", 0)), Portal.wish_of(x.get("fp", 0))) if x is Dictionary else Vector2i.ZERO
 
 func _speed_partner() -> String:
 	return Lang.t("Partner") if shell.trio_room.active else shell.boxes_ctl._partner_name()
@@ -232,10 +233,8 @@ func _speed_button() -> String:
 			return Gamepad.token_text(token, pad.active_family())
 	return Lang.t("the speed button") if OS.has_feature("mobile") else Gamepad.key_label(pad.speed_keycode())
 
-# Every frame (not while the hold key is down: that wish is not a choice)
+# Every frame
 func _speed_pact_tick(now: int) -> void:
-	if speed_hold:
-		return
 	if shell.core != null and shell.core.get_instance_id() != _speed_core:
 		_speed_core = shell.core.get_instance_id()
 		speed_pact = SpeedPact.new()
@@ -257,32 +256,7 @@ func _choose_speed(factor: int) -> void:
 	_send_extras()
 	_show_speed(shell.extras_prefs.value("fast_forward"), Portal.fast_factor(shell.extras_prefs.value("fast_forward"), shell.status.get("x"), false))
 
-var _speed_window := {} # Portal.speed_window: how x8 is doing
-var _speed_braked_told := false # said once per session
-
-# Every tick: a device that does not keep up with x8 goes back to x4 by itself
-func _watch_speed(fast: int, delta: float, ran: int) -> void:
-	_speed_window = Portal.speed_window(_speed_window, fast, delta, ran)
-	if not _speed_window.slow:
-		return
-	_choose_speed(4)
-	if not _speed_braked_told:
-		_speed_braked_told = true
-		shell.panels_ctl._notice(Lang.t("This device cannot keep up with x8: back to x4"))
-
 var _speed_held_told := false # said once per session
-
-var speed_hold := false # the hold-to-fast-forward key or button is down (main.gd _process)
-
-# The speed of the held key: x4, or the chosen one when that is faster (holding never slows the game down)
-func _held_speed() -> int:
-	return maxi(4, int(shell.extras_prefs.value("fast_forward")))
-
-# Held: the client is told that speed, so it works out what the current state and the partner allow; the preference stays as it is
-func _set_speed_hold(on: bool) -> void:
-	if on != speed_hold:
-		speed_hold = on
-		_send_extras()
 
 var _speed_ran := false # the chosen speed has run faster than x1 once
 var _speed_scene_told := false # said once per session
@@ -332,8 +306,7 @@ func _send_extras() -> void:
 # The game reads the route guide while its page is open or the OBS view runs (the OBS card shows what the player revealed). The
 # streamer panel alone asks for the snapshot only (it draws no route guide: a phone does not read it for nothing).
 func _extras_call() -> String:
-	var call: String = shell.extras_prefs.lua_call(shell.obs_ctl.wants_data(), shell.route_guide != null or shell.obs_ctl.is_on(), shell.ach_on).replace("coop.extras({", "coop.extras({ag=true,")
-	return call.replace("ff=%d" % int(shell.extras_prefs.value("fast_forward")), "ff=%d" % _held_speed()) if speed_hold else call
+	return shell.extras_prefs.lua_call(shell.obs_ctl.wants_data(), shell.route_guide != null or shell.obs_ctl.is_on(), shell.ach_on).replace("coop.extras({", "coop.extras({ag=true,")
 
 func _quit_to_lobby() -> void:
 	CrashLog.note("game", "quit to menu")
@@ -746,6 +719,7 @@ func _on_status(st: Dictionary) -> void:
 		if wkey != "":
 			ask_who(wq)
 	shell.last_who_key = wkey
+	_ask_starter(st.get("nc"))
 	if shell.route_guide != null:
 		shell.route_guide.refresh(st)
 	var ref: Variant = shell.settings_view.get("refused", {})
@@ -824,6 +798,31 @@ func _settle_friend(room: String) -> void:
 	var pair := str(v.get("p", ""))
 	if v.get("together") == true and pair != "" and shell.friends.settled(shell.server_text, room, pair, v.get("nw") == true, shell.playing_local):
 		shell.roms_ctl._save_cfg()
+
+# A new player in a game that is well on its way picks a starter (lua/lib/coop/newcomer.lua); nq = {l: level, s: [names], b: [what they
+# grew from], i: [icons, hex of the player's own ROM]}. Asked until it is answered, and taken away with the partner.
+func _ask_starter(nq: Variant) -> void:
+	var on: bool = nq is Dictionary and nq.get("s") is Array and nq.get("b") is Array and nq.s.size() == 3 and nq.b.size() == 3
+	var key := "%s|%s" % [nq.get("l", 5), ",".join(nq.s)] if on else ""
+	if key == shell.last_nc_key:
+		return
+	shell.last_nc_key = key
+	for d in ChoiceDialog.pending():
+		if str(d.opts.get("name", "")) == "D59":
+			d.dismiss()
+	if not on:
+		return
+	var icons := {}
+	var h := {}
+	for i in 3:
+		h["pick_%d" % (i + 1)] = func(): shell.core.run_lua("coop.newcomer(%d)" % (i + 1))
+		var png := ObsState.icon_png(nq.i[i]) if nq.get("i") is Array and nq.i.size() == 3 else PackedByteArray()
+		var img := Image.new()
+		if not png.is_empty() and img.load_png_from_buffer(png) == OK:
+			img.resize(64, 64, Image.INTERPOLATE_NEAREST)
+			icons["pick_%d" % (i + 1)] = ImageTexture.create_from_image(img)
+	Notices.open("D59", shell, {"level": int(nq.get("l", 5)), "names": nq.s.map(func(n): return NoticeFilter.name_for(str(n))),
+		"from": nq.b.map(func(n): return NoticeFilter.name_for(str(n))), "icons": icons, "interrupts": true}, h)
 
 func ask_who(who: Dictionary) -> void:
 	_on_event({"code": "who_asked", "who": who_name(who), "risk": who.get("risk", false), "back": who.get("back", false)})

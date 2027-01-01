@@ -52,6 +52,13 @@ func _init() -> void:
 	m.take(click(MOUSE_BUTTON_WHEEL_DOWN, 420, 200), size)
 	m.tick("glove", core, false)
 	ok("the_buttons", core.calls[1].contains("'left',100,50") and core.calls[1].contains("'right'") and core.calls[1].contains("'down'"), core.calls[1])
+	var up := click(MOUSE_BUTTON_LEFT, 5, 200)
+	up.pressed = false
+	m.take(up, size)
+	m.take(up, size)
+	m.tick("glove", core, false)
+	ok("let_go_beside_the_picture", core.calls.size() == 3 and core.calls[2].count("'let'") == 1, str(core.calls))
+	core.calls.pop_back()
 	m.take(click(MOUSE_BUTTON_LEFT, 5, 200), size)
 	var finger := click(MOUSE_BUTTON_LEFT, 420, 200)
 	finger.device = InputEvent.DEVICE_ID_EMULATION

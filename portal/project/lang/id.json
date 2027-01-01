@@ -186,9 +186,6 @@
  "Sound and vibration": "Suara dan getar",
  "Speed": "Kecepatan",
  "x2": "x2",
- "x3": "x3",
- "x4": "x4",
- "x8": "x8",
  "Partner %d": "Partner %d",
  "A clip is already being saved.": "Sebuah klip sedang disimpan.",
  "Clips are turned off in Settings.": "Klip dimatikan di Pengaturan.",
@@ -2190,7 +2187,6 @@
  "Player 2": "Pemain 2",
  "What you have not saved in the game (START > SAVE) may be lost.": "Yang belum kamu simpan di dalam game (START > SAVE) bisa hilang.",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Partnermu main lebih lambat: kalian main di kecepatan sama selagi bisa saling lihat",
- "This device cannot keep up with x8: back to x4": "Perangkat ini tidak kuat di x8: kembali ke x4",
  "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Menu dan adegan bersama berjalan pada kecepatan normal, begitu juga battle berpasangan, kecuali partnermu juga mempercepat. Kecepatan pilihanmu kembali setelahnya",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "Menunggu partnermu... (menyambung ulang ke Wi-Fi host)",
  "Waiting for your partner... (opening your Wi-Fi again)": "Menunggu partnermu... (membuka Wi-Fi-mu lagi)",
@@ -2403,10 +2399,7 @@
  "The keys the game reads on a keyboard, or on a controller that acts as a keyboard. Pick Assign, then press the key you want (Esc cancels, and is always the menu).": "Tombol yang dibaca game di keyboard, atau di controller yang berfungsi sebagai keyboard. Pilih Atur, lalu tekan tombol yang kamu mau (Esc membatalkan, dan selalu untuk menu).",
  "Press a key...": "Tekan tombol...",
  "Reset the game keys": "Reset tombol game",
- "The key that changes the game speed (x1 to x4). The keys the game uses are not allowed.": "Tombol pengubah kecepatan game (x1 sampai x4). Tombol yang dipakai game tidak boleh.",
- "Fast-forward (hold)": "Maju cepat (tahan)",
  "Not assigned": "Belum ditetapkan",
- "The game runs as fast as it can while this key is held down. Your chosen speed stays as it is.": "Game berjalan secepat mungkin selama tombol ini ditahan. Kecepatan pilihanmu tidak berubah.",
  "Add your own copy of this game in another language to be able to switch.": "Tambahkan salinan game ini milikmu dalam bahasa lain agar bisa berpindah.",
  "Game language": "Bahasa game",
  "This game is in %s. Your saved game can go on with your copy in another language.": "Game ini berbahasa %s. Simpananmu bisa dilanjutkan di salinanmu dalam bahasa lain.",
@@ -2963,5 +2956,8 @@
  "Connected. Starting the game...": "Terhubung. Memulai permainan...",
  "Found the other person. Connecting...": "Orang lain ditemukan. Menghubungkan...",
  "Waiting for the other person...": "Menunggu orang lain...",
- "Looking for the room...": "Mencari room..."
+ "Looking for the room...": "Mencari room...",
+ "Choose your first Pokémon": "Pilih Pokémon pertamamu",
+ "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Partnermu sudah jauh di dalam cerita. Kamu bergabung dari sana, dengan Pokémon pilihanmu di level %d, serta beberapa Poké Ball dan Potion.",
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Tombol untuk menyalakan dan mematikan kecepatan x2. Tombol yang dipakai game tidak diperbolehkan."
 }

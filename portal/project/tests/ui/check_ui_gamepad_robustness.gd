@@ -528,16 +528,14 @@ func speed_logic(path: String) -> void:
 	# one key never does two jobs after a reset: the game's defaults come first
 	g2.set_game_key("A", KEY_C)
 	g2.speed_key = "E"
-	g2.hold_key = "Q"
 	g2.set_game_key("B", KEY_V)
 	g2.reset_keys()
-	ok("reset_keys_frees_speed_and_hold", g2.speed_key == "F" and g2.hold_key == "" and g2.is_game_key(KEY_E), "%s / %s" % [g2.speed_key, g2.hold_key])
+	ok("reset_keys_frees_speed", g2.speed_key == "F" and g2.is_game_key(KEY_E), g2.speed_key)
 	g2.speed_key = "T"
 	g2.set_game_key("A", KEY_F)
 	g2.reset_speed_key()
 	ok("reset_speed_gives_the_game_key_its_place", g2.speed_key == "F" and g2.key_code("A") == KEY_T and not g2.is_game_key(KEY_F), "%s / %d" % [g2.speed_key, g2.key_code("A")])
 	g2.reset_keys()
-	g2.reset_hold_key()
 	# a cfg written: no speed_key, a map with no Speed entry; the defaults appear and the other bindings stay
 	var old := ConfigFile.new()
 	old.set_value("gamepad", "layout", "label")
@@ -794,7 +792,7 @@ func gamepad_in_the_portal() -> void:
 	var page: Node = screen.tabs.get_child(4)
 	ok("pad_page_lists_the_controller", find_all(page, "Label", []).any(func(l): return l.text.begins_with("Connected: Test pad")))
 	var rows := find_all(page, "Button", []).filter(func(b): return String(b.name).begins_with("assign_"))
-	ok("pad_page_has_a_row_per_gba_key", rows.size() == 29, str(rows.size())) # ten GBA keys + Speed + hold + two signals + Menu on the pad, ten keyboard keys, the keyboard's Speed, hold and signal keys
+	ok("pad_page_has_a_row_per_gba_key", rows.size() == 27, str(rows.size())) # ten GBA keys + Speed + two signals + Menu on the pad, ten keyboard keys, the keyboard's Speed and signal keys
 	ok("pad_page_speed_rows", page.find_child("assign_Speed", true, false) != null and page.find_child("assign_speed_key", true, false) != null and page.find_child("reset_speed_key", true, false) != null)
 	ok("pad_page_option_rows", find_all(page, "CheckBox", []).filter(func(c): return not String(c.name).begins_with("listen_")).size() == 1 and find_all(page, "OptionButton", []).size() == 3 and find_all(page, "HSlider", []).size() == 5)
 	# remap from the page

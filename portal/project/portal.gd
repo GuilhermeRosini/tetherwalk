@@ -50,12 +50,30 @@ static func paced(clock: float, delta: float, queued: int, rate: int, audio_aliv
 	return {"frames": n, "clock": clock - n / GBA_FPS}
 
 
-## The fast-forward factors there are; anything else from a setting or a status line is not one of them
-const SPEEDS: Array[int] = [1, 2, 3, 4, 8]
+## The sound of `fast` times the frames in the time of one: each run of `fast` samples becomes their average, so the music plays faster and
+## higher. `rest` is what was left over last time. Returns {audio, rest}.
+static func sped(audio: PackedVector2Array, fast: int, rest: PackedVector2Array) -> Dictionary:
+	if fast <= 1:
+		return {"audio": audio, "rest": PackedVector2Array()}
+	var all := rest + audio
+	var out := PackedVector2Array()
+	out.resize(all.size() / fast)
+	var at := 0
+	for i in out.size():
+		var sum := Vector2.ZERO
+		for k in fast:
+			sum += all[at + k]
+		at += fast
+		out[i] = sum / fast
+	return {"audio": out, "rest": all.slice(at)}
 
-## The one-tap speed button's cycle: x1 -> x2 -> x3 -> x4 -> x8 -> x1
+
+## The fast-forward factors there are; anything else from a setting or a status line is not one of them
+const SPEEDS: Array[int] = [1, 2]
+
+## The speed button turns the one fast speed on and off
 static func next_speed(choice: int) -> int:
-	return SPEEDS[(SPEEDS.find(choice) + 1) % SPEEDS.size()] # not one of them: find gives -1, so x1
+	return SPEEDS[-1] if choice == 1 else 1
 
 
 ## The fast-forward factor in force: the player's choice (SPEEDS) only while the client says it is safe
@@ -72,37 +90,20 @@ static func speed_held(choice: int, x: Variant, covered: bool) -> bool:
 	return choice > 1 and not covered and x is Dictionary and x.get("ff", false) == true and _speed_cap(x) < _speed_of(choice)
 
 
-## The factor a number stands for: 8 is 8, anything else stays within 1-4
+## The factor a number stands for: a partner with an older version may ask for more
 static func _speed_of(n: int) -> int:
-	return n if n == SPEEDS[-1] else clampi(n, 1, 4)
+	return clampi(n, 1, SPEEDS[-1])
+
+
+## A partner's wish (x.fl, x.fp: JSON numbers), 0 with no partner
+static func wish_of(n: Variant) -> int:
+	return _speed_of(int(n)) if int(n) > 0 else 0
 
 
 ## x.fm, the limit the client reports (a JSON number), no limit without one
 static func _speed_cap(x: Dictionary) -> int:
 	var m: Variant = x.get("fm")
 	return _speed_of(int(m)) if m is int or m is float else SPEEDS[-1]
-
-
-const BRAKE_WINDOW_S := 3.0 # seconds of continuous x8 play that are judged together
-const BRAKE_HOLDS := 0.85 # the share of the frames due that a device holding x8 runs
-const BRAKE_TICK_S := 0.1 # one tick counts for this much time at most: a single hiccup does not decide
-
-
-## The brake of the top factor: one tick at the running factor `fast` that lasted `delta` and ran `ran` frames, added to the
-## window so far ({} to start). Returns the new window; its "slow" is true once, when a whole window of continuous x8 ran
-## fewer than BRAKE_HOLDS of the frames that were due. Any other running factor (partner, scene, panel) starts it over.
-static func speed_window(win: Dictionary, fast: int, delta: float, ran: int) -> Dictionary:
-	var out := {"s": 0.0, "due": 0.0, "ran": 0, "slow": false}
-	if fast != SPEEDS[-1]:
-		return out
-	var step := minf(delta, BRAKE_TICK_S)
-	var s: float = win.get("s", 0.0) + step
-	var due: float = win.get("due", 0.0) + step * GBA_FPS * fast
-	var done: int = win.get("ran", 0) + ran
-	if s < BRAKE_WINDOW_S:
-		return {"s": s, "due": due, "ran": done, "slow": false}
-	out.slow = done < due * BRAKE_HOLDS
-	return out
 
 
 ## the client, unchanged. In an export: the lua/ folder shipped next to the executable (libmgba opens scripts by plain file

@@ -1019,6 +1019,7 @@ func _play(room: String, server := "", local := false, solo := false, prefer := 
 	shell.last_refused_n = 0
 	shell.last_req_key = ""
 	shell.last_who_key = ""
+	shell.last_nc_key = ""
 	shell.had_partner = false
 	shell.link_quality.clear()
 	shell.link_quality.told = false

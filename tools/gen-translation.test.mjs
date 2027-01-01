@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { encode, facts, paginate, readSource, wrap } from './gen-translation.mjs';
+import { encode, facts, packedEnd, paginate, readSource, wrap } from './gen-translation.mjs';
 
 const width = (s) => s.replace(/\\[pl]|\|/g, '').length * 6;
 
@@ -24,6 +24,18 @@ test('a story text keeps the number of presses of the game\'s', () => {
   assert.ok(wrap(words, width).every((l) => width(l) <= 208));
   assert.ok(wrap(words, width, 184).every((l) => width(l) <= 184), 'a phone call has a narrower box');
   assert.equal(facts(encode(paginate(words, 3, width, 184))).presses, 3);
+});
+
+test('a packed picture is told from other data, so that no address is looked for inside it', () => {
+  // 32 bytes: 8 as they are, then 24 copied from 8 before
+  const picture = Buffer.from([0x10, 32, 0, 0, 0x00, 1, 2, 3, 4, 5, 6, 7, 8, 0xc0, 0x90, 0x07, 0x90, 0x07, 0xff, 0xff, 0xff, 0xff]);
+  assert.equal(packedEnd(picture, 0), 18);
+  const text = Buffer.from(picture);
+  text[0] = 0x11;
+  assert.equal(packedEnd(text, 0), 0, 'another header');
+  const far = Buffer.from(picture);
+  far[15] = 0x20;
+  assert.equal(packedEnd(far, 0), 0, 'a copy from before the beginning');
 });
 
 test('every line of the sources is readable and no place comes twice', () => {

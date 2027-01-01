@@ -145,6 +145,7 @@ local function emit_status(force)
     paused = paused, reconnecting = reconnecting, waiting = waiting, settings = view,
     invite = c.view and c.view.invite, hint = c.view and c.view.hint, saves = c:saves_view(), x = c:x_view(),
     trio = trio, battle = battle, pick = pick, rc = rc, al = c:alone_view(), ov = c:ov_view(), leash = c:leash_view(), watch = c:watch_view(), screen = c:screen_view(), selftest = test,
+    nc = c:nc_view(), -- a new player's choice of a starter (lib/coop/newcomer.lua)
   })
   if force or s ~= last_status then
     last_status = s
@@ -216,6 +217,7 @@ coop = {
   cp_who = function(yes, q) return c:cp_who(yes == true, q) end, -- the player's answer to "Is this <name>?" (the status line's saves.who)
   cp_back = function(p) local ok, why = c:cp_back(p); if not ok then c:cp_refused("back", why) end; return ok end, -- the player asks to go back to the saves of an older pair (the status line's saves.backs)
   cp_prefer = function(id) c:cp_prefer_id(id) end,       -- a save picked before entering (the Local screen)
+  newcomer = function(i) return c:newcomer(i) end, -- a new player's starter, 1 to 3 (the status line's `nc`)
   go_partner = function() return c:go_partner() end,      -- The Menu's "Go to my partner" (a warp to the partner's tile)
   -- TXT1 (lib/gamebox.lua): the texts in the game's own message box. textbox(on): the setting (the portal's Settings; bare mGBA: type
   -- coop.textbox(true) in the scripting console, for this session); box(text): a notice of the portal's, in the box when it is on

@@ -67,7 +67,6 @@ func _keyboard(pad: Gamepad, talk_key: bool) -> void:
 		var also := " / " + Gamepad.key_label(Gamepad.RUN_KEY) if k == "B" and pad.run_key_on() else ""
 		_row(_button_name(k), Gamepad.key_label(pad.key_code(k)) + also)
 	_row(Lang.t("Speed"), Gamepad.key_label(pad.speed_keycode()))
-	_row(Gamepad.action_name(Gamepad.HOLD), Gamepad.key_label(pad.hold_keycode()) if pad.hold_key != "" else Lang.t("Not assigned"))
 	for i in Gamepad.SIGNAL_ACTIONS.size():
 		_row(Gamepad.action_name(Gamepad.SIGNAL_ACTIONS[i]), Gamepad.key_label(pad.signal_keycode(i)) if pad.signal_keys[i] != "" else Lang.t("Not assigned"))
 	_row(Lang.t("Menu in a game, one step back elsewhere"), "Esc")
@@ -125,7 +124,6 @@ static func _button_name(k: String) -> String:
 		"Left": return Lang.t("Left")
 		"Right": return Lang.t("Right")
 		"Speed": return Lang.t("Speed")
-		"HoldSpeed": return Lang.t("Fast-forward (hold)")
 		"Menu": return Lang.t("Menu")
 	return k
 

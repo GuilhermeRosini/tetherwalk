@@ -1221,6 +1221,22 @@ Story mode "individual" only, with stories that differ (`rd`).
   fossil they revived, that fossil again, or a key item they handed over (`continue_marks.had`). It is asked when the `gf` arrives, before
   the partner's own mark does; the Pokémon is not asked about while the randomizer changes gift Pokémon.
 
+## A new player in an advanced game
+
+Two players, story "together" (`lua/lib/coop/newcomer.lua`). A game is new when its party is empty and its partner has a team and the Pokédex.
+The join merge would tell it "the starter was given", and nobody would ever give one, so neither side merges until the new player has chosen.
+
+- **`nw`, on `state`** (optional): `c` Pokémon in the party, `d` 1 with a Pokédex, `l` average level of the team, `g` gender (0 or 1), `h` the
+  place where the game heals last, `[group, map, x, y]`. Without it (an older build) the join merge is the one it always was.
+- **`nq`** (no fields): the new player has chosen and asks for the partner's story as it is now. The answer is a `state`. Asked again every 300
+  frames until it comes.
+- **Order.** The story is taken whole, with the items it assumes; the starter, 10 Poké Balls and 5 Potions are queued as gifts; the game goes to
+  the partner's `h`. Until then the new game's own `flags` are not sent, and the partner drops any that come.
+- **Level.** The partner's average minus 2, at least 5. The species follows the game's own table of evolutions by level.
+- **Nothing is saved on the way**: closed in the middle, it is a new game again and the question comes back.
+- **Status line.** `nc {l, s, b, i}`: the level, the three names, the starters they come from, and their icons as hex from the player's ROM.
+- **Lua call.** `coop.newcomer(i)`, `i` from 1 to 3. The app's dialog (D59) has no way back: a choice has to be made.
+
 ## Continue my game
 
 - One player offers the story of their saved game; the partner goes on from there with their own team, boxes, money and Pokédex. Separate

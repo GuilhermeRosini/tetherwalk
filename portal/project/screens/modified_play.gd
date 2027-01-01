@@ -36,7 +36,6 @@ var menu_button: Button
 var speed_button: Button
 var resume_button: Button
 var speed_badge: Label
-var _holding := false # the hold-to-fast-forward key or button is down
 var said: Label
 var _said_n := 0 # the notice showing now: only its own timer takes it away
 var _playback: AudioStreamGeneratorPlayback
@@ -46,6 +45,7 @@ var _capacity := 0
 var _queued := -1
 var _alive_ms := 0
 var _clock := 0.0
+var _rest := PackedVector2Array() # samples a fast-forward left over (Portal.sped)
 var _paused := false
 var _background := false
 
@@ -161,7 +161,7 @@ func back() -> void:
 
 
 func _speed() -> int:
-	return clampi(int(shell.extras_prefs.value("fast_forward")), 1, 4)
+	return int(shell.extras_prefs.value("fast_forward"))
 
 
 func _cycle_speed() -> void:
@@ -171,9 +171,8 @@ func _cycle_speed() -> void:
 
 func _show_speed() -> void:
 	var n := _speed()
-	var now := 4 if _holding else n # what runs; the button keeps the speed that stays
-	speed_badge.visible = now > 1
-	speed_badge.text = "x%d" % now
+	speed_badge.visible = n > 1
+	speed_badge.text = "x%d" % n
 	speed_button.text = Lang.t("Speed: x%d") % n
 	if pad != null:
 		pad.show_speed(n)
@@ -217,8 +216,6 @@ func _input(event: InputEvent) -> void:
 	elif not menu.visible and shell.gamepad.is_speed_key(event):
 		_cycle_speed()
 		get_viewport().set_input_as_handled()
-	elif not menu.visible and shell.gamepad.is_hold_key(event):
-		get_viewport().set_input_as_handled() # held, not pressed: _process reads it, and no focused button takes it
 	elif event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F12 and shell.gamepad.is_free_key(KEY_F12):
 		save_picture()
 		get_viewport().set_input_as_handled()
@@ -240,11 +237,7 @@ func _process(delta: float) -> void:
 	var queued := _capacity - _playback.get_frames_available()
 	if _queued >= 0 and queued < _queued:
 		_alive_ms = now
-	var holding: bool = not held and shell.gamepad.hold_speed() # the same key or pad button as in any game (main.gd)
-	if holding != _holding:
-		_holding = holding
-		_show_speed()
-	var fast := 1 if held else 4 if holding else _speed()
+	var fast := 1 if held else _speed()
 	_player.volume_db = -80.0 if AudioPrefs.gated(_background and shell.gamepad.listen_all, fast > 1) else 0.0
 	# the same clock as any game (main.gd): the audio queue while the device consumes, else the wall clock
 	var p := Portal.paced(_clock, delta, queued, _rate, now - _alive_ms < Portal.AUDIO_STALL_MS) if fast == 1 else Portal.clock_due(_clock, delta * fast, Portal.MAX_CATCHUP * fast)
@@ -266,10 +259,11 @@ func _process(delta: float) -> void:
 			screen.texture = ImageTexture.create_from_image(img)
 		else:
 			tex.update(img)
-		var audio: PackedVector2Array = core.take_audio()
+		var sped := Portal.sped(core.take_audio(), fast, _rest)
+		var audio: PackedVector2Array = sped.audio
+		_rest = sped.rest
 		var room := _playback.get_frames_available()
-		if fast == 1: # a fast-forward is silent
-			_playback.push_buffer(audio if audio.size() <= room else audio.slice(0, room))
+		_playback.push_buffer(audio if audio.size() <= room else audio.slice(0, room))
 		core.take_logs()
 	_queued = _capacity - _playback.get_frames_available()
 

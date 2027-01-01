@@ -34,12 +34,13 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | **Português ou inglês** | Botão "Idioma" na primeira tela, troca na hora. Por enquanto troca o aplicativo; a tradução do jogo vem depois. |
 | **Começar sem complicação** | O primeiro jogo abre direto; a lista de saves só aparece quando existe algum. O painel de dois jogadores mostra só o essencial, e o resto fica em "Mais opções". |
 | **Jogar pela internet com código** | Um cria a sala (Multiplayer, Criar uma sala, Em outra casa) e manda o código de 12 letras; o outro digita (Entrar na sala, Em outra casa) e o jogo começa sozinho para os dois. Não precisa abrir porta no roteador nem ter servidor. Se a ligação cair, ela volta sozinha com o jogo aberto. |
+| **Jogador novo entra no meio da história** | Quem ainda não tem save cria o personagem e escolhe um dos três iniciais numa tela do app. O Pokémon vem um pouco abaixo do nível médio da equipe do parceiro, já evoluído se o nível pedir, com 10 Poké Bolas e 5 Poções. A história segue do ponto do parceiro, e o jogador novo aparece no último Centro Pokémon que ele usou. Vale para dois jogadores com a história em "Juntos". |
 | **Ícones que trocam sozinhos** | Os textos do jogo mostram a tecla ou o botão que você realmente aperta e acompanham o último aparelho usado (teclado, PlayStation, Xbox ou Nintendo). Por enquanto só no Emerald em inglês. |
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
-| **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma, botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
+| **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma (segurado, acelera as falas), botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
 | **Ponteiro** | Uma seta em pixel art, que vira uma luva branca sobre o que dá para clicar, no app e nos menus do jogo. Em Configurações > Controles > Mouse dá para deixar só a seta ou desligar. |
-| **Teclado** | **WASD** anda, **Shift** segurado corre, **E** confirma e fala, **Q** volta, **Tab** é o Start, **Caps Lock** é o Select, **F** muda a velocidade, **Espaço** segurado acelera, **Z** e **X** são L e R. Nos menus do app, WASD, E e Q também funcionam. Tudo pode ser trocado em Configurações > Controles. |
-| **Acelerar em dupla** | Um aperta **F** para pedir (x2, x3, x4 ou x8) e o outro recebe o aviso. O jogo só acelera quando os dois apertam, e qualquer um volta ao normal com F. Menus e cenas da história em dupla seguem em velocidade normal. |
+| **Teclado** | **WASD** anda, **Shift** segurado corre, **E** confirma e fala, **Q** volta, **Tab** é o Start, **Caps Lock** é o Select, **F** liga e desliga a velocidade x2, com a música acelerada junto, **Z** e **X** são L e R. Nos menus do app, WASD, E e Q também funcionam. Tudo pode ser trocado em Configurações > Controles. |
+| **Acelerar em dupla** | Um aperta **F** para pedir x2 e o outro recebe o aviso. O jogo só acelera quando os dois apertam, e qualquer um volta ao normal com F. Menus e cenas da história em dupla seguem em velocidade normal. |
 | **Emerald em português** | Com o app em português, o Emerald em inglês aparece traduzido na hora. **Já traduzidos:** menus do dia a dia, batalha, todas as falas da história e dos personagens, TV, telefonemas do POKéNAV, concursos, Battle Frontier, descrições de itens, golpes e habilidades, a Pokédex inteira, as telas dos menus e os avisos do próprio co-op dentro do jogo. **Ainda em inglês:** as palavras que são figuras do jogo (como os títulos do POKéNAV) e a lista de palavras prontas para cartas e perfil. Nomes de Pokémon, golpes, itens e lugares ficam em inglês de propósito. O arquivo da ROM não muda, e cada jogador pode usar um idioma. |
 | **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
 | **Botões** | X (Cross) confirma; Círculo e Quadrado voltam. Dá para trocar em "Layout dos botões". |
@@ -147,7 +148,7 @@ The exact ROM dumps are in [`lua/data/roms.lua`](lua/data/roms.lua) and explaine
 | Game controllers | Experimental |
 | OBS view and streamer panel | Experimental |
 | Extreme+ difficulty | Experimental |
-| Randomizer, voice chat (PC only for now), speed x2-x8 | Experimental |
+| Randomizer, voice chat (PC only for now), speed x2 | Experimental |
 | Android build | Experimental |
 | Windows build, from 0.1.0-alpha.2 on | Experimental |
 | Online rooms | Not offered yet |

@@ -1039,6 +1039,7 @@ function Coop:_hold_controls(starting)
   local want = not starting and (o ~= nil or (i ~= nil and i.state ~= nil) or (w ~= nil and w.locked)
     or (self.back ~= nil and self.back.ls) or self.rb_off -- refused on a trigger tile, or back on it: held until the step back
     or (bp ~= nil and bp.hold_me and not bp.began) or self:_lend_holds() -- a reserve whose Pokémon are out
+    or self:_nc_holds() -- a new player's choice of a starter is on screen
     or self:_rc_holds()) -- a choice waits for the reserve (also after a reload)
   local m = self.env.mem
   if want then

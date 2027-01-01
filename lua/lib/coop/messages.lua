@@ -172,6 +172,7 @@ end
 
 H.flags = function(self, msg, from)
   if self:_peer_goes_back(from) then return end -- written in a game its player is sent back from: it never happened
+  if self.nc_peer or self:_nc_quiet() then return end -- a new player here or there: the whole story is asked for (lib/coop/newcomer.lua)
   -- both changed the same thing at once: asked now, before it waits below, while this game's write is still on its way
   msg.f, msg.v = self.sync:unwritten(msg.f, msg.v)
   -- In a shared scene the partner's writes wait for this game's copy of the scene to end (Coop:_scene_watch). Both run the
@@ -536,6 +537,11 @@ H.dx = function(self, msg, from)
     if old then s = s:gsub("()(.)", function(i, c) return string.char(c:byte() | old:byte(i)) end) end
     self.dex_in = s
   end
+end
+
+-- the partner is new here and has chosen: our story as it is now (lib/coop/newcomer.lua)
+H.nq = function(self)
+  self.state_due = true
 end
 
 H.state = function(self, msg, from)

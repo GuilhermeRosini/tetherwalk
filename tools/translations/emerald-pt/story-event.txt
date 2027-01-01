@@ -8,4 +8,3 @@
 674c02|A sua equipe está cheia. {V02} não pôde vir.
 674c31|Um novo TREINADOR chegou a HOENN.
 674c86|Estes dados não servem nesta versão.
-675497|Ah, sinto muito, {V01}. O bolso de KEY ITEMS da sua BOLSA está cheio.\pGuarde algo no seu PC e volte para buscar isto.

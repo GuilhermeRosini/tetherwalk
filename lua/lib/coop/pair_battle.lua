@@ -772,6 +772,7 @@ local function all_here(self) return self.partner_present and (not self.trio or 
 ---@param v string raw vars
 function Coop:_story_scan(f, v)
   local fch, vch = self.sync:scan(f, v)
+  if self:_nc_quiet() then return end -- a new player's first minutes: the partner's story replaces them
   self:_league_fell(vch, all_here(self))
   if self.partner_present and (#fch > 0 or #vch > 0) then self:_story_tell(fch, vch) end
 end
@@ -824,6 +825,7 @@ function Coop:_apply_state()
   local f, v = self.save:flags_raw(), self.save:vars_raw()
   if not f or not v then return end -- there is no loaded game yet
   self.pending_state = nil
+  if self:_nc_meets(msg) then return end -- one of the two is new here (lib/coop/newcomer.lua)
   if self:_peer_goes_back() then return end -- the story of a game it throws away; it sends the loaded one's when it is back
   local theirs = { flags = flagsync.unhex(msg.flags), vars = flagsync.unhex(msg.vars) }
   local as_told = { flags = theirs.flags, vars = theirs.vars }

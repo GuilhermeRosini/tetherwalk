@@ -66,14 +66,15 @@ end
 --- player collects for themselves stays as it is here (marks.adopt), and no mark of an item goes in before it.
 ---@param fh string hex of the partner's flags
 ---@param vh string hex of the partner's vars
-function Coop:_reunite_apply(fh, vh)
+---@param new? boolean a new player's game, which is given its first Pokémon with it (lib/coop/newcomer.lua)
+function Coop:_reunite_apply(fh, vh, new)
   local theirs = { flags = flagsync.unhex(fh), vars = flagsync.unhex(vh) }
   local f, v = self.save:flags_raw(), self.save:vars_raw()
   if not (f and v and theirs.flags and theirs.vars and #theirs.flags == flagsync.FLAG_BYTES
       and #theirs.vars == flagsync.VAR_BYTES) then
     return false
   end
-  if self:_story_early(f) then return false end
+  if not new and self:_story_early(f) then return false end
   self:_story_drop()
   local mine, older = { flags = f, vars = v }, self:_reunite_old()
   local story, gives = marks.adopt(mine, theirs, older)

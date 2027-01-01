@@ -23,6 +23,7 @@ const OUT = 'lua/data/translation.lua';
 const BASE = 0xe60000; // the unused end of the ROM, after the mod's own code and tables (data/stub.lua) ...
 const LIMIT = 0xfd0000; // ... and before the siblings' pages (lib/sibtext.lua)
 const DATA_END = 0x680000; // graphics and sound after this: four bytes that look like a pointer there are not one
+const GIFTS = 0x670000; // the scripts of the gift cards run from a copy in RAM: their vmessage (0xbd) counts from there, never turned
 const SCRIPTS = [0x1d0000, 0x2d0000];
 const WIDTHS = 0x6542e4; // the normal font's glyph widths
 const FONTS = [0x62bae4, 0x633ce4, 0x63bee4, 0x6440e4, 0x64c2e4];
@@ -161,13 +162,49 @@ export function readSource(name, text) {
   return rows;
 }
 
+// Where the LZ77 picture at `a` ends, or 0 when there is none
+export function packedEnd(rom, a) {
+  const size = rom.readUInt32LE(a) >>> 8;
+  if (rom[a] !== 0x10 || size < 32 || size > 0x20000 || size % 4) return 0;
+  let p = a + 4;
+  for (let out = 0; out < size;) {
+    const flags = rom[p++];
+    for (let bit = 0x80; bit && out < size; bit >>= 1) {
+      if (!(flags & bit)) { out++; p++; continue; }
+      if (((rom[p] & 15) << 8 | rom[p + 1]) + 1 > out) return 0;
+      out += (rom[p] >> 4) + 3;
+      p += 2;
+    }
+    if (p >= rom.length) return 0;
+  }
+  return p;
+}
+
+// Every place inside a packed picture that something points at: four of its bytes can look like the address of a text, and turning them
+// spoils the picture (the moving truck's tiles were one)
+function pictures(rom) {
+  const inside = new Uint8Array(BASE);
+  const seen = new Set();
+  for (let a = 0; a < BASE; a += 4) {
+    const to = rom.readUInt32LE(a) - ROM;
+    if (to < 0 || to >= BASE || to % 4 || seen.has(to)) continue;
+    seen.add(to);
+    const end = packedEnd(rom, to);
+    if (end) inside.fill(1, to, end);
+  }
+  return inside;
+}
+
 function pointers(rom) {
   const sites = new Map();
+  const packed = pictures(rom);
   // loadword, message, messageautoscroll, messageinstant, pokenavcall, bufferstring, trainerbattle (two or three texts)
   const opcode = (a) => [0x67, 0x9b, 0xdb, 0xdf].includes(rom[a - 1]) || (rom[a - 2] === 0x85 && rom[a - 1] < 3) || (rom[a - 2] === 0x0f && rom[a - 1] === 0) || rom[a - 6] === 0x5c || rom[a - 10] === 0x5c || rom[a - 14] === 0x5c;
   for (let a = 0; a < DATA_END; a++) {
     if (rom[a + 3] !== 0x08) continue;
     if (a % 4 !== 0 && !(a >= SCRIPTS[0] && a < SCRIPTS[1] && opcode(a))) continue;
+    if (packed[a]) continue;
+    if (a >= GIFTS && rom[a - 1] === 0xbd) continue;
     const to = rom.readUInt32LE(a) - ROM;
     if (!sites.has(to)) sites.set(to, []);
     sites.get(to).push(a);

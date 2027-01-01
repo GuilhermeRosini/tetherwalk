@@ -290,6 +290,9 @@ func _ready() -> void:
 		b.disabled = bool(a.get("disabled", false)) # An action that cannot be taken now (Copy rules with no empty save file)
 		if a.has("name"):
 			b.name = str(a.name)
+		if a.get("icon") is Texture2D:
+			b.icon = a.icon
+			b.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		buttons.append(b)
 	UI.on_class(self, func(_cls: Dictionary): _layout_buttons())
 	resized.connect(_fit)
@@ -425,6 +428,8 @@ func _row_width() -> float:
 
 # Stacked on a compact view, and whenever one row would not fit the window: never a second row with one button alone
 func _must_stack(avail: float) -> bool:
+	if bool(opts.get("stack", false)): # a list to pick from, one under the other
+		return true
 	if avail < MAX_WIDTH or UIScale.size_class(get_viewport_rect().size).width == UIScale.COMPACT:
 		return true
 	return _columns_width(avail) == 0.0 and (_row_width() > avail or buttons.size() > ROW_MAX)
@@ -697,6 +702,8 @@ func dismiss() -> void:
 
 ## Presses the cancel action (back, Esc, B). A notice with one button presses that button.
 func cancel() -> void:
+	if bool(opts.get("must", false)): # one of its answers has to be chosen: going back is none of them
+		return
 	if _cancel >= 0:
 		_press(_cancel)
 	elif not buttons.is_empty():

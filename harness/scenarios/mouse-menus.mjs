@@ -3,6 +3,8 @@
 // The mouse in the game's own menus (lua/lib/mouse.lua), on the running game: pointing moves the cursor, a click takes the option, the
 // right button goes back. Places are pixels of the game's 240x160.
 import { Emu, KEY, LUA_MAIN, ROM } from '../lib/emu.mjs';
+import { sym } from '../lib/addr.mjs';
+import { state } from '../lib/boot.mjs';
 import { givePokemon, giveItem, setFlag, walk, inOverworld } from '../lib/game.mjs';
 
 export const title = 'the mouse: start menu, bag, party, battle, Yes/No and the title menu';
@@ -13,7 +15,7 @@ export default async function (t, states) {
   const e = await Emu.start({ name: 'mouse', scripts: [LUA_MAIN] });
   const D = JSON.parse(await e.lua('return require("lib.json").encode(require("data.mouse").bpee)')); // the addresses the mouse itself reads
   const CB2 = D.main + 4, MENU = D.menu, PARTY_SLOT = D.party + 9, CONTROLLER = D.controllers, MAP = D.battle_map;
-  const BAG = D.bag, PARTY = D.checks.party, TITLE = D.checks.title, ACTION = D.action, MOVE = D.move, LIST = D.list_task, BATTLE = D.battle;
+  const BAG = D.bag, PARTY = D.checks.party, TITLE = D.checks.title, ACTION = D.action, MOVE = D.move, LIST = D.list_task, PRINTER = sym('sTextPrinters'), BATTLE = D.battle;
   const mouse = async (what, x, y, wait = 60) => { await e.lua(`coop.mouse("${what}"${x === undefined ? '' : `, ${x}, ${y}`})`); await e.frames(wait); };
   const row = async () => {
     for (let i = 0; i < 16; i++) { const k = await e.rr(D.tasks + i * 40, 40); if (k[4] === 1 && k.readUInt32LE(0) === LIST) return k.readUInt16LE(32) + k.readUInt16LE(34); }
@@ -105,6 +107,25 @@ export default async function (t, states) {
     await mouse('move', 100, 80); t.check('pointing at NEW GAME', (await at()) === 1, await at());
     await mouse('left', 100, 30, 200); t.check('a click on CONTINUE leaves the title menu', (await e.r32(CB2)) !== TITLE || (await at()) === -1);
   };
-  const parts = { field, wild, learn, titles };
+  // a message of the moving truck, 24 frames after a press in the middle of it: how far the text is, in three ways
+  const talk = async () => {
+    const far = async (down, up) => {
+      await e.load(state('intro')); 
+      for (let i = 0; i < 150 && (await e.r8(PRINTER + 0x1b)) === 0; i++) await e.press(i % 2 ? KEY.A : KEY.DOWN, 4, 12);
+      await e.frames(6); // the game does not hear a press on the frame that draws a letter
+      const from = await e.r32(PRINTER);
+      await down(); await e.frames(24);
+      const n = (await e.r32(PRINTER)) - from; // characters
+      await up(); await e.frames(2);
+      return n;
+    };
+    const none = async () => {};
+    const key = await far(() => e.keys(KEY.A), () => e.keys(0));
+    const held = await far(() => e.lua('coop.mouse("left", 60, 60)'), () => e.lua('coop.mouse("let")'));
+    const click = await far(() => e.lua('coop.mouse("left", 60, 60) coop.mouse("let")'), none);
+    const slow = await far(none, none);
+    t.check('the left button held runs a message like the A key held', held > click && Math.abs(held - key) <= 3, `slow ${slow}, a click ${click}, held ${held}, the key ${key}`);
+  };
+  const parts = { talk, field, wild, learn, titles };
   try { for (const [n, f] of Object.entries(parts)) if (!only || only === n) await f(); } finally { await e.close(); }
 }

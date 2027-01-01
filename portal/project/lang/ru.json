@@ -186,9 +186,6 @@
  "Sound and vibration": "Звук и вибрация",
  "Speed": "Скорость",
  "x2": "x2",
- "x3": "x3",
- "x4": "x4",
- "x8": "x8",
  "Partner %d": "Напарник %d",
  "A clip is already being saved.": "Клип уже сохраняется.",
  "Clips are turned off in Settings.": "Клипы выключены в настройках.",
@@ -2190,7 +2187,6 @@
  "Player 2": "Игрок 2",
  "What you have not saved in the game (START > SAVE) may be lost.": "Всё, что вы не сохранили в игре (START > SAVE), может пропасть.",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Напарник играет медленнее: пока вы видите друг друга, оба играют на одной скорости",
- "This device cannot keep up with x8: back to x4": "Это устройство не справляется с x8: снова x4",
  "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Меню и общие сцены идут на обычной скорости, парные бои тоже, если напарник не ускоряет игру вместе с вами. Выбранная скорость вернётся после них",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "Ждём напарника... (снова подключаемся к Wi-Fi хоста)",
  "Waiting for your partner... (opening your Wi-Fi again)": "Ждём напарника... (снова открываем ваш Wi-Fi)",
@@ -2403,10 +2399,7 @@
  "The keys the game reads on a keyboard, or on a controller that acts as a keyboard. Pick Assign, then press the key you want (Esc cancels, and is always the menu).": "Клавиши, которые игра читает с клавиатуры или геймпада в режиме клавиатуры. Нажмите «Назначить», затем нужную клавишу (Esc отменяет и всегда открывает меню).",
  "Press a key...": "Нажмите клавишу...",
  "Reset the game keys": "Сбросить клавиши игры",
- "The key that changes the game speed (x1 to x4). The keys the game uses are not allowed.": "Клавиша смены скорости игры (от x1 до x4). Клавиши, занятые игрой, нельзя.",
- "Fast-forward (hold)": "Ускорение (удерживать)",
  "Not assigned": "Не назначено",
- "The game runs as fast as it can while this key is held down. Your chosen speed stays as it is.": "Пока эта клавиша нажата, игра идёт с максимально возможной скоростью. Выбранная скорость не меняется.",
  "Add your own copy of this game in another language to be able to switch.": "Добавьте свою копию этой игры на другом языке, чтобы можно было переключаться.",
  "Game language": "Язык игры",
  "This game is in %s. Your saved game can go on with your copy in another language.": "Язык этой игры: %s. Ваше сохранение можно продолжить в вашей копии на другом языке.",
@@ -2963,5 +2956,8 @@
  "Connected. Starting the game...": "Подключено. Игра запускается...",
  "Found the other person. Connecting...": "Другой человек найден. Подключение...",
  "Waiting for the other person...": "Ожидание другого человека...",
- "Looking for the room...": "Поиск комнаты..."
+ "Looking for the room...": "Поиск комнаты...",
+ "Choose your first Pokémon": "Выберите своего первого покемона",
+ "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Ваш партнёр уже далеко продвинулся по сюжету. Вы присоединяетесь с этого места: с выбранным покемоном уровня %d и несколькими покеболами и зельями.",
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Клавиша, которая включает и выключает скорость x2. Клавиши, занятые игрой, назначить нельзя."
 }

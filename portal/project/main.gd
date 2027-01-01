@@ -165,6 +165,7 @@ var voice_key := false # it is the V key that is held
 var _voice_pref_was := false
 var voice: Node = null # the voice chat of an online room (voice_chat.gd); off until the player turns it on, never made in a Local game
 var ff_clock := 0.0 # wall-clock credit of the fast-forward
+var ff_rest := PackedVector2Array() # its samples left over (Portal.sped)
 var overlay_editor: OverlayEditor # "Place the overlays" while it is open
 var gamepad := Gamepad.new() # game controllers (gamepad.gd): their keys join the keyboard's and the touch keys', and the [gamepad] section of the cfg
 var game_text := GameText.new() # the language of the game's own texts
@@ -246,6 +247,7 @@ var settings_view := {} # the client's part of the status line (guest, shared, r
 var last_answer_n := 0 # the last answer to this player's requests already shown
 var last_refused_n := 0 # the last change the client refused already undone here
 var last_who_key := ""
+var last_nc_key := "" # a new player's choice of a starter on screen (the status line's `nc`)
 var last_req_key := ""
 var game_settings: SettingsScreen # the settings screen opened from the game's Menu
 var game_settings_bg: ColorRect
@@ -705,8 +707,6 @@ func _input(event: InputEvent) -> void:
 	elif gamepad.signal_of_key(event) > 0 and _game_is_up():
 		_quick_signal(gamepad.signal_of_key(event))
 		get_viewport().set_input_as_handled()
-	elif core != null and gamepad.is_hold_key(event) and top.is_empty() and not menu.visible and layout_editor == null and overlay_editor == null:
-		get_viewport().set_input_as_handled() # held, not pressed: _process reads it, and no focused button takes it
 	elif event is InputEventKey and _game_is_up() and gamepad.is_game_key(Gamepad.phys_of(event)):
 		get_viewport().set_input_as_handled() # the game's (Start is on Tab): it does not move the focus between the buttons around the picture
 	elif cancel and ((core != null and (menu.visible or saves_screen != null or ach_screen != null or route_guide != null)) or (core == null and not top.is_empty() and not top.own_pad)): # B closes the menu, or goes up
@@ -899,9 +899,7 @@ func _process(delta: float) -> void:
 	if last_queued >= 0 and queued < last_queued:
 		audio_alive_ms = now
 	var alive := now - audio_alive_ms < Portal.AUDIO_STALL_MS
-	var holding := not asked and gamepad.hold_speed()
-	flow_ctl._set_speed_hold(holding)
-	var want: int = flow_ctl._held_speed() if holding else extras_prefs.value("fast_forward")
+	var want: int = extras_prefs.value("fast_forward")
 	var fast := Portal.fast_factor(want, status.get("x"), covered)
 	flow_ctl._speed_pact_tick(now)
 	flow_ctl._show_speed(want, fast)
@@ -928,7 +926,6 @@ func _process(delta: float) -> void:
 		ran += 1
 		if (t1 - tick_start) / 1000.0 > Portal.TICK_BUDGET_MS:
 			break # a slow device: let the screen and the touches breathe, the next tick goes on
-	flow_ctl._watch_speed(fast, delta, ran)
 	if show_perf and perf.roll(now, 100.0 * queued / audio_capacity, Engine.get_frames_per_second()):
 		perf_label.text = perf.text()
 		panels_ctl._place_perf()
@@ -954,13 +951,14 @@ func _process(delta: float) -> void:
 		tex.update(img)
 	if battle_link != null and battle_link.role == "fight":
 		battle_link.publish(img)
-	var audio: PackedVector2Array = core.take_audio()
+	var sped := Portal.sped(core.take_audio(), fast, ff_rest)
+	var audio: PackedVector2Array = sped.audio
+	ff_rest = sped.rest
 	if is_instance_valid(PhoneControl.instance): # the phone on this seat gets the picture (its own view while a panel covers the game) and the sound
 		PhoneControl.instance.feed(Seats.cur(), img, audio, covered)
 		_phone_bus()
 	var room := playback.get_frames_available()
-	if fast == 1: # a fast-forward is silent: the sound would pile up in the queue
-		playback.push_buffer(audio if audio.size() <= room else audio.slice(0, room))
+	playback.push_buffer(audio if audio.size() <= room else audio.slice(0, room))
 	last_queued = audio_capacity - playback.get_frames_available()
 	for raw in core.take_logs():
 		flow_ctl._on_core_line(raw)

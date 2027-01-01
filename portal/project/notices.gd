@@ -25,7 +25,7 @@ const REPLACED := ["D13", "D14", "D15", "D16", "D17", "D54"]
 const REASONS := ["no_activity", "permission", "incompatible", "timeout", "declined", "no_host", "lost", "cancelled", "other"]
 # The dialogs by id, for the checks
 const IDS := ["N1", "N2", "N3", "D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12", "D13", "D14", "D15", "D16", "D17", "D18", "D19", "D20",
-	"D21", "D22", "D23", "D24", "D25", "D26", "D27", "D28", "D29", "D30", "D31", "D32", "D33", "D34", "D35", "D36", "D37", "D38", "D39", "D40", "D41", "D42", "D43", "D45", "D46", "D47", "D48", "D49", "D50", "D51", "D52", "D53", "D54", "D55", "D56", "D57", "D58"]
+	"D21", "D22", "D23", "D24", "D25", "D26", "D27", "D28", "D29", "D30", "D31", "D32", "D33", "D34", "D35", "D36", "D37", "D38", "D39", "D40", "D41", "D42", "D43", "D45", "D46", "D47", "D48", "D49", "D50", "D51", "D52", "D53", "D54", "D55", "D56", "D57", "D58", "D59"]
 
 
 ## "Is this <name>?", in the dialog and in the Menu's requests
@@ -403,6 +403,13 @@ static func spec(id: String, p := {}) -> Dictionary:
 			t = Lang.t("Start new saves with this player?")
 			b = Lang.t("You will not go on from your shared saves now. They stay on this device. If this was your partner after all, you can both go back to them later: Menu, Saves.")
 			acts = [_a("no", Lang.t("Start new saves"), "primary"), _a("cancel", Lang.t("Back"), "", true)]
+		"D59": # a new player in a game well on its way (lua/lib/coop/newcomer.lua): p.names and p.from = the three Pokémon and the starters they were
+			t = Lang.t("Choose your first Pokémon")
+			b = Lang.t("Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.") % int(p.get("level", 5))
+			var names: Array = p.get("names", ["Treecko", "Torchic", "Mudkip"])
+			for i in names.size():
+				var from := str(p.get("from", names)[i])
+				acts.append(_a("pick_%d" % (i + 1), str(names[i]) if from == str(names[i]) else "%s (%s)" % [names[i], from]))
 		"D23":
 			t = Lang.t("This phone could not open its Wi-Fi")
 			b = hotspot_body(str(p.get("code", "other")))
@@ -592,6 +599,8 @@ static func open(id: String, owner: Variant, p := {}, handlers := {}) -> Control
 		if hide.has(a.key):
 			continue
 		var act := {"text": a.text, "kind": a.kind, "cancel": a.cancel, "name": a.key}
+		if p.get("icons", {}).get(a.key) is Texture2D: # p.icons: pictures of the player's own ROM, by action
+			act["icon"] = p.icons[a.key]
 		if handlers.has(a.key) and handlers[a.key] is Callable:
 			act["on"] = handlers[a.key]
 		acts.append(act)
@@ -616,6 +625,9 @@ static func open(id: String, owner: Variant, p := {}, handlers := {}) -> Control
 		opts["interrupts"] = true
 	if id == "D22" or id == "D57" or id == "D58": # its main answer undoes what both played since that save; or hands the friend's saves to whoever is here
 		opts["start"] = "cancel"
+	if id == "D59":
+		opts["must"] = true
+		opts["stack"] = true
 	var body: String = sp.body
 	if not sp.steps.is_empty():
 		opts["content"] = FailSteps.new()

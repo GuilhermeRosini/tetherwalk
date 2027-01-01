@@ -466,12 +466,16 @@ func save_slots() -> void:
 # The one-tap speed button. The cycle, the pill on the pad, the badge, the same preference the Extras page edits, and the fallback
 # to x1 in a shared scene (shown by the badge).
 func speed_button() -> void:
-	ok("speed_cycle", [1, 2, 3, 4, 8].map(func(n): return Portal.next_speed(n)) == [2, 3, 4, 8, 1] and Portal.next_speed(0) == 1 and Portal.next_speed(5) == 1 and Portal.next_speed(9) == 1)
+	ok("speed_cycle", [1, 2, 3, 4, 8].map(func(n): return Portal.next_speed(n)) == [2, 1, 1, 1, 1] and Portal.next_speed(0) == 1 and Portal.next_speed(5) == 1 and Portal.next_speed(9) == 1)
 	var free := {"ff": true}
-	ok("speed_x8_runs_and_only_the_factors_there_are", Portal.fast_factor(8, free, false) == 8 and Portal.fast_factor(7, free, false) == 4 and Portal.fast_factor(9, free, false) == 4
-		and Portal.fast_factor(8, {"ff": true, "fm": 4.0}, false) == 4 and Portal.fast_factor(8, {"ff": true, "fm": 8.0}, false) == 8 and Portal.fast_factor(8, {"ff": true, "fm": 6.0}, false) == 4)
-	ok("speed_x8_held_by_the_partner", Portal.speed_held(8, {"ff": true, "fm": 4.0}, false) and not Portal.speed_held(8, free, false) and not Portal.speed_held(4, {"ff": true, "fm": 8.0}, false))
-	speed_brake_logic()
+	ok("speed_only_the_factors_there_are", Portal.fast_factor(2, free, false) == 2 and Portal.fast_factor(8, free, false) == 2 and Portal.fast_factor(2, {"ff": true, "fm": 4.0}, false) == 2
+		and Portal.fast_factor(2, {"ff": true, "fm": 1.0}, false) == 1)
+	ok("speed_held_by_the_partner", Portal.speed_held(2, {"ff": true, "fm": 1.0}, false) and not Portal.speed_held(2, free, false))
+	ok("speed_wish_of_an_older_version", [0, 1, 2.0, 8].map(Portal.wish_of) == [0, 1, 2, 2])
+	var wave := PackedVector2Array([Vector2(1, 0), Vector2(3, 0), Vector2(5, 2), Vector2(7, 4), Vector2(9, 9)])
+	var half := Portal.sped(wave, 2, PackedVector2Array())
+	ok("speed_sound_is_as_short_as_the_time", half.audio == PackedVector2Array([Vector2(2, 0), Vector2(6, 3)]) and half.rest == PackedVector2Array([Vector2(9, 9)]), str(half))
+	ok("speed_sound_keeps_what_was_left", Portal.sped(wave, 2, half.rest).audio.size() == 3 and Portal.sped(wave, 1, half.rest).audio == wave)
 	var prefs := TouchPrefs.new()
 	var made: Array = await make_pad(prefs, Vector2(800, 480))
 	var pad: TouchPad = made[1]
@@ -512,23 +516,12 @@ func speed_button() -> void:
 	var after_new: int = main.extras_prefs.value("fast_forward")
 	main.gamepad.speed_key = "F"
 	ok("speed_key_follows_the_binding", after_f != before and after_old == after_f and after_new != after_old, "%d %d %d %d" % [before, after_f, after_old, after_new])
-	main._cycle_speed() # x4 -> x8 -> x1 -> x2, where the next checks expect it
-	main._cycle_speed()
-	main._cycle_speed()
 	ok("speed_badge_appears", main.speed_badge.visible and main.speed_badge.text == "x1" and main.speed_badge.modulate.a < 1.0, main.speed_badge.text)
 	main.status["x"] = {"ff": true}
 	main._process(0.016)
 	ok("speed_badge_shows_the_running_factor", main.speed_badge.text == "x2" and main.speed_badge.modulate.a == 1.0, main.speed_badge.text)
 	main._cycle_speed()
-	main._cycle_speed()
-	ok("speed_reaches_x4", main.extras_prefs.value("fast_forward") == 4)
-	main._cycle_speed()
-	main.status["x"] = {"ff": true}
-	main._process(0.016)
-	ok("speed_x8_on_the_pill_and_the_badge", main.extras_prefs.value("fast_forward") == 8 and main.pad.controls["Speed"].text == "x8" and main.speed_badge.text == "x8", "%s %s" % [main.pad.controls["Speed"].text, main.speed_badge.text])
-	ok("speed_x8_fits_the_pill", main.pad.controls["Speed"].get_minimum_size().x <= main.pad.controls["Speed"].size.x)
-	main._cycle_speed()
-	ok("speed_x8_then_off", main.extras_prefs.value("fast_forward") == 1)
+	ok("speed_second_press_is_x1", main.extras_prefs.value("fast_forward") == 1)
 	main._process(0.016)
 	ok("speed_badge_hidden_at_x1", not main.speed_badge.visible)
 	main.status["x"] = {"ff": false}
@@ -562,134 +555,32 @@ func speed_button() -> void:
 	main._process(0.016)
 	ok("speed_drop_with_fast_scenes_says_the_partner_decides", main.notice.text.contains("shared scenes unless your partner"), main.notice.text)
 	main.extras_prefs.values.fast_scenes = false
-	await speed_hold(main)
-	speed_brake(main)
+	speed_room(main)
 	await quick_signals(main)
 	main.queue_free()
 	await process_frame
 
-# The pure brake: a window of continuous x8 judged as a whole
-func speed_brake_logic() -> void:
-	var run := func(ticks: Array, fast: int) -> int:
-		var win := {}
-		var slow := 0
-		for t in ticks:
-			win = Portal.speed_window(win, fast, t[0], t[1])
-			slow += int(win.slow)
-		return slow
-	var good := [] # 30 ticks a second, all 16 frames due are run
-	good.resize(100)
-	good.fill([1.0 / 30.0, 16])
-	var half := []
-	half.resize(100)
-	half.fill([1.0 / 30.0, 8])
-	ok("brake_leaves_a_device_that_holds_x8", run.call(good, 8) == 0)
-	ok("brake_fires_on_a_device_that_does_not", run.call(half, 8) == 1)
-	ok("brake_needs_three_seconds", run.call(half.slice(0, 80), 8) == 0)
-	ok("brake_forgives_one_hiccup", run.call(good.slice(0, 40) + [[1.5, 32]] + good.slice(0, 60), 8) == 0)
-	ok("brake_only_at_x8", run.call(half, 4) == 0 and run.call(half, 1) == 0)
-	var win := {}
-	for t in half.slice(0, 80):
-		win = Portal.speed_window(win, 8, t[0], t[1])
-	win = Portal.speed_window(win, 4, 1.0 / 30.0, 4) # the partner, or a scene
-	ok("brake_starts_over_after_a_hold", win.s == 0.0 and win.ran == 0)
-
-# The brake in the game: ticks of 0.1 s can run 32 of their 48 frames at x8
-func speed_brake(main: Node) -> void:
-	var slow := func(ticks: int):
-		for i in ticks:
-			main._process(0.1)
-	main.extras_prefs.values.fast_forward = 8
-	main.notice.text = ""
-	main.status["x"] = {"ff": true, "fm": 4}
-	slow.call(45)
-	ok("brake_never_for_a_partner_holding", main.extras_prefs.value("fast_forward") == 8)
-	main.status["x"] = {"ff": false}
-	slow.call(45)
-	ok("brake_never_in_a_shared_scene", main.extras_prefs.value("fast_forward") == 8)
-	main.status["x"] = {"ff": true}
-	for i in 240:
-		main._process(1.0 / 60.0)
-	ok("brake_not_on_a_device_that_holds_it", main.extras_prefs.value("fast_forward") == 8)
-	main.core.lua.clear()
-	main.notice.text = ""
-	slow.call(45)
-	ok("brake_goes_back_to_x4_and_saves", main.extras_prefs.value("fast_forward") == 4 and main.cfg.get_value("extras", "fast_forward", 0) == 4)
-	ok("brake_tells_the_client", main.core.lua.any(func(l): return l.contains("ff=4")))
-	ok("brake_says_so", main.notice.text.contains("x8"), main.notice.text)
-	main.notice.text = ""
-	main.extras_prefs.values.fast_forward = 8
-	slow.call(45)
-	ok("brake_again_without_a_second_notice", main.extras_prefs.value("fast_forward") == 4 and not main.notice.text.contains("x8"), main.notice.text)
-	main.extras_prefs.values.fast_forward = 2
-
-# Hold to fast-forward: the top factor the state allows while the key or button is down, the chosen speed back on release, never written
-func speed_hold(main: Node) -> void:
-	main.extras_prefs.values.fast_forward = 2
-	main.status["x"] = {"ff": true}
-	var saved: Variant = main.cfg.get_value("extras", "fast_forward", 1)
-	var hold := func(down: bool):
-		var e := kk(KEY_SPACE, down)
-		Input.parse_input_event(e)
-		Input.flush_buffered_events()
-		main._process(0.016)
-	main.core.lua.clear()
-	hold.call(true)
-	ok("hold_key_runs_at_the_top_factor", main.speed_badge.text == "x4", main.speed_badge.text)
-	ok("hold_tells_the_client_the_top_factor", main.core.lua.any(func(l): return l.contains("ff=4")))
-	ok("hold_leaves_the_preference_alone", main.extras_prefs.value("fast_forward") == 2 and main.cfg.get_value("extras", "fast_forward", 1) == saved)
-	main.status["x"] = {"ff": true, "fm": 3}
-	main._process(0.016)
-	ok("hold_keeps_to_the_slower_partner", main.speed_badge.text == "x3", main.speed_badge.text)
-	main.status["x"] = {"ff": true}
-	main.core.lua.clear()
-	hold.call(false)
-	ok("hold_release_restores_the_chosen_speed", main.speed_badge.text == "x2" and main.core.lua.any(func(l): return l.contains("ff=2")), main.speed_badge.text)
-	main.gamepad.add_device(7, "Test pad", "guid-hold", false)
-	var trigger := InputEventJoypadMotion.new()
-	trigger.device = 7
-	trigger.axis = JOY_AXIS_TRIGGER_RIGHT
-	trigger.axis_value = 1.0
-	main.gamepad.handle(trigger)
-	main._process(0.016)
-	ok("hold_right_trigger_by_default", main.speed_badge.text == "x4", main.speed_badge.text)
-	trigger.axis_value = 0.0
-	main.gamepad.handle(trigger)
-	main._process(0.016)
-	ok("hold_trigger_release", main.speed_badge.text == "x2", main.speed_badge.text)
-	main.extras_prefs.values.fast_forward = 8
-	main.core.lua.clear()
-	hold.call(true)
-	ok("hold_never_slows_x8_down", main.speed_badge.text == "x8" and main.core.lua.any(func(l): return l.contains("ff=8")), main.speed_badge.text)
-	hold.call(false)
-	main.extras_prefs.values.fast_forward = 2
-	var mine := Gamepad.new()
-	var cfg := ConfigFile.new()
-	cfg.set_value("keyboard", "map", {"A": "k:%d" % KEY_SPACE})
-	cfg.set_value("gamepad", "maps", {"g": {"R": "a:5:+"}})
-	mine.load_from(cfg)
-	ok("hold_default_never_takes_a_key_or_button_in_use", mine.hold_key == "" and mine.key_code("A") == KEY_SPACE and mine.bindings_for("g").HoldSpeed == "" and mine.bindings_for("g").R == "a:5:+")
-	mine.free()
-
+# The fast-forward of a room
+func speed_room(main: Node) -> void:
 	# a partner's wish is asked about, the Speed key accepts it, and either one ends it for both (speed_pact.gd holds the rules)
 	main.extras_prefs.values.fast_forward = 1
 	var heard := func(lo: int, hi: int, now: int) -> void:
 		main.status["x"] = {"ff": true, "fl": lo, "fp": hi, "fm": lo}
 		main.flow_ctl._speed_pact_tick(now)
 	heard.call(1, 1, 0)
-	heard.call(4, 4, 1000)
+	heard.call(2, 2, 1000)
 	main.panels_ctl._panel_notice("-")
-	heard.call(4, 4, 2000)
-	ok("speed_wish_is_asked_about", main.notice.text.contains("x4") and main.notice.text.contains("accept") and main.extras_prefs.value("fast_forward") == 1, main.notice.text)
+	heard.call(2, 2, 2000)
+	ok("speed_wish_is_asked_about", main.notice.text.contains("x2") and main.notice.text.contains("accept") and main.extras_prefs.value("fast_forward") == 1, main.notice.text)
 	main._input(kk(KEY_F))
-	ok("speed_key_accepts_the_wish", main.extras_prefs.value("fast_forward") == 4)
-	heard.call(4, 4, 2100)
+	ok("speed_key_accepts_the_wish", main.extras_prefs.value("fast_forward") == 2)
+	heard.call(2, 2, 2100)
 	ok("speed_agreed_is_told", main.flow_ctl.speed_pact.agreed and main.notice.text.contains("Everyone accepted"), main.notice.text)
 	heard.call(1, 1, 2200)
 	ok("speed_ends_with_the_partner", main.extras_prefs.value("fast_forward") == 1 and main.notice.text.contains("normal speed"), main.notice.text)
 	main._input(kk(KEY_F))
 	ok("speed_asking_says_who_has_to_accept", main.extras_prefs.value("fast_forward") == 2 and main.notice.text.contains("x2"), main.notice.text)
-	main.extras_prefs.values.fast_forward = 4
+	main.extras_prefs.values.fast_forward = 2
 	var was: RefCounted = main.core
 	main.core = FakeCore.new()
 	heard.call(1, 1, 3000)

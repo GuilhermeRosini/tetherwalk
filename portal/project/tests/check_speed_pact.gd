@@ -44,10 +44,10 @@ func _init() -> void:
 	own = [4, 1]
 	run(1000)
 	ok("a_room_starts_at_the_normal_speed", own == [1, 1] and told() == "|", str(own))
-	press(0)
+	own[0] = 2
 	run(300)
 	ok("a_passing_wish_is_not_told", told() == "|")
-	press(0)
+	own[0] = 3 # chosen in the settings
 	run(2000)
 	var t := told()
 	ok("one_asks_and_the_other_hears_it_once", own == [3, 1] and t == "|ask", "%s %s" % [own, t])
@@ -74,7 +74,7 @@ func _init() -> void:
 	run(1000)
 	ok("a_wish_taken_back_starts_nothing", own == [1, 1] and told() == "|ask")
 	var alone := SpeedPact.new()
-	ok("alone_nobody_is_asked", alone.step(4, 0, 0, 0).own == 4 and alone.press(4, 0) == 8)
+	ok("alone_nobody_is_asked", alone.step(4, 0, 0, 0).own == 4 and alone.press(4, 0) == 1 and alone.press(1, 0) == 2)
 	var three := SpeedPact.new()
 	three.step(1, 1, 1, 0)
 	ok("a_trio_waits_for_the_third", three.step(2, 1, 2, 50).say == "" and not three.agreed and three.step(2, 2, 2, 100).say == "on")

@@ -153,12 +153,8 @@
  "Sound and vibration": "Sonido y vibración",
  "Speed": "Velocidad",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Tu compañero juega más despacio: vais los dos a la misma velocidad mientras os veáis",
- "This device cannot keep up with x8: back to x4": "Este dispositivo no puede con x8: vuelve a x4",
  "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Los menús y las escenas compartidas van a velocidad normal, y los combates en pareja también, salvo que tu compañero acelere igual. La velocidad elegida vuelve después",
  "x2": "x2",
- "x3": "x3",
- "x4": "x4",
- "x8": "x8",
  "Partner %d": "Compañero %d",
  "A clip is already being saved.": "Ya se está guardando un vídeo.",
  "Clips are turned off in Settings.": "Los vídeos cortos están desactivados en Ajustes.",
@@ -1935,10 +1931,7 @@
  "The keys the game reads on a keyboard, or on a controller that acts as a keyboard. Pick Assign, then press the key you want (Esc cancels, and is always the menu).": "Las teclas que el juego lee en un teclado, o en un mando que actúa como teclado. Pulsa Asignar y luego la tecla que quieras (Esc cancela y siempre es el menú).",
  "Press a key...": "Pulsa una tecla...",
  "Reset the game keys": "Restablecer las teclas del juego",
- "The key that changes the game speed (x1 to x4). The keys the game uses are not allowed.": "La tecla que cambia la velocidad del juego (de x1 a x4). No se admiten las teclas que usa el juego.",
- "Fast-forward (hold)": "Avance rápido (mantener)",
  "Not assigned": "Sin asignar",
- "The game runs as fast as it can while this key is held down. Your chosen speed stays as it is.": "El juego va lo más rápido posible mientras mantienes pulsada esta tecla. La velocidad elegida no cambia.",
  "Add your own copy of this game in another language to be able to switch.": "Añade tu propia copia de este juego en otro idioma para poder cambiar.",
  "Game language": "Idioma del juego",
  "This game is in %s. Your saved game can go on with your copy in another language.": "Este juego está en %s. Tu partida guardada puede seguir en tu copia en otro idioma.",
@@ -2963,5 +2956,8 @@
  "Connected. Starting the game...": "Conectado. Empezando el juego...",
  "Found the other person. Connecting...": "Se encontró a la otra persona. Conectando...",
  "Waiting for the other person...": "Esperando a la otra persona...",
- "Looking for the room...": "Buscando la sala..."
+ "Looking for the room...": "Buscando la sala...",
+ "Choose your first Pokémon": "Elige tu primer Pokémon",
+ "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Tu compañero ya va muy avanzado en la historia. Te unes desde ahí, con el Pokémon que elijas, al nivel %d, y con algunas Poké Balls y Pociones.",
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "La tecla que activa y desactiva la velocidad x2. No se permiten las teclas que usa el juego."
 }

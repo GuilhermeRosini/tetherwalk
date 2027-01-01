@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 ## The mouse: the pointer of the whole app, drawn here, and what it does over the game's picture. Pointing at an option of a game's menu
-## moves the cursor there, the left button takes it, the right one is B, the wheel goes up and down; lua/lib/mouse.lua presses the
+## moves the cursor there, the left button takes it (held where there is no menu: A held, a message runs fast), the right one is B, the wheel goes up and down; lua/lib/mouse.lua presses the
 ## buttons. The pointer is an arrow, and a hand over what a click takes. Nothing is sent while a panel or a question is over the game. The option is Gamepad's "mouse". One per seat: in a split
 ## screen the mouse plays the half it is over.
 extends RefCounted
@@ -53,6 +53,7 @@ static var _drawn := "" # the pointer the system shows now
 var _queue: Array[String] = []
 var _at := Vector2i(-1, -1)
 var _moved := false
+var _down := false # the left button, pressed over the picture and not up yet
 
 
 static func image_of(look: String, zoom: int) -> Image:
@@ -107,6 +108,8 @@ static func on_picture(at: Vector2, size: Vector2) -> Vector2i:
 func take(event: InputEvent, size: Vector2) -> void:
 	if not event is InputEventMouse or event.device == InputEvent.DEVICE_ID_EMULATION: # a finger has the touch keys
 		return
+	if _let_go(event):
+		return
 	var p := on_picture(event.position, size)
 	if p.x < 0:
 		return
@@ -114,7 +117,17 @@ func take(event: InputEvent, size: Vector2) -> void:
 		_moved = _moved or p != _at
 	elif event is InputEventMouseButton and event.pressed and BUTTONS.has(event.button_index) and _queue.size() < 4:
 		_queue.append("coop.mouse('%s',%d,%d)" % [BUTTONS[event.button_index], p.x, p.y])
+		_down = _down or event.button_index == MOUSE_BUTTON_LEFT
 	_at = p
+
+
+## The left button is up again, wherever the pointer is: no more A held
+func _let_go(event: InputEvent) -> bool:
+	if not _down or not (event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed):
+		return false
+	_down = false
+	_queue.append("coop.mouse('let')")
+	return true
 
 
 ## Every frame while a game runs. `taken`: a panel or a question has the input
@@ -123,6 +136,7 @@ func tick(look: String, core: Object, taken: bool) -> void:
 		if not _queue.is_empty() or _moved or _at.x >= 0:
 			_queue.clear()
 			_moved = false
+			_down = false
 			_at = Vector2i(-1, -1)
 			core.run_lua("if coop and coop.mouse then coop.mouse('off') end")
 		return

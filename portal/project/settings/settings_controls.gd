@@ -271,7 +271,7 @@ func _fill_controller(box: VBoxContainer) -> void:
 	var family = scr.pad_conf.active_family()
 	for k in Gamepad.ACTIONS:
 		var row := HBoxContainer.new()
-		if k in Gamepad.PULSES or k == Gamepad.HOLD:
+		if k in Gamepad.PULSES:
 			box.add_child(UI.label(Gamepad.action_name(k), "", false)) # a long translated name does not fit the name column
 		else:
 			var name_label := UI.label(k, "", false)
@@ -403,21 +403,7 @@ func _fill_speed_key(box: VBoxContainer) -> void:
 	var reset = UI.button(Lang.t("Reset to default"), func(): scr.pad_conf.reset_speed_key())
 	reset.name = "reset_speed_key"
 	speed.add_child(reset)
-	speed.add_child(scr._rows._note(Lang.t("The key that changes the game speed (x1 to x4). The keys the game uses are not allowed.")))
-	var hold := UI.option_box(box)
-	hold.add_child(UI.option_name(Gamepad.action_name(Gamepad.HOLD), false))
-	var hold_row := HBoxContainer.new()
-	var holding: bool = scr.pad_conf.key_target == Gamepad.HOLD
-	var hold_name: String = scr.pad_conf.hold_key if scr.pad_conf.hold_key != "" else Lang.t("Not assigned")
-	hold_row.add_child(UI.label(Lang.t("Press a key...") if holding else hold_name, "DimLabel"))
-	var hold_assign = UI.button(Lang.t("Cancel") if holding else Lang.t("Assign"), func(): scr.pad_conf.cancel_listen() if holding else scr.pad_conf.listen_key(Gamepad.HOLD))
-	hold_assign.name = "assign_hold_key"
-	hold_row.add_child(hold_assign)
-	hold.add_child(hold_row)
-	var hold_reset = UI.button(Lang.t("Reset to default"), func(): scr.pad_conf.reset_hold_key())
-	hold_reset.name = "reset_hold_key"
-	hold.add_child(hold_reset)
-	hold.add_child(scr._rows._note(Lang.t("The game runs as fast as it can while this key is held down. Your chosen speed stays as it is.")))
+	speed.add_child(scr._rows._note(Lang.t("The key that turns the x2 speed on and off. The keys the game uses are not allowed.")))
 	for i in Gamepad.SIGNAL_ACTIONS.size():
 		_fill_signal_key(box, i)
 

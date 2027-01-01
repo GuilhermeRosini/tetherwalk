@@ -186,9 +186,6 @@
  "Sound and vibration": "Dźwięk i wibracja",
  "Speed": "Szybkość",
  "x2": "x2",
- "x3": "x3",
- "x4": "x4",
- "x8": "x8",
  "Partner %d": "Partner %d",
  "A clip is already being saved.": "Klip już się zapisuje.",
  "Clips are turned off in Settings.": "Klipy są wyłączone w Ustawieniach.",
@@ -2190,7 +2187,6 @@
  "Player 2": "Gracz 2",
  "What you have not saved in the game (START > SAVE) may be lost.": "To, czego nie zapiszesz w grze (START > SAVE), może przepaść.",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Partner gra wolniej: gdy się widzicie, oboje gracie z tą samą szybkością",
- "This device cannot keep up with x8: back to x4": "To urządzenie nie nadąża przy x8: powrót do x4",
  "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Menu i wspólne sceny działają w normalnym tempie, walki w parze też, chyba że partner również przyspiesza. Wybrana prędkość wróci po nich",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "Czekanie na partnera... (ponowne łączenie z Wi-Fi hosta)",
  "Waiting for your partner... (opening your Wi-Fi again)": "Czekanie na partnera... (ponowne otwieranie twojego Wi-Fi)",
@@ -2403,10 +2399,7 @@
  "The keys the game reads on a keyboard, or on a controller that acts as a keyboard. Pick Assign, then press the key you want (Esc cancels, and is always the menu).": "Klawisze, które gra czyta z klawiatury lub kontrolera udającego klawiaturę. Wybierz Przypisz i naciśnij klawisz (Esc anuluje i zawsze otwiera menu).",
  "Press a key...": "Naciśnij klawisz...",
  "Reset the game keys": "Resetuj klawisze gry",
- "The key that changes the game speed (x1 to x4). The keys the game uses are not allowed.": "Klawisz zmieniający szybkość gry (od x1 do x4). Klawiszy używanych przez grę nie można wybrać.",
- "Fast-forward (hold)": "Przewijanie (przytrzymaj)",
  "Not assigned": "Nieprzypisane",
- "The game runs as fast as it can while this key is held down. Your chosen speed stays as it is.": "Gra działa najszybciej, jak się da, dopóki trzymasz ten klawisz. Wybrana prędkość się nie zmienia.",
  "Add your own copy of this game in another language to be able to switch.": "Dodaj własną kopię tej gry w innym języku, aby móc się przełączać.",
  "Game language": "Język gry",
  "This game is in %s. Your saved game can go on with your copy in another language.": "Język tej gry: %s. Twój zapis może być kontynuowany na Twojej kopii w innym języku.",
@@ -2963,5 +2956,8 @@
  "Connected. Starting the game...": "Połączono. Uruchamianie gry...",
  "Found the other person. Connecting...": "Znaleziono drugą osobę. Łączenie...",
  "Waiting for the other person...": "Czekanie na drugą osobę...",
- "Looking for the room...": "Szukanie pokoju..."
+ "Looking for the room...": "Szukanie pokoju...",
+ "Choose your first Pokémon": "Wybierz swojego pierwszego Pokémona",
+ "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Twój partner jest już daleko w historii. Dołączasz od tego miejsca z wybranym Pokémonem na poziomie %d oraz kilkoma Poké Ballami i Potionami.",
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Klawisz, który włącza i wyłącza prędkość x2. Klawisze używane przez grę są niedozwolone."
 }

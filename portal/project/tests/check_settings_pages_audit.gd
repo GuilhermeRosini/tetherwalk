@@ -611,10 +611,10 @@ func extras_page() -> void:
 	await close_settings()
 	var ff := entry_of(cat, "fast_forward")
 	step(120)
-	# x1 over eight times the steps: over 120 a frame or two of rounding (122 for 120) read as x7.84 at x8, and the bound is 0.15
+	# x1 over eight times the steps: over 120 a frame or two of rounding moves the factor, and the bound is 0.15
 	var base: float = game_frames(960) / 8.0
 	var got := {1: base}
-	for k in [2, 3, 4, 8]:
+	for k in [2]:
 		await open_settings(SettingsScreen.PAGE_MYGAME)
 		await put(SettingsScreen.PAGE_MYGAME, ff, k)
 		await close_settings()
@@ -631,7 +631,7 @@ func extras_page() -> void:
 	var held := game_frames(120)
 	ok("extras_fast_forward_is_held_in_a_shared_scene", absf(float(held) / float(base) - 1.0) < 0.15, "held %d base %d" % [held, base])
 	main.status = {"x": {"ff": true}}
-	# the pill: one tap cycles x8 -> x1
+	# the pill: one tap goes back to x1
 	if not desktop:
 		var pill: Control = main.pad.controls["Speed"]
 		main.pad.press(12, rect_of(pill).get_center(), 7000)

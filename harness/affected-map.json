@@ -7159,6 +7159,7 @@
   },
   "mouse-menus": {
    "files": [
+    "harness/lib/fresh-states.mjs",
     "harness/lib/patch.mjs",
     "harness/scenarios/mouse-menus.mjs",
     "tools/local-paths.mjs"
@@ -7168,7 +7169,9 @@
     "json",
     "mon",
     "mouse",
+    "names",
     "rom",
+    "sha256",
     "title"
    ]
   },
@@ -7317,6 +7320,52 @@
     "title",
     "together",
     "trade"
+   ]
+  },
+  "new-player-joins": {
+   "files": [
+    "harness/lib/fresh-states.mjs",
+    "harness/lib/msg.mjs",
+    "harness/lib/patch.mjs",
+    "harness/lib/record-bc.mjs",
+    "harness/lib/tlsroom.mjs",
+    "harness/scenarios/joint-save.mjs",
+    "harness/scenarios/leash-doors.mjs",
+    "harness/scenarios/leash-map-change-no-warp.mjs",
+    "harness/scenarios/leash-radius-stop.mjs",
+    "harness/scenarios/new-player-joins.mjs",
+    "harness/scenarios/pair-trade.mjs",
+    "harness/scenarios/shared-hm-tm-key-items.mjs",
+    "portal/loopback-tls.mjs",
+    "server/deliveries.mjs",
+    "server/pairkeys.mjs",
+    "server/restart.mjs",
+    "server/tls.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "coop",
+    "follow",
+    "gifts",
+    "invite",
+    "json",
+    "leash",
+    "mailbox",
+    "mon",
+    "names",
+    "pair",
+    "partner",
+    "rom",
+    "save",
+    "screen",
+    "sha256",
+    "solo",
+    "story",
+    "title",
+    "together",
+    "trade",
+    "tune"
    ]
   },
   "no-held-items": {

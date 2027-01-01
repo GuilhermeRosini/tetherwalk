@@ -10,6 +10,7 @@ commit does not carry. The reasoning behind the main technical choices is in [de
   under **Join a room**, and the game starts by itself for both. No router settings, account or server: the two devices connect directly, and
   everything between them is encrypted. A lost connection comes back by itself while the games run, and the page says why when two networks
   do not let each other in. How it works: [design decision 006](docs/design-decisions/006-two-homes-by-a-code.md).
+- **A new player can join an advanced game**: with two players and the story together, somebody with no save creates the character, chooses one of the three first Pokémon on a screen of the app, and goes on from the partner's point of the story. The Pokémon is a little below the average level of the partner's team, evolved if the level asks for it, with 10 Poké Balls and 5 Potions. The player appears at the Pokémon Center the partner used last. Both apps need this version.
 - **Emerald in Brazilian Portuguese** (English Emerald): with the app in Portuguese, the game's own texts are translated while it
   runs: the everyday menus, the battle, everything people say, the television, the POKéNAV's calls, the contests and the Battle Frontier.
   The descriptions, the Pokédex, the menus and the mod's own messages too; words that are pictures (the POKéNAV's titles) and the word list of letters and profiles are still in English. Names of Pokémon, moves, items and places stay in English. The ROM file never changes, and partners may each use their own language.
@@ -18,9 +19,12 @@ commit does not carry. The reasoning behind the main technical choices is in [de
   button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is an
   arrow that turns into a white glove over what can be clicked, in the app too (**Settings > Controls > Mouse**).
 - **New default keys**: W A S D move, Shift held runs (it is a second B), E is A, Q is B, Tab is Start, Caps Lock is Select, Z and X are L
-  and R, F changes the speed. The app's menus read W A S D, E and Q too. Keys you chose yourself stay.
+  and R, F turns x2 speed on and off. The app's menus read W A S D, E and Q too. Keys you chose yourself stay.
+- **One fast-forward speed, x2**: the speed key turns it on and off. x3, x4, x8 and the key that fast-forwarded while held are gone.
 - **Fast-forward is agreed on in a room**: the speed key asks, the partner is told and accepts with the same key, and only then both games
-  run faster, wherever the players are. Either one goes back to x1 for both. A room starts at x1.
+  run faster, wherever the players are. Either one goes back to x1 for both. A room starts at x1. The music plays faster
+  too instead of stopping (**Settings > Picture and sound** can mute it).
+- **Messages run while the left mouse button is held**, as with the A key.
 - **Start menu**: the app opens on a menu of its own that asks one thing at a time. Single player: which game, which save file, and it
   starts. Multiplayer: play on this PC, create a room or join one. The landscape changes with the game, a game without its ROM asks for it,
   and a button switches between Portuguese and English. The lobby as it was is under "Other games and saves".
