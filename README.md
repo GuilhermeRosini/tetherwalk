@@ -33,6 +33,7 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | **Os três jogos no menu** | Emerald, FireRed e LeafGreen. O que ainda não tem a ROM pede a sua. A paisagem muda com o jogo: mar, vulcão ou floresta, desenhos feitos aqui. |
 | **Português ou inglês** | Botão "Idioma" na primeira tela, troca na hora. Por enquanto troca o aplicativo; a tradução do jogo vem depois. |
 | **Começar sem complicação** | O primeiro jogo abre direto; a lista de saves só aparece quando existe algum. O painel de dois jogadores mostra só o essencial, e o resto fica em "Mais opções". |
+| **Jogar pela internet com código** | Um cria a sala (Multiplayer, Criar uma sala, Em outra casa) e manda o código de 12 letras; o outro digita (Entrar na sala, Em outra casa) e o jogo começa sozinho para os dois. Não precisa abrir porta no roteador nem ter servidor. Se a ligação cair, ela volta sozinha com o jogo aberto. |
 | **Ícones que trocam sozinhos** | Os textos do jogo mostram a tecla ou o botão que você realmente aperta e acompanham o último aparelho usado (teclado, PlayStation, Xbox ou Nintendo). Por enquanto só no Emerald em inglês. |
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
 | **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma, botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
@@ -45,18 +46,23 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 
 **Para baixar e jogar:** pegue a versão de **Windows** ou de **Linux** na
 [página de downloads deste fork](https://github.com/GuilhermeRosini/tetherwalk/releases), extraia e abra `Tetherwalk.exe` (Windows) ou
-`Tetherwalk.sh` (Linux). Dá para jogar sozinho, em dois no mesmo PC ou em dois aparelhos no mesmo Wi-Fi, todos com a mesma versão.
+`Tetherwalk.sh` (Linux). Dá para jogar sozinho, em dois no mesmo PC, no mesmo Wi-Fi ou pela internet com um código, todos com a mesma versão.
 Para montar a partir do código: `GODOT=<Godot 4.7.2> sh portal/local-build.sh <pasta do Tetherwalk oficial>`; os pacotes para baixar saem
 de `portal/local-release.sh`.
 
 A ROM é você quem coloca: nenhuma vem aqui, e o arquivo dela nunca é alterado.
 
-**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones e mouse no FireRed e no LeafGreen, mouse nas telas de
+**Sobre a internet:** a ligação é direta entre os dois PCs e vai criptografada. Algumas redes muito fechadas (certas empresas, faculdades e
+internets de celular dos dois lados) não deixam um PC alcançar o outro; o jogo avisa quando isso acontece, e trocar a conexão de um dos dois
+costuma resolver. Cada jogador guarda o próprio save, e cada dupla de parceiros tem o seu: dá para trocar de amigo e voltar depois.
+
+**Ainda não pronto:** ícones e mouse no FireRed e no LeafGreen, mouse nas telas de
 escrever o nome, de opções e do PC de Pokémon, e a tradução do FireRed e do LeafGreen.
 
 > [!IMPORTANT]
 > **Tetherwalk is in alpha.** Every feature is labelled by how well it is proven, and nothing is labelled Stable yet. No person has
-> finished a full co-op game with it. Online play is **not offered yet**: the two devices connect on your own network.
+> finished a full co-op game with it. In this fork two homes connect with a code (new, tried in simulated networks); online rooms on a server
+> are **not offered yet**.
 
 ## What it is
 
@@ -172,7 +178,7 @@ No. They are options, and they start off. With nothing changed you play the orig
 <details>
 <summary><strong>Can we play over the internet?</strong></summary>
 
-Not yet. Today the two devices connect over a local network: a phone's own hotspot or the same Wi-Fi. From 0.1.0-alpha.2 on, two homes can also play over a virtual network (a program such as Tailscale that joins your two devices, not a VPN that hides your address) that you set up: [the guide](docs/guide.md#playing-from-two-different-homes) explains it. It is experimental. Online rooms are on the roadmap.
+In this fork, yes: one player creates a room for another house and sends its code, the other types it ([the guide](docs/guide.md#with-a-code)). It is new. Otherwise the two devices connect over a local network: a phone's own hotspot or the same Wi-Fi. From 0.1.0-alpha.2 on, two homes can also play over a virtual network (a program such as Tailscale that joins your two devices, not a VPN that hides your address) that you set up: [the guide](docs/guide.md#playing-from-two-different-homes) explains it. It is experimental. Online rooms are on the roadmap.
 </details>
 
 <details>

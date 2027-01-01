@@ -12,7 +12,13 @@ const UiPrefs := preload("res://ui_prefs.gd")
 var fails := 0
 
 
+class FarLine: # no game between two homes: far_play.gd then has no code
+	func code() -> String:
+		return ""
+
+
 class Shell:
+	var far_ctl := FarLine.new()
 	var status := {}
 	var had_partner := false
 	var wifi_lost := false

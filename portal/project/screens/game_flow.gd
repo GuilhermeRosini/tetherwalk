@@ -349,6 +349,7 @@ func _quit_to_lobby() -> void:
 	shell.reserve_cmd.left()
 	shell.core.unload() # runs the client's shutdown callbacks and flushes the battery save
 	shell.core = null
+	shell.far_ctl.leave()
 	shell.diary.end()
 	shell.play_ctl._release_wifi() # only now: the client's socket was closed while the host could still hear it (else its seat stays taken)
 	shell.game_wifi = {}
@@ -412,7 +413,9 @@ func _slow_line(line: String) -> String:
 	return "%s - %s" % [line, Lang.t("Slow connection")] if shell.link_quality.slow else line
 
 func _room_shown(cover: RefCounted) -> String:
-	var room := _code_of(str(shell.status.room))
+	var room: String = shell.far_ctl.code() # between two homes the relay's own code leads nowhere
+	if room == "":
+		room = _code_of(str(shell.status.room))
 	return CodeCover.plain(room) if cover == null else cover.mask(room)
 
 # The status band's text: the status line, without the room code when the player left it out (overlay_prefs.gd band_room). The menu always

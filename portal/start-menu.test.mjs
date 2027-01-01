@@ -18,7 +18,7 @@ test.after(() => scratch.cleanup());
 const skip = existsSync(GODOT) ? false : 'no Godot';
 
 test('the start menu: its pages, the way back, the games and the language (check_start_menu.gd)', { skip, timeout: 120000 }, () => {
-  const r = spawnSync(GODOT, ['--headless', '--path', PROJECT, '--script', 'res://tests/check_start_menu.gd'], { encoding: 'utf8', timeout: 100000, windowsHide: true, env: scratch.env });
+  const r = spawnSync(GODOT, ['--headless', '--path', PROJECT, '--script', 'res://tests/check_start_menu.gd'], { encoding: 'utf8', timeout: 100000, windowsHide: true, env: { ...scratch.env, COOP_FAR_MAILBOX: 'http://127.0.0.1:9', COOP_FAR_STUN: 'off', COOP_FAR_UPNP: '0' } });
   const text = `${r.stdout}\n${r.stderr}`;
   const lines = text.split('\n').filter((l) => /^(PASS|FAIL) /.test(l));
   assert.ok(!/SCRIPT ERROR|Parse Error/.test(text), text.slice(-2500));

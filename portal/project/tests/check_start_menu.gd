@@ -5,6 +5,7 @@
 extends SceneTree
 
 const StartMenu := preload("res://start_menu.gd")
+const FarCode := preload("res://far_code.gd")
 const Scene := preload("res://start_scene.gd")
 const Lang := preload("res://lang.gd")
 
@@ -68,17 +69,26 @@ func _initialize() -> void:
 	ok("together_asks_how", ctl.menu_page == "together" and rows().has("start_create") and rows().has("start_join") and menu.code_edit == null, str(rows()))
 	await press("start_join")
 	ok("join_asks_where", ctl.menu_page == "where" and rows() == ["start_near", "start_far", "start_back"], str(rows()))
-	main.online_rooms = false
 	await press("start_far")
-	ok("far_turns_the_rooms_on", main.online_rooms and ctl.menu_page == "game")
-	menu.go_to("code")
-	await frames()
+	ok("far_asks_for_the_code_at_once", ctl.menu_page == "code")
 	ok("the_code_has_its_own_page", menu.code_edit != null and menu.code_edit.has_focus() and menu.join_button.disabled)
-	menu.code_edit.text = "abcdef"
+	menu.code_edit.text = "abcde"
+	menu.code_edit.caret_column = 5
 	menu._code_edited()
-	ok("join_ready_with_a_code", not menu.join_button.disabled, menu.code_edit.text)
+	ok("the_code_is_shown_in_groups", menu.code_edit.text == "ABCD-E" and menu.code_edit.caret_column == 6 and menu.join_button.disabled, menu.code_edit.text)
+	var code := FarCode.text_of(PackedByteArray([1, 2, 3, 4, 5, 6, 7]))
+	var wrong := code.left(13) + ("A" if code[13] != "A" else "B")
+	menu.code_edit.text = wrong
+	menu._code_edited()
+	ok("join_ready_with_a_whole_code", not menu.join_button.disabled, menu.code_edit.text)
+	await press("start_enter")
+	ok("a_mistyped_code_is_told", ctl.menu_page == "code" and menu.code_edit.text == wrong and main.far_ctl.link == null and menu._why != "")
+	menu.code_edit.text = code
+	menu._code_edited()
+	await press("start_enter")
+	ok("a_good_code_looks_for_the_room", ctl.menu_page == "line" and main.far_ctl.link != null and not main.far_ctl.hosting() and menu._line.text != "")
 	await escape()
-	ok("back_from_the_code", ctl.menu_page == "game")
+	ok("back_gives_the_line_up", ctl.menu_page == "code" and main.far_ctl.link == null)
 	await escape()
 	ok("back_marks_what_led_there", ctl.menu_page == "where" and button("start_far").has_focus())
 	await press("start_back")

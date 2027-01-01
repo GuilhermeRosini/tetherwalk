@@ -1414,6 +1414,12 @@ func resume(info: Dictionary) -> void:
 	_proceed.call_deferred(info)
 
 
+## A host found elsewhere (games_ctl.join_found): the join goes on as with a code typed here
+func go_on_with(info: Dictionary) -> void:
+	_by_hand = true
+	resume(info)
+
+
 func _scan() -> void:
 	if _blocked(): # before the Wi-Fi is joined, not after
 		return

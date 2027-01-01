@@ -162,7 +162,7 @@ static func topics(device_kinds: Array, key_map: Dictionary, in_game: bool) -> A
 		["step", Lang.t("Type the code the other device shows.")],
 		_choose(Lang.t("Join")),
 		["step", Lang.t("Press Join game to enter.")],
-		["line", Lang.t("Playing from two homes? Both join the same virtual network: How to play from two homes shows the steps.")]]
+		["line", Lang.t("Playing from two homes? In the start menu, choose Multiplayer and In another house: a code connects you. With a virtual network instead, How to play from two homes shows the steps.")]]
 	if Seats.supported() and not SoundPrefs.on_phone(): # a PC: one window can hold both players
 		friend += [["head", Lang.t("Two players in one window")],
 			_choose(Lang.t("New game")),

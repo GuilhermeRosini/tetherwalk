@@ -10,3 +10,4 @@ Short notes on the choices that shape the code, each with its context, the alter
 | [003](003-two-relays-one-test-suite.md) | Two relay implementations that share one protocol and one test suite |
 | [004](004-virtual-cable-pair-battles.md) | Pair battles reuse the game's own link multi battle over a virtual cable |
 | [005](005-one-commit-public-history.md) | One-commit public history cut from an allow-list |
+| [006](006-two-homes-by-a-code.md) | Two homes connect directly by a code; the in-app relay stays closed to the outside |

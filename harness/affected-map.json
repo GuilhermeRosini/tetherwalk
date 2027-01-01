@@ -10845,6 +10845,49 @@
     "tune"
    ]
   },
+  "partner-switched": {
+   "files": [
+    "harness/lib/msg.mjs",
+    "harness/lib/patch.mjs",
+    "harness/lib/record-bc.mjs",
+    "harness/lib/tlsroom.mjs",
+    "harness/scenarios/joint-save.mjs",
+    "harness/scenarios/old-checkpoint-loads.mjs",
+    "harness/scenarios/pair-trade.mjs",
+    "harness/scenarios/partner-switched.mjs",
+    "harness/scenarios/shared-hm-tm-key-items.mjs",
+    "portal/loopback-tls.mjs",
+    "server/deliveries.mjs",
+    "server/pairkeys.mjs",
+    "server/restart.mjs",
+    "server/tls.mjs",
+    "tools/local-paths.mjs"
+   ],
+   "lua": [
+    "again",
+    "build",
+    "checkpoint",
+    "coop",
+    "follow",
+    "gifts",
+    "invite",
+    "json",
+    "mailbox",
+    "mon",
+    "names",
+    "pair",
+    "partner",
+    "rom",
+    "save",
+    "screen",
+    "sha256",
+    "solo",
+    "story",
+    "title",
+    "together",
+    "trade"
+   ]
+  },
   "patch-memory-only": {
    "files": [
     "harness/lib/msg.mjs",

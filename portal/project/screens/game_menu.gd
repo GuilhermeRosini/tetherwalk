@@ -615,7 +615,9 @@ func _fill_room_page() -> void:
 		shell.menu_box.add_child(TrioCard.build(shell.trio_room, _trio_go_on, _trio_split))
 	if shell.status.get("in_room", false):
 		var code = UI.label("", "CodeLabel")
-		var room: String = shell.flow_ctl._code_of(str(shell.status.room))
+		var room: String = shell.far_ctl.code()
+		if room == "":
+			room = shell.flow_ctl._code_of(str(shell.status.room))
 		cover.text(code, func(c: RefCounted) -> String: return c.mask(room))
 		code.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		shell.menu_box.add_child(code)

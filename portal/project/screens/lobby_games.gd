@@ -313,6 +313,13 @@ func _prepare_new_game(sha1: String) -> Dictionary:
 func _join_with_code() -> void:
 	_open_join()
 
+## The join of a host already found (screens/far_play.gd): as with a typed code, in with no more taps. `closed`: the player went back
+func join_found(info: Dictionary, closed: Callable) -> void:
+	_open_join()
+	var s: LocalGame = shell.join_screen
+	s.closed.connect(closed)
+	s.go_on_with(info)
+
 # `plan`: a Continue's (JoinGame.continue_plan with the game), whose search finds the host by the pair id instead of a typed code.
 func _open_join(resume := {}, plan := {}) -> void:
 	CrashLog.note("continue" if not plan.is_empty() else "join with a code")

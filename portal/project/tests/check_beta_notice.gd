@@ -18,11 +18,11 @@ const ROOT := "user://f5_beta_notice_check"
 const ONLINE_WORDS := ["online", "create a room", "crear una sala", "salle"]
 # per language: the alpha word, the word for deleting, the path to the report zip, the line about playing together
 const EXPECT := {
-	"en": ["alpha", "deletes your games", "Settings > About > Send the report", "Playing together works on the same Wi-Fi or over a virtual network."],
-	"es": ["alfa", "se borran tus partidas", "Ajustes > Acerca de > Enviar el informe", "Se puede jugar juntos en la misma wifi o por una red virtual."],
-	"de": ["Alpha", "deine Spiele", "Einstellungen > Info > Bericht senden", "Zusammen spielen geht im selben WLAN oder über ein virtuelles Netzwerk."],
-	"fr": ["alpha", "supprime tes parties", "Réglages > À propos > Envoyer le rapport", "Jouer à deux fonctionne sur le même Wi-Fi ou via un réseau virtuel."],
-	"it": ["alpha", "cancella le tue partite", "Impostazioni > Informazioni > Invia il rapporto", "Si può giocare insieme sulla stessa rete Wi-Fi o tramite una rete virtuale."],
+	"en": ["alpha", "deletes your games", "Settings > About > Send the report", "Playing together works on the same Wi-Fi, or over the internet with a code."],
+	"es": ["alfa", "se borran tus partidas", "Ajustes > Acerca de > Enviar el informe", "Se puede jugar juntos en la misma wifi o por internet, con un código."],
+	"de": ["Alpha", "deine Spiele", "Einstellungen > Info > Bericht senden", "Zusammen spielen geht im selben WLAN oder über das Internet, mit einem Code."],
+	"fr": ["alpha", "supprime tes parties", "Réglages > À propos > Envoyer le rapport", "On peut jouer ensemble sur le même Wi-Fi ou par internet, avec un code."],
+	"it": ["alpha", "cancella le tue partite", "Impostazioni > Informazioni > Invia il rapporto", "Si può giocare insieme sulla stessa rete Wi-Fi o via internet, con un codice."],
 }
 
 var failed := 0

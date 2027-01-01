@@ -1009,7 +1009,7 @@ static func local_help_two_homes(os_name: String) -> String:
 
 
 static func _two_homes() -> String:
-	return Lang.t("Playing from two homes? Both join the same virtual network: How to play from two homes shows the steps.")
+	return Lang.t("Playing from two homes? In the start menu, choose Multiplayer and In another house: a code connects you. With a virtual network instead, How to play from two homes shows the steps.")
 
 
 ## The fold's title, here with the other help texts (the public export bans device names outside this file and the tables).

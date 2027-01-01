@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 ## The early-release notice. One short dialog at the first launch, once: this is an alpha release and things can fail, removing the app or
-## its data deletes the games, and playing together works on one Wi-Fi or a virtual network. While the report zip is not in the UI
+## its data deletes the games, and playing together works on one Wi-Fi or over the internet with a code. While the report zip is not in the UI
 ## (beta_scope.gd report_bundle_offered) the text never sends the player to "Send the report"; a build that offers the zip does. ONE flag, the
 ## [portal] `beta_notice` key ("seen" once the player closed it). Settings > About > "Show the alpha notice" opens it again without touching
 ## the flag. Never shown to a guest who is joining, inside a game or in a headless run (the benches), unless a check asks for it
@@ -46,8 +46,8 @@ static func due(cfg: ConfigFile, guest := false, in_game := false) -> bool:
 ## together works. No promise and no date. The back-up path is the report zip's where the UI offers it, else a save file's own menu.
 static func body() -> String:
 	if not BetaScope.report_bundle_offered():
-		return Lang.t("Things can fail.\n\nRemoving the app or its data deletes your games: back them up with Save files on a game's card, the menu of the save file, then Export this save (.sav).\n\nPlaying together works on the same Wi-Fi or over a virtual network.")
-	return Lang.t("Things can fail.\n\nRemoving the app or its data deletes your games: back them up with Settings > About > Send the report.\n\nPlaying together works on the same Wi-Fi or over a virtual network.")
+		return Lang.t("Things can fail.\n\nRemoving the app or its data deletes your games: back them up with Save files on a game's card, the menu of the save file, then Export this save (.sav).\n\nPlaying together works on the same Wi-Fi, or over the internet with a code.")
+	return Lang.t("Things can fail.\n\nRemoving the app or its data deletes your games: back them up with Settings > About > Send the report.\n\nPlaying together works on the same Wi-Fi, or over the internet with a code.")
 
 
 ## Opens the dialog. `on_backup` (optional) runs after it closes when the player taps "Back up my games"; `on_close` after any answer.

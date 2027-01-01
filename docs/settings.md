@@ -546,7 +546,8 @@ Computer only. A web page served by the app that you add to OBS. The phone app h
 
 ## Network
 
-This version plays together in a **Local game**: two devices on one Wi-Fi or hotspot, or two windows of one computer.
+This version plays together in a **Local game** (two devices on one Wi-Fi or hotspot, or two windows of one computer) or between two homes with
+a code ([the guide](guide.md#with-a-code)), which has no settings.
 
 From 0.1.0-alpha.2 on, two homes can also play over a virtual network you set up (experimental). Connection
 tested on Linux with Tailscale, WireGuard and Hamachi, and on one Android tablet with Tailscale; not yet with a phone, on Windows or with other programs.

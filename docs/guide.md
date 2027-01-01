@@ -22,7 +22,7 @@ Every setting is explained in [settings.md](settings.md).
 - **The same game on both devices**, in the same language and version. FireRed does not play with LeafGreen, nor an English copy with a Spanish one.
 - For Radical Red, also **its patch file**, which you get from Radical Red's own publisher.
 - A few spare megabytes: Radical Red keeps a ready-made copy of about 32 MB on the device.
-- **To be close to each other.** In the alpha the two devices play together over a local connection: the host phone's own hotspot or the same home Wi-Fi, with or without internet. Online rooms are being built and are hidden in the app until they are switched on.
+- **To be close to each other.** Or to be far apart and use [a code over the internet](#with-a-code). Close to each other, the two devices play over a local connection: the host phone's own hotspot or the same home Wi-Fi, with or without internet. Online rooms are being built and are hidden in the app until they are switched on.
 
 ## Install
 
@@ -62,7 +62,7 @@ The app opens on the start menu, which asks one thing at a time:
 
 - **Single player**: which game, then which save file or **New game**. With nothing saved yet the game starts at once.
 - **Multiplayer**: **Play on this PC** (two people, one screen), **Create a room** or **Join a room**. A room asks where the other person is:
-  in this house (the same Wi-Fi) or in another one (over the internet; both need the same game server, **Settings > Network**).
+  in this house (the same Wi-Fi) or in another one ([over the internet, with a code](#with-a-code)).
 - **Other games and saves**, under the three games: every save file, the ROM library and your recent partners. The steps below start there.
 
 **Language** on the first page switches between Portuguese and English; the other languages are in **Settings > General**. Esc, or the button
@@ -116,13 +116,32 @@ The joined game becomes a save file under the name the host gave it, with the ho
 
 ## Playing from two different homes
 
+### With a code
+
+1. One player chooses **Multiplayer**, **Create a room**, **In another house**, the game and the save file. A code of 12 characters appears, with
+   **Copy code**. Send it to the other person, by any chat.
+2. The other chooses **Multiplayer**, **Join a room**, **In another house** and types or pastes the code. The app says where the game goes: which
+   one it is comes with the code.
+3. The game starts by itself on both devices. The code is also in the game's menu, under **Room**.
+
+Nothing has to be opened on the router, and there is no account and no server to set up. Each code is for one session: to go on another day, the
+player who created the room creates it again with the same save file, and sends the new code. If the connection drops, both games go on and the line
+comes back by itself, usually within about ten seconds.
+
+Your two devices talk to each other directly and everything between them is encrypted with the code, so send it only to your partner; who you play
+with can see your internet address, as in any direct connection. To find each other the devices leave encrypted notes on the public service ntfy.sh, and
+ask the address servers of Google and Cloudflare which address they have. Some networks (a company, a school, a mobile connection on both sides) let no other
+device in: the page then says **Your two networks do not let each other in**. Another connection for one of you, such as a phone's hotspot, usually helps.
+
+### With a virtual network
+
 From 0.1.0-alpha.2 on, two players far apart can play as a **Local game over a virtual network**. A virtual network is a program that makes two devices in different places behave as if they were on the same network. You choose the program. Tetherwalk does not include it and does not set it up; other people make it, with their own terms and prices.
 
 This is experimental. We have tested the connection on Linux with Tailscale, WireGuard and Hamachi, and on one Android tablet with Tailscale. We have not tried it yet with a phone, on Windows or with the other programs below. If you try one of those, please tell us how it goes, also if it works.
 
 **A VPN made to hide your address does not work for this.** The kind sold for private browsing connects each of you to a company's server, not to each other. You need a program that joins your two devices.
 
-### Which program
+#### Which program
 
 | Program | Runs on | How two people join |
 |---|---|---|
@@ -138,7 +157,7 @@ The app names these programs when it finds one on. Any other works if it gives e
 
 On a phone, pick a program with an app for your phone, such as Tailscale or ZeroTier. Radmin VPN is for Windows only, and Hamachi does not support Android 12 or later.
 
-### How to connect
+#### How to connect
 
 From 0.1.0-alpha.3 on, the app has these steps on a page of its own: **How to play from two homes**, on the Join a game card, on Join with a code and on the host screen.
 

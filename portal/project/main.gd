@@ -322,6 +322,7 @@ const ShortcutsPage := preload("res://shortcuts_page.gd")
 const ChoiceDialog := preload("res://choice_dialog.gd")
 const SmokeDriver := preload("res://screens/smoke_driver.gd")
 const LobbyScreen := preload("res://screens/lobby_screen.gd")
+const FarPlay := preload("res://screens/far_play.gd")
 const LobbyGames := preload("res://screens/lobby_games.gd")
 const LobbyPlay := preload("res://screens/lobby_play.gd")
 const SoloPlay := preload("res://screens/solo_play.gd")
@@ -335,6 +336,7 @@ var smoke_ctl := SmokeDriver.new(self)
 var lobby_ctl := LobbyScreen.new(self)
 var games_ctl := LobbyGames.new(self)
 var play_ctl := LobbyPlay.new(self)
+var far_ctl := FarPlay.new(self)
 var solo_ctl := SoloPlay.new(self)
 var roms_ctl := RomScreen.new(self)
 var game_ctl := GameScreen.new(self)
@@ -847,6 +849,7 @@ func _process(delta: float) -> void:
 		bridge.poll()
 	if beacon:
 		beacon.poll()
+	far_ctl.poll()
 	play_ctl._poll_reach()
 	solo_ctl.poll(status)
 	if (core == null or panel_covered) and ((gamepad.in_use and not _mouse_since_pad) or _by_keys):
@@ -1045,6 +1048,7 @@ func _close() -> void:
 	if core != null:
 		core.unload() # runs the client's shutdown callbacks and flushes the battery save (a second unload is a no-op)
 		diary.end()
+	far_ctl.end()
 	CrashLog.mark("closed")
 	Seats.release(seat_no()) # this seat is free for another window (the others of a shell keep theirs; a crash leaves the lock to go stale by itself)
 	Seats.current = was

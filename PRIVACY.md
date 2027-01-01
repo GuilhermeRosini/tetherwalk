@@ -5,7 +5,7 @@ asks whether there is a newer build, and only if the build has an update source 
 another site or app when you press them: the bug form and the translation report on GitHub, and, when voice chat is not running in a game
 between two devices, "Talk on Discord / WhatsApp" (see "Buttons that open something else"). A bug report is never sent by the
 app: you read the text, copy it and post it yourself. The game's own traffic (the relay, voice, the OBS view) stays on your own network or
-your own computer; on Android, the QR scanner is bundled in the app and runs on the phone. This page describes the software in this
+your own computer, unless you play with somebody in another house with a code (see "Between two homes, with a code"); on Android, the QR scanner is bundled in the app and runs on the phone. This page describes the software in this
 repository, and whoever runs a relay is responsible for the machine it runs on. The project's website, if you use it, has its own legal
 page and privacy text.
 
@@ -16,6 +16,19 @@ them they carry the game's name and identity, the game's pair id, the room code,
 you set in the app's configuration; without one it is the **device's model name**, or "Player 1". The joining device sends its own name to the
 host the same way. In the Wi-Fi and hotspot forms the QR code also holds the **Wi-Fi network's name and password**, so treat that screen as
 you would the password itself. Nothing of this goes to the internet.
+
+## Between two homes, with a code
+
+Only when you choose **In another house** do the two apps talk over the internet. They connect directly to each other, and everything between
+them is encrypted with keys made from the code. No server carries the game.
+
+- **Your partner's device learns your IP address**, and yours learns theirs, as in any direct connection.
+- To find each other, each app leaves notes on the public service **ntfy.sh**, under a name made from the code. They hold the device's addresses (on the
+  internet and on the home network) and are encrypted: the service sees your IP address and text it cannot read, and deletes it by its own rules.
+- To learn which address your router gives you, the app asks servers of **Google** and **Cloudflare** (STUN). They see your IP address and nothing else of you.
+- The app asks your router, if it allows that (UPnP), to let the partner's connection in for up to two hours.
+
+Who has the code can take the partner's place in the room, so send it only to them. A code stops working when the host leaves the game.
 
 ## What the relay sees
 
@@ -58,7 +71,7 @@ you would the password itself. Nothing of this goes to the internet.
 
 The host the relay runs on (a VPS, a router, a container platform) may keep its own connection logs; check with whoever runs it.
 In **Local game** mode the relay runs on one of the two devices, on your own network, and the game's traffic between the two devices
-never leaves that network. What can reach the internet from a build is not part of that traffic, and is described next.
+never leaves that network (with a code it crosses the internet encrypted, from one app to the other). What can reach the internet from a build is not part of that traffic, and is described next.
 
 ## Buttons that open something else
 

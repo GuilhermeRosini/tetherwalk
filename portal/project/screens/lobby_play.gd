@@ -619,15 +619,8 @@ func _open_local(host := false, cont := {}) -> void:
 		s.room_key_of = func(code: String) -> String: return shell.relay.room_key(code) if shell.relay != null else "" # the join QR's secret
 		s.looker_of = func(code: String) -> Dictionary: return shell.relay.looker(code) if shell.relay != null else {} # who is ready
 		s.reserve_room = func() -> String:
-			if shell.relay == null:
-				return ""
-			var info := {"game": _game_identity(shell.selected_rom), "name": _host_name(), "pair": pair_id, "gname": gname}
-			return JoinGame.host_room(shell.hosted, pair_id, info, shell.relay.keep_room, shell.relay.reserve_room)
-		s.release_room = func(code: String):
-			if shell.relay != null:
-				shell.relay.release_room(code)
-			if shell.relay == null or not shell.relay.has_room(code): # a room that stays is still found by its pair
-				shell.hosted.erase(code)
+			return hold_room(pair_id, gname)
+		s.release_room = let_room_go
 		s.two_here_offered = TwoPlayers.can_start_from(shell)
 		s.two_here.connect(func():
 			s.queue_free() # not closed: the save file stays for the game about to start
@@ -660,6 +653,19 @@ func _open_local(host := false, cont := {}) -> void:
 			shell.game_hotspot = hotspot))
 	shell.screens.push(s, s.request_back) # one level up inside it first (the saves, the waiting card), and a host is asked before leaving
 	shell.add_child(s)
+
+# A room of the selected game on this device's relay, the pair's own when it still stands ("" = none could be made)
+func hold_room(pair: String, gname: String) -> String:
+	if shell.relay == null:
+		return ""
+	var info := {"game": _game_identity(shell.selected_rom), "name": _host_name(), "pair": pair, "gname": gname}
+	return JoinGame.host_room(shell.hosted, pair, info, shell.relay.keep_room, shell.relay.reserve_room)
+
+func let_room_go(code: String) -> void:
+	if shell.relay != null:
+		shell.relay.release_room(code)
+	if shell.relay == null or not shell.relay.has_room(code): # a room that stays is still found by its pair
+		shell.hosted.erase(code)
 
 # The host screen's "Two players in one window": share the window if it is not yet, and play together
 func _two_here() -> void:

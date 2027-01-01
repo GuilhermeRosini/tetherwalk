@@ -3,17 +3,19 @@
 ## The start menu: the first thing on screen, over the lobby's page (screens/lobby_screen.gd puts both in one control). One question a
 ## page, a few buttons one under another, and Back:
 ##   alone: which game, which save file (only with one saved), and it starts;
-##   together: on this PC, create a room or join one; a room asks where the other person is, then the game; joining asks for the code.
+##   together: on this PC, create a room or join one, and where the other person is. In another house (screens/far_play.gd), creating asks
+##   for the game and shows the code, and joining asks for the code: the game is the one it leads to.
 ## It only leads to what the lobby already does; "Other games and saves" is the lobby's own page, and Menu there returns here.
 ## The order follows the launcher of Mario Party Trinity Online (by GuilhermeRosini, GPL-3.0); the pictures are start_scene.gd's own.
 extends Control
 
 const Lang := preload("res://lang.gd")
-const Portal := preload("res://portal.gd")
+const JoinGame := preload("res://join_game.gd")
 const Scene := preload("res://start_scene.gd")
 const SlotStore := preload("res://slot_store.gd")
 const Tokens := preload("res://theme_tokens.gd")
 const TwoPlayers := preload("res://two_players.gd")
+const FarCode := preload("res://far_code.gd")
 const CodeCover := preload("res://code_cover.gd")
 const UI := preload("res://ui.gd")
 const UiPrefs := preload("res://ui_prefs.gd")
@@ -25,6 +27,7 @@ const WHERE := "where" # a room in the same house, or over the internet
 const GAME := "game"
 const SAVES := "saves"
 const CODE := "code"
+const LINE := "line" # between two homes: the host's code and the wait, or the guest's way in
 const GAMES := [{"id": "emerald", "code": "BPE", "name": "Emerald"}, {"id": "firered", "code": "BPR", "name": "FireRed"}, {"id": "leafgreen", "code": "BPG", "name": "LeafGreen"}]
 const WIDTH := 560
 const VIEW_FOR_ONE := 800.0 # units of height the menu takes at its own size
@@ -46,6 +49,8 @@ var code_edit: LineEdit
 var join_button: Button
 var _language: Button
 var _cover: RefCounted
+var _line: Label # the words of the line on the LINE page
+var _why := "" # a word over the code field: why it is asked for
 
 
 ## The menu belongs to the app's own window: not to a half of the shared one, and not to a headless run unless it asks
@@ -160,6 +165,7 @@ func show_page(id: String) -> void:
 		box.remove_child(c)
 		c.queue_free()
 	code_edit = null
+	_line = null
 	_language.visible = id == HOME
 	match id:
 		TOGETHER:
@@ -171,7 +177,7 @@ func show_page(id: String) -> void:
 		WHERE:
 			_heading(Lang.t("Where is the other person?"))
 			_row("start_near", Lang.t("In this house"), _near, Lang.t("On the same Wi-Fi"))
-			_row("start_far", Lang.t("In another house"), _far, Lang.t("Needs a game server: Settings > Network") if _own_server() else Lang.t("Over the internet"))
+			_row("start_far", Lang.t("In another house"), _far, Lang.t("Over the internet, with a code"))
 		GAME:
 			_heading(Lang.t("Which game?"))
 			for g: Dictionary in GAMES:
@@ -187,7 +193,11 @@ func show_page(id: String) -> void:
 				_row("start_new", Lang.t("New game"), func(): _play_in(_new_place(_kind())), "", 24)
 		CODE:
 			_heading(Lang.t("Type the room code"))
+			if _why != "":
+				_words(_why)
 			_code_line()
+		LINE:
+			_line_page()
 		_:
 			_row("start_alone", Lang.t("Single player"), _begin.bind("alone", GAME))
 			_row("start_together", Lang.t("Multiplayer"), _begin.bind("", TOGETHER))
@@ -212,10 +222,12 @@ func back() -> bool:
 	if page == HOME:
 		return false
 	var from := page
+	if from == LINE:
+		shell.far_ctl.leave()
 	var to: String = trail.pop_back() if not trail.is_empty() else HOME
 	scene.set_look(look())
 	show_page(to)
-	var led := {TOGETHER: "start_together", WHERE: "start_" + doing, CODE: "start_" + look(), SAVES: "start_" + look()}
+	var led := {TOGETHER: "start_together", WHERE: "start_" + doing, CODE: "start_far", SAVES: "start_" + look()}
 	if from == GAME:
 		led[GAME] = "start_far" if to == WHERE and far else "start_near" if to == WHERE else "start_" + doing
 	_mark(led.get(from, ""))
@@ -240,9 +252,8 @@ func _near() -> void:
 
 func _far() -> void:
 	far = true
-	shell.online_rooms = true # asked for by this press
-	shell.lobby_ctl._refresh_play()
-	go_to(GAME)
+	_why = ""
+	go_to(CODE if doing == "join" else GAME)
 
 
 # The game is chosen: on to its save files, the code, or straight into it
@@ -256,8 +267,6 @@ func _pick(g: Dictionary) -> void:
 	match doing:
 		"two":
 			shell.open_two_players.call_deferred() # it moves this whole screen: not under the button's own press
-		"join":
-			go_to(CODE)
 		_:
 			if _saved(_kind()).is_empty() and _new_place(_kind()) > 0:
 				_play_in(_new_place(_kind())) # nothing to choose yet
@@ -297,17 +306,42 @@ func _play_in(slot: int) -> void:
 	if doing == "alone":
 		shell.play_ctl._play_alone()
 	elif far:
-		shell.play_ctl._play("")
+		host_far(slot)
 	else: # a saved game waits for its own partner; a new one shows its code
 		shell.play_ctl._open_local(not shell.games_ctl._picked_together_slot())
 
 
+## A room over the internet for a save file. One that was joined stays the other person's to open: both saves keep who is who
+func host_far(slot: int) -> void:
+	shell.slot_pick = 0
+	var rec: Dictionary = shell.roms_ctl._slot_store().get_slot(shell.selected_rom, slot, shell.cfg)
+	if str(rec.get("role", "")) == JoinGame.ROLE_GUEST:
+		var who := str(rec.get("partner", ""))
+		doing = "join"
+		_why = Lang.t("In this game the room is created by %s. Ask for the code.") % who if who != "" else Lang.t("In this game the other person creates the room. Ask them for the code.")
+		go_to(CODE)
+	elif shell.far_ctl.host(slot):
+		go_to(LINE)
+
+
 func _join_code() -> void:
-	if not Portal.room_ready(code_edit.text):
+	if join_button.disabled:
 		return
-	shell.room_edit.text = code_edit.text
-	shell.lobby_ctl._room_edited()
-	shell.play_ctl._join_code(code_edit.text)
+	if shell.far_ctl.join(code_edit.text):
+		_why = ""
+		go_to(LINE)
+	else:
+		_why = Lang.t("This code has a typing mistake. Check it with the other person.")
+		var typed := code_edit.text
+		show_page(CODE)
+		code_edit.text = typed
+		_code_edited()
+
+
+## The join was given up on its own screen (screens/far_play.gd)
+func far_ended() -> void:
+	if page == LINE:
+		back()
 
 
 func _switch_language() -> void:
@@ -317,12 +351,6 @@ func _switch_language() -> void:
 	shell.roms_ctl._save_cfg()
 	shell.lobby_ctl._rebuild_lobby()
 	shell.lobby_ctl.focus_menu("start_language")
-
-
-# A server on this very computer reaches nobody else
-func _own_server() -> bool:
-	var server: String = shell.play_ctl._server_text()
-	return server == "" or server.begins_with("127.") or server.begins_with("localhost") or server.begins_with("[::1]")
 
 
 func _game_name() -> String:
@@ -482,6 +510,48 @@ func _heading(text: String) -> void:
 	box.add_child(l)
 
 
+func _words(text: String) -> Label:
+	var l := UI.label(text)
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_ink(l, ["font_color"])
+	box.add_child(UI.margin(l, 8))
+	return l
+
+
+# The host reads the code out or copies it; the game opens by itself when the other person arrives, for both
+func _line_page() -> void:
+	var line = shell.far_ctl
+	if line.hosting():
+		_heading(Lang.t("Send this code to the other person"))
+		var code: String = line.code()
+		var l := UI.label("", "CodeLabel", false)
+		l.name = "start_line_code"
+		l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		_ink(l, ["font_color"])
+		UITheme.sized(l, 36)
+		_cover = CodeCover.new()
+		_cover.text(l, func(c: RefCounted) -> String: return c.mask(code))
+		box.add_child(UI.margin(l, 8))
+		var show_code: Button = _cover.button()
+		show_code.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		box.add_child(show_code)
+		UI.copies(_row("start_copy", Lang.t("Copy code"), func(): pass), func() -> String: return code)
+		_words(Lang.t("They choose Multiplayer, Join a room, In another house, and type it. The game starts by itself for both."))
+	else:
+		_heading(Lang.t("Joining the room"))
+	_line = _words(line.text())
+	_line.name = "start_line_words"
+	UITheme.sized(_line, 20)
+	UI.live(_line)
+	if not line.changed.is_connected(_line_changed):
+		line.changed.connect(_line_changed)
+
+
+func _line_changed() -> void:
+	if is_instance_valid(_line) and page == LINE:
+		_line.text = shell.far_ctl.text()
+
+
 func _code_line() -> void:
 	code_edit = UI.edit(Lang.t("Room code"))
 	code_edit.name = "start_code"
@@ -512,16 +582,13 @@ func _code_line() -> void:
 
 func _code_edited() -> void:
 	var raw := code_edit.text
-	if "://" in raw: # a pasted invitation: the lobby's page shows what it brings
-		code_edit.text = ""
-		shell.play_ctl.open_invite(raw)
-		return
-	var f := Portal.filter_room(raw)
-	if f != raw:
-		var at := code_edit.caret_column
-		code_edit.text = f
-		code_edit.caret_column = mini(at, f.length())
-	join_button.disabled = not Portal.room_ready(f)
+	var f := FarCode.filter(raw)
+	var shown := "-".join(Array(range(0, f.length(), 4)).map(func(i: int) -> String: return f.substr(i, 4))) # in groups, as the host reads it out
+	if shown != raw:
+		var at := FarCode.filter(raw.left(code_edit.caret_column)).length()
+		code_edit.text = shown
+		code_edit.caret_column = mini(at + maxi(at - 1, 0) / 4, shown.length())
+	join_button.disabled = f.length() < FarCode.LENGTH
 
 
 func _foot() -> Control:
