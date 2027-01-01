@@ -68,7 +68,7 @@ async function run(t, states, S, label, { outage = 0, leave = false }) {
   try {
     await d.connect(); await d.step(30);
     for (const e of d.all) {
-      await givePokemon(e, { species: TAUROS, level: 50, hp: 200, stat: 300, moves: [[33, 35]], exp: L50 });
+      await givePokemon(e, { species: TAUROS, level: 50, hp: 200, stat: 300, moves: [[129, 35]], exp: L50 });
       for (const f of BADGES) await setFlag(e, f);
       if (S.setup) await S.setup(e, e === d.A ? 0 : 1);
       if (S.hide) await clearFlag(e, S.hide);
@@ -142,7 +142,7 @@ async function runApart(t, states, S) {
   try {
     await d.connect(); await d.step(30);
     for (const e of d.all) {
-      await givePokemon(e, { species: TAUROS, level: 50, hp: 200, stat: 300, moves: [[33, 35]], exp: L50 });
+      await givePokemon(e, { species: TAUROS, level: 50, hp: 200, stat: 300, moves: [[129, 35]], exp: L50 });
       for (const f of BADGES) await setFlag(e, f);
       if (S.setup) await S.setup(e, e === d.A ? 0 : 1);
       if (S.hide) await clearFlag(e, S.hide);

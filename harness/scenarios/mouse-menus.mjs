@@ -5,7 +5,7 @@
 import { Emu, KEY, LUA_MAIN, ROM } from '../lib/emu.mjs';
 import { sym } from '../lib/addr.mjs';
 import { state } from '../lib/boot.mjs';
-import { givePokemon, giveItem, setFlag, walk, inOverworld } from '../lib/game.mjs';
+import { givePokemon, giveItem, setFlag, walk, goTo, inOverworld } from '../lib/game.mjs';
 
 export const title = 'the mouse: start menu, bag, party, battle, Yes/No and the title menu';
 export const skip = () => (/emerald/i.test(ROM) ? null : 'the menus of this game are not known to the mouse yet');
@@ -28,6 +28,7 @@ export default async function (t, states) {
     for (const f of [0x860, 0x861, 0x862]) await setFlag(e, f);
   };
   const fight = async () => {
+    await goTo(e, 21, 16, { maxSteps: 40 }); // Route 102's grass
     for (let i = 0; i < 80 && (await inOverworld(e)); i++) await walk(e, ['RIGHT', 'LEFT'][i % 2], 4);
     for (let n = 0; n < 60 && (await e.r32(CONTROLLER)) !== ACTION; n++) await e.press(KEY.B, 4, 26);
     await e.frames(20);

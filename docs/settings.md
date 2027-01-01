@@ -314,7 +314,7 @@ from your partner.
 | Setting | Key | Default | Values and effect |
 |---|---|---|---|
 | Auto-run | `own_autorun` | Off | |
-| Walk without turning first | `own_walk_at_once` | On | Emerald only, on foot. A direction your character does not face starts the step at once. Off, as in the original game: it turns first (0.13 s), and a quick tap turns without walking. Against a wall, a person or a sign it turns either way. |
+| Walk without turning first | `own_walk_at_once` | On | Emerald only, on foot. A direction your character does not face starts the step at once. Off, as in the original game: it turns first (0.13 s), and a short press turns without walking. Against a wall, a person or a sign it turns either way. |
 | Running and cycling indoors | `own_indoors` | Original | Original, running everywhere, or running and bike everywhere. |
 | Renew Repel from the bag | `own_repel_renew` | Off | Offers another Repel when one wears off. |
 

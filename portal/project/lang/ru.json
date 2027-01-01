@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Игра не может записывать в свою папку. Переместите эту папку в другое место, например в документы, или загрузите новую версию со страницы.",
  "Walk at once": "Идти сразу",
  "Walk without turning first": "Идти, не поворачиваясь сначала",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Направление сразу начинает шаг. Выкл.: как в оригинальной игре, первое нажатие только поворачивает персонажа, а короткое нажатие поворачивает его без шага.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "Направление сразу начинает шаг. Выкл.: как в оригинальной игре, первое нажатие только поворачивает персонажа, а короткое нажатие поворачивает его без шага.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Мод пока не может изменить это в этой игре. Персонаж сначала поворачивается, как в оригинальной игре."
 }

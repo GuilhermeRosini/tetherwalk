@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Oyun kendi klasörüne yazamıyor. Klasörü belgelerin gibi başka bir yere taşı ya da yeni sürümü sayfadan indir.",
  "Walk at once": "Hemen yürü",
  "Walk without turning first": "Önce dönmeden yürü",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Bir yön adımı hemen başlatır. Kapalı: özgün oyundaki gibi ilk basış karakterini yalnızca döndürür, kısa bir dokunuş yürümeden döndürür.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "Bir yön adımı hemen başlatır. Kapalı: özgün oyundaki gibi ilk basış karakterini yalnızca döndürür, kısa bir dokunuş yürümeden döndürür.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Mod bunu bu oyunda henüz değiştiremiyor. Karakterin özgün oyundaki gibi önce döner."
 }

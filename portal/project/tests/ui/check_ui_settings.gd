@@ -30,7 +30,7 @@ func settings_model() -> void:
 	ok("rules_options_are_live_and_shared", made.all(func(id): return s.entry(id).live and s.entry(id).shared and s.live_entries(Settings.PAGE_COMMON).any(func(e): return e.id == id)))
 	ok("rules_options_numbers", s.value_text("together_tiles", 0) == "Same map" and s.value_text("together_tiles", 6) == "6 tiles"
 		and s.value_text("prize_split", 70) == "70%" and Settings.clamp_number(s.entry("prize_split"), 64.0) == 60 and Settings.clamp_number(s.entry("per_player"), 9.0) == 3)
-	ok("live_catalog_unchanged", s.live_entries(Settings.PAGE_COMMON).size() == 111 and s.live_entries(Settings.PAGE_MYGAME).size() == 12 and s.live_entries(Settings.PAGE_CONVENIENCE).size() == 5 and s.live_entries(Settings.PAGE_CHEATS).size() == 3, str([Settings.PAGE_COMMON, Settings.PAGE_MYGAME, Settings.PAGE_CONVENIENCE, Settings.PAGE_CHEATS].map(func(p): return s.live_entries(p).size())))
+	ok("live_catalog_unchanged", s.live_entries(Settings.PAGE_COMMON).size() == 111 and s.live_entries(Settings.PAGE_MYGAME).size() == 13 and s.live_entries(Settings.PAGE_CONVENIENCE).size() == 5 and s.live_entries(Settings.PAGE_CHEATS).size() == 3, str([Settings.PAGE_COMMON, Settings.PAGE_MYGAME, Settings.PAGE_CONVENIENCE, Settings.PAGE_CHEATS].map(func(p): return s.live_entries(p).size())))
 	ok("sections_in_order_without_empty_ones", s.sections_of(Settings.PAGE_COMMON).map(func(x): return x.id) == ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L"], str(s.sections_of(Settings.PAGE_COMMON).map(func(x): return x.id)))
 	add_test_options(s, 0)
 	ok("non_live_is_not_listed", not s.live_entries(Settings.PAGE_COMMON).any(func(e): return e.id == "t_dead")
@@ -1425,7 +1425,7 @@ func profiles_logic() -> void:
 	for c: Dictionary in rec.changes:
 		s.set_value(c.id, c.to, "t")
 	var back_plan := Profiles.plan(s, Profiles.values_of(s, "original"), shown, false, false)
-	ok("original_undoes_a_profile", back_plan.changes.size() == 6 and back_plan.skipped.is_empty() and Profiles.values_of(s, "original").size() == 127, "%d changes, %d settings" % [back_plan.changes.size(), Profiles.values_of(s, "original").size()])
+	ok("original_undoes_a_profile", back_plan.changes.size() == 6 and back_plan.skipped.is_empty() and Profiles.values_of(s, "original").size() == 128, "%d changes, %d settings" % [back_plan.changes.size(), Profiles.values_of(s, "original").size()])
 	var was_shared: Variant = s.values["own_screen"]
 	s.set_value("own_screen", true, "t")
 	ok("original_stops_sharing_the_screen", Profiles.plan(s, Profiles.values_of(s, "original"), shown, false, false).changes.any(func(c): return c.id == "own_screen" and c.to == false))

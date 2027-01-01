@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Das Spiel kann nicht in seinen eigenen Ordner schreiben. Verschiebe den Ordner an einen anderen Ort, etwa zu deinen Dokumenten, oder lade die neue Version von der Seite herunter.",
  "Walk at once": "Sofort loslaufen",
  "Walk without turning first": "Gehen ohne vorheriges Umdrehen",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Eine Richtung beginnt den Schritt sofort. Aus: Wie im Originalspiel dreht der erste Druck deine Figur nur um, und ein kurzes Antippen dreht sie, ohne zu gehen.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "Eine Richtung beginnt den Schritt sofort. Aus: Wie im Originalspiel dreht der erste Druck deine Figur nur um, und ein kurzes Antippen dreht sie, ohne zu gehen.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Der Mod kann das in diesem Spiel noch nicht ändern. Deine Figur dreht sich zuerst um, wie im Originalspiel."
 }

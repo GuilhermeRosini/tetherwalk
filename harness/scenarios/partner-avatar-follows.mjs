@@ -42,9 +42,9 @@ export default async function (t, states) {
     await d.A.keys(KEY.RIGHT);
     await d.step(24);
     d.net.heal(d.B);
-    await d.step(10);
+    await d.step(6);
     await d.A.keys(0);
-    await d.step(12);
+    await d.step(16);
     const a1 = await pos(d.A), h1 = await d.A.r32(HEARTBEAT), f1 = d.A.frame;
     await d.step(40);
     [pa, pb, oa, ob] = [await pos(d.A), await pos(d.B), await partnerObj(d.A), await partnerObj(d.B)];

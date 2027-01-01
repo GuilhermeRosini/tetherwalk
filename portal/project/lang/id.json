@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Game tidak bisa menulis di foldernya sendiri. Pindahkan folder itu ke tempat lain, misalnya dokumenmu, atau unduh versi baru dari halamannya.",
  "Walk at once": "Langsung jalan",
  "Walk without turning first": "Berjalan tanpa berbalik dulu",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "Arah langsung memulai langkah. Mati: seperti di game asli, tekanan pertama hanya memutar karaktermu, dan ketukan singkat memutar tanpa berjalan.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "Arah langsung memulai langkah. Mati: seperti di game asli, tekanan pertama hanya memutar karaktermu, dan ketukan singkat memutar tanpa berjalan.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "Mod belum bisa mengubah ini di game ini. Karaktermu berbalik dulu, seperti di game asli."
 }

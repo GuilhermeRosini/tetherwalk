@@ -87,7 +87,7 @@ export default async function (t, states) {
     const p0 = await pos(d.A); // sprite x, y are not screen coordinates (the game adds gSpriteCoordOffsetX/Y), so A's own walk is the proof the view scrolled
     for (const dir of ['RIGHT', 'LEFT', 'DOWN', 'UP']) { // the first way A can walk
       await d.A.keys(KEY[dir]);
-      for (let i = 0; i < 40; i++) {
+      for (let i = 0; i < 30; i++) { // two tiles: a third is where the sign of (4) is read from
         await d.step(1);
         const l = await icons(d.A);
         if (l.length === 1) { samples++; if (!l[0].over) bad++; } else bad++;

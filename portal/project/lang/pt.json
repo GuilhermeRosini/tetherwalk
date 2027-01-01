@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "O jogo não consegue gravar na própria pasta. Mova essa pasta para outro lugar, como Documentos, ou baixe a versão nova pela página.",
  "Walk at once": "Andar na hora",
  "Walk without turning first": "Andar sem virar antes",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "A direção já começa o passo na hora. Desligado: como no jogo original, o primeiro toque só vira o personagem, e um toque rápido vira sem andar.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "A direção já começa o passo na hora. Desligado: como no jogo original, o primeiro toque só vira o personagem, e um toque rápido vira sem andar.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "O mod ainda não consegue mudar isso neste jogo. O personagem vira primeiro, como no jogo original."
 }

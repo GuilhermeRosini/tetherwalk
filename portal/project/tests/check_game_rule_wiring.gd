@@ -184,7 +184,7 @@ func run(a: Dictionary) -> int:
 	for e in s.catalog:
 		owners[e.get("owner", "")] = int(owners.get(e.get("owner", ""), 0)) + 1
 		ok("g2_%s_owner" % e.id, e.get("owner", "") == (Settings.OWNER_PORTAL if e.id.begins_with("own_") else Settings.OWNER_SLOT))
-	ok("g2_owner_counts", owners.get("slot", 0) == 131 and owners.get("portal", 0) == 13, str(owners))
+	ok("g2_owner_counts", owners.get("slot", 0) == 131 and owners.get("portal", 0) == 14, str(owners))
 	var g2_dir := "user://g2_audit_slots"
 	var lib := RomLibrary.new()
 	lib.saves_dir = g2_dir.path_join("saves")

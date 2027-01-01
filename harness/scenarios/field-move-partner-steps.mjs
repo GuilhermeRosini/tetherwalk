@@ -87,10 +87,13 @@ async function place(d, p) {
   const { A: a, B: b } = d;
   const ok = (await put(d, b, p, p.strip)) && (await put(d, a, p, p.at));
   let faces = false;
+  const turns = (on) => a.lua(`coop.client:set_rule("own_walk_at_once", ${!on}); return "ok"`); // open water ahead: the key has to turn, not step
+  await turns(true); await d.step(20);
   for (let i = 0; i < 10 && !faces; i++) { // the first key right after a warp may be lost
     await a.keys(KEY[p.face]); await d.step(12); await a.keys(0); await d.step(30);
     faces = (await facing(a)) === DIR[p.face];
   }
+  await turns(false); await d.step(20);
   return ok && faces;
 }
 // the partner, to and fro on its strip: turn() before each few frames; it also turns when somebody of the map's stands in its way

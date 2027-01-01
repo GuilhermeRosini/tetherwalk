@@ -12,7 +12,7 @@ import { Duo } from '../lib/duo.mjs';
 import { KEY } from '../lib/emu.mjs';
 import { A, inOverworld, giveOwn, setFlag, setVar, varGet, flag, bagCount, pos, posStr } from '../lib/game.mjs';
 import { teleport } from '../lib/story-case.mjs';
-import { REC } from '../lib/addr.mjs';
+import { REC, K } from '../lib/addr.mjs';
 import { joint, saveFromMenu, synced } from './joint-save.mjs';
 
 export const title = 'together: a scene the map starts by itself waits for the partner and leaves both the controls, then plays for both';
@@ -152,6 +152,7 @@ export default async function (t, states) {
     t.check('it ran from the tile where it came due: both stand beside the rock', Math.abs(pa.x - from.x) <= 1 && Math.abs(pb.x - from.x) <= 1
       && Math.abs(pa.y - from.y) <= 1 && Math.abs(pb.y - from.y) <= 1, `due at ${posStr(from)}; A ${posStr(pa)}, B ${posStr(pb)}`);
     for (let i = 0; i < 8 && (await pos(b)).x > from.x - 4; i++) await d.walk(b, 'LEFT'); // both ended on one tile
+    for (const e of [a, b]) await setVar(e, K.VAR_REPEL_STEP_COUNT - 0x4000, 250); // the tunnel has wild Pokémon
     await d.step(60);
     const ea = await controls(d, a, 'LEFT', 'RIGHT'), eb = await controls(d, b, 'LEFT', 'RIGHT');
     t.check('and both are free afterwards', ea.ok && eb.ok, `A ${ea.why}; B ${eb.why}`);

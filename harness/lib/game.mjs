@@ -77,7 +77,8 @@ export async function playerName(e) {
 // Walk `tiles` tiles in one direction: holds the key for the time of `tiles` steps (16 frames per step walking).
 // Returns the final position. The first step toward a different direction only turns (4 more frames).
 // The frames a direction is held to walk `tiles` tiles: 16 per tile + 2. A record whose first step starts earlier sets
-// PLACE.walkPad (CFRU: the step starts on the key's first frame, so 16 + 2 frames already starts a second step).
+// PLACE.walkPad (CFRU: the step starts on the key's first frame, so 16 + 2 frames already starts a second step); so does Emerald's with
+// own_walk_at_once, and a game that turns first, 8 frames, still walks the same tiles).
 export const holdFrames = (tiles) => (tiles ? tiles * 16 + (PLACE?.walkPad ?? 2) : 0);
 export async function walk(e, dir, tiles = 1) {
   await e.keys(KEY[dir]);

@@ -272,7 +272,7 @@ const POCKETS = { items: [K.BAG_ITEMS_AT, K.BAG_ITEMS_N], key: [K.BAG_KEY_AT, K.
 const EMERALD_PLACE = {
     // the home town the boot leaves the player in (state "littleroot"), its house door (the tile in front of it: warpVia's way
     // in) and the house's map group
-    home: { group: 0, map: 9 }, door: [5, 9], house: 1,
+    home: { group: 0, map: 9 }, door: [5, 9], house: 1, walkPad: 0,
     // a readable sign in the home town: the walk from the boot position to the tile below it, then the key that faces it (screen-sync-shared-scene)
     // goto: the tile to read it from, for a scenario that walks by position (a one-tile hold only turns the player on Emerald)
     sign: { walk: [['DOWN', 1], ['RIGHT', 3], ['UP', 1]], goto: [7, 9], face: 'UP' }, // Littleroot's sign at (7,8), read from (7,9)

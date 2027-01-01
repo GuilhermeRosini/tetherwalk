@@ -2964,6 +2964,6 @@
  "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "게임이 자기 폴더에 쓸 수 없어요. 그 폴더를 문서 같은 다른 곳으로 옮기거나 페이지에서 새 버전을 내려받으세요.",
  "Walk at once": "바로 걷기",
  "Walk without turning first": "먼저 돌아보지 않고 걷기",
- "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking.": "방향을 누르면 바로 걷기 시작합니다. 끄기: 원래 게임처럼 처음 누르면 캐릭터가 방향만 바꾸고, 짧게 누르면 걷지 않고 돌아봅니다.",
+ "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking.": "방향을 누르면 바로 걷기 시작합니다. 끄기: 원래 게임처럼 처음 누르면 캐릭터가 방향만 바꾸고, 짧게 누르면 걷지 않고 돌아봅니다.",
  "The mod cannot change this in this game yet. Your character turns first, as in the original game.": "이 게임에서는 아직 모드가 이것을 바꿀 수 없습니다. 원래 게임처럼 캐릭터가 먼저 돌아봅니다."
 }

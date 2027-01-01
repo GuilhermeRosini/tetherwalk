@@ -459,7 +459,7 @@ const CATALOG: Array[Dictionary] = [
 	{"id": "own_autorun", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "bool", "group": "rules", "live": true, "default": false, "name": "Auto-run",
 		"label": "Auto-run", "desc": "With the Running Shoes you run without holding B; hold B to walk."},
 	{"id": "own_walk_at_once", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "bool", "group": "rules", "live": true, "default": true, "name": "Walk at once",
-		"label": "Walk without turning first", "desc": "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a quick tap turns without walking."},
+		"label": "Walk without turning first", "desc": "A direction starts the step at once. Off: as in the original game, the first press only turns your character, and a short press turns without walking."},
 	{"id": "own_indoors", "owner": "portal", "page": PAGE_MYGAME, "section": "N", "kind": "choice", "group": "rules", "live": true, "default": "original", "name": "Indoors",
 		"label": "Running and cycling indoors", "desc": "Also in buildings and caves where the game makes you walk.",
 		"values": [["original", "Only where the game allows it (original)"], ["run", "Running everywhere"], ["both", "Running and the bike everywhere"]]},
