@@ -20,6 +20,7 @@ const RomLibrary := preload("res://rom_library.gd")
 const SettingsScreen := preload("res://settings_screen.gd")
 const SetupAssistant := preload("res://setup.gd")
 const SlotStore := preload("res://slot_store.gd")
+const StartMenu := preload("res://start_menu.gd")
 const Tutorial := preload("res://tutorial.gd")
 const UI := preload("res://ui.gd")
 const UIScale := preload("res://ui_scale.gd")
@@ -28,6 +29,9 @@ const InviteLink := preload("res://invite_link.gd")
 const JoinGame := preload("res://join_game.gd")
 
 var shell # main.gd: owns this controller and holds the state it works on
+var menu: StartMenu # the start menu over the lobby's page (null where there is none: start_menu.gd due)
+var menu_page := StartMenu.HOME # its page in front; "" = the lobby's own page
+var _page: Control # the lobby's own page, under the menu
 
 
 func _init(main) -> void:
@@ -141,6 +145,7 @@ func _show_lobby() -> void:
 	if shell.updater != null:
 		shell.updater.offer.call_deferred() # a new version found while a game ran is offered now, back in the lobby
 	shell.backdrop.set_active(true)
+	menu_page = StartMenu.HOME
 	shell.lobby = _lobby_screen()
 	shell.add_child(shell.lobby)
 
@@ -160,6 +165,13 @@ func _lobby_screen() -> Control:
 	var cls = UIScale.size_class(shell.get_viewport_rect().size)
 	var pg := UI.page(LobbyLayout.page_max(cls), 8) # lobby_layout.gd gives the page its width and the cards their places, per size class
 	var box: VBoxContainer = pg[1]
+	var with_menu := StartMenu.due(shell)
+	if with_menu:
+		var to_menu := UI.button("< " + Lang.t("Menu"), func(): show_menu(StartMenu.HOME), "ghost")
+		to_menu.name = "ToMenu"
+		to_menu.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+		to_menu.visibility_changed.connect(func(): if is_instance_valid(to_menu) and to_menu.visible and not StartMenu.due(shell): to_menu.hide()) # a half of the shared window has no menu
+		box.add_child(to_menu)
 	box.add_child(LobbyLayout.header(Lang.t("Tetherwalk"), Lang.t("Co-op for two. Bring your own ROM."), UI.button(Lang.t("Settings"), shell.play_ctl._open_settings, "ghost"), _help_button()))
 
 	# the library. List rows in a scroll (it scrolls inside its card when the lobby has two columns), then the one "Add a ROM"
@@ -305,8 +317,52 @@ func _lobby_screen() -> Control:
 	box.add_child(cards)
 	cards.mine = games_card[0]
 	cards.setup(game_card[0], play_card[0], friends_card[0], box, cls)
+	_page = pg[0]
+	menu = null
+	if with_menu: # both in one control, so whoever hides the lobby hides what is in front of it
+		var both := Control.new()
+		both.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		both.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		both.add_child(_page)
+		if menu_page != "": # a lobby drawn again starts from the first question
+			menu_page = StartMenu.HOME
+		menu = StartMenu.new()
+		menu.setup(shell)
+		both.add_child(menu)
+		_page.visible = menu_page == ""
+		menu.visible = menu_page != ""
+		_refresh_play()
+		return both
 	_refresh_play()
 	return pg[0]
+
+# The start menu at `page`, or the lobby's own page for ""
+func show_menu(page: String) -> void:
+	if not is_instance_valid(menu) or (page != "" and not StartMenu.due(shell)):
+		return
+	menu_page = page
+	_page.visible = page == ""
+	menu.visible = page != ""
+	if page == "":
+		shell.gamepad.focus(_page, "ToMenu")
+	else:
+		menu.show_page(page)
+		menu.scene.set_look(menu.look())
+
+# One level up from the lobby: its page goes back to the menu, a page of the menu to the first. False where the app is left from
+func menu_back() -> bool:
+	if not is_instance_valid(menu):
+		return false
+	if menu_page == "":
+		show_menu(StartMenu.HOME)
+		return menu_page != ""
+	return menu.back()
+
+func focus_menu(id: String) -> void:
+	if is_instance_valid(menu):
+		var b := menu.find_child(id, true, false) as Control
+		if b != null:
+			b.grab_focus.call_deferred()
 
 # The ROM the lobby plays with exists: the Play card offers the ways to play; without one it offers adding a ROM and nothing that would fail
 func _has_rom() -> bool:
@@ -365,6 +421,8 @@ func _refresh_invite() -> void:
 		return
 	var inv: Dictionary = shell.link_invite
 	shell.link_invite_label.visible = shell.online_rooms and not inv.is_empty()
+	if shell.link_invite_label.visible and menu_page != "": # the invitation is read, and joined, on the lobby's page
+		show_menu("")
 	if not shell.link_invite_label.visible:
 		return
 	var game := str(JoinGame.catalog(str(inv.game)).get("name", inv.game))
@@ -409,3 +467,5 @@ func _refresh_play() -> void:
 		shell.library_card.visible = anything or shell.roms_ctl.modified.any()
 		if is_instance_valid(shell.lobby_cards):
 			shell.lobby_cards.refresh()
+	if is_instance_valid(menu):
+		menu.refresh()

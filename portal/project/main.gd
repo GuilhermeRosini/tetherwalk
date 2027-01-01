@@ -599,7 +599,11 @@ func settings_ui_size() -> float:
 func open_two_players() -> void:
 	if not Seats.supported() or core != null or seat != 0:
 		return
-	if TwoPlayers.enter(self) == "full": # windows opened after the button was drawn took the seats
+	lobby_ctl.show_menu("") # each half shows its lobby
+	var entered := TwoPlayers.enter(self)
+	if entered != "":
+		lobby_ctl.show_menu("home")
+	if entered == "full": # windows opened after the button was drawn took the seats
 		ChoiceDialog.open(Lang.t("Two players in one window"), Lang.t("%d windows are open, the most allowed.") % Seats.MAX,
 			[{"text": Lang.t("OK"), "kind": "primary", "cancel": true, "name": "ok"}], {"owner": self})
 
@@ -685,6 +689,8 @@ func _input(event: InputEvent) -> void:
 	if esc and (core != null or layout_editor != null or overlay_editor != null or (not top.is_empty() and not top.own_esc)):
 		_back(true)
 		get_viewport().set_input_as_handled()
+	elif (esc or cancel) and core == null and top.is_empty() and ChoiceDialog.current(self) == null and lobby_ctl.menu_back(): # the start menu, one page up
+		get_viewport().set_input_as_handled()
 	elif core != null and gamepad.is_speed_key(event) and top.is_empty() and not menu.visible and layout_editor == null and overlay_editor == null:
 		flow_ctl._cycle_speed()
 		get_viewport().set_input_as_handled()
@@ -768,7 +774,7 @@ func _back(esc := false) -> void:
 	elif screens.back():
 		pass
 	elif core == null:
-		if not esc:
+		if not lobby_ctl.menu_back() and not esc:
 			get_tree().quit()
 	elif esc or pad == null or menu.visible or game_settings != null or saves_screen != null or ach_screen != null or route_guide != null or touch_prefs.back_opens_menu():
 		menu_ctl._toggle_menu()

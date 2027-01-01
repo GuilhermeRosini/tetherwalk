@@ -6,6 +6,11 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 
 ## [Unreleased]
 
+- **Start menu**: the app opens on a menu of its own that asks one thing at a time. Single player: which game, which save file, and it
+  starts. Multiplayer: play on this PC, create a room or join one. The landscape changes with the game, a game without its ROM asks for it,
+  and a button switches between Portuguese and English. The lobby as it was is under "Other games and saves".
+- **The first game starts at once**: the start menu lists save files only when there is a saved game.
+- **Two players in one window**: the panel shows what starts the game; layout, sound, keyboard and the third player are under "More options".
 - **Button icons** (English Emerald): the game's texts show the key or the controller button you really press and follow the device you used
   last. Settings > Controls > "Button icons" fixes them to the keyboard, PlayStation or the GBA. Only your own screen changes.
 - **Two players on one PC**: whoever presses a key or a button first is player 1, the next one is player 2.

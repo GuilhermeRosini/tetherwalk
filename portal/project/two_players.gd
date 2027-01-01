@@ -809,6 +809,8 @@ func _panel_takes_pads() -> bool:
 func _pad_rows() -> Array:
 	var out := []
 	for row in _box.get_children():
+		if not (row as Control).visible:
+			continue
 		var line := row.get_children().filter(func(b: Node) -> bool: return b is Button and b.has_meta("pad") and not b.disabled)
 		if not line.is_empty():
 			out.append(line)
@@ -1058,6 +1060,8 @@ func _input(e: InputEvent) -> void:
 
 # ---- the shell's own controls ----------------------------------------------------------------------------------------------------
 
+var _more := false # the panel shows its options too
+
 func _build_panel() -> void:
 	_lines = Control.new()
 	_lines.name = "Dividers"
@@ -1114,14 +1118,16 @@ func _fill_panel() -> void:
 	box.add_child(head)
 	if mains.size() >= 3 and BetaScope.three_players_offered():
 		box.add_child(_three_tag()) # three players are offered in this alpha, marked Experimental (beta_scope.gd)
+	# What starts the game comes first and alone; how the window looks and sounds is behind "More options"
+	var options: Array[Control] = []
 	var layout_row := _row(Lang.t("Layout"), [[Lang.t("Auto"), func(): show_split("auto")], [Lang.t("Side by side"), func(): show_split("side")],
 		[Lang.t("Stacked"), func(): show_split("stacked")]])
 	_choice_group(layout_row, ["layout_auto", "layout_side", "layout_stacked"])
-	box.add_child(layout_row)
+	options.append(layout_row)
 	var view_row := _row(Lang.t("On screen"), [[Lang.t("Split screen"), func(): set_mode("split")], [Lang.t("One view"), func(): set_mode("one_view")]])
 	_choice_group(view_row, ["view_split", "view_one"])
 	view_row.add_child(UI.info_button(Lang.t("One view"), Lang.t("Player 1's game fills the window. Another player appears in a small view only when they need their own screen, and the window splits equally during a battle.")))
-	box.add_child(view_row)
+	options.append(view_row)
 	var keys := []
 	var sounds := []
 	for i in maxi(mains.size(), 2):
@@ -1134,29 +1140,51 @@ func _fill_panel() -> void:
 	sounds.append([Lang.t("Both") if mains.size() < 3 else Lang.t("All"), func(): set_audio("both")])
 	var key_row := _row(Lang.t("Keyboard"), keys)
 	_choice_group(key_row, range(keys.size()).map(func(i: int) -> String: return "kb_%d" % i))
-	box.add_child(key_row)
+	options.append(key_row)
 	var sound_row := _row(Lang.t("Sound"), sounds)
 	_choice_group(sound_row, range(sounds.size() - 1).map(func(i: int) -> String: return "sound_p%d" % (i + 1)) + ["sound_both"])
-	box.add_child(sound_row)
-	box.add_child(_row(Lang.t("Controllers"), [[Lang.t("Assign controllers"), start_claims]]))
+	options.append(sound_row)
 	for i in mains.size():
 		box.add_child(_no_input_row(i))
-	var last := [[Lang.t("Play together on this PC"), _play_pressed]]
+	var start_row := _row("", [[Lang.t("Play together on this PC"), _play_pressed]])
+	var play := start_row.get_child(0) as Button
+	play.name = "play_together"
+	play.theme_type_variation = "PrimaryButton"
+	play.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	box.add_child(start_row)
 	var can_add_third := mains.size() == 2 and not room_started() and BetaScope.three_players_offered()
 	if can_add_third:
-		last.append([Lang.t("Add a third player"), _add_third_pressed])
-	last.append([Lang.t("Quit both") if mains.size() < 3 else Lang.t("Quit all"), quit_both])
-	var last_row := _row("", last)
-	(last_row.get_child(0) as Button).name = "play_together"
+		options.append(_row("", [[Lang.t("Add a third player"), _add_third_pressed]]))
+		options.append(_three_tag())
+	var last_row := _row("", [[Lang.t("Assign controllers"), start_claims], [Lang.t("More options"), _toggle_more],
+		[Lang.t("Quit both") if mains.size() < 3 else Lang.t("Quit all"), quit_both]])
+	var more := last_row.get_child(1) as Button
+	more.name = "more_options"
+	more.icon = UITheme.chevron(_more)
 	box.add_child(last_row)
-	if can_add_third:
-		box.add_child(_three_tag())
+	for row in options:
+		row.visible = _more
+		box.add_child(row)
 	_status = Label.new()
 	_status.name = "status"
 	_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART # a long message adds a line, never width
 	_status.accessibility_live = AccessibilityServer.LIVE_POLITE
 	box.add_child(_status)
 	_sync_choices()
+
+
+func _toggle_more() -> void:
+	_more = not _more
+	_fill_panel.call_deferred() # not under the button's own press
+	_after_more.call_deferred()
+
+
+func _after_more() -> void:
+	_panel.reset_size()
+	_refresh_status()
+	var b := _box.find_child("more_options", true, false) as Button
+	if b != null:
+		b.grab_focus()
 
 
 # The line of a player with nothing to play with; _sync_choices shows it only then

@@ -129,6 +129,15 @@ const PICTURE := {
 	"badge_other": "8C661F",
 }
 
+# The start menu (start_menu.gd): light boxes with a rim in the game's colour over its landscape, the same in every theme. The ink reads
+# on the paper and on the row picked; "mark" and "mark_dark" are the row marker's top and its shade.
+const START := {
+	"paper": "FAF8EE", "ink": "2B3040", "ink_dim": "5A6072", "shade": "2B3040",
+	"emerald": {"rim": "1F8F63", "rim_light": "7AD9A8", "row": "D3F1DF", "mark": "1F8F63", "mark_dark": "146745"},
+	"firered": {"rim": "C2481F", "rim_light": "FFB070", "row": "FFE3CC", "mark": "D8512A", "mark_dark": "983213"},
+	"leafgreen": {"rim": "4F8A1E", "rim_light": "B5DC74", "row": "E5F3C8", "mark": "5E9E28", "mark_dark": "3E6E15"},
+}
+
 const SCRIM_ALPHA_DARK := 0.64
 const SCRIM_ALPHA_LIGHT := 0.48
 const FOCUS_WIDTH := 2 # units; 3 in high contrast

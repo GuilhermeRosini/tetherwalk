@@ -323,14 +323,22 @@ func pad_on_panel() -> void:
 	await process_frame
 	ok("the_panel_opens_with_the_focus_on_play", focused() == "play_together", focused())
 	var before: int = shell.routed
-	pad_tap(0, JOY_BUTTON_DPAD_RIGHT)
+	ok("the_options_rest_behind_their_button", not (panel.find_child("layout_side", true, false) as Button).is_visible_in_tree())
+	pad_tap(0, JOY_BUTTON_DPAD_DOWN)
 	var moved := focused()
 	ok("the_pad_moves_through_the_panel", moved != "play_together" and moved != "", moved)
 	for i in 8:
 		pad_tap(0, JOY_BUTTON_DPAD_UP)
 	ok("up_reaches_the_top_row", focused() == "close_panel", focused())
 	pad_tap(0, JOY_BUTTON_DPAD_DOWN)
+	pad_tap(0, JOY_BUTTON_DPAD_DOWN)
 	pad_tap(0, JOY_BUTTON_DPAD_RIGHT)
+	ok("more_options_is_beside_the_controllers", focused() == "more_options", focused())
+	pad_tap(0, menu_button("ui_accept"))
+	await process_frame
+	await process_frame
+	ok("more_options_opens_and_keeps_the_focus", focused() == "more_options" and (panel.find_child("layout_side", true, false) as Button).is_visible_in_tree(), focused())
+	pad_tap(0, JOY_BUTTON_DPAD_DOWN)
 	ok("down_goes_to_the_layout_row", focused() == "layout_side", focused())
 	pad_tap(0, menu_button("ui_accept"))
 	ok("the_yes_button_presses_the_focused_one", shell.orient == "side" and panel.visible, shell.orient)

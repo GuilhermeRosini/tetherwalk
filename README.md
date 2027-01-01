@@ -29,6 +29,10 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 
 | Mudança | Como funciona |
 | --- | --- |
+| **Menu inicial** | Uma pergunta por tela. **Um jogador:** escolha o jogo, depois o save, e jogue sem internet. **Multiplayer:** jogar neste PC, criar uma sala ou entrar na sala com o código. Mouse, teclado e controle funcionam. |
+| **Os três jogos no menu** | Emerald, FireRed e LeafGreen. O que ainda não tem a ROM pede a sua. A paisagem muda com o jogo: mar, vulcão ou floresta, desenhos feitos aqui. |
+| **Português ou inglês** | Botão "Idioma" na primeira tela, troca na hora. Por enquanto troca o aplicativo; a tradução do jogo vem depois. |
+| **Começar sem complicação** | O primeiro jogo abre direto; a lista de saves só aparece quando existe algum. O painel de dois jogadores mostra só o essencial, e o resto fica em "Mais opções". |
 | **Ícones que trocam sozinhos** | Os textos do jogo mostram a tecla ou o botão que você realmente aperta e acompanham o último aparelho usado (teclado, PlayStation, Xbox ou Nintendo). Por enquanto só no Emerald em inglês. |
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
 | **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
@@ -38,8 +42,8 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 `GODOT=<Godot 4.7.2> sh portal/local-build.sh <pasta do Tetherwalk baixado>` e dê dois cliques em "Jogar Pokemon Online".
 A ROM é você quem coloca: nenhuma vem aqui, e o arquivo dela nunca é alterado.
 
-**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones no FireRed e no LeafGreen, tradução do jogo para o português
-e o menu inicial próprio.
+**Ainda não pronto:** jogar pela internet sem configurar um servidor, ícones no FireRed e no LeafGreen, mouse dentro do jogo e tradução
+do jogo para o português.
 
 > [!IMPORTANT]
 > **Tetherwalk is in alpha.** Every feature is labelled by how well it is proven, and nothing is labelled Stable yet. No person has

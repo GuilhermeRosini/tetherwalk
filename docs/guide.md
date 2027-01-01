@@ -10,7 +10,7 @@ Every setting is explained in [settings.md](settings.md).
 
 ## Contents
 
-**Start here:** [What you need](#what-you-need) · [Install](#install) · [First start: add your game file](#first-start-add-your-game-file) · [Your first game alone](#your-first-game-alone) · [Your first game together](#your-first-game-together) · [Playing from two different homes](#playing-from-two-different-homes)
+**Start here:** [What you need](#what-you-need) · [Install](#install) · [First start: add your game file](#first-start-add-your-game-file) · [The start menu](#the-start-menu) · [Your first game alone](#your-first-game-alone) · [Your first game together](#your-first-game-together) · [Playing from two different homes](#playing-from-two-different-homes)
 
 **Then:** [What you can choose](#what-you-can-choose) · [Games you can pick](#games-you-can-pick) · [Modified games](#modified-games) · [My games and save files](#my-games-and-save-files) · [Saving and keeping your saves](#saving-and-keeping-your-saves) · [While you play](#while-you-play) · [Two or three players on one PC](#two-or-three-players-on-one-pc) · [Play with your phone](#play-with-your-phone) · [Settings and profiles](#settings-and-profiles) · [Controls](#controls) · [Screen filters and borders](#screen-filters-and-borders) · [Updating](#updating) · [Streaming from a phone or tablet](#streaming-from-a-phone-or-tablet) · [A warning before you stream](#a-warning-before-you-stream) · [Streaming with OBS (PC)](#streaming-with-obs-pc) · [If something goes wrong](#if-something-goes-wrong) · [Frequently asked questions](#frequently-asked-questions)
 
@@ -56,7 +56,21 @@ Already have 0.1.0-alpha.1? See [Updating](#updating).
 
 The app checks each file you add and tells you if it is not on [the list](#games-you-can-pick).
 
+## The start menu
+
+The app opens on the start menu, which asks one thing at a time:
+
+- **Single player**: which game, then which save file or **New game**. With nothing saved yet the game starts at once.
+- **Multiplayer**: **Play on this PC** (two people, one screen), **Create a room** or **Join a room**. A room asks where the other person is:
+  in this house (the same Wi-Fi) or in another one (over the internet; both need the same game server, **Settings > Network**).
+- **Other games and saves**, under the three games: every save file, the ROM library and your recent partners. The steps below start there.
+
+**Language** on the first page switches between Portuguese and English; the other languages are in **Settings > General**. Esc, or the button
+that goes back on a controller, goes one page up.
+
 ## Your first game alone
+
+Press **Single player** in the start menu, or, from **Other games and saves**:
 
 1. Tap **New game**.
 2. Pick the game if asked.
@@ -348,7 +362,7 @@ Playing with three players and the one-window view are **experimental**.
 
 On a PC you can play together on one screen, with two game pads, or with one pad and the keyboard:
 
-1. From the main screen, press **New game** and pick **Two players in one window**. If you already have a saved game together, it is in **Settings > Controls > Controller**, not during a game. The window splits in two halves, side by side or stacked (choose the **Layout**, or leave it on **Auto**). **F9** hides and shows the panel.
+1. In the start menu, press **Multiplayer**, then **Play on this PC** (or, from **Other games and saves**, **New game** and **Two players in one window**). If you already have a saved game together, it is in **Settings > Controls > Controller**, not during a game. The window splits in two halves, side by side or stacked (choose the **Layout** under **More options**, or leave it on **Auto**). **F9** hides and shows the panel.
 2. With a controller connected, the window asks each player to press something: the first to press a key or a button is player 1, the next one player 2. Esc gives the devices out by itself. To do it again, press **Assign controllers**.
 3. Choose which half the **Keyboard** drives, and whether the **Sound** comes from one half or from **Both**.
 4. Pick the game in the lobby if the app asks for it, then **Play together on this PC** starts a local game between the two halves, with nothing to scan or type. **Quit both** saves and closes them.
