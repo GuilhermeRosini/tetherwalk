@@ -472,10 +472,12 @@ func _ready() -> void:
 				hotspot.connect(s[0], s[1])
 	backdrop = Backdrop.new()
 	add_child(backdrop)
+	updater = UpdateFlow.new(self) # before the lobby: its start menu asks it
+	if seat == 0:
+		updater.tidy()
 	lobby_ctl._show_lobby()
 	lobby_ctl._refresh_crash()
 	lobby_ctl._refresh_setup_banner()
-	updater = UpdateFlow.new(self)
 	updater.start()
 	if seat > 0: # hosted in the shared window: the first player was welcomed there, and a page left open would cover this one's game
 		pass

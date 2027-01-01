@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Pilih Pokémon pertamamu",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Partnermu sudah jauh di dalam cerita. Kamu bergabung dari sana, dengan Pokémon pilihanmu di level %d, serta beberapa Poké Ball dan Potion.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Tombol untuk menyalakan dan mematikan kecepatan x2. Tombol yang dipakai game tidak diperbolehkan.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Dengan partner, game berjalan x2 setelah semua di room memintanya, juga dalam battle, menu, dan adegan cerita. Kembali normal saat partner menunggumu."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Dengan partner, game berjalan x2 setelah semua di room memintanya, juga dalam battle, menu, dan adegan cerita. Kembali normal saat partner menunggumu.",
+ "Looking for a new version...": "Mencari versi baru...",
+ "New version: %s": "Versi baru: %s",
+ "You have version %s": "Versimu: %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "Versi %s tersedia. Game mengunduhnya, menutup, lalu terbuka lagi sendiri. Save dan pengaturanmu tetap ada.",
+ "Putting the new version in place. The game opens again by itself.": "Memasang versi baru. Game terbuka lagi sendiri.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Game tidak bisa menulis di foldernya sendiri. Pindahkan folder itu ke tempat lain, misalnya dokumenmu, atau unduh versi baru dari halamannya."
 }

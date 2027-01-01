@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Scegli il tuo primo Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Il tuo partner è già molto avanti nella storia. Ti unisci da lì, con il Pokémon che scegli, al livello %d, e con alcune Poké Ball e Pozioni.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Il tasto che attiva e disattiva la velocità x2. I tasti usati dal gioco non sono ammessi.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Con un compagno, il gioco va a x2 quando tutti nella stanza lo hanno chiesto, anche nelle lotte, nei menu e nelle scene della storia. Torna normale mentre un compagno ti aspetta."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Con un compagno, il gioco va a x2 quando tutti nella stanza lo hanno chiesto, anche nelle lotte, nei menu e nelle scene della storia. Torna normale mentre un compagno ti aspetta.",
+ "Looking for a new version...": "Cerco una nuova versione...",
+ "New version: %s": "Nuova versione: %s",
+ "You have version %s": "Hai la versione %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "È disponibile la versione %s. Il gioco la scarica, si chiude e si riapre da solo. I tuoi salvataggi e le impostazioni restano.",
+ "Putting the new version in place. The game opens again by itself.": "Installo la nuova versione. Il gioco si riapre da solo.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Il gioco non può scrivere nella propria cartella. Sposta quella cartella altrove, per esempio nei documenti, o scarica la nuova versione dalla pagina."
 }

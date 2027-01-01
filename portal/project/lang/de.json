@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Wähle dein erstes Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Dein Partner ist in der Geschichte schon weit. Du steigst dort ein, mit dem Pokémon deiner Wahl auf Level %d und ein paar Pokébällen und Tränken.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Die Taste, die die Geschwindigkeit x2 ein- und ausschaltet. Tasten, die das Spiel benutzt, sind nicht erlaubt.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Mit einem Partner läuft das Spiel mit x2, sobald alle im Raum es gewünscht haben, auch in Kämpfen, Menüs und Szenen der Geschichte. Es wird wieder normal, solange ein Partner auf dich wartet."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Mit einem Partner läuft das Spiel mit x2, sobald alle im Raum es gewünscht haben, auch in Kämpfen, Menüs und Szenen der Geschichte. Es wird wieder normal, solange ein Partner auf dich wartet.",
+ "Looking for a new version...": "Suche nach einer neuen Version...",
+ "New version: %s": "Neue Version: %s",
+ "You have version %s": "Du hast Version %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "Version %s ist verfügbar. Das Spiel lädt sie herunter, schließt sich und öffnet sich von selbst wieder. Deine Spielstände und Einstellungen bleiben erhalten.",
+ "Putting the new version in place. The game opens again by itself.": "Die neue Version wird eingesetzt. Das Spiel öffnet sich von selbst wieder.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Das Spiel kann nicht in seinen eigenen Ordner schreiben. Verschiebe den Ordner an einen anderen Ort, etwa zu deinen Dokumenten, oder lade die neue Version von der Seite herunter."
 }

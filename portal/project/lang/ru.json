@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Выберите своего первого покемона",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Ваш партнёр уже далеко продвинулся по сюжету. Вы присоединяетесь с этого места: с выбранным покемоном уровня %d и несколькими покеболами и зельями.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Клавиша, которая включает и выключает скорость x2. Клавиши, занятые игрой, назначить нельзя.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "С напарником игра идёт на скорости x2, когда этого попросили все в комнате, в том числе в боях, меню и сюжетных сценах. Скорость возвращается к обычной, пока напарник вас ждёт."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "С напарником игра идёт на скорости x2, когда этого попросили все в комнате, в том числе в боях, меню и сюжетных сценах. Скорость возвращается к обычной, пока напарник вас ждёт.",
+ "Looking for a new version...": "Поиск новой версии...",
+ "New version: %s": "Новая версия: %s",
+ "You have version %s": "У вас версия %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "Доступна версия %s. Игра сама загрузит её, закроется и откроется снова. Ваши сохранения и настройки останутся.",
+ "Putting the new version in place. The game opens again by itself.": "Устанавливается новая версия. Игра сама откроется снова.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Игра не может записывать в свою папку. Переместите эту папку в другое место, например в документы, или загрузите новую версию со страницы."
 }

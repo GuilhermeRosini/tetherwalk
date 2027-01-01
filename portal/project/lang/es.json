@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Elige tu primer Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Tu compañero ya va muy avanzado en la historia. Te unes desde ahí, con el Pokémon que elijas, al nivel %d, y con algunas Poké Balls y Pociones.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "La tecla que activa y desactiva la velocidad x2. No se permiten las teclas que usa el juego.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Con un compañero, el juego va a x2 cuando todos en la sala lo han pedido, también en combates, menús y escenas de la historia. Vuelve a la normalidad mientras un compañero te espera."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Con un compañero, el juego va a x2 cuando todos en la sala lo han pedido, también en combates, menús y escenas de la historia. Vuelve a la normalidad mientras un compañero te espera.",
+ "Looking for a new version...": "Buscando una versión nueva...",
+ "New version: %s": "Versión nueva: %s",
+ "You have version %s": "Tienes la versión %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "La versión %s está disponible. El juego la descarga, se cierra y se abre de nuevo solo. Tus partidas y ajustes se conservan.",
+ "Putting the new version in place. The game opens again by itself.": "Instalando la versión nueva. El juego se abre de nuevo solo.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "El juego no puede escribir en su propia carpeta. Mueve esa carpeta a otro lugar, como tus documentos, o descarga la versión nueva desde la página."
 }

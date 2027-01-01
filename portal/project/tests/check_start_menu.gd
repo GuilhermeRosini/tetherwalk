@@ -55,6 +55,24 @@ func _initialize() -> void:
 	var menu: StartMenu = ctl.menu
 	ok("opens_first", is_instance_valid(menu) and menu.visible and not ctl._page.visible and ctl.menu_page == "home")
 	ok("four_choices_and_the_language", rows() == ["start_alone", "start_together", "start_settings", "start_quit"] and button("start_language").visible, str(rows()))
+	# a download of this fork has a fifth one, that names the version here and the newer one once it is known
+	main.cfg.set_value("portal", "update_source", "online")
+	main.cfg.set_value("portal", "update_url", "owner/repo")
+	main.updater.version_override = "0.4.0"
+	menu.show_page("home")
+	await frames()
+	ok("update_is_on_the_first_page", rows() == ["start_alone", "start_together", "start_settings", "start_update", "start_quit"], str(rows()))
+	ok("update_names_the_version_here", menu._update.text == "You have version 0.4.0", menu._update.text)
+	main.updater.pending = {"version": "0.4.1"}
+	main.updater.changed.emit()
+	ok("update_names_the_new_version", menu._update.text == "New version: 0.4.1", menu._update.text)
+	await press("start_together")
+	main.updater.changed.emit() # the answer may come on any page
+	ok("update_is_only_on_the_first_page", not rows().has("start_update"))
+	main.updater.pending = {}
+	main.cfg.set_value("portal", "update_source", "off")
+	menu.show_page("home")
+	await frames()
 	ok("no_rom_asks_for_it", menu.rom_of("BPE") == "" and not ctl._has_rom())
 
 	await press("start_alone")

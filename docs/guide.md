@@ -498,6 +498,8 @@ Both devices must run the same build to play together. You can see the version u
 
 **By hand:** download the new file from the *Releases* page and install it over the old one. On Android, installing a newer APK from that page over the old app normally keeps your data, but make a copy of your saves first. On Windows and Linux, unpack the new folder and run it from there: your games, saves and settings are kept outside that folder.
 
+**The downloads of this fork (from 0.4.0):** choose **Update** in the start menu. The app downloads the new version, replaces its own files and opens again; the folder it is in must be one you can write in.
+
 **From the app:** a build can check for updates by itself, but only if it was made with an update source. **Settings > About > Check for updates** tells you: if it says "Updates are not set up in this build", this one never asks anybody, and nothing updates on its own. Compare the newest build number on the *Releases* page with your version.
 
 Where a source is set:

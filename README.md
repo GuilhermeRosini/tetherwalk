@@ -30,6 +30,7 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | Mudança | Como funciona |
 | --- | --- |
 | **Menu inicial** | Uma pergunta por tela. **Um jogador:** escolha o jogo, depois o save, e jogue sem internet. **Multiplayer:** jogar neste PC, criar uma sala ou entrar na sala com o código. Mouse, teclado e controle funcionam. |
+| **Botão Atualizar** | Na primeira tela, embaixo dele aparece a versão que você tem ou a versão nova. Um clique, uma confirmação, e o jogo baixa, troca os arquivos e abre de novo sozinho. Saves, ROMs e configurações não mudam. Vale a partir da 0.4.0, no Windows e no Linux. |
 | **Os três jogos no menu** | Emerald, FireRed e LeafGreen. O que ainda não tem a ROM pede a sua. A paisagem muda com o jogo: mar, vulcão ou floresta, desenhos feitos aqui. |
 | **Português ou inglês** | Botão "Idioma" na primeira tela, troca na hora. Troca o aplicativo e, no Emerald em inglês, também o jogo. |
 | **Começar sem complicação** | O primeiro jogo abre direto; a lista de saves só aparece quando existe algum. O painel de dois jogadores mostra só o essencial, e o resto fica em "Mais opções". |
@@ -48,7 +49,7 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 
 **Para baixar e jogar:** pegue a versão de **Windows** ou de **Linux** na
 [página de downloads deste fork](https://github.com/GuilhermeRosini/tetherwalk/releases), extraia e abra `Tetherwalk.exe` (Windows) ou
-`Tetherwalk.sh` (Linux). Dá para jogar sozinho, em dois no mesmo PC, no mesmo Wi-Fi ou pela internet com um código, todos com a mesma versão.
+`Tetherwalk.sh` (Linux). Isso só na primeira vez: depois, o botão Atualizar cuida das versões novas. Dá para jogar sozinho, em dois no mesmo PC, no mesmo Wi-Fi ou pela internet com um código, todos com a mesma versão.
 Para montar a partir do código: `GODOT=<Godot 4.7.2> sh portal/local-build.sh <pasta do Tetherwalk oficial>`; os pacotes para baixar saem
 de `portal/local-release.sh`.
 

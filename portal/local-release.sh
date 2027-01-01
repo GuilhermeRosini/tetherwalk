@@ -13,6 +13,7 @@ VERSION=${1:?the version, for example 0.1.0}
 LINUX=${2:?the folder of the official Linux release}
 WINDOWS=${3:?the folder of the official Windows release}
 GODOT=${GODOT:-$(command -v godot || true)}
+case $VERSION in *[!0-9.]*) echo "the version is numbers and dots, without a v" >&2; exit 1 ;; esac # players' copies compare it
 NAME=TetherwalkOnline
 OUT="$P/dist"
 [ -x "$GODOT" ] || { echo "missing Godot: $GODOT (set GODOT)" >&2; exit 1; }
@@ -21,8 +22,11 @@ OUT="$P/dist"
 [ -z "$(git -C "$ROOT" status --porcelain)" ] || { echo "commit first: the download names the commit it was made from" >&2; exit 1; }
 
 WORK=$(mktemp -d)
-trap 'rm -rf "$WORK" "$P/project/notices"; rm -f "$P/project/build.txt"' EXIT
+trap 'rm -rf "$WORK" "$P/project/notices"; rm -f "$P/project/build.txt" "$P/project/update.txt"' EXIT
 printf '%s %s\n' "$(git -C "$ROOT" rev-list --count HEAD)" "$(git -C "$ROOT" rev-parse --short HEAD)" >"$P/project/build.txt"
+
+# a download of this fork looks for the next ones here (portal/project/self_update.gd)
+printf 'online %s %s\n' "${REPO:-GuilhermeRosini/tetherwalk}" "$VERSION" >"$P/project/update.txt"
 
 # one <official folder> <program> <export preset> <how to open it>
 one() {
@@ -44,7 +48,8 @@ one() {
 Tetherwalk Online v$VERSION ($(git -C "$ROOT" rev-parse --short HEAD)), fork do Tetherwalk
 
 1. $4
-2. Escolha o jogo e mostre a sua própria ROM. Nenhuma ROM vem aqui. Por enquanto, o recomendado é o Emerald em inglês (EUA/Europa).
+2. Para atualizar depois, clique em "Atualizar" na primeira tela: não precisa baixar de novo.
+3. Escolha o jogo e mostre a sua própria ROM. Nenhuma ROM vem aqui. Por enquanto, o recomendado é o Emerald em inglês (EUA/Europa).
 
 Teclado: WASD anda, Shift corre, E confirma, Q volta, Tab é o Start, Caps Lock é o Select, F liga e desliga a velocidade x2.
 Em dupla: no mesmo PC, no mesmo Wi-Fi, ou pela internet com um código. Os dois precisam desta mesma versão.

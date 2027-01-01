@@ -49,6 +49,7 @@ var code_edit: LineEdit
 var join_button: Button
 var _language: Button
 var _cover: RefCounted
+var _update: Label # what the Update button says under its name
 var _line: Label # the words of the line on the LINE page
 var _why := "" # a word over the code field: why it is asked for
 
@@ -92,6 +93,8 @@ func _ready() -> void:
 	visibility_changed.connect(func():
 		if is_visible_in_tree():
 			_focus_first.call_deferred())
+	if shell.updater != null:
+		shell.updater.changed.connect(_update_changed)
 	refresh()
 	show_page(page)
 
@@ -166,6 +169,7 @@ func show_page(id: String) -> void:
 		c.queue_free()
 	code_edit = null
 	_line = null
+	_update = null
 	_language.visible = id == HOME
 	match id:
 		TOGETHER:
@@ -202,6 +206,8 @@ func show_page(id: String) -> void:
 			_row("start_alone", Lang.t("Single player"), _begin.bind("alone", GAME))
 			_row("start_together", Lang.t("Multiplayer"), _begin.bind("", TOGETHER))
 			_row("start_settings", Lang.t("Settings"), func(): shell.play_ctl._open_settings())
+			if shell.updater != null and shell.updater.own():
+				_update_row()
 			_row("start_quit", Lang.t("Quit"), func(): get_tree().quit())
 	if id != HOME:
 		_row("start_back", Lang.t("Back"), back, "", 24)
@@ -550,6 +556,23 @@ func _line_page() -> void:
 func _line_changed() -> void:
 	if is_instance_valid(_line) and page == LINE:
 		_line.text = shell.far_ctl.text()
+
+
+# This fork's download updates itself (update_flow.gd): the button names the version here, or the newer one the launch found
+func _update_row() -> void:
+	var b := _row("start_update", Lang.t("Update"), func(): shell.updater.manual(), shell.updater.line())
+	for c in b.get_children():
+		if c is Label:
+			_update = c
+	_update_changed()
+
+
+func _update_changed() -> void:
+	if not is_instance_valid(_update) or page != HOME:
+		return
+	_update.text = shell.updater.line()
+	_ink(_update, ["font_color"], "ink" if not shell.updater.pending.is_empty() else "ink_dim")
+	(_update.get_parent() as Control).accessibility_description = _update.text
 
 
 func _code_line() -> void:

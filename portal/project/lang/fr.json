@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Choisis ton premier Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Ton partenaire est déjà bien avancé dans l'histoire. Tu le rejoins à partir de là, avec le Pokémon de ton choix, au niveau %d, et quelques Poké Balls et Potions.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "La touche qui active et désactive la vitesse x2. Les touches utilisées par le jeu ne sont pas autorisées.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Avec un partenaire, le jeu passe à x2 lorsque tout le monde dans la salle l'a demandé, y compris dans les combats, les menus et les scènes de l'histoire. Il revient à la normale quand un partenaire t'attend."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Avec un partenaire, le jeu passe à x2 lorsque tout le monde dans la salle l'a demandé, y compris dans les combats, les menus et les scènes de l'histoire. Il revient à la normale quand un partenaire t'attend.",
+ "Looking for a new version...": "Recherche d'une nouvelle version...",
+ "New version: %s": "Nouvelle version : %s",
+ "You have version %s": "Tu as la version %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "La version %s est disponible. Le jeu la télécharge, se ferme et se rouvre tout seul. Tes sauvegardes et tes réglages sont conservés.",
+ "Putting the new version in place. The game opens again by itself.": "Installation de la nouvelle version. Le jeu se rouvre tout seul.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Le jeu ne peut pas écrire dans son propre dossier. Déplace ce dossier ailleurs, par exemple dans tes documents, ou télécharge la nouvelle version depuis la page."
 }

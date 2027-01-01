@@ -9,10 +9,15 @@
 ##   - It never updates silently and never during a game: an offer waits while a game runs and is made when the lobby is back; a download
 ##     starts only from the "Update" button; the installer (Android) or the restart (Windows) is the player's own tap.
 ##   - A file whose SHA-256 differs from the manifest's is deleted and nothing is installed.
-##   - On Linux nothing is downloaded, installed or written: the card links the download page and writes its address.
+##   - This fork's downloads (self_update.gd) ask less: a launch only marks the start menu's Update button, which is this page's way in, and
+##     after the "Update" of the question the app replaces its own files and opens again, on Windows and on Linux.
+##   - In any other build, on Linux nothing is downloaded, installed or written: the card links the download page and writes its address.
 extends RefCounted
 
+signal changed # what the Update button says
+
 const UC := preload("res://update_check.gd")
+const SelfUpdate := preload("res://self_update.gd")
 const UI := preload("res://ui.gd")
 const Lang := preload("res://lang.gd")
 const BuildInfo := preload("res://build_info.gd")
@@ -31,6 +36,7 @@ var plugin: Object = null # tests hand a fake LocalHotspot here
 var quit_on_apply := true
 var build_override := -1 # tests: the running build number
 var platform_override := "" # tests: "android" | "windows" | "linux"
+var version_override := "" # tests: the running version of this fork's download
 var shell_open := Callable() # test seam: (url) -> int, instead of OS.shell_open
 
 
@@ -43,15 +49,53 @@ func _tree() -> SceneTree:
 
 
 func _check() -> Dictionary:
+	if own():
+		return await SelfUpdate.look(_tree(), _repo(), version(), _platform())
 	return await UC.check(_tree(), host.cfg, _build(), _platform())
 
 
+## Whether this is a download of this fork, which updates itself
+func own() -> bool:
+	return UC.settings(host.cfg).source == "online"
+
+
+func _repo() -> String:
+	return UC.settings(host.cfg).url
+
+
+func version() -> String:
+	return version_override if version_override != "" else SelfUpdate.version()
+
+
+func _page() -> String:
+	return SelfUpdate.page(_repo()) if own() else DOWNLOAD_PAGE
+
+
+## The line under the start menu's Update button
+func line() -> String:
+	if busy:
+		return Lang.t("Looking for a new version...")
+	if not pending.is_empty():
+		return Lang.t("New version: %s") % str(pending.version)
+	return Lang.t("You have version %s") % version()
+
+
 func _build() -> int:
+	if own():
+		return 1 if version() != "" else 0
 	return build_override if build_override >= 0 else int(BuildInfo.info().build)
 
 
 func _platform() -> String:
 	return platform_override if platform_override != "" else UC.platform_id()
+
+
+## Once per launch: removes what the last update left behind
+func tidy() -> void:
+	if own():
+		var left := SelfUpdate.tidy()
+		if left != "":
+			CrashLog.note("update", "the last one: " + left)
 
 
 ## Once per launch, quiet. Called from main.gd after the lobby is up.
@@ -64,10 +108,12 @@ func start() -> void:
 	var r := await _check()
 	if r.state == UC.NEWER:
 		pending = r
-		offer()
+		changed.emit()
+		if not own():
+			offer()
 
 
-## The Settings button: every outcome is said.
+## The Settings button and the start menu's: every outcome is said.
 func manual() -> void:
 	if busy:
 		return
@@ -78,13 +124,16 @@ func manual() -> void:
 		_notice(Lang.t("Updates are not set up in this build."))
 		return
 	busy = true
+	changed.emit()
 	var r := await _check()
 	busy = false
+	if r.state == UC.NEWER:
+		pending = r
+	changed.emit()
 	match r.state:
 		UC.NEWER:
-			pending = r
 			declined = ""
-			offer()
+			offer(true)
 		UC.NONE:
 			_notice(Lang.t("You have the latest version."))
 		UC.DISABLED:
@@ -102,8 +151,8 @@ func can_offer() -> bool:
 
 
 ## The "a new version exists" question. Not shown while a game runs.
-func offer() -> void:
-	if not can_offer():
+func offer(asked := false) -> void:
+	if not can_offer() or (own() and not asked): # the start menu says it there
 		return
 	var v := str(pending.version)
 	var body := Lang.t("Version %s is available. Your saves and settings are kept.") % v
@@ -111,7 +160,11 @@ func offer() -> void:
 	if notes != "":
 		body += "\n\n" + notes
 	var main_action := {"text": Lang.t("Update"), "kind": "primary", "name": "update_now", "on": _download}
-	if _platform() == UC.NOTICE_ONLY:
+	if own():
+		body = Lang.t("Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.") % v
+		if notes != "":
+			body += "\n\n" + notes
+	elif _platform() == UC.NOTICE_ONLY:
 		# the address is in the card too: a Steam Deck in game mode has no browser
 		body += "\n\n" + Lang.t("The download page: %s") % DOWNLOAD_PAGE
 		main_action = {"text": Lang.t("Open the download page"), "kind": "primary", "name": "update_page", "on": _open_page.bind(v)}
@@ -123,9 +176,9 @@ func offer() -> void:
 
 func _open_page(v: String) -> void:
 	declined = v # the page was asked for: the lobby does not offer it again this run
-	var err: int = shell_open.call(DOWNLOAD_PAGE) if shell_open.is_valid() else OS.shell_open(DOWNLOAD_PAGE)
+	var err: int = shell_open.call(_page()) if shell_open.is_valid() else OS.shell_open(_page())
 	if err != OK:
-		_notice(Lang.t("Could not open a web browser. Open this address in one: %s") % DOWNLOAD_PAGE)
+		_notice(Lang.t("Could not open a web browser. Open this address in one: %s") % _page())
 
 
 func _notice(text: String) -> void:
@@ -134,6 +187,9 @@ func _notice(text: String) -> void:
 
 func _download() -> void:
 	if busy or host._game_running():
+		return
+	if own() and not SelfUpdate.can_write():
+		_refused("no writing in the program's folder", Lang.t("The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page."))
 		return
 	busy = true
 	var holder := {}
@@ -161,7 +217,7 @@ func _download() -> void:
 			sizes.text = Lang.t("%.1f of %.1f MB") % [received / MB, total / MB]
 		else:
 			sizes.text = Lang.t("%.1f MB received") % (received / MB)
-	var res := await UC.download(_tree(), pending.file, "Tetherwalk-update-%s.%s" % [str(pending.version), "apk" if _platform() == "android" else "zip"], holder, on_progress)
+	var res := await UC.download(_tree(), pending.file, "Tetherwalk-update-%s.%s" % [str(pending.version), "apk" if _platform() == "android" else "tar.gz" if _platform() == "linux" else "zip"], holder, on_progress)
 	state.over = true
 	if is_instance_valid(wait):
 		wait.cancel()
@@ -190,6 +246,9 @@ func _why(code: String) -> String:
 
 # The verified file goes to the platform's installer; each branch ends with the player's own tap.
 func _hand_off(path: String) -> void:
+	if own():
+		_replace(path)
+		return
 	if _platform() == "android":
 		var code := UC.install_android(path, plugin)
 		if code == "":
@@ -215,6 +274,34 @@ func _hand_off(path: String) -> void:
 		{"text": Lang.t("Restart now"), "kind": "primary", "name": "update_restart", "on": _restart},
 		{"text": Lang.t("Later"), "cancel": true, "name": "update_restart_later"},
 	], {"name": "update_ready_dialog"})
+
+
+# This fork's download: the files are swapped while the program runs, and it opens again
+func _replace(path: String) -> void:
+	busy = true
+	var wait := UI.choice(Lang.t("Updates"), Lang.t("Putting the new version in place. The game opens again by itself."), [], {"name": "update_placing_dialog"})
+	await _tree().create_timer(0.2).timeout # the words are on screen before the files take their time
+	var why := SelfUpdate.unpack(path)
+	if why == "":
+		why = SelfUpdate.swap()
+	busy = false
+	if why != "":
+		if is_instance_valid(wait):
+			wait.dismiss()
+		_refused(why, Lang.t("The update could not be installed. Your saved games are not affected. Try again from Settings, then About, then Check for updates."))
+		return
+	DirAccess.remove_absolute(path)
+	if quit_on_apply:
+		SelfUpdate.start_again()
+		_tree().quit()
+
+
+func _refused(why: String, text: String) -> void:
+	CrashLog.note("update", "install: " + why) # the reason is in the report the player can send
+	UI.choice(Lang.t("Updates"), text, [
+		{"text": Lang.t("Open the download page"), "kind": "primary", "name": "update_page", "on": _open_page.bind(str(pending.get("version", "")))},
+		{"text": Lang.t("OK"), "cancel": true, "name": "update_ok"},
+	], {"name": "update_notice_dialog"})
 
 
 func _restart() -> void:

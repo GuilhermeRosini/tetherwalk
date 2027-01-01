@@ -26,6 +26,9 @@ commit does not carry. The reasoning behind the main technical choices is in [de
 - **Fast-forward is agreed on in a room**: the speed key asks, the partner is told and accepts with the same key, and only then both games
   run faster, wherever the players are. Either one goes back to x1 for both. A room starts at x1. The music plays faster
   too instead of stopping (**Settings > Picture and sound** can mute it).
+- **An Update button in the start menu** of this fork's downloads, for Windows and Linux: it names the version here, or a newer one as soon as
+  the launch finds it. After one question the app downloads it, puts its files in place and opens again. Only the releases of this fork are
+  taken, by the SHA-256 GitHub lists; if a file cannot be replaced, all go back. Saves, ROMs and settings are not touched.
 - **The mouse no longer aims a move at the partner by itself**: in a pair battle, a second click on the move just chosen, or a small movement
   over it, could turn it on the partner, for the player on the right. The partner is a target now only when clicked. The opponents' names and
   HP can be clicked too.

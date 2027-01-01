@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "첫 포켓몬을 고르세요",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "파트너는 이미 이야기를 꽤 진행했어요. 고른 포켓몬(레벨 %d)과 몬스터볼, 상처약 몇 개를 받고 그 지점부터 함께해요.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 속도를 켜고 끄는 키입니다. 게임에서 쓰는 키는 지정할 수 없어요.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "파트너와 함께할 때는 방의 모두가 요청하면 배틀, 메뉴, 스토리 장면까지 x2로 실행돼요. 파트너가 나를 기다리는 동안에는 원래 속도로 돌아와요."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "파트너와 함께할 때는 방의 모두가 요청하면 배틀, 메뉴, 스토리 장면까지 x2로 실행돼요. 파트너가 나를 기다리는 동안에는 원래 속도로 돌아와요.",
+ "Looking for a new version...": "새 버전을 찾는 중...",
+ "New version: %s": "새 버전: %s",
+ "You have version %s": "현재 버전: %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "버전 %s을(를) 사용할 수 있어요. 게임이 내려받은 뒤 닫혔다가 저절로 다시 열려요. 세이브와 설정은 그대로 유지돼요.",
+ "Putting the new version in place. The game opens again by itself.": "새 버전을 설치하는 중이에요. 게임이 저절로 다시 열려요.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "게임이 자기 폴더에 쓸 수 없어요. 그 폴더를 문서 같은 다른 곳으로 옮기거나 페이지에서 새 버전을 내려받으세요."
 }

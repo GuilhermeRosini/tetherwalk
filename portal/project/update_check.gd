@@ -8,7 +8,7 @@ const SECTION := "portal"
 const KEY_SOURCE := "update_source"
 const KEY_URL := "update_url"
 const KEY_KEY := "update_key"
-const SOURCES := ["off", "local", "github", "supabase"]
+const SOURCES := ["off", "local", "github", "supabase", "online"] # online: this fork's own downloads, self_update.gd
 const BAKED := "res://update.txt"
 const MAX_MANIFEST := 262144
 const TIMEOUT_S := 8.0
@@ -476,12 +476,12 @@ static func flatten(entries: Array) -> Dictionary:
 
 
 ## Windows: extracts the verified zip into dir/staged (nothing of the running app is touched yet). {"ok", "count", "error"}
-static func stage_windows(zip_path: String) -> Dictionary:
+static func stage_windows(zip_path: String, into := "", program := "") -> Dictionary:
 	var z := ZIPReader.new()
 	if z.open(zip_path) != OK:
 		return {"ok": false, "count": 0, "error": "unreadable"}
 	var map := flatten(Array(z.get_files()))
-	var root := ProjectSettings.globalize_path(dir()).path_join("staged")
+	var root := into if into != "" else ProjectSettings.globalize_path(dir()).path_join("staged")
 	_wipe(root)
 	DirAccess.make_dir_recursive_absolute(root)
 	var n := 0
@@ -497,7 +497,7 @@ static func stage_windows(zip_path: String) -> Dictionary:
 			return {"ok": false, "count": 0, "error": "cannot write"}
 		n += 1
 	z.close()
-	if n == 0 or not FileAccess.file_exists(root.path_join(exe_name())):
+	if n == 0 or not FileAccess.file_exists(root.path_join(program if program != "" else exe_name())):
 		return {"ok": false, "count": n, "error": "no executable in the zip"}
 	return {"ok": true, "count": n, "error": ""}
 
@@ -510,6 +510,7 @@ static func _wipe(path: String) -> void:
 	var d := DirAccess.open(path)
 	if d == null:
 		return
+	d.include_hidden = true
 	for sub in d.get_directories():
 		_wipe(path.path_join(sub))
 		DirAccess.remove_absolute(path.path_join(sub))

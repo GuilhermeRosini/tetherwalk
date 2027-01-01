@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "İlk Pokémon'unu seç",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Partnerin hikâyede epey ilerlemiş. Seçtiğin %d. seviye Pokémon, birkaç Poké Ball ve Potion ile oradan katılırsın.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 hızını açıp kapatan tuş. Oyunun kullandığı tuşlara izin verilmez.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Bir partnerle oyun, odadaki herkes isteyince x2 hızda çalışır; savaşlarda, menülerde ve hikâye sahnelerinde de. Bir partner seni beklerken normale döner."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Bir partnerle oyun, odadaki herkes isteyince x2 hızda çalışır; savaşlarda, menülerde ve hikâye sahnelerinde de. Bir partner seni beklerken normale döner.",
+ "Looking for a new version...": "Yeni sürüm aranıyor...",
+ "New version: %s": "Yeni sürüm: %s",
+ "You have version %s": "Sürümün: %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "%s sürümü hazır. Oyun onu indirir, kapanır ve kendiliğinden yeniden açılır. Kayıtların ve ayarların korunur.",
+ "Putting the new version in place. The game opens again by itself.": "Yeni sürüm yerleştiriliyor. Oyun kendiliğinden yeniden açılır.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "Oyun kendi klasörüne yazamıyor. Klasörü belgelerin gibi başka bir yere taşı ya da yeni sürümü sayfadan indir."
 }

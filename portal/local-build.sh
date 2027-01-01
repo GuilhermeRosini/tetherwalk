@@ -3,7 +3,7 @@
 
 # Linux x86_64: a playable copy of this source tree in Jogo/ (git-ignored), with a launcher to double-click. It needs no export
 # templates: it takes an official Linux release of the same extension and puts this tree's project and lua/ in it.
-# Usage: GODOT=<godot 4.7.2> sh portal/local-build.sh <folder of the official release, the one with Tetherwalk.x86_64>
+# Usage: GODOT=<godot 4.7.2> sh portal/local-build.sh <folder of the official release, the one with Tetherwalk.x86_64> [version, for the Update button]
 set -eu
 
 P=$(cd "$(dirname "$0")" && pwd)
@@ -15,8 +15,10 @@ OUT="$ROOT/Jogo"
 [ -f "$BASE/Tetherwalk.x86_64" ] || { echo "no Tetherwalk.x86_64 in $BASE" >&2; exit 1; }
 
 WORK=$(mktemp -d)
-trap 'rm -rf "$WORK" "$P/project/notices"; rm -f "$P/project/build.txt"' EXIT
+trap 'rm -rf "$WORK" "$P/project/notices"; rm -f "$P/project/build.txt" "$P/project/update.txt"' EXIT
 printf '%s %s\n' "$(git -C "$ROOT" rev-list --count HEAD)" "$(git -C "$ROOT" rev-parse --short HEAD)" >"$P/project/build.txt"
+# with a version, the copy looks for newer downloads and replaces itself (portal/project/self_update.gd)
+[ -z "${2:-}" ] || printf 'online %s %s\n' "${REPO:-GuilhermeRosini/tetherwalk}" "$2" >"$P/project/update.txt"
 mkdir -p "$P/project/notices/licenses"
 cp "$BASE/NOTICE.txt" "$P/project/notices/"
 cp "$BASE"/licenses/*.txt "$P/project/notices/licenses/"

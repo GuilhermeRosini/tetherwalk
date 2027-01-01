@@ -2955,5 +2955,11 @@
  "Choose your first Pokémon": "Escolha seu primeiro Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Seu parceiro já está bem adiantado na história. Você entra a partir dali, com o Pokémon que escolher, no nível %d, e com algumas Poké Bolas e Poções.",
  "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "A tecla que liga e desliga a velocidade x2. As teclas que o jogo usa não são permitidas.",
- "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Com um parceiro, o jogo roda em x2 quando todos na sala pedem, também nas batalhas, nos menus e nas cenas da história. Volta ao normal enquanto um parceiro espera você."
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Com um parceiro, o jogo roda em x2 quando todos na sala pedem, também nas batalhas, nos menus e nas cenas da história. Volta ao normal enquanto um parceiro espera você.",
+ "Looking for a new version...": "Procurando versão nova...",
+ "New version: %s": "Versão nova: %s",
+ "You have version %s": "Você tem a versão %s",
+ "Version %s is available. The game downloads it, closes and opens again by itself. Your saves and settings are kept.": "A versão %s está disponível. O jogo baixa, fecha e abre de novo sozinho. Seus saves e configurações continuam.",
+ "Putting the new version in place. The game opens again by itself.": "Instalando a versão nova. O jogo abre de novo sozinho.",
+ "The game cannot write in its own folder. Move that folder to another place, such as your documents, or download the new version from the page.": "O jogo não consegue gravar na própria pasta. Mova essa pasta para outro lugar, como Documentos, ou baixe a versão nova pela página."
 }
