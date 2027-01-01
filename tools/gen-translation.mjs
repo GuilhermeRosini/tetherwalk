@@ -29,6 +29,7 @@ const FONTS = [0x62bae4, 0x633ce4, 0x63bee4, 0x6440e4, 0x64c2e4];
 const LETTERS = [['ã', 'a', 'ñ', 6], ['õ', 'o', 'ñ', 6], ['Ã', 'A', 'Ñ', 3], ['Õ', 'O', 'Ñ', 3]];
 const BOX = 208; // pixels of a line of the message box
 const PHONE = 184; // and of a POKéNAV call's, which has the phone beside it: the files named story-phone, and what the scripts call with pokenavcall
+const DEX = 224; // and of a POKéDEX entry: the files named desc-dex
 const VAR = { V00: 60, V01: 42, V02: 60, V03: 60, V04: 60, V05: 0, V06: 42 }; // the widest usual value of a name
 
 // The game's characters; ã õ Ã Õ are on four it never prints (lib/translation.lua draws them)
@@ -152,7 +153,7 @@ export function readSource(name, text) {
     if (!line || line.startsWith('#')) return;
     const m = /^([0-9a-f]{6})\|(.*)$/.exec(line);
     if (!m) throw new Error(`${name}:${i + 1}: not "<place>|<text>"`);
-    rows.push({ at: parseInt(m[1], 16), text: m[2], where: `${name}:${i + 1}`, story: name.startsWith('story'), box: name.startsWith('story-phone') ? PHONE : BOX });
+    rows.push({ at: parseInt(m[1], 16), text: m[2], where: `${name}:${i + 1}`, story: name.startsWith('story'), box: name.startsWith('story-phone') ? PHONE : name.startsWith('desc-dex') ? DEX : BOX });
   });
   return rows;
 }

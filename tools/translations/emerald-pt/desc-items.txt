@@ -1,0 +1,276 @@
+# Emerald (English, USA/Europe): what each item is, three lines beside the bag.
+57fea6|A melhor BALL: pega|um POKéMON sem|falhar.
+57fed9|BALL ainda melhor|do que a GREAT|BALL.
+57ff13|Boa BALL, melhor do|que a POKé BALL.
+57ff4a|Serve para pegar|POKéMON selvagens.
+57ff71|BALL especial que|só serve na SAFARI|ZONE.
+57ffa6|BALL boa para|POKéMON WATER e|BUG.
+57ffdd|BALL melhor com|POKéMON do fundo|do mar.
+580015|BALL melhor com|POKéMON mais|fracos.
+580041|BALL melhor com|POKéMON que já|pegou.
+580074|BALL que melhora em|batalhas de muitos|turnos.
+5800aa|BALL gostosa que|deixa o POKéMON|mais amigo.
+5800d8|BALL rara, feita|para celebrar um|evento.
+580109|Recupera 20 pontos|do HP de um|POKéMON.
+580134|Cura um POKéMON|envenenado.
+58014e|Cura a queimadura|de um POKéMON.
+580167|Descongela um|POKéMON.
+580182|Acorda um POKéMON|que dorme.
+58019e|Cura um POKéMON|paralisado.
+5801b9|Recupera todo o HP|e o estado de um|POKéMON.
+5801e8|Recupera todo o HP|de um POKéMON.
+58020c|Recupera 200|pontos do HP de um|POKéMON.
+580238|Recupera 50 pontos|do HP de um|POKéMON.
+580263|Cura todos os|estados ruins de um|POKéMON.
+580291|Reanima um POKéMON|com metade do HP.
+5802bd|Reanima um POKéMON|com todo o HP.
+5802e8|Água mineral que|recupera 50 pontos|de HP.
+580317|Refrigerante que|recupera 60 pontos|de HP.
+580349|Bebida bem doce:|recupera 80 pontos|de HP.
+58037b|Leite nutritivo:|recupera 100|pontos de HP.
+5803ad|Pó amargo que|recupera 50 pontos|de HP.
+5803dc|Raiz amarga que|recupera 200|pontos de HP.
+58040a|Pó amargo que cura|todos os estados|ruins.
+58043a|Erva bem amarga|que reanima um|POKéMON.
+58046d|Recupera 10 PP de|um golpe escolhido.
+580497|Recupera todo o PP|de um golpe|escolhido.
+5804c1|Recupera 10 PP de|todos os golpes.
+5804e5|Recupera todo o PP|de todos os golpes.
+580511|Doce típico que|cura todos os|estados ruins.
+580543|Flauta de vidro que|acorda POKéMON.
+580570|Flauta de vidro que|tira a confusão.
+5805a3|Flauta de vidro que|tira a paixão.
+5805d7|Flauta de vidro que|afasta POKéMON|selvagens.
+580603|Flauta de vidro que|atrai POKéMON.
+58065b|Reanima e cura|todos os POKéMON|desmaiados.
+58068b|Sal tirado do fundo|da SHOAL CAVE.
+5806ba|Concha achada no|fundo da SHOAL|CAVE.
+5806e7|Caco de um item|antigo. Vale pouco|na venda.
+5807b3|Sobe o HP base de|um POKéMON.
+5807d6|Sobe o ATAQUE base|de um POKéMON.
+580802|Sobe a DEFESA base|de um POKéMON.
+58082f|Sobe a VELOC. base|de um POKéMON.
+58085a|Sobe o AT. ESP base|de um POKéMON.
+580887|Sobe um nível de um|POKéMON.
+5808ad|Sobe o PP máximo de|um golpe escolhido.
+5808d7|Sobe a DF. ESP base|de um POKéMON.
+580904|Leva o PP de um|golpe ao valor|máximo.
+580933|Impede que os|valores baixem na|batalha.
+580960|Mais chance de|crítico durante|uma batalha.
+580991|Sobe o ATAQUE|durante uma|batalha.
+5809bb|Sobe a DEFESA|durante uma|batalha.
+5809e6|Sobe a VELOC.|durante uma|batalha.
+580a0f|Sobe a precisão|durante uma|batalha.
+580a42|Sobe o AT. ESP|durante uma|batalha.
+580a6d|Serve para fugir de|um POKéMON|selvagem.
+580acf|Repele POKéMON|fracos por 200|passos.
+580af7|Repele POKéMON|fracos por 250|passos.
+580b1f|Serve para sair na|hora de uma|caverna.
+580b51|Repele POKéMON|fracos por 100|passos.
+580b79|Faz evoluir certas|espécies de|POKéMON.
+580c6f|Cogumelo comum, de|preço baixo.
+580ca2|Cogumelo raro, de|preço alto.
+580cd3|Pérola bonita, de|preço baixo.
+580d04|Pérola grande e|linda, de preço|alto.
+580d3a|Linda areia|vermelha, de preço|alto.
+580d6b|Caco de gema rubra,|de preço altíssimo.
+580da1|Pepita de ouro|puro, de preço alto.
+580dd5|Linda escama,|cobiçada por|colecionadores.
+580e02|Carta ZIGZAGOON|para um POKéMON|segurar.
+580e32|Carta WINGULL para|um POKéMON|segurar.
+580e60|Carta PIKACHU para|um POKéMON|segurar.
+580e8e|Carta MAGNEMITE|para um POKéMON|segurar.
+580ebe|Carta SLAKOTH para|um POKéMON|segurar.
+580eec|Carta WAILMER para|um POKéMON|segurar.
+580f1a|Carta com o|desenho do POKéMON|que a segura.
+580f4a|Carta DUSKULL para|um POKéMON|segurar.
+580f78|Carta BELLOSSOM|para um POKéMON|segurar.
+580fa8|=580f1a
+580fd8|Carta luxuosa para|um POKéMON|segurar.
+581007|Carta com desenhos|de três POKéMON.
+581035|Para segurar: cura|a paralisia na|batalha.
+581061|Para segurar:|acorda na batalha.
+58108d|Para segurar: cura|veneno na batalha.
+5810b9|Para segurar: cura|queimadura na|batalha.
+5810e2|Para segurar:|descongela na|batalha.
+58110f|Para segurar:|recupera 10 PP na|batalha.
+58113a|Para segurar:|recupera 10 HP na|batalha.
+581165|Para segurar: cura|confusão na|batalha.
+581191|Para segurar: cura|qualquer estado|ruim.
+5811c6|Para segurar:|recupera 30 HP na|batalha.
+5811f1|Recupera HP se|segurar, mas pode|confundir.
+5813df|Deixa o POKéMON|amigo, mas baixa o|HP base.
+58140c|Deixa o POKéMON|amigo, mas baixa o|ATAQUE base.
+58143d|Deixa o POKéMON|amigo, mas baixa a|DEFESA base.
+58146f|Deixa o POKéMON|amigo, mas baixa o|AT. ESP.
+5814a1|Deixa o POKéMON|amigo, mas baixa a|DF. ESP.
+5814d3|Deixa o POKéMON|amigo, mas baixa a|VELOC.
+5816e5|Para segurar: sobe|o ATAQUE no aperto.
+581710|Para segurar: sobe|a DEFESA no aperto.
+58173c|Para segurar: sobe|a VELOC. no aperto.
+581766|Para segurar: sobe|o AT. ESP no aperto.
+581792|Para segurar: sobe|a DF. ESP no aperto.
+5817be|Para segurar: mais|chance de crítico|no aperto.
+5817f6|Para segurar: sobe|muito um valor no|aperto.
+581862|Para segurar: o|brilho baixa a|precisão rival.
+581895|Para segurar:|restaura valores|que baixaram.
+5818c1|Para segurar: ajuda|a crescer, mas|baixa a VELOC.
+5818f6|Para segurar: ganha|EXP das batalhas.
+581926|Para segurar: às|vezes ataca|primeiro.
+58195d|Para segurar:|acalma e traz|amizade.
+581994|Para segurar: tira o|POKéMON da paixão.
+5819c7|Golpe mais forte,|mas só deixa usar|esse.
+5819fa|Para segurar: o|golpe pode causar|recuo.
+581a34|Para segurar:|golpes BUG mais|fortes.
+581a69|Dobra o dinheiro se|quem segura|batalhar.
+581a9b|Para segurar:|afasta POKéMON|selvagens.
+581ac6|Sobe AT. ESP e DF.|ESP de LATIOS e|LATIAS.
+581afe|Para segurar: sobe|o AT. ESP de|CLAMPERL.
+581b2f|Para segurar: sobe|a DF. ESP de|CLAMPERL.
+581b60|Para segurar:|garante a fuga dos|selvagens.
+581b94|Item maravilhoso|que impede a|evolução.
+581bc2|Para segurar: às|vezes evita o|desmaio.
+581bf3|Para segurar: dá|mais EXP nas|batalhas.
+581c29|Para segurar: mais|chance de crítico.
+581c5a|Para segurar:|golpes STEEL mais|fortes.
+581c91|Para segurar:|recupera HP aos|poucos.
+581cc3|Estranha escama|que POKéMON DRAGON|segura.
+581cf1|Para segurar: sobe|o AT. ESP de|PIKACHU.
+581d21|Para segurar:|golpes GROUND mais|fortes.
+581d59|Para segurar:|golpes ROCK mais|fortes.
+581d8f|Para segurar:|golpes GRASS mais|fortes.
+581dc6|Para segurar:|golpes DARK mais|fortes.
+581dfc|Para segurar:|golpes FIGHTING|mais fortes.
+581e2a|Para segurar:|golpes ELECTRIC|mais fortes.
+581e58|Para segurar:|golpes WATER mais|fortes.
+581e8f|Para segurar:|golpes FLYING mais|fortes.
+581ec7|Para segurar:|golpes POISON mais|fortes.
+581eff|Para segurar:|golpes ICE mais|fortes.
+581f34|Para segurar:|golpes GHOST mais|fortes.
+581f6b|Para segurar:|golpes PSYCHIC|mais fortes.
+581f98|Para segurar:|golpes FIRE mais|fortes.
+581fce|Para segurar:|golpes DRAGON mais|fortes.
+582006|Para segurar:|golpes NORMAL mais|fortes.
+58203e|Caixa curiosa feita|pela SILPH CO.
+58205f|Para segurar:|recupera HP ao|acertar o rival.
+582093|Para segurar:|golpes WATER um|pouco mais fortes.
+5820c6|Para segurar: baixa|um pouco a precisão|rival.
+5820fb|Para segurar: mais|críticos de|CHANSEY.
+582130|Para segurar: sobe|a DEFESA de DITTO.
+582159|Sobe o ATAQUE de|CUBONE ou de|MAROWAK.
+58218e|Para segurar: mais|críticos de|FARFETCH'D.
+5821c7|Para segurar: sobe|o ESTILO nos|CONCURSOS.
+5821f1|Para segurar: sobe|a BELEZA nos|CONCURSOS.
+58221d|Para segurar: sobe|a FOFURA nos|CONCURSOS.
+582247|Sobe a ESPERTEZA|nos CONCURSOS.
+582272|Para segurar: sobe|a DUREZA nos|CONCURSOS.
+58229d|Bicicleta dobrável:|o dobro da rapidez|ou mais.
+5822d2|Estojo para até|9.999 FICHAS.
+5822f7|Aparelho que avisa|com som de item|invisível.
+582329|Use perto da água|para pescar|POKéMON.
+58235c|Boa vara para|pescar POKéMON|selvagens.
+58238c|A melhor vara para|pescar POKéMON.
+5823bc|A passagem para|viajar na balsa.
+5823e8|O passe para entrar|nos CONCURSOS|POKéMON.
+582419|Serve para regar|FRUTAS e plantas.
+582446|Pacote com peças|de máquina da|DEVON.
+582475|Saco para juntar|cinza de vulcão.
+5824a2|A chave de NEW|MAUVILLE, sob|MAUVILLE CITY.
+5824d2|Bicicleta dobrável|que pula e empina.
+582538|Carta para STEVEN,|do PRESIDENTE da|DEVON.
+582571|Passagem de balsa|para uma ilha do|sul.
+5825a6|Orbe vermelho.|Dizem ter um poder|antigo.
+5825db|Orbe azul. Dizem ter|um poder antigo.
+582611|Aparelho achado no|ABANDONED SHIP.
+58263b|Óculos que|protegem da areia|do deserto.
+582673|Meteorito achado|em METEOR FALLS.
+582696|Chave que abre uma|porta no ABANDONED|SHIP.
+582762|A chave do|depósito do|ABANDONED SHIP.
+582794|Fóssil de POKéMON|antigo do fundo do|mar.
+5827fc|Aparelho DEVON que|avisa de POKéMON|ocultos.
+582832|Forte, mas falha se|levar dano antes.
+582869|Corta o rival com|garras longas e|afiadas.
+58289b|Gera ultrassom que|pode confundir.
+5828ca|Concentra-se e|sobe AT. ESP e DF.|ESP.
+5828fb|Rugido: o rival foge|e a batalha acaba.
+582935|Veneno que piora|aos poucos.
+58296a|Chama granizo que|fere todos, menos|os ICE.
+5829a1|Encorpa o corpo e|sobe ATAQUE e|DEFESA.
+5829d3|Atira de 2 a 5|sementes seguidas.
+582a03|A força varia com|cada POKéMON.
+582a34|Golpes FIRE mais|fortes por 5|turnos.
+582a65|Irrita o rival, que|só usa ataques.
+582a96|Raio gelado que|pode congelar o|rival.
+582ac6|Nevasca brutal que|pode congelar o|rival.
+582afe|Forte, mas precisa|de um turno de|descanso.
+582b2c|Parede de luz que|reduz o dano de AT.|ESP.
+582b60|Anula o dano, mas|falha se for|repetido.
+582b98|Golpes WATER mais|fortes por 5|turnos.
+582bca|Recupera metade do|dano causado.
+582c02|Força mística que|impede estados|ruins.
+582c35|Mais forte quanto|menos gostar de|você.
+582c6f|Junta luz no 1º|turno e ataca no|seguinte.
+582ca9|Bate com a cauda.|Pode baixar a|DEFESA.
+582cdf|Ataque elétrico|forte. Pode|paralisar.
+582d14|Raio forte que pode|paralisar o rival.
+582d49|Tremor que não|afeta quem voa.
+582d7b|Mais forte quanto|mais gostar de|você.
+582db5|Cava no 1º turno e|ataca no turno|seguinte.
+582dec|Ataque psíquico.|Pode baixar a DF.|ESP.
+582e1e|Atira massa negra.|Pode baixar a DF.|ESP.
+582e52|Quebra barreiras|como LIGHT SCREEN|e fere.
+582e89|Cria cópias|ilusórias e desvia|mais.
+582eb9|Parede de luz|contra golpes|físicos.
+582ef0|Choque elétrico|que nunca erra.
+582f2b|Jato de fogo que|pode queimar o|rival.
+582f5a|Atira lama tóxica.|Pode envenenar.
+582f8a|Tempestade de|areia por vários|turnos.
+582fc3|Ataque de fogo|forte. Pode|queimar.
+582ff1|Prende com pedras.|Pode baixar a|VELOC.
+583028|Ataque rapidíssimo|que não dá para|evitar.
+583058|O rival não pode|repetir o mesmo|golpe.
+58308c|Mais ATAQUE com|veneno, queimadura|ou paralisia.
+5830bf|Ataque cujo efeito|varia com o lugar.
+5830f3|Dorme 2 turnos e|recupera HP e|estado.
+58312d|Dificulta o ataque|do sexo oposto.
+583164|Ao atacar, pode|roubar o item do|rival.
+583197|Abre asas duras e|investe no rival.
+5831c9|Troca a habilidade|com a do rival.
+583203|Rouba o efeito do|golpe que o rival|vai usar.
+58323c|Ataque total, mas|baixa muito o AT.|ESP.
+583273|Ataca com lâminas|ou garras afiadas.
+58329f|Voa no 1º turno e|ataca no turno|seguinte.
+5832d3|Cria uma onda|enorme e a derruba|no rival.
+583309|Junta uma força|enorme e acerta o|rival.
+583334|Clarão forte que|baixa a precisão.
+58336c|Ataque que quebra|pedra. Pode baixar|a DEFESA.
+5833a3|Ataca com força|para subir|cachoeiras.
+5833da|Mergulha no 1º|turno e ataca no|seguinte.
+583411|Pacote da POKéMON|MART para o PROF.|OAK.
+583445|Flauta de som doce|que acorda|POKéMON.
+583472|A chave do GINÁSIO|da CINNABAR|ISLAND.
+5834a1|Vale uma bicicleta|na BIKE SHOP.
+5834d7|Dentadura de ouro|do chefe da SAFARI|ZONE.
+583507|Pedra com os genes|de um POKéMON|antigo.
+58353b|Cartão que abre as|portas da SILPH CO.
+58356b|Chave do elevador|do ESCONDERIJO|ROCKET.
+58359a|Pedaço da concha|de um POKéMON|marinho antigo.
+5835cb|Pedaço do casco de|um POKéMON marinho|antigo.
+5835f9|Visor da SILPH CO|que revela POKéMON|ocultos.
+58362b|Bicicleta mais|veloz que os|RUNNING SHOES.
+583664|Mostra a qualquer|hora onde você|está.
+583698|Recarregável.|Aponta quem quer|batalhar.
+5836cf|Guarda dados de|gente famosa.
+583707|Estojo prático|para TMs e HMs.
+583732|Estojo prático|para guardar|FRUTAS.
+58375d|TV com dicas para|TREINADORES.
+58378f|Passe de balsa|entre ONE, TWO e|THREE ISLAND.
+5837c6|Para balsas de|VERMILION e das|SEVII ISLANDS.
+5837fb|Chá que mata a|sede, feito por uma|senhora.
+58382b|Passagem do navio|para NAVEL ROCK.
+58385e|Passagem do navio|para BIRTH ISLAND.
+583893|Guarda BERRY|POWDER feito no|BERRY CRUSHER.
+5838c3|Gema vermelha e|brilhante:|simboliza paixão.
+5838fb|Gema azul que|simboliza a|honestidade.
+583929|Medalha com a marca|do TEAM MAGMA.
+583963|Carta náutica|gasta que leva a|uma ilha.

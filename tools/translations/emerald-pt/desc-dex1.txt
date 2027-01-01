@@ -1,0 +1,162 @@
+# Emerald (English, USA/Europe): the POKéDEX entries, four lines each.
+55d30d|Este POKéMON acaba de ser descoberto.|Ainda está em estudo. Não há dados|detalhados por enquanto.
+55d389|Costuma cochilar sob o sol forte. Traz uma|semente nas costas, que cresce aos|poucos com os raios do sol.
+55d41b|As pernas ficam fortes para aguentar o|bulbo. Quando passa mais tempo deitado ao|sol, o botão logo vira uma grande flor.
+55d4a7|Dizem que a flor ganha cores vivas com|bons nutrientes e muito sol. O perfume|dela acalma as pessoas.
+55d539|A chama na ponta da cauda mostra o que ele|sente. Ela balança quando está feliz e|arde forte quando está furioso.
+55d5d1|Destrói os rivais sem dó com as garras.|Diante de um inimigo forte, fica agitado e|a chama da cauda brilha num branco|azulado.
+55d66f|Voa em busca de rivais fortes. O fogo que|sopra derrete qualquer material, mas ele|nunca o usa contra os mais fracos.
+55d708|O casco não serve só de proteção. A forma|redonda e os sulcos dele cortam a água e|permitem nadar muito rápido.
+55d7a7|A cauda tem um pelo farto e espesso, que|escurece com a idade. Os riscos no casco|provam que ele é duro na batalha.
+55d845|Os canhões de água do casco são muito|certeiros. Acertam latas a uma distância|de mais de 50 metros.
+55d8dc|O apetite voraz o faz devorar, sem|hesitar, folhas maiores do que ele. As|antenas soltam um cheiro horrível.
+55d96c|A casca é dura como uma chapa de ferro.|Quase não se mexe, pois prepara o corpo|mole lá dentro para evoluir.
+55d9fd|É ótimo em achar mel delicioso nas flores.|Acha, extrai e carrega mel de flores a mais|de 10 quilômetros.
+55da94|Tem um faro muito apurado. Separa as|folhas de que gosta das outras cheirando|com o grande nariz vermelho.
+55db38|Fica quase imóvel, agarrado a uma árvore.|Por dentro, porém, se prepara para evoluir,|e por isso a casca esquenta.
+55dbdb|Defende demais o território. Por|segurança, ninguém deve chegar perto do|ninho. Se irritado, ataca em enxame.
+55dc64|Tem um ótimo senso de direção. Volta sem|errar ao ninho, por mais longe que esteja|de tudo o que conhece.
+55dcfb|Voa patrulhando o grande território. Se|alguém o invade, castiga o intruso sem dó|com as garras afiadas.
+55dd9f|Tem penas lindas e brilhantes. Muitos|TREINADORES se encantam com as penas da|cabeça e o escolhem por isso.
+55de3c|É cauteloso ao extremo. Mesmo dormindo,|mexe as orelhas e fica atento ao perigo.|Faz o ninho em qualquer lugar.
+55ded0|As presas fortes não param de crescer.|Para gastá-las, rói pedras e troncos, e às|vezes até as paredes das casas.
+55df58|O grito alto vai a quase um quilômetro.|Quando o som agudo ecoa por todo lado, é|sinal de que avisam uns aos outros do|perigo.
+55dff8|O pescoço e o bico compridos são ideais|para achar presas na terra ou na água.|Mexe o bico fino com muita destreza.
+55e084|Descansa enrolado em espiral. Assim, com a|cabeça erguida, responde depressa a um|inimigo de qualquer lado.
+55e129|Aperta com uma força terrível: amassa até|tambor de aço. Quem é enrolado pelo corpo|dele não consegue mais escapar.
+55e1c8|Guarda eletricidade nas bochechas.|Quando solta toda a energia de uma vez, a|força é igual à de um raio.
+55e25f|Se junta eletricidade demais, fica|agressivo. Para evitar isso, descarrega o|excesso de vez em quando e se acalma.
+55e2f0|Enrolado feito bola, rebate qualquer|ataque sem se ferir. A vida no deserto|deixou o couro dele duro e firme.
+55e383|Enrola-se feito bola para se proteger dos|ataques e também do calor forte durante o|dia.
+55e419|Dizem que criou os ferrões para proteger o|corpo pequeno. Com raiva, solta pelo|chifre uma toxina horrível.
+55e4b6|Com os amigos ou a família, recolhe os|ferrões para não ferir ninguém. Parece|ficar aflita se está sozinha.
+55e545|Joga os rivais longe com o corpo duro e|cheio de escamas. Fica mais forte do que|nunca ao defender os filhotes.
+55e5d9|Tem músculos que mexem as orelhas para|qualquer lado. Nem o som mais leve escapa|deste POKéMON.
+55e66c|O chifre é mais duro que diamante. Se|sente alguém hostil, eriça os ferrões das|costas e parte com tudo para cima.
+55e70c|A cauda grossa tem força para derrubar|uma torre de metal. Depois que começa a se|enfurecer, nada o faz parar.
+55e7ab|Saem para brincar nas noites de lua cheia.|Ao amanhecer, dormem cansados e|juntinhos nas montanhas quietas.
+55e84e|Usa as asas para saltitar, como se voasse.|O passo leve permite até andar na água.|Passeia em lagos nas noites de luar.
+55e8ea|Controla o fogo e solta chamas que voam|como fogo-fátuo. Pouco antes de evoluir,|as seis caudas esquentam muito.
+55e972|Há muito se diz que cada uma das nove|caudas guarda um poder mágico. Quem vive|muito tem o pelo brilhante como ouro.
+55e9fb|Ninguém ouve a canção dela sem dormir. As|ondas da voz são iguais às ondas do|cérebro de quem dorme fundo.
+55ea90|O pelo é o máximo em luxo. Dormir ao lado|dele é divino. Quando inspira, o corpo|parece crescer sem fim.
+55eb24|Por viver em cavernas escuras, os olhos se|fecharam aos poucos e ele ficou cego. Usa|ultrassom para achar obstáculos.
+55ebb4|As presas furam até couro grosso. Adora|sugar o sangue de pessoas e POKéMON. Voa|no escuro e ataca por trás.
+55ec50|Cresce absorvendo a luz da lua. De dia,|enterra-se e deixa só as folhas de fora,|para que os inimigos não o achem.
+55ecf2|Da boca escorre um mel de cheiro horrível.|Uma fungada pode apagar a memória. Mesmo|assim, há quem adore o fedor.
+55ed92|Na época de mais pólen, o ar em volta dele|fica amarelo com o pó que solta ao andar. O|pólen é tóxico e paralisa.
+55ee31|Cogumelos parasitas crescem nas costas|dele, com os nutrientes do dono. São|valiosos como remédio para vida longa.
+55eecb|Infestam em bando as raízes de grandes|árvores e sugam os nutrientes. Quando a|árvore morre, mudam para outra.
+55ef64|Dizem que o pelo fino e duro do corpo|surgiu para protegê-lo. Os olhos grandes|não perdem nem a menor presa.
+55effc|Só fica ativo à noite. As presas favoritas|são os insetos que se juntam nos postes,|atraídos pela luz no escuro.
+55f09c|São criados em muitas fazendas. O motivo é|simples: por onde cavam, a terra fica|perfeita para plantar.
+55f129|Os trigêmeos vieram de um só corpo e por|isso pensam igual. Trabalham juntos e|cavam sem parar.
+55f1b8|Recolhe as garras para andar sem fazer|barulho. Por algum motivo, adora moedas|brilhantes.
+55f24c|Os seis bigodes sentem o ar e dizem o que|há por perto. Fica manso se alguém o|segura por eles.
+55f2d2|Quando a dor de cabeça piora, usa poderes|estranhos. Mas não se lembra de nada disso|e vive com cara de perdido.
+55f36d|É ótimo nadador e às vezes treina junto|com atletas. Quando a testa brilha, é|porque usa poderes psíquicos.
+55f3ff|Se começa a tremer e a bufar pelo nariz, é|sinal certo de raiva. Mas é tão rápido que|não dá tempo de fugir.
+55f497|Quando se enfurece, o sangue corre mais|forte e os músculos crescem. Em troca,|fica bem menos inteligente.
+55f529|O faro incrível não esquece cheiro nenhum.|Com ele, percebe até o que os outros estão|sentindo.
+55f5c2|Dizem que corre 10 mil quilômetros num só|dia e numa noite. O fogo que arde no corpo|é a fonte da força dele.
+55f65b|Dá para ver a espiral de dentro pela pele|fina. Mesmo assim, a pele é bem elástica:|até presas afiadas rebatem nela.
+55f6fb|A pele está sempre molhada e oleosa.|Graças a isso, escorrega com facilidade|das garras de qualquer inimigo.
+55f7a2|Os músculos fortes não se cansam nunca.|Consegue nadar de um lado a outro do|Oceano Pacífico sem esforço.
+55f83d|Dorme 18 horas por dia. Estudos mostraram|que usa TELEPORT para mudar de lugar a|cada hora.
+55f8b6|Há um boato de que um garoto com poderes|virou KADABRA de repente, enquanto|ajudava numa pesquisa sobre a mente.
+55f942|Tem grandes poderes psíquicos e muita|inteligência, mas músculos bem fracos.|Move o corpo com a mente.
+55f9cc|Treina sem parar para dominar todas as|artes marciais. Tem força para pôr um|lutador de sumô nos ombros.
+55fa64|Usa um cinto que controla a força|exagerada. Como é muito perigoso, ninguém|jamais tirou esse cinto.
+55faec|É impossível se defender dos golpes dos|quatro braços. O espírito de luta arde|quando enfrenta rivais fortes.
+55fb7b|O corpo fino se dobra e desvia de qualquer|ataque, por mais forte que seja. Da boca|sai um líquido que derrete até ferro.
+55fc1d|À noite, dorme pendurado num galho pelo|gancho de trás. Se se mexe durante o sono,|pode acordar no chão.
+55fcbd|Balança o longo cipó da cabeça, como se|fosse um ser vivo, para atrair presas. Quem|chega perto é engolido inteiro.
+55fd5f|O corpo é quase só água. Enrola o rival com|os dois tentáculos longos e o espeta com|os ferrões das pontas.
+55fdf2|Vive entre rochas no fundo do mar e prende|as presas com 80 tentáculos. Os orbes|vermelhos brilham quando se agita.
+55fe85|Sobe as trilhas só com a força dos braços.|Parece uma pedra, e quem passa pode pisar|nele sem perceber.
+55ff1d|Desce as montanhas rolando pelas|encostas. É tão bruto que derruba árvores|e pedras enormes no caminho.
+55ffbd|Dizem que vive na cratera de vulcões. Uma|vez por ano troca a casca e cresce. A|casca velha se desfaz e vira terra.
+560058|Nasce muito fraco e mal fica de pé. As|pernas ganham força com os tombos que|leva ao tentar seguir os pais.
+5600eb|Costuma trotar com calma pelos campos.|Mas, quando corre a sério, a crina arde e|ele chega a 240 km/h.
+560189|Pesca com a cauda na beira do rio. Mas|muitas vezes esquece o que está fazendo|e passa o dia todo à toa.
+560229|Com um SHELLDER mordendo a cauda, não|pode mais pescar com ela. Por isso, a|contragosto, nada atrás das presas.
+5602ca|As peças dos lados são ímãs muito fortes.|Juntos, atraem objetos de ferro a mais de|100 metros.
+560351|São três MAGNEMITE unidos por magnetismo.|Solta ondas de rádio que esquentam em 2|graus tudo a até um quilômetro.
+5603ec|Está sempre com um talo na mão. Parece que|há talos bons e ruins. Às vezes, briga com|outros por um bem escolhido.
+56048c|Mesmo ao comer ou dormir, uma das cabeças|sempre fica de vigia. Se ameaçado, foge a|mais de 100 km/h.
+560521|Curiosa espécie de três cabeças. Corre|com vigor pelos campos mesmo nas épocas|secas, de pouca chuva.
+5605a2|Caça em mares cobertos de gelo. Quando|precisa respirar, abre um buraco no gelo|com a parte pontuda da cabeça.
+56063f|Adora cochilar no gelo bem frio. Há muito|tempo, um marinheiro o viu dormindo ali e|achou que fosse uma sereia.
+5606d6|Nasceu da lama poluída do mar e adora tudo|o que é sujo. Alimenta-se do esgoto que|sai das fábricas.
+56075a|Prefere lugares quentes e úmidos. No|verão, as toxinas do corpo ficam mais|fortes e ele fede a lixo podre.
+5607ea|À noite, cava um buraco no fundo do mar|com a língua larga, para dormir. Fecha a|concha, mas deixa a língua para fora.
+56088c|Nada engolindo água e soltando o jato|para trás. Da mesma maneira, dispara os|espinhos da concha.
+56091b|Num vento forte, o corpo de gás logo|diminui. Por isso eles se juntam sob os|telhados das casas.
+5609af|Se ele chamar você, flutuando no escuro,|não se aproxime. Vai tentar lamber você e|roubar a sua vida.
+560a49|De madrugada, a sua sombra sob um poste|pode passar à sua frente. Na verdade, é um|GENGAR fingindo ser ela.
+560ae1|Um ímã no cérebro não o deixa se perder ao|cavar túneis. Com a idade, o corpo fica|cada vez mais redondo e liso.
+560b80|Se o nariz coçar enquanto você dorme, é|sinal certo de que há um DROWZEE na|cabeceira, querendo comer o seu sonho.
+560c25|O balanço e o brilho do pêndulo hipnotizam|o rival. Enquanto procura presas, ele dá|polimento no pêndulo.
+560cbc|Vivem em buracos na praia. Quando há pouca|comida na areia, dá para vê-los brigando|por território.
+560d4f|Acena com a pinça enorme para falar com os|outros. Mas ela é tão pesada que ele logo|se cansa.
+560dd4|Parece muito com uma POKé BALL. Explode|com o menor toque, e até TREINADORES|veteranos têm cuidado com ele.
+560e6d|Aparecem em massa nas usinas. Como comem|eletricidade, causam apagões enormes nas|cidades vizinhas.
+560f01|São seis ovos que cuidam uns dos outros.|Eles se atraem e giram. Quando surgem|rachaduras, está perto de evoluir.
+560f9b|Veio dos trópicos. As cabeças crescem com|o sol forte. Dizem que, quando caem, elas|se juntam e formam um EXEGGCUTE.
+56103e|Sente falta da mãe, que nunca mais verá.|Chora ao vê-la na lua cheia. As manchas do|crânio que usa são de lágrimas.
+5610e0|É um CUBONE que superou a tristeza de|perder a mãe e ficou forte. O espírito dele|não se quebra fácil.
+561184|As pernas esticam e encolhem como molas e|dão chutes terríveis. Depois da luta, ele|massageia as pernas cansadas.
+56121e|Dizem ter o espírito de um boxeador que|sonhava em ser campeão do mundo. Por isso,|não desiste nunca.
+5612bb|Quando vê algo que não conhece, sempre|lambe. Guarda tudo pela textura e pelo|gosto. Não gosta muito de coisa azeda.
+561356|De perto, dá para ver pela pele fina os|gases tóxicos girando lá dentro. Explode|com o menor estímulo.
+5613f9|Os gases dele, diluídos, rendem um perfume|da melhor qualidade. O que ele mais adora|são os gases do lixo.
+56149d|Quando começa a correr, não para mais. O|cérebro é tão pequeno que ele esquece por|que estava correndo.
+56152a|O chifre gira como broca e derruba prédios|altos de um só golpe. Fica de pé e tem o|cérebro bem desenvolvido.
+5615b6|Bota ovos muito nutritivos todo dia. São|tão gostosos que até quem perdeu o|apetite come com vontade.
+561652|Os cipós se soltam sem dor quando|puxados, e ele escapa. No dia seguinte, já|cresceram outros no lugar.
+5616f2|Se vir um filhote brincando só, nunca|tente pegá-lo. A mãe deve estar por perto|e vai ficar furiosa.
+561795|Mexe as barbatanas das costas e vai para|qualquer lado sem virar o rosto. Se sente|perigo, solta tinta e foge.
+561829|Os ferrões venenosos são muito usados em|remédios tradicionais. Não tem dó de quem|se aproxima do ninho.
+5618cc|Na primavera, sobem rios e cachoeiras em|cardume. O chifre único causa um dano|enorme.
+561951|Abre buracos nas pedras do rio. Assim,|evita que os ovos sejam atacados ou|levados pela corrente.
+5619e5|À noite, reúnem-se e piscam o núcleo|vermelho junto com as estrelas. Se perde|um braço, cresce outro no lugar.
+561a85|Os antigos imaginavam que ele nascia do|reflexo das estrelas nas ondas calmas da|noite.
+561b0a|É mestre da mímica. Convence os outros de|que existe algo invisível. Quando|acreditam, a coisa passa a existir.
+561ba6|A rapidez deixa ainda mais afiadas as|foices dos braços. Elas cortam troncos|grossos de um só golpe.
+561c32|Anda com ritmo, como se dançasse. O|balanço é tão contagiante que quem vê|acaba mexendo os quadris.
+561cd2|Quando vem tempestade, disputa os|lugares altos, onde caem raios. Há cidades|que o usam como para-raios.
+561d77|Na batalha, solta chamas do corpo todo|para intimidar. O calor delas queima a|grama e as árvores em volta.
+561e1a|As pinças quebram troncos grossos. Como|não gosta de frio, dorme enterrado nas|noites geladas.
+561ea7|Só fica contente se estiver em fúria. Sem|rival para enfrentar, derruba árvores|grossas para se acalmar.
+561f50|Nada mal e a corrente o leva com|facilidade. Onde a água se junta, há muitos|MAGIKARP que foram arrastados.
+561fec|É um POKéMON muito violento e cruel.|Quando as pessoas guerreiam, aparece e|queima tudo até o chão.
+562084|As pessoas quase o levaram à extinção.|Dizem que, à tarde, canta triste em busca|dos poucos que restam.
+562127|Muda as células e se transforma. Mas, se|tenta fazer isso de memória, erra alguns|detalhes.
+5621b1|Tem genes instáveis, que mudam conforme o|ambiente. A radiação de várias STONES o|faz evoluir.
+562244|Mudou de repente: ganhou barbatanas e|guelras para viver debaixo da água.|Controla a água como quer.
+5622d9|As células geram pouca força, mas a|estática do pelo a aumenta até virar|raios. O pelo eriçado parece agulhas.
+56237a|O pelo fofo solta calor no ar, para o corpo|não esquentar demais. A temperatura dele|chega a 900 graus.
+562418|Pode voltar a ser dados de programa e|entrar no ciberespaço. É protegido contra|cópia e não dá para duplicar.
+5624af|Um dos POKéMON antigos e extintos,|recriados de fósseis pelas pessoas. Se|atacado, recolhe-se no casco duro.
+562543|Pega as presas com os tentáculos.|Acredita-se que foi extinto porque a|concha ficou grande e pesada demais.
+5625e7|Foi recriado de um fóssil, mas em casos|raros já foi achado vivo. Não mudou nada|em 300 milhões de anos.
+56268d|Antes, caçava nadando. As mudanças nas|guelras e nas pernas mostram que ele|começava a viver em terra.
+562735|É da era dos dinossauros. Foi recriado com|DNA tirado do âmbar. Imagina-se que era o|rei dos céus.
+5627cd|O dia dele é só comer e dormir. É tão manso|que há crianças que brincam em cima da|barriga enorme.
+562874|Ave lendária que controla o gelo. O bater|das asas esfria o ar. Por isso, dizem que|neva quando ela voa.
+56291f|Ave lendária que controla a eletricidade.|Vive nas nuvens de tempestade e fica mais|forte se leva um raio.
+5629c7|Ave lendária que controla o fogo. Dizem|que, ferida, mergulha no magma de um|vulcão para se curar.
+562a63|Troca de pele sem parar. Faz isso porque a|energia da vida dentro dele cresce até|ficar fora de controle.
+562b00|Guarda no corpo uma energia enorme. Dizem|que muda o clima em volta soltando a|energia dos cristais do corpo.
+562ba5|Dá a volta ao mundo em só 16 horas. Tem bom|coração e guia até a terra os navios|perdidos na tempestade.
+562c32|Foi criado por manipulação genética. A|ciência fez o corpo dele, mas não|conseguiu lhe dar um bom coração.
+562cce|Dizem que tem os genes de todos os|POKéMON. Fica invisível quando quer e|passa perto sem ninguém notar.
+562d6e|Agita a folha para afastar os rivais. Mas|dela sai um perfume doce, que cria um clima|amigo e acalma a luta.
+562e0b|Tem folhas enroladas no pescoço, cada uma|com um broto. O perfume dos brotos deixa|as pessoas animadas.
+562e93|O perfume da flor acalma as emoções. Na|batalha, solta mais aroma para tirar a|vontade de lutar do rival.
+562f2c|Solta fogo pelas costas para se defender.|Arde forte quando está com raiva e falha|quando está cansado.
+562fcb|Intimida com rajadas de fogo e ar quente.|É ágil e desvia dos ataques enquanto|queima o inimigo.
+56305b|Esconde-se atrás do ar que treme com o|calor das chamas. Causa explosões que|reduzem tudo a cinzas.
+5630fb|É pequeno, mas tem mandíbulas fortes. Ele|pensa que só morde de brincadeira, e pode|ferir de verdade.
+56319d|Depois que morde, não solta mais. As|presas têm pontas viradas para trás, como|anzóis, e ficam presas.
+563241|Abre a boca enorme para intimidar. Na|batalha, corre com as patas fortes e|investe com uma rapidez incrível.

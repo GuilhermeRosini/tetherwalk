@@ -1,0 +1,142 @@
+# Emerald (English, USA/Europe): the labels of the wireless link, the trade, the BERRY BLENDER and the abilities.
+2ed8d0|Comece de novo desde o início.
+2edaf1|Faltam 2|pessoas.
+2edb03|Faltam 3|pessoas.
+2edb27|MODO|2 JOG.
+2edb35|MODO|3 JOG.
+2edb43|MODO|4 JOG.
+2edb51|MODO|5 JOG.
+2edbc4|{KF801}VOLTAR
+2ef47c|Escolha o tipo de POKéMON que|você quer em troca.|
+2ef4c4|Qual dos POKéMON da sua equipe|vai oferecer na troca?\p
+2ef7d0|TROCAR OVO
+2ef7dc|{KF80A}ESCOLHER  {KF800}ENTRAR  {KF801}VOLTAR
+2efd68|CONVERSA
+2efd70|SAUDAÇÃO
+2efd7c|SAIR
+2efd84|SAIR
+2efd8c|INFO
+2efd94|NOME{C133c}QUER{C136e}OFERTA{C13c6}Nv.
+2efdc0|BATALHA EM DUPLA
+2efde0|TROCAS POKéMON
+2efdf0|CONVERSA
+2efe48|BUSCA
+2efe70|CONC. DE ESTILO
+2efe80|CONC. DE BELEZA
+2efe90|CONC. DE FOFURA
+2efea0|CONC. DE ESPERT.
+2efeb0|CONC. DE DUREZA
+2efec0|BATTLE TOWER NV. 50
+2efed4|BATTLE TOWER ABERTO
+2efeec|É um CARTÃO NORMAL.
+2eff00|É um CARTÃO BRONZE!
+2eff14|É um CARTÃO COBRE!
+2eff28|É um CARTÃO PRATA!
+2eff3c|É um CARTÃO OURO!
+2effa4|BATALHAS: VITÓRIAS: {D00}  DERROTAS: {D02}|TROCAS: {D03}\p“{D04} {D05}|{D06} {D07}”\p
+30fcd4|TREINADOR
+31af98|Sem habilidade especial.
+31afac|Afasta POKéMON selvagens.
+31afc6|Traz chuva para a batalha.
+31afde|Sobe a VELOC. aos poucos.
+31aff6|Impede golpes críticos.
+31b00c|Evita o golpe fatal direto.
+31b026|Impede autodestruição.
+31b041|Impede a paralisia.
+31b055|Desvia mais em areia.
+31b071|Paralisa quem encosta.
+31b087|Eletricidade vira HP.
+31b0a2|Água vira HP.
+31b0b9|Impede a paixão.
+31b0ce|Anula efeitos do clima.
+31b0e7|Sobe a precisão.
+31b0f8|Impede o sono.
+31b108|Muda para o tipo do golpe.
+31b124|Impede o veneno.
+31b138|Mais forte se levar fogo.
+31b152|Impede efeitos extras.
+31b16a|Impede a confusão.
+31b17e|Firma bem o corpo no chão.
+31b197|Baixa o ATAQUE do rival.
+31b1b0|Impede a fuga do rival.
+31b1cb|Fere quem encosta.
+31b1db|Só leva os supereficazes.
+31b1f3|Imune a golpes GROUND.
+31b20e|Solta esporos ao contato.
+31b228|Passa adiante o mal-estar.
+31b243|Os valores nunca baixam.
+31b25f|Cura-se ao ser trocado.
+31b279|Atrai golpes elétricos.
+31b291|Favorece efeitos extras.
+31b2a9|Mais VELOC. na chuva.
+31b2bf|Mais VELOC. com sol.
+31b2d9|Mais encontros selvagens.
+31b2f3|Copia a habilidade.
+31b30b|Sobe o ATAQUE.
+31b31a|Envenena quem encosta.
+31b332|Impede o recuo.
+31b346|Impede congelar.
+31b359|Impede queimaduras.
+31b369|Prende POKéMON STEEL.
+31b383|Imune a golpes de som.
+31b39d|Recupera HP na chuva.
+31b3b9|Traz tempestade de areia.
+31b3ce|O rival gasta mais PP.
+31b3e5|Protege de calor e frio.
+31b3ff|Acorda mais depressa.
+31b41b|Queima quem encosta.
+31b435|Fica fácil escapar.
+31b44c|A precisão nunca baixa.
+31b467|O ATAQUE nunca baixa.
+31b482|Pode achar itens.
+31b495|Age a cada dois turnos.
+31b4b1|Mais força, menos precisão.
+31b4cc|Apaixona quem encosta.
+31b4e3|Mais forte com MINUS.
+31b4f9|Mais forte com PLUS.
+31b50e|Muda conforme o clima.
+31b528|Impede roubo de itens.
+31b53d|Cura-se trocando a pele.
+31b559|Mais ATAQUE se sofrer.
+31b572|Mais DEFESA se sofrer.
+31b58c|Sugar dele causa dano.
+31b5a4|GRASS mais forte no aperto.
+31b5c0|FIRE mais forte no aperto.
+31b5db|WATER mais forte no aperto.
+31b5f7|BUG mais forte no aperto.
+31b611|Impede o dano de recuo.
+31b629|Traz sol para a batalha.
+31b645|Impede a fuga.
+31b657|Impede o sono.
+31b667|Os valores nunca baixam.
+31b683|Sobe o ATAQUE.
+31b692|Impede golpes críticos.
+31b6a8|Imune a golpes de som.
+31b6c2|Anula efeitos do clima.
+32dae5|Aceita esta troca?
+32db20|Cancelar a troca?
+32db49|{C0102}{C0201}{C0303}Aguardando a ligação…|Espere, por favor.
+32db76|{C0102}{C0201}{C0303}A troca foi|cancelada.
+32dbc1|{C0102}{C0201}{C0303}Esperando o outro lado|terminar…
+32dbed|O outro jogador quer|trocar POKéMON.
+33979d| feito!
+3397a8|SENHOR
+3397af|GAROTO
+3397b6|GAROTA
+3397bd|MESTRE
+3397c4|CARA
+3397c9|MOÇA
+33981a|Aguardando a ligação…
+339831|Quer misturar mais uma FRUTA?
+3398b0| não tem FRUTAS para pôr no|BERRY BLENDER.
+3398f5|RESULTADO DA MISTURA
+339914| BERRY
+339921| min 
+339928| seg
+33992e|VEL. MÁXIMA
+339947|ORDEM
+33994f|O nível é 
+33995d|, e a textura é 
+2ee02c|Ligando{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.|{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.
+2ee098|Ligando a {V02}{C080f}.{C080f}.{C080f}.|{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.
+2ee104|Espere um pouco{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.|{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.{C080f}.

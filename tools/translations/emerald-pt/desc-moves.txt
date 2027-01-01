@@ -1,0 +1,355 @@
+# Emerald (English, USA/Europe): what each move does, two lines on the summary screen.
+6181c1|Bate no rival com as patas|ou a cauda.
+6181e7|Golpe cortante com boa|chance de crítico.
+618219|Dá tapas no rival de 2 a 5|vezes.
+618240|Dá socos no rival de 2 a 5|vezes.
+618269|Soco forte, de potência|incrível.
+618296|Atira moedas no rival. Dá|para pegá-las depois.
+6182c9|Soco de fogo que pode|queimar o rival.
+6182ee|Soco de gelo que pode|congelar o rival.
+618314|Soco elétrico que pode|paralisar o rival.
+618344|Arranha o rival com garras|afiadas.
+618368|Aperta o rival com pinças|grandes e fortes.
+618397|Ataque de pinça que pode|derrotar na hora.
+6183c9|Golpe de 2 turnos: acerta no|segundo.
+6183fd|Dança de luta que sobe|muito o ATAQUE.
+61842a|Corta o rival com foices,|garras etc.
+618457|Acerta o rival com o vento|das asas.
+618490|Acerta o rival com as asas|bem abertas.
+6184b8|Sopra o rival para longe e|encerra a batalha.
+6184ea|Voa no 1º turno e ataca no|turno seguinte.
+618522|Prende e aperta o rival de 2|a 5 turnos.
+61854f|Golpeia com cauda, cipó etc.
+61857a|Açoita o rival com cipós|finos.
+6185a8|Pisa no rival com força.|Pode causar recuo.
+6185df|Chute duplo que acerta o|rival duas vezes.
+618613|Chute poderosíssimo, de|força intensa.
+618642|Chute no ar. Se errar,|machuca quem chuta.
+618677|Chute veloz, dado com um|giro rápido.
+6186a0|Joga areia no rival e baixa a|precisão dele.
+6186d8|Cabeçada que pode causar|recuo.
+618703|Espeta o rival com chifres|afiados.
+618722|Espeta o rival com chifres|de 2 a 5 vezes.
+618753|Chifre que gira como broca e|derrota na hora.
+618786|Investe contra o rival com o|corpo todo.
+6187b0|Joga o corpo todo. Pode|paralisar o rival.
+6187db|Enrola e aperta o rival de 2|a 5 turnos.
+618814|Investida imprudente que|fere quem a usa.
+618847|Fúria de 2 a 3 turnos que|confunde quem a usa.
+618879|Investida arriscada que|fere quem a usa.
+6188a9|Abana a cauda e baixa a|DEFESA do rival.
+6188d3|Ataque com ferrão que pode|envenenar.
+618905|Ferrões das patas que|acertam duas vezes.
+618931|Dispara espinhos de 2 a 5|vezes.
+61895e|Encara o rival e baixa a|DEFESA dele.
+61898e|Morde com presas cruéis.|Pode causar recuo.
+6189bd|Rosna com graça e baixa o|ATAQUE do rival.
+6189e7|Faz o rival fugir e encerra a|batalha.
+618a0d|Canção suave que faz o|rival dormir fundo.
+618a40|Solta ondas sonoras que|podem confundir.
+618a74|Ondas de choque que sempre|tiram 20 de HP.
+618aab|Bloqueia um dos golpes do|rival com a mente.
+618ad8|Borrifa um ácido forte. Pode|baixar a DEFESA.
+618b07|Fogo fraco que pode queimar|o rival.
+618b33|Fogo poderoso que pode|queimar o rival.
+618b63|Cria uma névoa que impede|baixar os valores.
+618b95|Esguicha água para atacar o|rival.
+618bb6|Jato de água de alta|potência.
+618be4|Cria uma onda enorme e a|derruba no rival.
+618c1a|Raio gelado que pode|congelar o rival.
+618c4e|Nevasca forte que pode|congelar o rival.
+618c81|Raio estranho que pode|confundir o rival.
+618cb0|Jato de bolhas que pode|baixar a VELOC.
+618ce0|Raio colorido que pode|baixar o ATAQUE.
+618d14|Poderoso, mas deixa sem|ação no turno seguinte.
+618d4a|Ataca o rival com um bico|afiado etc.
+618d74|Ataque giratório com o bico|feito broca.
+618dab|Investida imprudente que|fere quem a usa.
+618dda|Chute mais forte contra|rivais mais pesados.
+618e0c|Devolve em dobro um golpe|físico.
+618e3f|O dano é igual ao nível de|quem usa.
+618e6e|Junta uma força enorme e|acerta o rival.
+618e99|Ataque que absorve metade|do dano.
+618ecb|Ataque que absorve metade|do dano.
+618efd|Planta uma semente que|rouba HP a cada turno.
+618f31|Faz o corpo crescer e sobe o|AT. ESP.
+618f60|Corta com folhas. Boa|chance de crítico.
+618f95|Absorve luz num turno e|ataca no seguinte.
+618fc8|Espalha um pó que pode|envenenar.
+618ff9|Espalha um pó que pode|paralisar.
+619026|Espalha um pó que pode|fazer dormir.
+619059|Fúria de 2 a 3 turnos que|confunde quem a usa.
+61908b|Amarra o rival com fios e|baixa a VELOC.
+6190ba|Ondas de choque que sempre|tiram 40 de HP.
+6190f1|Prende o rival em fogo de 2 a|5 turnos.
+619123|Ataque elétrico que pode|paralisar.
+619153|Ataque elétrico forte que|pode paralisar.
+619189|Choque fraco que paralisa o|rival.
+6191bc|Ataque de raio que pode|paralisar.
+6191e9|Joga pedrinhas para acertar|o rival.
+61920f|Forte tremor, sem efeito em|quem voa.
+619243|Derruba o rival numa fenda e|o derrota na hora.
+619276|Cava no 1º turno e ataca no|turno seguinte.
+6192ad|Veneno que piora a cada|turno.
+6192d9|Ataque psíquico que pode|confundir.
+619304|Ataque psíquico forte. Pode|baixar a DF. ESP.
+619336|Hipnose que pode fazer o|rival dormir.
+619360|Medita em paz para subir o|ATAQUE.
+619391|Relaxa o corpo e sobe muito|a VELOC.
+6193ba|Ataque muito rápido que|sempre acerta antes.
+6193ee|Sobe o ATAQUE a cada golpe|recebido.
+61941d|Poder psíquico para fugir|da batalha na hora.
+61944f|O dano é igual ao nível de|quem usa.
+61947e|Copia um golpe do rival|durante a batalha.
+6194af|Guincho que baixa muito a|DEFESA do rival.
+6194e4|Cria cópias ilusórias e|desvia mais.
+619512|Recupera até metade do HP|máximo.
+61953d|Enrijece os músculos e sobe|a DEFESA.
+61956c|Encolhe o corpo e desvia|mais.
+61959c|Baixa a precisão com|fumaça, tinta etc.
+6195cd|Raio sinistro que confunde|o rival.
+6195f3|Recolhe-se ao casco e sobe|a DEFESA.
+61962c|Enrola-se, tapa pontos|fracos e sobe a DEFESA.
+61965e|Cria uma barreira que sobe|muito a DEFESA.
+61968d|Parede de luz que reduz o|dano de AT. ESP.
+6196c1|Névoa negra que anula toda|mudança de valores.
+6196f8|Parede de luz que|enfraquece golpes físicos.
+61972f|Concentra a força e|favorece golpes críticos.
+61975e|Aguenta 2 turnos e devolve|o dano em dobro.
+61978e|Balança um dedo e usa um|golpe qualquer.
+6197c2|Responde ao rival com o|mesmo golpe.
+6197f0|Causa muito dano, mas quem|usa desmaia.
+619821|Um ovo é atirado com força|no rival.
+619847|Lambe com a língua longa.|Pode paralisar.
+61987e|Ataque de fumaça que pode|envenenar.
+6198aa|Atira lama tóxica. Pode|envenenar.
+6198df|Bate no rival com um osso.|Pode causar recuo.
+61990f|Incinera tudo o que atinge.|Pode queimar.
+619944|Investe com força para|subir cachoeiras.
+619974|Prende e aperta o rival de 2|a 5 turnos.
+6199a1|Lança raios de estrelas que|nunca erram.
+6199ca|Recolhe a cabeça e ataca no|turno seguinte.
+6199fc|Lança espinhos de 2 a 5|vezes.
+619a2c|Aperta e machuca. Pode|baixar a VELOC.
+619a59|Esquece algo e sobe muito a|DF. ESP.
+619a8d|Distrai o rival. Pode baixar|a precisão.
+619ab4|Recupera até metade do HP|máximo.
+619adf|Joelhada no ar. Se errar,|fere quem a usa.
+619b14|Assusta o rival até ele|ficar paralisado.
+619b46|Rouba metade do dano de um|rival que dorme.
+619b7d|Envolve o rival em gás. Pode|envenenar.
+619bae|Atira objetos redondos de 2|a 5 vezes.
+619bdb|Ataque que rouba metade do|dano causado.
+619c0c|Exige um beijo com cara|feia. Faz dormir.
+619c41|Acha pontos fracos e ataca|no turno seguinte.
+619c76|Muda as células e vira uma|cópia do rival.
+619cab|Ataque de bolhas. Pode|baixar a VELOC.
+619cdf|Soco ritmado que pode|confundir o rival.
+619d0a|Espalha esporos que sempre|fazem dormir.
+619d3f|Clarão forte que baixa a|precisão.
+619d74|Onda psíquica de força|variável.
+619da6|Só espirra água… Não tem|efeito nenhum.
+619dd6|Liquefaz o corpo e sobe|muito a DEFESA.
+619e0a|Martela com a pinça. Boa|chance de crítico.
+619e40|Causa muito dano, mas quem|usa desmaia.
+619e71|Arranha com garras de 2 a 5|vezes.
+619ea5|Lança um osso que vai e|volta: dois acertos.
+619ed1|Dorme 2 turnos e recupera|HP e estado.
+619f07|Atira grandes pedras. Pode|causar recuo.
+619f37|Ataca com presas. Pode|causar recuo.
+619f66|Reduz os polígonos e sobe o|ATAQUE.
+619f93|Muda para o tipo de um golpe|conhecido.
+619fc5|Dispara três tipos de raio|de uma vez.
+619ff2|Ataca com presas e corta|metade do HP do rival.
+61a027|Corta com garras. Boa|chance de crítico.
+61a05f|Cria um substituto com 1/4|do HP máximo.
+61a093|Só sem nenhum PP. Também|fere um pouco quem usa.
+61a0cf|Copia para sempre o último|golpe do rival.
+61a0f7|Chuta 3 vezes, cada vez com|mais força.
+61a12d|Ao atacar, pode roubar o|item do rival.
+61a160|Enreda o rival: ele não foge|nem troca.
+61a197|Prevê o rival e garante o|acerto seguinte.
+61a1ce|Tira 1/4 do HP a cada turno|de quem dorme.
+61a200|Investida de fogo que pode|queimar.
+61a22f|Ataque barulhento, só usado|ao dormir.
+61a261|Golpe que funciona|diferente para GHOST.
+61a28f|Causa mais dano quando o HP|de quem usa é baixo.
+61a2c0|Dá resistência ao tipo do|último ataque.
+61a2f4|Lança uma rajada. Boa|chance de crítico.
+61a328|Esporos grudam e baixam|muito a VELOC.
+61a359|Causa mais dano quando o HP|de quem usa é baixo.
+61a38a|Por maldade, corta PP do|último golpe do rival.
+61a3b9|Lança vento de neve. Pode|congelar.
+61a3ef|Evita o ataque, mas falha se|for repetido.
+61a422|Soco velocíssimo que|acerta antes.
+61a455|Assusta com cara feia e|baixa muito a VELOC.
+61a48a|Atrai o rival e acerta sem|falhar.
+61a4ba|Pede um beijo com charme.|Pode confundir.
+61a4f0|Sacrifica HP e leva o ATAQUE|ao máximo.
+61a517|Atira lama tóxica. Pode|envenenar.
+61a54c|Atira lama no rosto e baixa|a precisão.
+61a580|Atira tinta: causa dano e|baixa a precisão.
+61a5b0|Espalha espinhos que ferem|quem entra.
+61a5db|Forte e sempre paralisa, mas|pouco preciso.
+61a611|Anula os desvios do rival.
+61a644|Se quem usa desmaiar, o|rival desmaia também.
+61a677|Quem ouvir esta canção|desmaia em 3 turnos.
+61a6a8|Ataque gelado que baixa a|VELOC. do rival.
+61a6d7|Evita o ataque, mas falha se|for repetido.
+61a70a|Bate com um osso de 2 a 5|vezes.
+61a73c|Mira no rival e garante o|acerto seguinte.
+61a76e|Fúria de 2 a 3 turnos que|confunde quem a usa.
+61a7a0|Tempestade de areia que|dura vários turnos.
+61a7d1|Ataque que rouba metade do|dano causado.
+61a802|Aguenta tudo por 1 turno e|fica com ao menos 1 HP.
+61a837|Encanta o rival e baixa|muito o ATAQUE.
+61a866|Ataque de 5 turnos, cada|vez mais forte.
+61a897|Ataque que deixa o rival com|ao menos 1 HP.
+61a8c9|Confunde o rival, mas sobe|muito o ATAQUE dele.
+61a8fb|Recupera até metade do HP|máximo.
+61a926|Investida elétrica que pode|paralisar.
+61a957|Fica mais forte a cada|acerto seguido.
+61a98a|Acerta o rival com asas|duras bem abertas.
+61a9b7|Olhar maldoso que impede o|rival de fugir.
+61a9ec|O sexo oposto passa a|atacar menos.
+61aa1d|Dormindo, usa um golpe|próprio ao acaso.
+61aa4b|Toque calmante que cura|todos os estados.
+61aa7f|Ataque que fica mais forte|com a amizade.
+61aab2|Presente-bomba. Pode|recuperar HP.
+61aae0|Mais forte se não gostar do|TREINADOR.
+61ab17|Força mística que impede|problemas de estado.
+61ab46|Soma o HP dos dois e divide|por igual.
+61ab7c|Fogo místico que pode|queimar o rival.
+61abac|Tremor de terra de força|variável.
+61abd9|Forte e sempre confunde,|mas pouco preciso.
+61ac0f|Investida brutal com os|chifres.
+61ac3f|Acerta o rival com um sopro|incrível.
+61ac73|Troca de POKéMON e mantém|os efeitos.
+61aca8|O rival repete o último golpe|de 2 a 6 turnos.
+61acde|Causa grande dano em quem|está trocando.
+61ad12|Gira em alta velocidade e|acerta o rival.
+61ad42|Atrai o rival, que desvia|menos.
+61ad69|Cauda dura como pedra. Pode|baixar a DEFESA.
+61ad9b|Ataque de garra que pode|subir o ATAQUE.
+61adcb|Ataca sempre por último, mas|nunca erra.
+61adfc|Recupera HP. A quantia muda|com o clima.
+61ae2d|Recupera HP. A quantia muda|com o clima.
+61ae5e|Recupera HP. A quantia muda|com o clima.
+61ae8f|O efeito varia conforme|quem usa.
+61aeb7|Corte duplo. Boa chance de|crítico.
+61aeea|Levanta um tufão que rasga|o rival.
+61af19|Golpes WATER mais fortes|por 5 turnos.
+61af4c|Golpes FIRE mais fortes por|5 turnos.
+61af7e|Mastiga com presas. Pode|baixar a DF. ESP.
+61afac|Devolve em dobro um ataque|especial.
+61afe3|Copia os efeitos do rival|para quem usa.
+61b015|Ataque poderoso e|extremamente rápido.
+61b03c|Ataque que pode subir todos|os valores.
+61b060|Atira massa negra. Pode|baixar a DF. ESP.
+61b095|Junta força interior e|acerta 2 turnos depois.
+61b0c4|Ataque que quebra pedra.|Pode baixar a DEFESA.
+61b0f3|Prende e fere num|redemoinho de 2 a 5 turnos.
+61b12c|Chama os POKéMON da equipe|para atacar junto.
+61b159|Golpe do 1º turno: age antes|e causa recuo.
+61b18c|Algazarra de 2 a 5 turnos|que impede dormir.
+61b1c2|Acumula força por até 3|turnos.
+61b1e6|Solta a força acumulada:|quanto mais, melhor.
+61b217|Absorve a força acumulada e|recupera HP.
+61b241|Sopra ar quente no rival.|Pode queimar.
+61b276|Chama granizo que fere a|cada turno.
+61b2a3|Atormenta: o rival não|repete o mesmo golpe.
+61b2d8|Confunde o rival, mas sobe o|AT. ESP dele.
+61b302|Queima o rival com fogo|intenso.
+61b330|Quem usa desmaia e baixa|muito o rival.
+61b360|Mais ATAQUE com queimadura,|paralisia ou veneno.
+61b393|Golpe forte e leal. Falha se|levar dano antes.
+61b3c8|Forte contra paralisados,|mas também os cura.
+61b3fe|Chama a atenção: só quem|usa é atacado.
+61b431|O tipo do ataque varia com o|lugar.
+61b466|Carrega força para o|próximo golpe ELECTRIC.
+61b49a|Provoca o rival, que só usa|ataques.
+61b4c7|Dá mais força aos golpes do|parceiro.
+61b4f2|Engana o rival e troca os|itens dos dois.
+61b51a|Imita o alvo e copia a|habilidade dele.
+61b54c|Desejo que recupera HP.|Demora um pouco.
+61b57c|Usa ao acaso um golpe dos|companheiros.
+61b5ae|Cria raízes: recupera HP,|mas não pode trocar.
+61b5e5|Muita força, mas baixa os|próprios valores.
+61b614|Devolve os efeitos|especiais a quem atacou.
+61b643|Recicla um item usado para|usar de novo.
+61b66a|Mais forte se o rival feriu|quem usa.
+61b69c|Quebra barreiras como|REFLECT e causa dano.
+61b6d1|Faz o rival bocejar e dormir|no turno seguinte.
+61b706|Derruba o item do rival, que|não pode usá-lo.
+61b73a|Mais forte se o HP de quem|usa for menor.
+61b773|Quanto mais HP tiver, mais|dano causa.
+61b7a5|Troca de habilidade com o|alvo.
+61b7d7|Os rivais não usam golpes|que quem usa conhece.
+61b809|Cura veneno, paralisia ou|queimadura.
+61b830|Se quem usa desmaiar, zera o|PP do golpe rival.
+61b867|Rouba o efeito do próximo|golpe do alvo.
+61b89c|Ataque cujo efeito varia|com o lugar.
+61b8ca|Mergulha no 1º turno e|ataca no seguinte.
+61b901|Socos de braço reto, de 2 a|5 vezes.
+61b938|Muda o tipo do POKéMON|conforme o lugar.
+61b96d|Lampejo que sobe muito o AT.|ESP.
+61b99a|Rajada de luz. Pode baixar a|DF. ESP.
+61b9cc|Rajada de penugem. Pode|baixar o AT. ESP.
+61b9fe|Cobre o rival de penugem e|baixa muito o ATAQUE.
+61ba33|Confunde todos os POKéMON|em campo.
+61ba56|Chute com boa chance de|crítico. Pode queimar.
+61ba90|Cobre-se de lama e resiste à|eletricidade.
+61bac7|Ataque de 5 turnos que|ganha força.
+61bafc|Braços com espinhos. Pode|causar recuo.
+61bb2b|Folga e recupera metade do|HP máximo.
+61bb58|Ataque barulhento com|ondas de som.
+61bb87|Presas afiadas. Pode|envenenar gravemente.
+61bbb8|Rasga com garras. Pode|baixar a DEFESA.
+61bbee|Poderoso, mas deixa sem|ação no turno seguinte.
+61bc24|Poderoso, mas deixa sem|ação no turno seguinte.
+61bc5a|Soco feito meteoro. Pode|subir o ATAQUE.
+61bc87|Ataque que assusta e pode|causar recuo.
+61bcb8|O tipo e a força mudam com o|clima.
+61bceb|Cura todos os estados com|um aroma calmante.
+61bd1c|Finge chorar e baixa muito a|DF. ESP.
+61bd4e|Corta com vento. Boa chance|de crítico.
+61bd82|Ataque com força total, mas|baixa muito o AT. ESP.
+61bdba|Anula os desvios do rival.
+61bded|Prende o rival com pedras e|baixa a VELOC.
+61be22|Ataque de pó que pode subir|os valores.
+61be4d|Guincho horrível que baixa|muito a DF. ESP.
+61be83|Faz dormir com uma melodia|agradável.
+61beb4|Faz rir e baixa o ATAQUE e a|DEFESA.
+61bee5|Força mística que sobe|DEFESA e DF. ESP.
+61bf15|Causa mais dano se o HP de|quem usa for alto.
+61bf44|Raio estranho que pode|confundir o rival.
+61bf74|Soco que sai das sombras e|não dá para evitar.
+61bfa6|Ataca com força estranha.|Pode causar recuo.
+61bfda|Gancho dado como um salto|para o céu.
+61c009|Prende e fere em areia|movediça de 2 a 5 turnos.
+61c040|Ataque gelado: se acertar,|derrota na hora.
+61c073|Ataca com água barrenta.|Pode baixar a precisão.
+61c0a1|Atira de 2 a 5 sementes|seguidas no rival.
+61c0d1|Ataque velocíssimo que não|dá para evitar.
+61c0fd|Dispara de 2 a 5 pingentes|de gelo seguidos.
+61c130|Endurece o corpo e sobe|muito a DEFESA.
+61c165|Bloqueia o caminho e impede|a fuga.
+61c18d|Uiva para se animar e sobe o|ATAQUE.
+61c1ba|Corta o rival com garras|afiadas.
+61c1dc|Poderoso, mas deixa sem|ação no turno seguinte.
+61c212|Encorpa os músculos: sobe|ATAQUE e DEFESA.
+61c246|Pula e cai no turno|seguinte. Pode paralisar.
+61c279|Atira lama no rival e baixa a|VELOC.
+61c2a1|Boa chance de crítico. Pode|envenenar.
+61c2d1|Pede com graça o item que o|rival segura.
+61c300|Investida arriscada que|fere um pouco quem usa.
+61c334|Folha estranha que não dá|para evitar.
+61c367|Encharca-se e resiste mais|ao fogo.
+61c39c|Concentra-se: sobe o AT.|ESP e a DF. ESP.
+61c3cd|Corta com folha afiada. Boa|chance de crítico.
+61c401|Dança mística que sobe|ATAQUE e VELOC.
+61c42d|Atira pedras no rival de 2 a|5 vezes.
+61c45e|Ataque elétrico rápido e|certeiro.
+61c486|Ataca com ultrassom. Pode|confundir.
+61c4ba|Chama luz solar forte e|ataca 2 turnos depois.
+61c4eb|Ataque com força total, mas|baixa muito o AT. ESP.

@@ -1,0 +1,128 @@
+# Emerald (English, USA/Europe): the UNION ROOM and the wireless link, the texts of the message box.
+2ed8f8|A busca do SISTEMA DE COMUNICAÇÃO SEM FIO foi cancelada.
+2ed960|{V02}! Aguardando a comunicação de outro jogador.
+2ed990|{V02}! Aguardando a ligação! Aperte START quando todos puderem.
+2edbe8|{V03} chamou você para {V02}. Aceita?
+2edc0c|{V03} chamou você. Quer dividir {V02}?
+2edc34|{V03} chamou você. Incluir no grupo?
+2edc5c|{V02}! Este grupo está bom?
+2edc78|Cancelar o modo {V02} com este grupo?
+2edc9c|Um “OK” foi enviado a {V02}.
+2edcb4|O outro TREINADOR não parece disponível agora…\p
+2edcec|Não dá para transmitir para um TREINADOR tão distante.\p
+2edd24|Os outros TREINADORES ainda não estão prontos.\p
+2edd8c|Alguém do grupo não pode mais continuar.\p
+2eddf4|{V02} respondeu “OK”!
+2ede0c|{V02} aceitou você no grupo.
+2ede34|{V02} respondeu “Não…”\p
+2ede48|{V02}! Aguardando o resto do grupo!
+2ede64|Sair do grupo?
+2ede7c|Você saiu do grupo.\p
+2edf04|A ligação do SISTEMA DE COMUNICAÇÃO SEM FIO caiu…
+2edf40|A ligação com o outro jogador caiu…
+2edf6c|{V02} respondeu “Não…”
+2edfa8|Quer o modo {V03}?
+2edfc4|Quer o modo {V03}?
+2ee004|Aguardando a resposta de {V02} sobre a troca…
+2ee1b8|Alô! Quer fazer alguma coisa?
+2ee1e0|{V02}: Oi, de novo! O que vai querer desta vez?
+2ee218|{V02}: Oh! {V01}, alô! Quer fazer alguma coisa?
+2ee274|Quer fazer alguma coisa?
+2ee294|{V02}: O que quer fazer agora?
+2ee308|{V02} chamou você.{C083c}
+2ee358|Aguardando a resposta de {V02}…
+2ee3dc|O outro TREINADOR desafia você para uma batalha.\pAceita o desafio?
+2ee430|O outro TREINADOR convida você para conversar.\pAceita o convite?
+2ee47c|Há uma oferta de troca pelo seu {D01}, Nv. {D00},\pem troca de um {D03}, Nv. {D02}.\pAceita esta oferta de troca?
+2ee4f0|Há uma oferta de troca pelo OVO que você registrou. Aceita esta oferta de troca?
+2ee544|A conversa caiu.\p
+2ee560|Você recusou a oferta.\p
+2ee57c|Você recusou a oferta.\p
+2ee598|A conversa terminou.\p
+2ee5f8|{V02}: Ei, {V01}! Estamos no meio de uma conversa. Quer participar?
+2ee638|Ah, oi! Estamos conversando. Quer participar?
+2ee674|{V02}: Ah, oi, {V01}! Estamos conversando agora. Gostaria de participar?
+2ee6ec|Uma batalha, é? Certo, só me dê um tempo.
+2ee720|Quer conversar, é? Claro, espere um pouco.
+2ee754|Claro! Como “Saudação”, aqui está o meu CARTÃO.
+2ee78c|Uma batalha? Claro, mas preciso me preparar.
+2ee7c0|Queria conversar? Tá, mas espere um momento.
+2ee7f8|Para me apresentar, vou mostrar o meu CARTÃO.
+2ee880|Valeu por esperar! Vamos começar a batalha!{C083c}
+2ee8b8|Muito bem! Vamos conversar!{C083c}
+2ee8d4|Desculpe a demora! Vamos começar!{C083c}
+2ee904|Desculpe a demora! Vamos conversar.{C083c}
+2ee92c|A troca vai começar.{C083c}
+2ee94c|A batalha vai começar.{C083c}
+2ee96c|Entrando na conversa…{C083c}
+2eea14|Desculpe mesmo, mas os meus POKéMON não se sentem bem…\pVamos batalhar outra hora.\p
+2eeac0|Oh? Onde foi que eu pus o meu CARTÃO?… Desculpe! Mostro depois!\p
+2eeb4c|Se quiser fazer alguma coisa comigo, não tenha vergonha.\p
+2eebd0|Para batalhar, precisa de dois POKéMON abaixo do Nv. 30.\p
+2eec14|Para batalhar, precisa de dois POKéMON abaixo do Nv. 30.\p
+2eec50|Ah, tudo bem. Venha me ver quando quiser, tá?\p
+2eec7c|Ah… Venha quando quiser.\p
+2eecec|Ah, desculpe. Tenho muita coisa a fazer agora. Vamos conversar outra hora.\p
+2eed6c|Você usou esse golpe? Boa estratégia!\p
+2eed98|Muito bem! Essa me abriu os olhos!\p
+2eedbc|Oh! Como pôde usar esse POKéMON nessa situação?\p
+2eedf4|Esse POKéMON… Foi muito bem criado!\p
+2eee24|É isso! É o golpe certo agora!\p
+2eee4c|Que demais! Dá para batalhar assim?\p
+2eee78|Você troca de POKéMON na hora exata!\p
+2eeef0|Não diga mais nada engraçado! Já dói de tanto rir!\p
+2eef2c|Oh? Então aconteceu isso.\p
+2eef50|Hmhm… O quê? Então é isso que está dizendo?\p
+2eef7c|É mesmo? Eu não sabia.\p
+2eefa0|Ahaha! Que história é essa?\p
+2eefbc|Sim, é exatamente isso! Foi o que eu quis dizer.\p
+2eefec|Em outras palavras… Sim! É isso mesmo!\p
+2ef06c|Espero conhecer você melhor!\p
+2ef090|Estamos mostrando os nossos CARTÕES para nos conhecer.\p
+2ef0d0|Muito prazer. Apareça sempre!\p
+2ef138|Enfim consegui, numa troca, o POKéMON que queria há tempos.\p
+2ef178|Estou trocando POKéMON agora.\p
+2ef198|Enfim consegui numa troca o POKéMON que eu queria!\p
+2ef1ec|{V02} olhou o QUADRO DE TROCAS.\p
+2ef20c|Este é o QUADRO DE TROCAS.\pAqui você registra um POKéMON e o oferece para troca.\pGostaria de registrar um dos seus POKéMON?
+2ef298|Este QUADRO DE TROCAS serve para oferecer um POKéMON.\pBasta registrar um POKéMON para troca.\pOutro TREINADOR pode oferecer em troca um POKéMON da equipe.\pEsperamos que registre POKéMON e troque com muitos e muitos outros TREINADORES.\pGostaria de registrar um dos seus POKéMON?
+2ef4fc|O registro foi cancelado.\p
+2ef520|O registro foi concluído.\p
+2ef544|A troca foi cancelada.\p
+2ef564|Cancelar o registro do seu {V02}, Nv. {V03}?
+2ef590|Cancelar o registro do seu OVO?
+2ef5b8|O registro foi cancelado.\p
+2ef65c|Gostaria de pedir uma troca a {V02}?
+2ef6e4|Você não tem um POKéMON do tipo {V03} que {V02} quer.\p
+2ef718|Você não tem um OVO que {V02} quer.\p
+2ef740|{V02} não pode trocar pelo seu POKéMON agora.\p
+2ef774|Você não pode trocar pelo POKéMON de {V02} agora.\p
+2ef7f8|Escolha um TREINADOR.
+2ef814|Escolha um TREINADOR para uma BATALHA SIMPLES.
+2ef844|Escolha um TREINADOR para uma BATALHA EM DUPLA.
+2ef874|Escolha o LÍDER para uma MULTI BATTLE.
+2ef8a4|Escolha o TREINADOR com quem trocar.
+2ef8d0|Escolha o TREINADOR que está dividindo WONDER CARDS.
+2ef908|Escolha o TREINADOR que está dividindo WONDER NEWS.
+2ef940|Pule com mini POKéMON! Escolha o LÍDER.
+2ef974|BERRY CRUSH! Escolha o LÍDER.
+2ef99c|DODRIO BERRY-PICKING! Escolha o LÍDER.
+2ef9cc|BERRY BLENDER! Escolha o LÍDER.
+2ef9f8|RECORD CORNER! Escolha o LÍDER.
+2efa24|CONCURSO DE ESTILO! Escolha o LÍDER.
+2efa50|CONCURSO DE BELEZA! Escolha o LÍDER.
+2efa7c|CONCURSO DE FOFURA! Escolha o LÍDER.
+2efaa8|CONCURSO DE ESPERTEZA! Escolha o LÍDER.
+2efad8|CONCURSO DE DUREZA! Escolha o LÍDER.
+2efb08|BATTLE TOWER NÍVEL 50! Escolha o LÍDER.
+2efb3c|BATTLE TOWER NÍVEL ABERTO! Escolha o LÍDER.
+2efc3c|Aguardando {V02}…
+2efc54|O pedido para entrar no grupo foi enviado a {V02}. Espere.
+2efc90|Aguardando a resposta do SISTEMA DE COMUNICAÇÃO SEM FIO.
+2efd04|Ninguém parece estar dividindo CARDS agora.
+2efd30|Ninguém parece estar dividindo NEWS agora.
+2effdc|{D01}: Que bom ter conhecido você!{C083c}
+2efffc|{D01}: Que bom conhecer você!{C083c}
+2f0000|Muito prazer!{C083c}
+33973a|O BERRY BLENDER vai começar.\pEscolha uma FRUTA da sua BOLSA para pôr no BERRY BLENDER.\p
+339858|As suas FRUTAS para pôr no BERRY BLENDER acabaram.\p
