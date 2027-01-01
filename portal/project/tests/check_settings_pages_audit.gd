@@ -614,7 +614,7 @@ func extras_page() -> void:
 	# x1 over eight times the steps: over 120 a frame or two of rounding moves the factor, and the bound is 0.15
 	var base: float = game_frames(960) / 8.0
 	var got := {1: base}
-	for k in [2]:
+	for k in [3]:
 		await open_settings(SettingsScreen.PAGE_MYGAME)
 		await put(SettingsScreen.PAGE_MYGAME, ff, k)
 		await close_settings()

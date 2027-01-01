@@ -17,8 +17,8 @@ func extras_logic() -> void:
 	ep.set_value("progress", "bogus")
 	ok("extras_unknown_value_is_the_default", ep.value("progress") == "off")
 	ep.set_value("progress", "both")
-	ep.set_value("fast_forward", 2)
-	ok("extras_lua_call", ep.value("progress") == "both" and ep.lua_call() == "coop.extras({hp=true,pr=true,st=false,ff=2})", ep.lua_call())
+	ep.set_value("fast_forward", 3)
+	ok("extras_lua_call", ep.value("progress") == "both" and ep.lua_call() == "coop.extras({hp=true,pr=true,st=false,ff=3})", ep.lua_call())
 	var cfg := ConfigFile.new()
 	ep.save_to(cfg)
 	var again := ExtrasPrefs.new()
@@ -27,6 +27,9 @@ func extras_logic() -> void:
 	cfg.set_value("extras", "fast_forward", 8)
 	again.load_from(cfg)
 	ok("extras_x8_of_an_older_version_is_off", again.value("fast_forward") == 1 and again.lua_call().contains("ff=1"))
+	cfg.set_value("extras", "fast_forward", 2)
+	again.load_from(cfg)
+	ok("extras_x2_of_an_older_version_is_x3", again.value("fast_forward") == 3)
 	cfg.set_value("extras", "fast_forward", 5)
 	again.load_from(cfg)
 	ok("extras_x5_is_not_a_factor", again.value("fast_forward") == 1)
@@ -81,12 +84,12 @@ func extras_logic() -> void:
 	var tone := Alerts.tone()
 	ok("alert_tone_is_generated", tone.format == AudioStreamWAV.FORMAT_16_BITS and tone.data.size() == int(Alerts.RATE * 0.16) * 2 and Alerts.tone(Alerts.LOW).data != tone.data)
 	# the fast-forward factor
-	ok("fast_factor", Portal.fast_factor(1, {"ff": true}, false) == 1 and Portal.fast_factor(2, {"ff": true}, false) == 2 and Portal.fast_factor(9, {"ff": true}, false) == 2
-		and Portal.fast_factor(2, {"ff": false}, false) == 1 and Portal.fast_factor(2, {"ff": true}, true) == 1 and Portal.fast_factor(2, null, false) == 1 and Portal.fast_factor(2, {}, false) == 1)
-	ok("fast_factor_held_by_the_slower_player", Portal.fast_factor(2, {"ff": true, "fm": 1.0}, false) == 1 and Portal.fast_factor(2, {"ff": true, "fm": 2}, false) == 2
-		and Portal.fast_factor(2, {"ff": true, "fm": 9}, false) == 2 and Portal.fast_factor(2, {"ff": true, "fm": "1"}, false) == 2)
-	ok("speed_held_says_only_the_partners_limit", Portal.speed_held(2, {"ff": true, "fm": 1}, false) and not Portal.speed_held(2, {"ff": true}, false)
-		and not Portal.speed_held(2, {"ff": false, "fm": 1}, false) and not Portal.speed_held(2, {"ff": true, "fm": 1}, true) and not Portal.speed_held(1, {"ff": true, "fm": 1}, false))
+	ok("fast_factor", Portal.fast_factor(1, {"ff": true}, false) == 1 and Portal.fast_factor(3, {"ff": true}, false) == 3 and Portal.fast_factor(9, {"ff": true}, false) == 3
+		and Portal.fast_factor(3, {"ff": false}, false) == 1 and Portal.fast_factor(3, {"ff": true}, true) == 1 and Portal.fast_factor(3, null, false) == 1 and Portal.fast_factor(3, {}, false) == 1)
+	ok("fast_factor_held_by_the_slower_player", Portal.fast_factor(3, {"ff": true, "fm": 1.0}, false) == 1 and Portal.fast_factor(3, {"ff": true, "fm": 2}, false) == 2
+		and Portal.fast_factor(3, {"ff": true, "fm": 9}, false) == 3 and Portal.fast_factor(3, {"ff": true, "fm": "1"}, false) == 3)
+	ok("speed_held_says_only_the_partners_limit", Portal.speed_held(3, {"ff": true, "fm": 1}, false) and not Portal.speed_held(3, {"ff": true}, false)
+		and not Portal.speed_held(3, {"ff": false, "fm": 1}, false) and not Portal.speed_held(3, {"ff": true, "fm": 1}, true) and not Portal.speed_held(1, {"ff": true, "fm": 1}, false))
 	# the events: what a status line brings
 	var pr := ExtrasPrefs.new()
 	pr.set_value("alerts", "sound")

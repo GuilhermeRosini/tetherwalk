@@ -322,7 +322,7 @@ from your partner.
 
 | Setting | Key | Default | Values and effect |
 |---|---|---|---|
-| Game speed (fast-forward) | `extras/fast_forward` | Off | x2, the same the speed key turns on. Playing alone, everything runs at that speed, from the opening on. In a room it starts once every player asked for it, and then battles, menus and shared story scenes run at it too. Nothing is skipped. It goes back to normal speed while your partner waits for you or the connection stalls, and for everyone as soon as one goes back to x1. |
+| Game speed (fast-forward) | `extras/fast_forward` | Off | x3, the same the speed key turns on. Playing alone, everything runs at that speed, from the opening on. In a room it starts once every player asked for it, and then battles, menus and shared story scenes run at it too. Nothing is skipped. It goes back to normal speed while your partner waits for you or the connection stalls, and for everyone as soon as one goes back to x1. |
 
 **Achievements**
 

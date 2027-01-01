@@ -69,7 +69,7 @@ static func sped(audio: PackedVector2Array, fast: int, rest: PackedVector2Array)
 
 
 ## The fast-forward factors there are; anything else from a setting or a status line is not one of them
-const SPEEDS: Array[int] = [1, 2]
+const SPEEDS: Array[int] = [1, 3]
 
 ## The speed button turns the one fast speed on and off
 static func next_speed(choice: int) -> int:

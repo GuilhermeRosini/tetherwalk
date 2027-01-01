@@ -314,9 +314,11 @@ func _run() -> void:
 		quit(0)
 		return
 	var expected: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(fixture + "/expected.json"))
-	for k in expected.seen: # the one value an update changes: the old default's "same" (settings.gd migrate_siblings)
+	for k in expected.seen: # what an update changes: the old default's "same" (settings.gd migrate_siblings)
 		if str(k).ends_with("/siblings") and str(expected.seen[k]) == "same":
 			expected.seen[k] = "mixed"
+	if expected.seen.get("extras_prefs/fast_forward") == 2: # the one speed there is went from x2 to x3 (extras_prefs.gd)
+		expected.seen["extras_prefs/fast_forward"] = 3.0
 	DirAccess.make_dir_recursive_absolute("user://saves")
 	DirAccess.copy_absolute(fixture + "/saves/%s.slots.json" % SHA, "user://saves/%s.slots.json" % SHA)
 	DirAccess.copy_absolute(fixture + "/achievements.json", "user://achievements.json")

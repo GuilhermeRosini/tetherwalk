@@ -42,9 +42,9 @@ créditos e a licença GPL-3.0-or-later continuam os mesmos; abaixo está só o 
 | **Opção "Ícones dos botões"** | Em Configurações > Controles: Automático, Teclado, PlayStation ou Game Boy Advance. |
 | **Mouse dentro do jogo** | Aponte para escolher, botão esquerdo confirma (segurado, acelera as falas; em dupla, clique no inimigo ou no nome dele para mirar), botão direito volta, a roda sobe e desce. Funciona no menu, nas perguntas, na mochila, na equipe, na batalha (golpes e alvo) e na tela de título, também no co-op. Teclado e controle continuam funcionando. Por enquanto só no Emerald em inglês. |
 | **Ponteiro** | Uma seta em pixel art, que vira uma luva branca sobre o que dá para clicar, no app e nos menus do jogo. Em Configurações > Controles > Mouse dá para deixar só a seta ou desligar. |
-| **Teclado** | **WASD** anda, **Shift** segurado corre, **E** confirma e fala, **Q** volta, **Tab** é o Start, **Caps Lock** é o Select, **F** liga e desliga a velocidade x2, com a música acelerada junto, **Z** e **X** são L e R. Nos menus do app, WASD, E e Q também funcionam. Tudo pode ser trocado em Configurações > Controles. |
-| **Acelerar sozinho** | O **F** liga o x2 em todas as telas, desde a abertura. |
-| **Acelerar em dupla** | Um aperta **F** para pedir x2 e o outro recebe o aviso. O jogo só acelera quando os dois apertam, e qualquer um volta ao normal com F. Vale também nas batalhas, nos menus e nas cenas da história; só volta ao normal enquanto um espera o outro. |
+| **Teclado** | **WASD** anda, **Shift** segurado corre, **E** confirma e fala, **Q** volta, **Tab** é o Start, **Caps Lock** é o Select, **F** liga e desliga a velocidade x3, com a música acelerada junto, **Z** e **X** são L e R. Nos menus do app, WASD, E e Q também funcionam. Tudo pode ser trocado em Configurações > Controles. |
+| **Acelerar sozinho** | O **F** liga o x3 em todas as telas, desde a abertura. |
+| **Acelerar em dupla** | Um aperta **F** para pedir x3 e o outro recebe o aviso. O jogo só acelera quando os dois apertam, e qualquer um volta ao normal com F. Vale também nas batalhas, nos menus e nas cenas da história; só volta ao normal enquanto um espera o outro. |
 | **Emerald em português** | Com o app em português, o Emerald em inglês aparece traduzido na hora. **Já traduzidos:** menus do dia a dia, batalha, todas as falas da história e dos personagens, TV, telefonemas do POKéNAV, concursos, Battle Frontier, descrições de itens, golpes e habilidades, a Pokédex inteira, as telas dos menus e os avisos do próprio co-op dentro do jogo. **Ainda em inglês:** as palavras que são figuras do jogo (como os títulos do POKéNAV) e a lista de palavras prontas para cartas e perfil. Nomes de Pokémon, golpes, itens e lugares ficam em inglês de propósito. O arquivo da ROM não muda, e cada jogador pode usar um idioma. |
 | **Dois no mesmo PC** | Quem apertar primeiro, tecla ou botão, é o jogador 1; o próximo é o jogador 2. Cada metade da tela mostra os ícones do seu jogador. |
 | **Botões** | X (Cross) confirma; Círculo e Quadrado voltam. Dá para trocar em "Layout dos botões". |
@@ -152,7 +152,7 @@ The exact ROM dumps are in [`lua/data/roms.lua`](lua/data/roms.lua) and explaine
 | Game controllers | Experimental |
 | OBS view and streamer panel | Experimental |
 | Extreme+ difficulty | Experimental |
-| Randomizer, voice chat (PC only for now), speed x2 | Experimental |
+| Randomizer, voice chat (PC only for now), speed x3 | Experimental |
 | Android build | Experimental |
 | Windows build, from 0.1.0-alpha.2 on | Experimental |
 | Online rooms | Not offered yet |

@@ -403,7 +403,7 @@ func _fill_speed_key(box: VBoxContainer) -> void:
 	var reset = UI.button(Lang.t("Reset to default"), func(): scr.pad_conf.reset_speed_key())
 	reset.name = "reset_speed_key"
 	speed.add_child(reset)
-	speed.add_child(scr._rows._note(Lang.t("The key that turns the x2 speed on and off. The keys the game uses are not allowed.")))
+	speed.add_child(scr._rows._note(Lang.t("The key that turns the x3 speed on and off. The keys the game uses are not allowed.")))
 	for i in Gamepad.SIGNAL_ACTIONS.size():
 		_fill_signal_key(box, i)
 

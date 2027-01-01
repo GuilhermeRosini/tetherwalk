@@ -354,14 +354,14 @@ func controller_page_keeps_place() -> void:
 func code_keeps_the_speed() -> void:
 	var from := ExtrasPrefs.new()
 	var file := ConfigFile.new()
-	file.set_value(ExtrasPrefs.SECTION, "fast_forward", 2)
+	file.set_value(ExtrasPrefs.SECTION, "fast_forward", 3)
 	from.load_from(file)
 	var d := {"schema": Profiles.SCHEMA, "prefs": Profiles.export_prefs({"extras": from})}
 	d["integrity"] = {"sha256": Profiles.digest(d)}
 	var got := Profiles.decode(Profiles.encode(d))
 	var to := ExtrasPrefs.new()
 	Profiles.apply_prefs({"extras": to}, got.get("config", {}))
-	ok("code_keeps_the_speed", to.values.get("fast_forward") == 2, str(to.values.get("fast_forward")))
+	ok("code_keeps_the_speed", to.values.get("fast_forward") == 3, str(to.values.get("fast_forward")))
 
 
 func pad_press(button: int) -> void:

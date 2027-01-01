@@ -63,7 +63,7 @@ func _init() -> void:
 	press(0)
 	press(1)
 	run(1000)
-	ok("both_at_once_is_an_agreement", own == [2, 2] and pacts[0].agreed and pacts[1].agreed)
+	ok("both_at_once_is_an_agreement", own == [3, 3] and pacts[0].agreed and pacts[1].agreed)
 	told()
 	own[0] = 1
 	run(1000)
@@ -74,7 +74,7 @@ func _init() -> void:
 	run(1000)
 	ok("a_wish_taken_back_starts_nothing", own == [1, 1] and told() == "|ask")
 	var alone := SpeedPact.new()
-	ok("alone_nobody_is_asked", alone.step(4, 0, 0, 0).own == 4 and alone.press(4, 0) == 1 and alone.press(1, 0) == 2)
+	ok("alone_nobody_is_asked", alone.step(4, 0, 0, 0).own == 4 and alone.press(4, 0) == 1 and alone.press(1, 0) == 3)
 	var three := SpeedPact.new()
 	three.step(1, 1, 1, 0)
 	ok("a_trio_waits_for_the_third", three.step(2, 1, 2, 50).say == "" and not three.agreed and three.step(2, 2, 2, 100).say == "on")

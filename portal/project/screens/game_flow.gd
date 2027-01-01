@@ -199,7 +199,7 @@ func _leave_room() -> void:
 	shell.menu.hide()
 
 # The extras choices (and whether the OBS view wants the game's snapshot) go to the running client
-# the one-tap speed button (touch pad, F): x1 <-> x2. It writes the same fast_forward preference the Extras
+# the one-tap speed button (touch pad, F): x1 <-> x3. It writes the same fast_forward preference the Extras
 # page shows, so both stay in step; the client is told at once.
 # With a partner in the room it asks: the speed runs once both have it (speed_pact.gd).
 func _cycle_speed() -> void:

@@ -19,8 +19,8 @@ commit does not carry. The reasoning behind the main technical choices is in [de
   button is A. It only presses the game's buttons, in co-op too, and the keyboard and controllers work at the same time. The pointer is an
   arrow that turns into a white glove over what can be clicked, in the app too (**Settings > Controls > Mouse**).
 - **New default keys**: W A S D move, Shift held runs (it is a second B), E is A, Q is B, Tab is Start, Caps Lock is Select, Z and X are L
-  and R, F turns x2 speed on and off. The app's menus read W A S D, E and Q too. Keys you chose yourself stay.
-- **One fast-forward speed, x2**: the speed key turns it on and off. x3, x4, x8 and the key that fast-forwarded while held are gone.
+  and R, F turns x3 speed on and off. The app's menus read W A S D, E and Q too. Keys you chose yourself stay.
+- **One fast-forward speed, x3**: the speed key turns it on and off. x2, x4, x8 and the key that fast-forwarded while held are gone.
   It works on every screen, from the opening on, and in a room, once both agreed, in menus and story scenes too. "Speed up shared scenes"
   is gone: the agreement covers them.
 - **Fast-forward is agreed on in a room**: the speed key asks, the partner is told and accepts with the same key, and only then both games

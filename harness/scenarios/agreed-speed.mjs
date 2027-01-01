@@ -22,24 +22,24 @@ export default async function (t, states) {
     await d.step(300);
     let a = await view(d.A), b = await view(d.B);
     t.check('both hear a partner at x1', a.fp === 1 && b.fp === 1, `${a.fp}/${b.fp}`);
-    await choose(d.A, 2);
+    await choose(d.A, 3);
     await d.step(120);
     a = await view(d.A); b = await view(d.B);
-    t.check('one asks: the other hears it and nothing runs faster', factor(a, 2) === 1 && b.fp === 2 && factor(b, 1) === 1, JSON.stringify([a, b]));
-    await choose(d.B, 2);
+    t.check('one asks: the other hears it and nothing runs faster', factor(a, 3) === 1 && b.fp === 3 && factor(b, 1) === 1, JSON.stringify([a, b]));
+    await choose(d.B, 3);
     await d.step(120);
     a = await view(d.A); b = await view(d.B);
-    t.check('the other accepts: x2 in both games', factor(a, 2) === 2 && factor(b, 2) === 2, JSON.stringify([a, b]));
+    t.check('the other accepts: x3 in both games', factor(a, 3) === 3 && factor(b, 3) === 3, JSON.stringify([a, b]));
     // START, then down the menu until a screen of its own opens (the party, the bag or the trainer card)
     const press = async (k, n) => { await d.A.keys(KEY[k]); await d.step(4); await d.A.keys(0); await d.step(n); };
     await press('START', 40);
     await press('A', 150);
     a = await view(d.A); b = await view(d.B);
-    t.check('a full-screen menu of one of them: still x2 in both', !(await inOverworld(d.A)) && factor(a, 2) === 2 && factor(b, 2) === 2, JSON.stringify([await inOverworld(d.A), a, b]));
+    t.check('a full-screen menu of one of them: still x3 in both', !(await inOverworld(d.A)) && factor(a, 3) === 3 && factor(b, 3) === 3, JSON.stringify([await inOverworld(d.A), a, b]));
     await press('B', 150); await press('B', 60);
     await choose(d.B, 1);
     await d.step(120);
     a = await view(d.A);
-    t.check('one goes back to x1: so does the other', factor(a, 2) === 1 && a.fp === 1, JSON.stringify(a));
+    t.check('one goes back to x1: so does the other', factor(a, 3) === 1 && a.fp === 1, JSON.stringify(a));
   } finally { await d.close(); }
 }

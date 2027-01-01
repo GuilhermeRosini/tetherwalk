@@ -21,8 +21,8 @@ const CATALOG: Array[Dictionary] = [
 	{"id": "alerts", "kind": "choice", "default": "off", "label": "Partner alerts", "desc": "When your partner reaches a story moment or invites you, disconnects, reconnects or has a Pokémon faint.",
 		"values": [["off", "Off"], ["sound", "A short sound"], ["vibration", "Vibration (Android)"], ["both", "Sound and vibration"]]},
 	{"id": "fast_forward", "kind": "choice", "default": 1, "page": "My game", "heading": "Speed", "label": "Game speed (fast-forward)",
-		"desc": "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.",
-		"values": [[1, "Off"], [2, "x2"]]},
+		"desc": "With a partner, the game runs at x3 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.",
+		"values": [[1, "Off"], [3, "x3"]]},
 ]
 
 # The quick signals, in the order of lua/lib/hud.lua SIGNALS (a check compares the two)
@@ -97,6 +97,8 @@ func save_to(cfg: ConfigFile) -> void:
 static func _clean(e: Dictionary, v: Variant) -> Variant:
 	if e.kind == "bool":
 		return v if v is bool else e.default
+	if e.id == "fast_forward" and (v is int or v is float) and v == 2: # switched on in an older version, whose one speed was x2
+		return e.values[-1][0]
 	for pair in e.values:
 		if is_same(pair[0], v): # a hand-edited or damaged cfg may hold any type
 			return v
