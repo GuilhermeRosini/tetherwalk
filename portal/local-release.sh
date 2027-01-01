@@ -46,8 +46,8 @@ Tetherwalk Online v$VERSION ($(git -C "$ROOT" rev-parse --short HEAD)), fork do 
 1. $4
 2. Escolha o jogo e mostre a sua própria ROM. Nenhuma ROM vem aqui. Por enquanto, o recomendado é o Emerald em inglês (EUA/Europa).
 
-Teclado: WASD anda, Shift corre, E confirma, Q volta, Tab é o Start, Caps Lock é o Select, F muda a velocidade.
-Em dupla: no mesmo PC, ou em dois aparelhos no mesmo Wi-Fi. Os dois precisam desta mesma versão.
+Teclado: WASD anda, Shift corre, E confirma, Q volta, Tab é o Start, Caps Lock é o Select, F liga e desliga a velocidade x2.
+Em dupla: no mesmo PC, no mesmo Wi-Fi, ou pela internet com um código. Os dois precisam desta mesma versão.
 
 Código-fonte: https://github.com/GuilhermeRosini/tetherwalk/tree/v$VERSION-online
 Licença: GPL-3.0-or-later (LICENSE, NOTICE.txt, licenses/)
