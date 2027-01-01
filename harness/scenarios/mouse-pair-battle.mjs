@@ -37,9 +37,21 @@ export default async function (t, states) {
         await mouse(e, 'move', x, y, 90);
         t.check(`${name}: pointing at opponent ${foe} (${x},${y})`, (await e.r8(CURSOR)) === foe, await e.r8(CURSOR));
       }
-      const [x, y] = await at(e, 3);
-      await mouse(e, 'left', x, y, 90);
-      t.check(`${name}: a click takes the other one`, (await e.r32(FUNCS + b * 4)) !== TARGET && (await e.r8(CURSOR)) === 3);
+      // The move's own button stands right under the left player's Pokemon: the guest's partner
+      const stays = async (what, x, y) => { await mouse(e, 'move', x, y, 90); t.check(`${name}: the mouse over ${what} (${x},${y}) leaves the opponent`, (await e.r8(CURSOR)) === 1, await e.r8(CURSOR)); };
+      await stays('the move just chosen', 31, 117);
+      await stays('the Pokemon on the left', ...(await at(e, 0)));
+      await stays('the Pokemon on the right', ...(await at(e, 2)));
+      await mouse(e, 'move', 40, 45, 90);
+      t.check(`${name}: pointing at the name of opponent 3`, (await e.r8(CURSOR)) === 3, await e.r8(CURSOR));
+      if (name === 'A') {
+        const [x, y] = await at(e, 1);
+        await mouse(e, 'left', x, y, 90);
+        t.check('A: a click takes the other one', (await e.r32(FUNCS + b * 4)) !== TARGET && (await e.r8(CURSOR)) === 1, await e.r8(CURSOR));
+      } else {
+        await mouse(e, 'left', 30, 121, 90);
+        t.check('B: a second click on the move is for the opponent pointed at', (await e.r32(FUNCS + b * 4)) !== TARGET && (await e.r8(CURSOR)) === 3, await e.r8(CURSOR));
+      }
     }
   } finally { await d.close(); }
 }

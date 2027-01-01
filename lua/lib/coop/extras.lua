@@ -78,9 +78,10 @@ end
 function Coop:set_extras(o)
   o = type(o) == "table" and o or {}
   local x, ff = self.x, int(o.ff)
-  if (o.fs == true) ~= x.o.fs then x.ff_sent = nil end -- the partner hears it at once
+  local fs = o.fs == true or o.ag == true -- a speed the room agrees on is for its story scenes too
+  if fs ~= x.o.fs then x.ff_sent = nil end -- the partner hears it at once
   x.o = { hp = o.hp == true, pr = o.pr == true, st = o.st == true, ob = o.ob == true, rg = o.rg == true, ac = o.ac == true,
-    ff = speed(ff) or 1, fs = o.fs == true, ag = o.ag == true }
+    ff = speed(ff) or 1, fs = fs, ag = o.ag == true }
   if not x.o.rg then x.rg_view, x.rg_key = nil, nil end
   if not x.o.pr then x.me_g, x.me_m = nil, nil end
   if x.o.ff == 1 then x.ff, x.fm = false, nil end
@@ -158,7 +159,10 @@ function Coop:_ff_busy()
   -- a shared scene every player in it wants faster too: the scene itself, the state kept from before it (snap: it goes back there if
   -- the partner drops, which is x1 again) and the partner's sprite being moved (QUIET_CMD) do not hold it then
   local scene, p = self:_ff_scene(), self.pending
-  return not (own or self.save:overworld()) or self.sv_held
+  -- with nobody else in the game, or before it is in play (the opening, the title), every screen may run fast: nobody waits for this player;
+  -- nor do they when the room agreed on the speed: a menu then runs as fast in one game as the world does in the other
+  local free = not self.partner_present or not self.ingame or self:_ff_agreed()
+  return not (own or free or self.save:overworld()) or self.sv_held
     or (self.x.asked_at and self.frame - self.x.asked_at < M.FF_ASKED) or (self.scene and not scene) or (self.snap and not scene)
     or self.rbf or self.ls_out or self.ls_in or self.cancel_ls
     or self.holding or (self.pair:busy() and not self:_ff_pair()) or self.pb_request or self.trade:trading() or self.native_save or self.cp_out
@@ -227,7 +231,8 @@ function Coop:_ff_seats()
   for _, seat in ipairs(peers.present(self.peers, self.seat, true)) do s.ff_seats[seat] = true end
 end
 
--- Fast-forward is allowed (the portal reads x.ff) in the overworld, in a battle fought alone, and in a pair battle or a shared scene
+-- Fast-forward is allowed (the portal reads x.ff) on every screen while nobody else is in the game and before it is in play, and
+-- where the room agreed on it; else with a partner in the overworld, in a battle fought alone, and in a pair battle or a shared scene
 -- every partner wants faster too (_ff_pair, _ff_scene): never in a lock-step, a trade, a checkpoint or a save under way, a story
 -- crossing, an invitation, while the partner waits for this player or is silent; and only after FF_CALM calm frames.
 function Coop:ff_ok()
@@ -267,6 +272,13 @@ function Coop:_ff_partners()
     lo, hi = math.min(lo or n, n), math.max(hi or n, n)
   end
   return lo, hi
+end
+
+-- Whether every player of the room asked for more than x1 (ag: the portal's way, speed_pact.gd)
+function Coop:_ff_agreed()
+  if not (self.x.o.ag and self.x.o.ff > 1) then return false end
+  local lo = self:_ff_partners()
+  return lo ~= nil and lo > 1
 end
 
 -- Tells this game's choice when it changed (and again after every hello), and works out the factor the players in view impose.

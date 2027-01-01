@@ -175,6 +175,35 @@ T.it_says_when_an_option_is_under_it = emerald(function()
   assert(not over(), "gone")
 end)
 
+-- The target of a move in a pair battle: who the mouse means, for the player on the left (battler 0) and the one on the right (2)
+T.a_target_is_the_partner_only_when_clicked = emerald(function()
+  for _, me in ipairs({ 0, 2 }) do
+    local g = game({ last = 4, no_arrow = true })
+    local function w16(a, v) g.bytes[a], g.bytes[a + 1] = v & 255, v >> 8 end
+    local function w32(a, v) w16(a, v & 0xFFFF); w16(a + 2, v >> 16) end
+    w32(d.main + 4, d.battle); w32(d.controllers + me * 4, d.target)
+    for t, at in pairs({ [0] = { 32, 86 }, { 200, 55 }, { 90, 93 }, { 152, 46 } }) do
+      g.bytes[d.battler_sprites + t] = t
+      w16(d.sprites + t * 68 + 0x20, at[1]); w16(d.sprites + t * 68 + 0x22, at[2])
+    end
+    g.bytes[d.target_cursor] = 1
+    g.mouse.d = d
+    local function pick(x, y, click) return g.mouse:screen().pick(x, y, click) end
+    for y = 112, 159 do for x = 0, 239, 3 do assert(pick(x, y, true) == 1, "on the move just chosen: the opponent pointed at") end end
+    for y = 0, 111 do for x = 0, 239, 3 do
+      local t = pick(x, y)
+      assert(t == nil or t == 1 or t == 3, "passing over a place never points at a friend")
+    end end
+    local mate = { [0] = { 90, 93 }, [2] = { 32, 86 } }
+    assert(pick(mate[me][1], mate[me][2], true) == (me + 2) % 4, "the partner when clicked")
+    assert(pick(50, 20) == 1 and pick(40, 45) == 3, "the opponents' names and HP")
+    g.bytes[d.absent] = 1 << 1
+    assert(pick(200, 55, true) ~= 1 and pick(50, 20) == nil and pick(40, 45) == 3, "a fainted one is not there")
+    g.bytes[d.target_cursor] = (me + 2) % 4
+    assert(pick(30, 121, true) == nil, "with the partner pointed at, a click on the text takes nothing")
+  end
+end)
+
 function T.another_game_has_the_buttons_alone()
   local was = romselect.current
   romselect.current = { id = "bpre" }

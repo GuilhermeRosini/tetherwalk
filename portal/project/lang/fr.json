@@ -153,7 +153,6 @@
  "Sound and vibration": "Son et vibration",
  "Speed": "Vitesse",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Ton partenaire joue plus lentement : vous jouez à la même vitesse tant que vous vous voyez",
- "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Les menus et les scènes partagées se jouent à vitesse normale, les combats en duo aussi, sauf si ton partenaire accélère également. La vitesse choisie revient ensuite",
  "x2": "x2",
  "Partner %d": "Partenaire %d",
  "A clip is already being saved.": "Un clip est déjà en cours d’enregistrement.",
@@ -2895,11 +2894,7 @@
  "No Pokémon holds an item: what one holds goes back to your bag. Mail stays.": "Aucun Pokémon ne tient d’objet : ce qu’il tient retourne dans votre sac. Les lettres restent.",
  "Cage match": "Combat en cage",
  "After each gym badge you two fight, one Pokémon each at level 50, if you both say yes. The loser's Pokémon is gone for good (includes permadeath). Two players only. If one of you goes back to an earlier save, that badge may give no second battle.": "Après chaque Badge d’arène, vous vous affrontez, un Pokémon chacun au niveau 50, si vous dites oui tous les deux. Le Pokémon du perdant disparaît pour de bon (inclut la mort définitive). Deux joueurs seulement. Si l’un de vous revient à une sauvegarde plus ancienne, ce Badge peut ne pas donner de second combat.",
- "Speed up shared scenes": "Accélérer les scènes partagées",
- "When every player fast-forwards and has this on, shared story scenes play faster. Nothing is skipped.": "Si tous les joueurs accélèrent et ont activé cette option, les scènes de l'histoire partagées défilent plus vite. Rien n'est sauté.",
- "Menus run at normal speed, and so do pair battles and shared scenes unless your partner speeds them up too. Your chosen speed comes back afterwards": "Les menus se jouent à vitesse normale, les combats en duo et les scènes partagées aussi, sauf si ton partenaire les accélère également. La vitesse choisie revient ensuite",
  "This game has a randomizer of its own: use the mod's instead (one at a time). Choose before your first Pokémon: a game already started keeps the randomizer it has.": "Ce jeu a son propre randomiseur : utilise celui du mod à la place (un à la fois). Choisis avant ton premier Pokémon : une partie déjà commencée garde le randomiseur qu'elle a.",
- "With a partner, the game runs faster only once everyone in the room has asked for it, at the slowest speed asked for. It goes back to normal when a partner waits for you; pair battles and shared scenes stay at normal speed unless every player fast-forwards (shared scenes also need \"Speed up shared scenes\" on for all).": "Avec un partenaire, le jeu n'accélère que lorsque tout le monde dans la salle l'a demandé, à la vitesse la plus basse demandée. Il revient à la normale quand un partenaire t'attend ; les combats en duo et les scènes partagées restent à vitesse normale sauf si tous les joueurs accélèrent (les scènes partagées demandent aussi « Accélérer les scènes partagées » activé chez tous).",
  "Your partner's game is not answering. Saving together works again when it does.": "Le jeu de ton partenaire ne répond pas. La sauvegarde en commun refonctionnera quand il répondra.",
  "Saving together waits until the games have confirmed who is playing. If a question about that is open on any device, answer it first.": "La sauvegarde en commun attend que les jeux aient confirmé qui joue. Si une question à ce sujet est ouverte sur un appareil, réponds-y d’abord.",
  "Each player in their own language": "Chacun dans sa langue",
@@ -2959,5 +2954,6 @@
  "Looking for the room...": "Recherche de la salle...",
  "Choose your first Pokémon": "Choisis ton premier Pokémon",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Ton partenaire est déjà bien avancé dans l'histoire. Tu le rejoins à partir de là, avec le Pokémon de ton choix, au niveau %d, et quelques Poké Balls et Potions.",
- "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "La touche qui active et désactive la vitesse x2. Les touches utilisées par le jeu ne sont pas autorisées."
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "La touche qui active et désactive la vitesse x2. Les touches utilisées par le jeu ne sont pas autorisées.",
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Avec un partenaire, le jeu passe à x2 lorsque tout le monde dans la salle l'a demandé, y compris dans les combats, les menus et les scènes de l'histoire. Il revient à la normale quand un partenaire t'attend."
 }

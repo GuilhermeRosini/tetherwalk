@@ -2444,7 +2444,6 @@
  "The server's operator closed this room. Your own save stays as it is.": "서버 운영자가 이 방을 닫았어요. 내 저장 데이터는 그대로예요.",
  "You are no longer in this game": "더 이상 이 게임에 있지 않아요",
  "The host closed this game for you. Your own save stays as it is.": "호스트가 나를 이 게임에서 내보냈어요. 내 저장 데이터는 그대로예요.",
- "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "메뉴와 함께 보는 장면은 보통 속도로 진행되고, 파트너도 빨리 감기를 하지 않으면 페어 배틀도 그래요. 고른 속도는 끝나면 다시 적용돼요",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "파트너를 기다리는 중... (호스트의 Wi-Fi에 다시 연결 중)",
  "Waiting for your partner... (opening your Wi-Fi again)": "파트너를 기다리는 중... (Wi-Fi를 다시 여는 중)",
  "Room %s (you host). Partner: %s": "방 %s (내가 호스트). 파트너: %s",
@@ -2895,11 +2894,7 @@
  "No Pokémon holds an item: what one holds goes back to your bag. Mail stays.": "어떤 포켓몬도 도구를 지니지 않아요. 지닌 도구는 가방으로 돌아와요. 메일은 그대로예요.",
  "Cage match": "케이지 매치",
  "After each gym badge you two fight, one Pokémon each at level 50, if you both say yes. The loser's Pokémon is gone for good (includes permadeath). Two players only. If one of you goes back to an earlier save, that badge may give no second battle.": "체육관 배지를 딸 때마다 둘 다 좋다고 하면 레벨 50 포켓몬 한 마리씩 서로 겨뤄요. 진 쪽 포켓몬은 영원히 떠나요(영구 사망 포함). 두 명일 때만 돼요. 한 명이 이전 저장 데이터로 돌아가면 그 배지로는 두 번째 배틀이 없을 수 있어요.",
- "Speed up shared scenes": "함께 보는 장면 빨리 감기",
- "When every player fast-forwards and has this on, shared story scenes play faster. Nothing is skipped.": "모든 플레이어가 빨리 감기를 하고 이 설정을 켜 두면 함께 보는 스토리 장면이 더 빨리 진행돼요. 건너뛰는 내용은 없어요.",
- "Menus run at normal speed, and so do pair battles and shared scenes unless your partner speeds them up too. Your chosen speed comes back afterwards": "메뉴는 보통 속도로 진행되고, 파트너도 빨리 감기를 하지 않으면 페어 배틀과 함께 보는 장면도 그래요. 고른 속도는 끝나면 다시 적용돼요",
  "This game has a randomizer of its own: use the mod's instead (one at a time). Choose before your first Pokémon: a game already started keeps the randomizer it has.": "이 게임에는 자체 랜더마이저가 있어요. 대신 모드의 것을 써요(한 번에 하나만). 첫 포켓몬을 받기 전에 골라요. 이미 시작한 게임은 쓰던 랜더마이저를 그대로 써요.",
- "With a partner, the game runs faster only once everyone in the room has asked for it, at the slowest speed asked for. It goes back to normal when a partner waits for you; pair battles and shared scenes stay at normal speed unless every player fast-forwards (shared scenes also need \"Speed up shared scenes\" on for all).": "파트너와 함께할 때는 방의 모두가 요청해야 게임이 빨라지고, 요청한 속도 중 가장 느린 속도로 실행돼요. 파트너가 나를 기다리면 원래 속도로 돌아와요. 페어 배틀과 함께 보는 장면은 모든 플레이어가 빨리 감기를 해야 빨라져요(함께 보는 장면은 모두가 \"함께 보는 장면 빨리 감기\"도 켜야 해요).",
  "Your partner's game is not answering. Saving together works again when it does.": "파트너의 게임이 응답하지 않아요. 응답하면 다시 함께 저장할 수 있어요.",
  "Saving together waits until the games have confirmed who is playing. If a question about that is open on any device, answer it first.": "누가 플레이 중인지 게임끼리 확인할 때까지 함께 저장은 기다려요. 이에 대한 질문이 어느 기기에든 떠 있으면 먼저 답해 주세요.",
  "Each player in their own language": "각자 자기 언어로",
@@ -2959,5 +2954,6 @@
  "Looking for the room...": "방을 찾는 중...",
  "Choose your first Pokémon": "첫 포켓몬을 고르세요",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "파트너는 이미 이야기를 꽤 진행했어요. 고른 포켓몬(레벨 %d)과 몬스터볼, 상처약 몇 개를 받고 그 지점부터 함께해요.",
- "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 속도를 켜고 끄는 키입니다. 게임에서 쓰는 키는 지정할 수 없어요."
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 속도를 켜고 끄는 키입니다. 게임에서 쓰는 키는 지정할 수 없어요.",
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "파트너와 함께할 때는 방의 모두가 요청하면 배틀, 메뉴, 스토리 장면까지 x2로 실행돼요. 파트너가 나를 기다리는 동안에는 원래 속도로 돌아와요."
 }

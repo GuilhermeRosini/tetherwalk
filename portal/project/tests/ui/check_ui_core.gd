@@ -528,33 +528,6 @@ func speed_button() -> void:
 	main._cycle_speed()
 	main._process(0.016)
 	ok("speed_held_at_x1_in_a_shared_scene_and_shown", main.speed_badge.visible and main.speed_badge.text == "x1" and Portal.fast_factor(2, main.status.get("x"), false) == 1)
-	# the drop to x1 is said once, only after the chosen speed had run and never for a panel over the game
-	var said := "normal speed"
-	main.flow_ctl._speed_ran = false
-	main.flow_ctl._speed_scene_told = false
-	main.notice.text = ""
-	main._process(0.016)
-	ok("speed_drop_silent_before_it_ever_ran", not main.notice.text.contains(said), main.notice.text)
-	main.status["x"] = {"ff": true}
-	main._process(0.016)
-	main.flow_ctl._tell_speed_held(2, true)
-	ok("speed_drop_silent_while_fast_or_covered", not main.notice.text.contains(said), main.notice.text)
-	main.status["x"] = {"ff": false}
-	main._process(0.016)
-	ok("speed_drop_says_why", main.notice.text.contains(said), main.notice.text)
-	main.notice.text = ""
-	main.status["x"] = {"ff": true}
-	main._process(0.016)
-	main.status["x"] = {"ff": false}
-	main._process(0.016)
-	ok("speed_drop_said_once", not main.notice.text.contains(said), main.notice.text)
-	# with shared scenes sped up, they are no longer named as running at normal speed whatever the partner does
-	main.extras_prefs.values.fast_scenes = true
-	main.flow_ctl._speed_scene_told = false
-	main.notice.text = ""
-	main._process(0.016)
-	ok("speed_drop_with_fast_scenes_says_the_partner_decides", main.notice.text.contains("shared scenes unless your partner"), main.notice.text)
-	main.extras_prefs.values.fast_scenes = false
 	speed_room(main)
 	await quick_signals(main)
 	main.queue_free()

@@ -258,26 +258,8 @@ func _choose_speed(factor: int) -> void:
 
 var _speed_held_told := false # said once per session
 
-var _speed_ran := false # the chosen speed has run faster than x1 once
-var _speed_scene_told := false # said once per session
-
-# The first time the chosen speed drops to x1 by itself (a menu, a shared scene, a pair battle the partner does not speed up: x.ff false), one notice
-# says so; with "Speed up shared scenes" on, a scene is one of the things that wait for the partner, not one that never runs faster
-func _tell_speed_scene(want: int, covered: bool) -> void:
-	var x: Variant = shell.status.get("x")
-	if _speed_scene_told or covered or want <= 1 or not x is Dictionary:
-		return
-	if x.get("ff") == true:
-		_speed_ran = true
-	elif x.get("ff") == false and _speed_ran:
-		_speed_scene_told = true
-		shell.panels_ctl._notice(Lang.t("Menus run at normal speed, and so do pair battles and shared scenes unless your partner speeds them up too. Your chosen speed comes back afterwards")
-			if shell.extras_prefs.value("fast_scenes")
-			else Lang.t("Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards"))
-
 # The first time the slower player holds this one back, one notice says why the chosen speed does not run
 func _tell_speed_held(want: int, covered: bool) -> void:
-	_tell_speed_scene(want, covered)
 	if _partner_wish().y > 0 or _speed_held_told or not Portal.speed_held(want, shell.status.get("x"), covered):
 		return
 	_speed_held_told = true

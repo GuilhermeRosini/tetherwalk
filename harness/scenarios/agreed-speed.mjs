@@ -4,6 +4,8 @@
 // run in both games wherever they are, and one going back to x1 ends it. Pass = what each game's status line reports (x.ff, x.fm: the
 // factor in force; x.fp: the partner's wish).
 import { Duo } from '../lib/duo.mjs';
+import { KEY } from '../lib/emu.mjs';
+import { inOverworld } from '../lib/game.mjs';
 
 export const unlocked = true;
 export const title = 'the fast-forward runs only once both players asked for it';
@@ -28,6 +30,13 @@ export default async function (t, states) {
     await d.step(120);
     a = await view(d.A); b = await view(d.B);
     t.check('the other accepts: x2 in both games', factor(a, 2) === 2 && factor(b, 2) === 2, JSON.stringify([a, b]));
+    // START, then down the menu until a screen of its own opens (the party, the bag or the trainer card)
+    const press = async (k, n) => { await d.A.keys(KEY[k]); await d.step(4); await d.A.keys(0); await d.step(n); };
+    await press('START', 40);
+    await press('A', 150);
+    a = await view(d.A); b = await view(d.B);
+    t.check('a full-screen menu of one of them: still x2 in both', !(await inOverworld(d.A)) && factor(a, 2) === 2 && factor(b, 2) === 2, JSON.stringify([await inOverworld(d.A), a, b]));
+    await press('B', 150); await press('B', 60);
     await choose(d.B, 1);
     await d.step(120);
     a = await view(d.A);

@@ -17,7 +17,7 @@ return {
     controllers = 0x03005D60, -- what each of the four battlers waits for
     action = 0x08057589, action_cursor = 0x020244AC,
     move = 0x08057BFD, move_cursor = 0x020244B0,
-    target = 0x08057825, target_cursor = 0x03005D74,
+    target = 0x08057825, target_cursor = 0x03005D74, absent = 0x02024210, -- a bit for each battler that is not there
     battler_sprites = 0x020241E4, sprites = 0x02020630, -- 68 bytes each, x at +0x20, y at +0x22
     battlers = 0x0202406C,
     battle_map = 0x0600C000, -- the text layer's map in a battle: its Yes/No draws its arrow there

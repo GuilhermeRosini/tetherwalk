@@ -466,6 +466,37 @@ function T.fast_forward_in_a_battle_of_ones_own()
   assert(w.a:x_view().ff == false, "any other screen: normal speed")
 end
 
+function T.fast_forward_on_every_screen_while_alone()
+  local w = setup()
+  F.set_flag(w.envA, K.FLAG_SYS_POKEMON_GET)
+  w.a:set_extras({ ff = 2 })
+  w.envA.mem.write32(A.gMain + 4, A.CB2_ReturnToField | 1) -- a menu: neither the overworld nor a battle
+  w.frames(Coop.FF_CALM + 5)
+  assert(w.a:x_view().ff == false, "with a partner a menu stays at x1")
+  w.a.ingame = false -- the opening and the title
+  assert(not w.a:_ff_busy(), "before the game is in play nobody waits")
+  w.a.ingame = true
+  w.b:leave()
+  w.frames(Coop.FF_CALM + 10)
+  assert(not w.a.partner_present and w.a:x_view().ff == true, "alone: the menu runs fast too")
+end
+
+function T.a_speed_the_room_agreed_on_runs_in_menus_and_scenes()
+  local w = setup()
+  F.set_flag(w.envA, K.FLAG_SYS_POKEMON_GET)
+  w.a:set_extras({ ff = 2, ag = true }); w.b:set_extras({ ff = 1, ag = true })
+  w.envA.mem.write32(A.gMain + 4, A.CB2_ReturnToField | 1)
+  w.frames(Coop.FF_CALM + 10)
+  assert(w.a:x_view().ff == false, "only one asked: a menu stays at x1")
+  w.b:set_extras({ ff = 2, ag = true })
+  w.frames(Coop.FF_CALM + 10)
+  assert(w.a:x_view().ff == true and w.a:x_view().fm == nil, "both asked: the menu too")
+  assert(w.a.x.o.fs and w.a.x.peer_fs, "and the story scenes")
+  w.b:set_extras({ ff = 1, ag = true })
+  w.frames(3)
+  assert(w.a:x_view().ff == false, "one went back: x1")
+end
+
 function T.fast_forward_waits_for_a_partner_who_waits_for_the_battle()
   local w = setup()
   F.set_flag(w.envA, K.FLAG_SYS_POKEMON_GET)

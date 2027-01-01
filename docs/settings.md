@@ -321,8 +321,7 @@ from your partner.
 
 | Setting | Key | Default | Values and effect |
 |---|---|---|---|
-| Game speed (fast-forward) | `extras/fast_forward` | Off | x2, the same the speed key turns on. The battles you fight alone run at that speed too. A pair battle runs faster only while your partner fast-forwards too; it drops to normal speed as soon as one of you stops or the connection stalls. It goes back to normal speed in full-screen menus, in shared scenes (unless "Speed up shared scenes" is on for every player) and when your partner waits for you; while you can see each other, both play at the same speed. |
-| Speed up shared scenes | `extras/fast_scenes` | Off | A story scene you share plays at your fast-forward speed while every player in it fast-forwards and has this on, at the slowest speed asked. Nothing is skipped. |
+| Game speed (fast-forward) | `extras/fast_forward` | Off | x2, the same the speed key turns on. Playing alone, everything runs at that speed, from the opening on. In a room it starts once every player asked for it, and then battles, menus and shared story scenes run at it too. Nothing is skipped. It goes back to normal speed while your partner waits for you or the connection stalls, and for everyone as soon as one goes back to x1. |
 
 **Achievements**
 

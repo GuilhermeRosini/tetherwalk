@@ -2187,7 +2187,6 @@
  "Player 2": "Pemain 2",
  "What you have not saved in the game (START > SAVE) may be lost.": "Yang belum kamu simpan di dalam game (START > SAVE) bisa hilang.",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Partnermu main lebih lambat: kalian main di kecepatan sama selagi bisa saling lihat",
- "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Menu dan adegan bersama berjalan pada kecepatan normal, begitu juga battle berpasangan, kecuali partnermu juga mempercepat. Kecepatan pilihanmu kembali setelahnya",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "Menunggu partnermu... (menyambung ulang ke Wi-Fi host)",
  "Waiting for your partner... (opening your Wi-Fi again)": "Menunggu partnermu... (membuka Wi-Fi-mu lagi)",
  "Room %s (you host). Partner: %s": "Room %s (kamu host). Partner: %s",
@@ -2895,11 +2894,7 @@
  "No Pokémon holds an item: what one holds goes back to your bag. Mail stays.": "Tidak ada Pokémon yang memegang item: yang dipegang kembali ke tasmu. Surat tetap.",
  "Cage match": "Duel kandang",
  "After each gym badge you two fight, one Pokémon each at level 50, if you both say yes. The loser's Pokémon is gone for good (includes permadeath). Two players only. If one of you goes back to an earlier save, that badge may give no second battle.": "Setelah tiap lencana gym kalian saling bertarung, satu Pokémon masing-masing di level 50, kalau kalian berdua setuju. Pokémon yang kalah pergi selamanya (termasuk permadeath). Hanya untuk dua pemain. Kalau salah satu dari kalian kembali ke save yang lebih lama, lencana itu mungkin tidak memberi duel kedua.",
- "Speed up shared scenes": "Percepat adegan bersama",
- "When every player fast-forwards and has this on, shared story scenes play faster. Nothing is skipped.": "Jika semua pemain mempercepat dan mengaktifkan ini, adegan cerita bersama berjalan lebih cepat. Tidak ada yang dilewati.",
- "Menus run at normal speed, and so do pair battles and shared scenes unless your partner speeds them up too. Your chosen speed comes back afterwards": "Menu berjalan pada kecepatan normal, begitu juga battle berpasangan dan adegan bersama, kecuali partnermu juga mempercepatnya. Kecepatan pilihanmu kembali setelahnya",
  "This game has a randomizer of its own: use the mod's instead (one at a time). Choose before your first Pokémon: a game already started keeps the randomizer it has.": "Game ini punya randomizer sendiri: pakai milik mod saja (satu per satu). Pilih sebelum Pokémon pertamamu: game yang sudah dimulai tetap memakai randomizer yang ada.",
- "With a partner, the game runs faster only once everyone in the room has asked for it, at the slowest speed asked for. It goes back to normal when a partner waits for you; pair battles and shared scenes stay at normal speed unless every player fast-forwards (shared scenes also need \"Speed up shared scenes\" on for all).": "Dengan partner, game baru lebih cepat setelah semua di room memintanya, pada kecepatan terendah yang diminta. Kembali normal saat partner menunggumu; battle berpasangan dan adegan bersama tetap di kecepatan normal kecuali semua pemain mempercepat (adegan bersama juga perlu \"Percepat adegan bersama\" aktif di semua pemain).",
  "Your partner's game is not answering. Saving together works again when it does.": "Game partnermu tidak merespons. Menyimpan bersama bisa lagi setelah game itu merespons.",
  "Saving together waits until the games have confirmed who is playing. If a question about that is open on any device, answer it first.": "Menyimpan bersama menunggu sampai game memastikan siapa yang bermain. Jika ada pertanyaan soal itu yang terbuka di salah satu perangkat, jawab dulu.",
  "Each player in their own language": "Setiap pemain dengan bahasanya",
@@ -2959,5 +2954,6 @@
  "Looking for the room...": "Mencari room...",
  "Choose your first Pokémon": "Pilih Pokémon pertamamu",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Partnermu sudah jauh di dalam cerita. Kamu bergabung dari sana, dengan Pokémon pilihanmu di level %d, serta beberapa Poké Ball dan Potion.",
- "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Tombol untuk menyalakan dan mematikan kecepatan x2. Tombol yang dipakai game tidak diperbolehkan."
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "Tombol untuk menyalakan dan mematikan kecepatan x2. Tombol yang dipakai game tidak diperbolehkan.",
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Dengan partner, game berjalan x2 setelah semua di room memintanya, juga dalam battle, menu, dan adegan cerita. Kembali normal saat partner menunggumu."
 }

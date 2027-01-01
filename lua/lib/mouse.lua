@@ -147,6 +147,9 @@ local function party(self)
   end }
 end
 
+local TEXT_TOP = 112 -- the battle's text and its menus begin here
+local FOE_BOX = { [1] = { 8, 112, 6, 32 }, [3] = { 0, 100, 32, 58 } } -- the opponents' names and HP: left, right, top, bottom
+
 local function battle(self)
   local d, mem = self.d, self.mem
   for b = 0, 3 do
@@ -159,12 +162,23 @@ local function battle(self)
           return (y >= 136 and 2 or 0) + (x >= (act and 186 or 74) and 1 or 0)
         end }
     elseif f == d.target then
-      return { id = "target" .. b, cursor = mem.read8(d.target_cursor), step = function() return RIGHT end, turns = 4, pick = function(x, y)
+      local cursor, absent = mem.read8(d.target_cursor), mem.read8(d.absent)
+      local function there(t) return t ~= b and absent & (1 << t) == 0 end
+      return { id = "target" .. b, cursor = cursor, step = function() return RIGHT end, turns = 4, pick = function(x, y, click)
+        -- the text below, where the move was just chosen, stands under the partner's Pokémon: a second click there takes the
+        -- opponent the game points at, never the partner
+        if y >= TEXT_TOP then return (cursor ~ b) & 1 == 1 and there(cursor) and cursor or nil end
+        for t, box in pairs(FOE_BOX) do
+          if (t ~ b) & 1 == 1 and there(t) and x >= box[1] and x < box[2] and y >= box[3] and y < box[4] then return t end
+        end
         local best, near = nil, 40
         for t = 0, 3 do
-          local s = d.sprites + mem.read8(d.battler_sprites + t) * 68
-          local dist = math.max(math.abs(x - mem.read16(s + 0x20)), math.abs(y - mem.read16(s + 0x22)))
-          if dist < near then best, near = t, dist end
+          -- the partner only when clicked: on the way to an opponent the mouse passes over them
+          if there(t) and (click or (t ~ b) & 1 == 1) then
+            local s = d.sprites + mem.read8(d.battler_sprites + t) * 68
+            local dist = math.max(math.abs(x - mem.read16(s + 0x20)), math.abs(y - mem.read16(s + 0x22)))
+            if dist < near then best, near = t, dist end
+          end
         end
         return best
       end }
@@ -208,7 +222,7 @@ function M:over(frame)
     self.look = frame + M.LOOK
     self.d = DATA[romselect.current and romselect.current.id]
     local s, x, y = self.d and self:screen() or nil, self.at.x, self.at.y
-    self.on = s ~= nil and (s.pick(x, y) ~= nil or s.button ~= nil and s.button(x, y) ~= nil)
+    self.on = s ~= nil and (s.pick(x, y, true) ~= nil or s.button ~= nil and s.button(x, y) ~= nil)
   end
   return self.on or false
 end
@@ -245,7 +259,7 @@ function M:keys(frame)
     elseif e.what == "up" or e.what == "down" then if s then self:press(e.what == "up" and UP or DOWN) end
     elseif not s then self:press(A); self.grip = true -- a message is read on, a person is talked to
     else
-      local to = s.pick(e.x, e.y)
+      local to = s.pick(e.x, e.y, true)
       if to then g = { id = s.id, to = to, click = true, tries = 0, steps = 0, since = frame }
       elseif s.button then
         local k = s.button(e.x, e.y)

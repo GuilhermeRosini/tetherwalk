@@ -215,7 +215,6 @@ const META := {
 	"extras/signals": {"category": "On screen", "level": "advanced", "keywords": "signals emotes messages chat wave"},
 	"extras/alerts": {"category": "On screen", "level": "advanced", "keywords": "alerts notice sound vibration notification partner"},
 	"extras/fast_forward": {"category": "My game", "level": "basic", "keywords": "speed fast forward turbo faster slow x2 x4 accelerate"},
-	"extras/fast_scenes": {"category": "My game", "level": "basic", "keywords": "speed fast forward story scene cutscene dialogue partner"},
 	"sound/device": {"category": "Picture and sound", "level": "advanced", "keywords": "audio sound"},
 	"sound/mute": {"category": "Picture and sound", "level": "basic", "keywords": "mute silent"},
 	"sound/volume": {"category": "Picture and sound", "level": "basic", "keywords": "volume loud"},

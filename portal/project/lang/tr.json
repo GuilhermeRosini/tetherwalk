@@ -2187,7 +2187,6 @@
  "Player 2": "2. oyuncu",
  "What you have not saved in the game (START > SAVE) may be lost.": "Oyunda kaydetmediklerin (START > SAVE) kaybolabilir.",
  "Your partner plays slower: you both play at the same speed while you can see each other": "Partnerin daha yavaş oynuyor: birbirinizi görebildiğiniz sürece ikiniz de aynı hızda oynarsınız",
- "Menus and shared scenes run at normal speed, and so do pair battles unless your partner fast-forwards too. Your chosen speed comes back afterwards": "Menüler ve ortak sahneler normal hızda oynanır; partnerin de ileri sarmıyorsa ortak savaşlar da. Seçtiğin hız ardından geri gelir",
  "Waiting for your partner... (joining the host's Wi-Fi again)": "Partnerin bekleniyor... (kurucunun Wi-Fi'ına yeniden katılınıyor)",
  "Waiting for your partner... (opening your Wi-Fi again)": "Partnerin bekleniyor... (Wi-Fi'ın yeniden açılıyor)",
  "Room %s (you host). Partner: %s": "Oda %s (kurucu sensin). Partner: %s",
@@ -2895,11 +2894,7 @@
  "No Pokémon holds an item: what one holds goes back to your bag. Mail stays.": "Hiçbir Pokémon eşya tutmaz: tuttuğu şey çantana geri döner. Mektuplar kalır.",
  "Cage match": "Kafes maçı",
  "After each gym badge you two fight, one Pokémon each at level 50, if you both say yes. The loser's Pokémon is gone for good (includes permadeath). Two players only. If one of you goes back to an earlier save, that badge may give no second battle.": "Her salon rozetinden sonra, ikiniz de evet derseniz, 50. seviyede birer Pokémon'la birbirinizle dövüşürsünüz. Kaybedenin Pokémon'u temelli gider (kalıcı ölümü de içerir). Yalnızca iki oyuncu. Biriniz daha eski bir kayda dönerse o rozet ikinci bir maç vermeyebilir.",
- "Speed up shared scenes": "Ortak sahneleri hızlandır",
- "When every player fast-forwards and has this on, shared story scenes play faster. Nothing is skipped.": "Tüm oyuncular ileri sarıyorsa ve bu ayar hepsinde açıksa ortak hikâye sahneleri daha hızlı oynanır. Hiçbir şey atlanmaz.",
- "Menus run at normal speed, and so do pair battles and shared scenes unless your partner speeds them up too. Your chosen speed comes back afterwards": "Menüler normal hızda oynanır; partnerin de ileri sarmıyorsa ortak savaşlar ve ortak sahneler de. Seçtiğin hız ardından geri gelir",
  "This game has a randomizer of its own: use the mod's instead (one at a time). Choose before your first Pokémon: a game already started keeps the randomizer it has.": "Bu oyunun kendi randomizer'ı var: onun yerine modunkini kullan (aynı anda yalnızca biri). İlk Pokémon'undan önce seç: başlamış bir oyun, sahip olduğu randomizer'ı korur.",
- "With a partner, the game runs faster only once everyone in the room has asked for it, at the slowest speed asked for. It goes back to normal when a partner waits for you; pair battles and shared scenes stay at normal speed unless every player fast-forwards (shared scenes also need \"Speed up shared scenes\" on for all).": "Bir partnerle oyun ancak odadaki herkes isteyince, istenen en düşük hızda hızlanır. Bir partner seni beklerken normale döner; ortak savaşlar ve ortak sahneler, tüm oyuncular ileri sarmıyorsa normal hızda kalır (ortak sahneler için ayrıca herkeste \"Ortak sahneleri hızlandır\" açık olmalı).",
  "Your partner's game is not answering. Saving together works again when it does.": "Partnerinin oyunu yanıt vermiyor. Yanıt verdiğinde ortak kayıt yeniden çalışır.",
  "Saving together waits until the games have confirmed who is playing. If a question about that is open on any device, answer it first.": "Ortak kayıt, oyunlar kimin oynadığını doğrulayana kadar bekler. Herhangi bir cihazda bununla ilgili bir soru açıksa önce onu yanıtla.",
  "Each player in their own language": "Herkes kendi dilinde",
@@ -2959,5 +2954,6 @@
  "Looking for the room...": "Oda aranıyor...",
  "Choose your first Pokémon": "İlk Pokémon'unu seç",
  "Your partner is already well into the story. You join them from there, with the Pokémon you pick, at level %d, and some Poké Balls and Potions.": "Partnerin hikâyede epey ilerlemiş. Seçtiğin %d. seviye Pokémon, birkaç Poké Ball ve Potion ile oradan katılırsın.",
- "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 hızını açıp kapatan tuş. Oyunun kullandığı tuşlara izin verilmez."
+ "The key that turns the x2 speed on and off. The keys the game uses are not allowed.": "x2 hızını açıp kapatan tuş. Oyunun kullandığı tuşlara izin verilmez.",
+ "With a partner, the game runs at x2 once everyone in the room has asked for it, in battles, menus and story scenes too. It goes back to normal while a partner waits for you.": "Bir partnerle oyun, odadaki herkes isteyince x2 hızda çalışır; savaşlarda, menülerde ve hikâye sahnelerinde de. Bir partner seni beklerken normale döner."
 }
